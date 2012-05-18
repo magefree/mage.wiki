@@ -1,4 +1,5 @@
 # IDE
+# IDE
 We recommend using NetBeans or IntelliJ for developing. You can still use Eclipse if you want to. 
 
 ## Netbeans
@@ -6,8 +7,8 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.1 because it has git support by default. 
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `git@github.com:magefree/mage.git`
- * select the master branch 
-3. Now you can use _File -> Open Project_ and point to the location where you downloaded mage to open the project. 
+ * select the master branch
+3. Now you can use _File -> Open Project_ and point to the location where you downloaded mage to open the project.
 
 ### Notes
 Even though Netbeans has native support for both maven and git, it is still useful to have them installed external to the IDE too.
