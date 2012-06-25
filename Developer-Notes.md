@@ -86,6 +86,8 @@ graveyard:Computer:Brindle Boar:1
 library:Human:Doom Blade:1
 battlefield:Human:Swamp:2
 ```
+**Important!** To use cheat button you need to login with the same nickname as specified in init.txt, the computer's name should be also the same as specified there. For the example above, your nickname should be 'Human' while computer should have 'Computer'. In other words you may use any nicknames, just make sure they are the same both in the game and in init.txt.
+
 In addition the logging level of the server can be changed to allow fewer or more logging messages to be displayed in the console.
 
 ## Debugging
