@@ -1,6 +1,6 @@
 ### One Shot Effect
 ```java
-class ${effectName newVarName default="OneShot"}Effect extends OneShotEffect<${effectName}Effect> {
+class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"}<${effectName}Effect> {
 
     public ${effectName}Effect() {
         super(Outcome.Benefit);
@@ -17,7 +17,7 @@ class ${effectName newVarName default="OneShot"}Effect extends OneShotEffect<${e
     }
 
     @Override
-    public boolean apply(Game game, Ability source) {
+    public boolean apply(${game type="mage.game.Game" default="Game" editable="false"} game, ${ability type="mage.abilities.Ability" default="Ability" editable="false"} source) {
         return false;
     }
 }
@@ -25,7 +25,7 @@ class ${effectName newVarName default="OneShot"}Effect extends OneShotEffect<${e
 
 ### Triggered Ability
 ```java
-class ${abilityName default="New"}TriggeredAbility extends TriggeredAbilityImpl<${abilityName}TriggeredAbility> {
+class ${abilityName default="New"}TriggeredAbility extends ${trab type="mage.abilities.TriggeredAbilityImpl" default="TriggeredAbilityImpl" editable="false"}<${abilityName}TriggeredAbility> {
 
     public ${abilityName}TriggeredAbility() {
         super(Zone.BATTLEFIELD, null, false);
@@ -41,7 +41,7 @@ class ${abilityName default="New"}TriggeredAbility extends TriggeredAbilityImpl<
     }
 
     @Override
-    public boolean checkTrigger(GameEvent event, Game game) {
+    public boolean checkTrigger(${gameEvent type="mage.game.events.GameEvent" default="GameEvent" editable="false"} event, ${game type="mage.game.Game" default="Game" editable="false"} game) {
         return false;
     }
 
