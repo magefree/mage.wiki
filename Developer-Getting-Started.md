@@ -26,8 +26,6 @@ To run a Maven task just open up a console/terminal and go to the root of MAGE (
 For example, you can use the following command:  
 `mvn clean install -DskipTests`
 
-**NOTE:** You will need to install the 3rd party libs to your maven repository. They are found in the repository directory from the mage root.
-
 ## Git
 This is the versioning tool we are using. You can get it from [here](http://git-scm.com/). If you are not familiar with it here is a quick rundown.
 
