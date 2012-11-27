@@ -1,18 +1,18 @@
 # MAGE - Magic, Another Game Engine
 # MAGE - Magic, Another Game Engine
 
-MAGE allows you to play magic against one or more online players or computer opponents. It includes full rules enforcement for more than **4300** unique cards. Starting with Magic 2011, all sets have all the cards implemented.
+MAGE allows you to play magic against one or more online players or computer opponents. It includes full rules enforcement for more than **5000** unique cards. Starting with Magic 2011, all sets have all the cards implemented.
 
 There is at least one public server where you can play MAGE against other players. Apart from this, you can also host your own server to play against the AI and/or your friends.
 
 You can visit the official MAGE forum [here](http://www.slightlymagic.net/forum/viewforum.php?f=70).
 
 ## Features
-* There are 3 different computer AI opponent types available to choose from.
+* There is a basic computer AI opponent available.
 * You can play either a two player duel or a multiplayer free-for-all game with up to 8 players.
 * There are two tournament types supported witch can be played with up to 16 players:
- * Booster Draft
- * Sealed
+ * Booster Draft (4-16)
+ * Sealed (2-16)
 
 ## Installation
 Download one of the following MAGE build:
