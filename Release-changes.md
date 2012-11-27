@@ -6,7 +6,7 @@
 * Some additional T2 Sample decks.
 
 **Card editor**<br/>
-* No more java exception is displayed when no color or no card type is selected.
+* No more java exception is displayed when no color or no card type is selected for card filter.
 
 **Game**
 * Fixed wrong size and position of overlayed textbox when showing big card for the spell/ability on the stack.
