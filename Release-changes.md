@@ -31,7 +31,7 @@
 ### Enhancements
 
 ### New Cards
-* AEther Mutation
+* [AEther Mutation](http://magiccards.info/query?q=AEther Mutation)
 * Arcbound Worker
 * Artifact Mutation
 * Astral Slide
