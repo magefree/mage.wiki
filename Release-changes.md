@@ -9,7 +9,7 @@
 * No more java exception is displayed when no color or no card type is selected.
 
 **Game**
-* Fixed wrong size of textbox when showing big card for the spell/ability on the stack.
+* Fixed wrong size and position of overlayed textbox when showing big card for the spell/ability on the stack.
 
 **Abilities/Effects**
 * Flashback - Flashback costs ar reduced now from cost reduction effects (e.g. Goblin Electromancer).
