@@ -3,7 +3,7 @@
 **General**
 * Cards with different art (beside lands) are handled correct now.
 * Using another than the default file path for images should work now.
-* Some additional T2 Sample decks.
+
 
 **Card editor**
 * No more java exception is displayed when no color or no card type is selected for card filter.
@@ -36,11 +36,14 @@
 * Some enchantments and equipments gained abilities to the permanents they are attached to. Now the abilties are handled correct as abilities of the enchantments and equipments (Lure, Heavy Arbalest, Infiltration Lens, Slow Motion, Canopy Cover, Blazing Torch. 
 
 ### Enhancements
-**New supported keywords**
+**Newly supported keywords**
 * Buyback
 * Convoke
 * Retrace
 * Sunburst
+
+**Example Decks**
+* Some additional T2 Sample decks.
 
 **New Cards (72)**
  * LEG: [Karakas](http://magiccards.info/query?q=Karakas)
