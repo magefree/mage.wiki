@@ -9,26 +9,38 @@
 * No more java exception is displayed when no color or no card type is selected for card filter.
 
 **Game**
-* Fixed wrong size and position of overlayed textbox when showing big card for the spell/ability on the stack.
+* Improved size and position calculation of overlayed textbox when showing big card for the spell/ability on the stack.
+* The vertical used area for showing the big card on the right panel was increased.
+* The positions of the panel dividers are saved when closing a game and restored for the next game, if the size of the mage frame is unchanged.
 
 **Abilities/Effects**
 * Flashback - Flashback costs ar reduced now from cost reduction effects (e.g. Goblin Electromancer).
 * Populate - Tokens copied with populate were copied with their boosted power/toughness values. Now only the base value is used for the copy.
 * Kicker - Improved handling and tooltip texts.
 * Multikicker - Improved handling and tooltip texts.
+* Ability adding/removing effects - fixed some problemes where such effects were not applied in the correct timestamp order
+* Fixed a bug that gained triggered abilities were gained multiple times under certain conditions
 
 **Cards**
 * Ad Nauseam - Cards taken from library are revealed now.
+* Bear Umbra - Can target now also opponent creatures.
 * CentaurOmenreader - Cost reduction effect works now.
 * Dark Confidant - Card handling corrected.
 * Gemstone Mine - Comes into play effect now handled correct.
 * Gravecrawler - Casting from graveyard is now only possible when you could cast it regulary.
 * Myr Battlesphere - Handling of tapping corrected.
 * Pyromancer Ascension - Copy effect corrected.
+* Righteous Authority - Abilities are now abilities of the enchantment, P/T boost works correctly now after change of controller.
 * Secluded Steppe - Adds now white mana.
 * Vanguard's Shield - The number of blockable creatures is increased now (Issue #31).
 * Some enchantments and equipments gained abilities to the permanents they are attached to. Now the abilties are handled correct as abilities of the enchantments and equipments (Lure, Heavy Arbalest, Infiltration Lens, Slow Motion, Canopy Cover, Blazing Torch. 
+
 ### Enhancements
+**New supported keywords**
+*Buyback
+*Convoke
+*Retrace
+*Sunburst
 
 ### New Cards (72)
  * LEG: [Karakas](http://magiccards.info/query?q=Karakas)
