@@ -1,12 +1,11 @@
 ## Release 0.10.1
 ### Fixes
 **General**
-* Cards with different art (beside lands) are handled correct now.
-* Using another than the default file path for images should work now.
-
+* Also non basic land cards with various art are handled correct now.
+* Using another than the default file path for images in the preferences works now.
 
 **Card editor**
-* No more java exception is displayed when no color or no card type is selected for card filter.
+* Now no java exception is displayed when no color or no card type is selected for the card filter.
 
 **Game**
 * Improved size and position calculation of overlayed textbox when showing big card for the spell/ability on the stack.
