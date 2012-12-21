@@ -37,12 +37,12 @@
 
 ### Enhancements
 **New supported keywords**
-*Buyback
-*Convoke
-*Retrace
-*Sunburst
+* Buyback
+* Convoke
+* Retrace
+* Sunburst
 
-### New Cards (72)
+**New Cards (72)**
  * LEG: [Karakas](http://magiccards.info/query?q=Karakas)
  * LRW: [Caterwauling Boggart](http://magiccards.info/query?q=Caterwauling Boggart); [Gaddock Teeg](http://magiccards.info/query?q=Gaddock Teeg)
  * ONS: [Astral Slide](http://magiccards.info/query?q=Astral Slide); [Catapult Master](http://magiccards.info/query?q=Catapult Master)
