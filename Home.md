@@ -21,7 +21,7 @@ After you extract the contents of the arhive, you will find batch files to start
 
 You will need to have the [Java Runtime Environment](http://java.com/en/) Version 6 Update 24 or greater.
  
-Here you can find a log of the lates changes: [[Release changes]]
+Here you can find a log of the latest changes: [[Release changes]]
 
 ## Developer
 
