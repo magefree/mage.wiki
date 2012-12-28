@@ -36,7 +36,7 @@
 * Righteous Authority - Abilities are now abilities of the enchantment, P/T boost works correctly now after change of controller.
 * Secluded Steppe - Adds now white mana.
 * Vanguard's Shield - The number of blockable creatures is increased now (Issue #31).
-* Some enchantments and equipments gained abilities to the permanents they are attached to. Now the abilties are handled correct as abilities of the enchantments and equipments (Lure, Heavy Arbalest, Infiltration Lens, Slow Motion, Canopy Cover, Blazing Torch. 
+* Some enchantments and equipments gained abilities to the permanents they are attached to. Now the abilties are handled correct as abilities of the enchantments and equipments (Lure, Heavy Arbalest, Infiltration Lens, Slow Motion, Canopy Cover, Blazing Torch). 
 
 ### Enhancements
 **Newly supported keywords**
