@@ -12,6 +12,9 @@
 * The vertical used area for showing the big card on the right panel was increased.
 * The positions of the panel dividers are saved when closing a game and restored for the next game, if the size of the mage frame is unchanged.
 
+**AI**
+* Fixed AI freezing the game when it attacks with creatures that have trample 
+
 **Abilities/Effects**
 * Flashback - Flashback costs ar reduced now from cost reduction effects (e.g. Goblin Electromancer).
 * Populate - Tokens copied with populate were copied with their boosted power/toughness values. Now only the base value is used for the copy.
@@ -24,6 +27,7 @@
 * Ad Nauseam - Cards taken from library are revealed now.
 * Bear Umbra - Can target now also opponent creatures.
 * CentaurOmenreader - Cost reduction effect works now.
+* Conquering Manticore - add missing flying.
 * Dark Confidant - Card handling corrected.
 * Gemstone Mine - Comes into play effect now handled correct.
 * Gravecrawler - Casting from graveyard is now only possible when you could cast it regulary.
@@ -38,6 +42,8 @@
 **Newly supported keywords**
 * Buyback
 * Convoke
+* Devour
+* Modular
 * Retrace
 * Sunburst
 
