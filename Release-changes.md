@@ -1,4 +1,4 @@
-## Release 0.10.1
+## Release 0.10.1 (28.12.2012)
 ### Fixes
 **General**
 * Also non basic land cards with various art are handled correct now.
