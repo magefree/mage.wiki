@@ -19,7 +19,9 @@ Download the latest release from [here](http://download.magefree.com). You need 
 
 After you extract the contents of the arhive, you will find batch files to start the client/server in the corresponding directories. See the included readme files for more instructions.
 
-You will need to have the [Java Runtime Environment](http://java.com/en/) Version 6 Update 24 or greater. 
+You will need to have the [Java Runtime Environment](http://java.com/en/) Version 6 Update 24 or greater.
+ 
+Here you can find a log of the lates changes: [[Release changes]]
 
 ## Developer
 
