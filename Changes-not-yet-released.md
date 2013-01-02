@@ -10,7 +10,7 @@
 + Improvements to the blocking behaviour.
 
 **Abilities/Effects**
-* Fixed a bug with the handling of equipments and aura enchantments when the attached to objects were exiled and returned back to battlefield directly after.
+* Fixed a bug with the handling of equipments and aura enchantments staying connected when the "attached to" objects were exiled and returned back to battlefield directly after.
 
 **Cards**
 * Angel of Serenity - Fixed a bug that the enteres the battlefield triggered ability was not resolved if all possible targets were selected. 
