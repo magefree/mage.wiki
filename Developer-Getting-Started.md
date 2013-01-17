@@ -4,7 +4,7 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 
 ## Netbeans
 ### Steps
-1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.1 because it has git support by default. 
+1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.2 because it has git support by default. 
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `git@github.com:magefree/mage.git`
  * select the master branch
