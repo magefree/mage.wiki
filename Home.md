@@ -28,4 +28,5 @@ Here you can find a log of the latest changes: [[Release changes]]
 If you are interesting in developing MAGE here are a couple of links that might interest you:
 * [[Developer Getting Started]]
 * [[Developer Notes]]
+* [[Developer Testing Tools]]
 * [[Double Faced Cards]]
