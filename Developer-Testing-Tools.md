@@ -7,7 +7,7 @@ This option gives you on the games panel an additional button "Quick Start". Wit
 
 Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during the match, mage adds cards to the hand, library or battlefield, that are defnied in the file `init.txt` that has to be located in the Mage Server/config directory. There already exists an init.txt.example file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in MAGE and get the cards you need in the zone you want to test your changes. 
 
-## The Mage Tests Project 
+## The "Mage Tests" project 
 Within the Mage Tests projects can be created automatic tests, that run if you build the project.
 So if you made chnages to the MAGE core, it is recommend to run this tests, to see, if your changes break any other logic that is checked with the test cases implementes in the Mage Tests project.
 It's also recommended to create a new test for errors that are not yet covered by the existing tests. If you created a new test, that points out a error, to run this test is an easy way to check, if the error is fixed by a change you made to fix ist. Also does this test help other developers to get aware, if changes they made lead again to this king of error.
