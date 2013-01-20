@@ -13,6 +13,42 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 ### Notes
 Even though Netbeans has native support for both maven and git, it is still useful to have them installed external to the IDE too.
 
+### Code templates in Netbeans
+It's handy to use code templates for code constructs you need often. The code templates can be defined here: _Tools -> Options -> Editor -> Code Templates (Language=Java)_.
+You define an "Abbreviation" the "Expand Text" and optional a description.
+As you enter the abbreviation followed by a tab in the code, the netbeans editor changes the abbreviation to the expand text.  
+**Examples:**  
+Abbreviation:  
+`Psf`  
+Expand Text:  
+
+    ${no-format}public static final
+Abbreviation:  
+`ose` - OneShotEffect  
+Expand Text:  
+
+    class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"}<${effectName}Effect> {
+
+        public ${effectName}Effect() {
+            super(Outcome.Benefit);
+            this.staticText = "${selection}${cursor}";
+        }
+
+        public ${effectName}Effect(final ${effectName}Effect effect) {
+            super(effect);
+        }
+
+        @Override
+        public ${effectName}Effect copy() {
+            return new ${effectName}Effect(this);
+        }
+
+        @Override
+        public boolean apply(${game type="mage.game.Game" default="Game" editable="false"} game, ${ability type="mage.abilities.Ability" default="Ability" editable="false"} source) {
+            return false;
+        }
+    }
+
 # Tools
 ## Maven
 
