@@ -4,6 +4,7 @@
 * Fixed a bug that froze the client if you started to create a new game within 8 seconds after you finished the last game.
 * Automatically generated decks use appropriate basic land if the deck is generated from limited sets.
 * The add basic land function from deck editor for sealed or draft tournaments adds now the appropriate basic land for the sets of the selected boosters.
+
 **Card editor**
 
 **Game**
