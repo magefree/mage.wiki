@@ -63,7 +63,7 @@ timig restriction).
 * Battalion, Bloodrush, Cipher, Evolve, Extort
 
 **Example Decks**
-* The 5 gatecrash intro packs were added.
+* The 5 gatecrash intro pack decks were added.
 * The 2 gatecrash event decks were added.
 
 **New cards (xxx):**
