@@ -67,3 +67,5 @@ timig restriction).
 * The 2 gatecrash event decks were added.
 
 **New cards (xxx):**
+
+![Test](/mage/Mage.Client/src/main/resources/background.jpg)
