@@ -8,21 +8,21 @@
 
 **Game**
 * Flipped cards from the Kamigawa Cycle are properly displayed now in game.
-* The tooltip text of exiled cards is no longer shown behind the exile window.
+* The tooltip text of exiled cards is no longer shown behind the card itself in the exile window.
 * The tooltip text window is closed now, if the corresponding card under the mouse pointer moves away (e.g. from hand to battlefield).
-* Shown arrows are removed from display now properly after game ends or you if you switch the shown mage panel/window.
-* The display of the hand area is redisplayed roperly now after changing the size of the mage window.
-* The tooltip window size will be increased now, if not all existing text can be displayed with the default size.
+* Shown target or connection arrows are removed from panel now properly after game ends or you if you switch to another panel/window.
+* The display of the hand area is now properly resized and repositioned after changing the size of the mage window.
+* The size of the tooltip window will now be increased if the text does not fit in the window using the default size.
 
 **AI**
-* Improvements to the blocking behaviour.
-* If AI has to make a choice it chooses more random instead of always the first possible value. 
+* Minor improvements to the blocking behaviour.
+* If the AI has to make a choice it chooses now a random value instead of always the first possible value. 
 * AI uses now some logic to choose a useful creature type if it has to choose one.
 
 **Abilities/Effects**
-* Fixed a bug with the handling of equipments and aura enchantments staying connected when the "attached to" objects were exiled and returned back to battlefield directly after.
+* Fixed a bug with the handling of equipments and aura enchantments staying connected when the "attached to" object that was exiled and returned back to battlefield directly after (e.g. Cloudshift).
 * Populate on an already populated token works now correct instead of creating a token with zero power and toughness.
-* Human players can now announce X costs of X cost spells. So cost reduction will work for human players (support for AI is still missing).
+* Human players have now to announce the value of X for spells that have a variable mana cost. Therefore cost reduction for X spells will work for human players (support for AI is still missing).
 
 **Cards**
 * Angel of Serenity - Fixed a bug that the enters the battlefield triggered ability was not resolved if all possible targets were selected. 
