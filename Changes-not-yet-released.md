@@ -6,8 +6,6 @@
 * Conflux set icons will be shown properly now.
 * Cards from the 8th and 9th box set edition were removed that interfere the regular cards from 8th and 9th edition.
 
-**Card editor**
-
 **Game**
 * Flipped cards from the Kamigawa Cycle are properly displayed now in game.
 * The tooltip text of exiled cards is no longer shown behind the exile window.
