@@ -50,8 +50,8 @@ timig restriction).
 **General**
 * Added first parts for supporting a Commander Mode
 * The add basic land function from deck editor for sealed or draft tournaments adds now the appropriate basic land for the sets of the selected boosters.
-* The Gatcrash set with all cards was added to the card pool.
-* Gatcrash and the old Alpha, Beta, Revised and Unlimited sets were added to the set selection.
+* All Gatcrash cards were added to the card pool.
+* Gatecrash and the old Alpha, Beta, Revised and Unlimited sets were added to the set selection.
 
 **Game**
 * It's now possible to show the command zone for each player.
