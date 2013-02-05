@@ -25,7 +25,7 @@
 * Human players can now announce X costs of X cost spells. So cost reduction will work for human players (support for AI is still missing).
 
 **Cards**
-* Angel of Serenity - Fixed a bug that the enteres the battlefield triggered ability was not resolved if all possible targets were selected. 
+* Angel of Serenity - Fixed a bug that the enters the battlefield triggered ability was not resolved if all possible targets were selected. 
 * Chemister's Trick - Fixed a bug with overload that affected creature's not forced to attack.
 * Conquering Manticore - Added missing flying ability.
 * Curse of the Bloody Tome - Triggered ability triggers now in the correct phase.
