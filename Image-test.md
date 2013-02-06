@@ -1,1 +1,1 @@
-[[/MAGE.jpg]]
+[[/flashcard-flow.gif]]
