@@ -1,3 +1,4 @@
+[[/MAGE.jpg]]
 ## Release 0.10.X
 ### Fixes
 **General**
