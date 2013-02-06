@@ -18,6 +18,7 @@
 * Minor improvements to the blocking behaviour.
 * If the AI has to make a choice it chooses now a random value instead of always the first possible value. 
 * AI uses now some logic to choose a useful creature type if it has to choose one.
+* AI handles now exiling cards if it's enchanted by Curse of Oblivion.
 
 **Abilities/Effects**
 * Fixed a bug with the handling of equipments and aura enchantments staying connected when the "attached to" object that was exiled and returned back to battlefield directly after (e.g. Cloudshift).
@@ -32,6 +33,7 @@
 * Consume Spirit - Gain life effect works now correct.
 * Dragon Broodmother - The devour ability of the tokens triggers now also for tokens beyond the first one.
 * Electrolyze - Deals now corretly 2 instead of 3 damages.
+* Evil Twin - Fixed a bug that the twin did not get its except ability.
 * Feast of Worms - Wrong card number was corrected (leaded to downloading of the wrong image).
 * Fiend of the Shadows - Playing the exiled cards checks now for the rules for playing that card (e.g. 
 timig restriction).
