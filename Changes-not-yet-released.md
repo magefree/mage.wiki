@@ -27,6 +27,7 @@
 
 **Cards**
 * Angel of Serenity - Fixed a bug that the enters the battlefield triggered ability was not resolved if all possible targets were selected. 
+* Break of Day - Fateful hour condition will now only considered when the spell resolves and not also later in that turn.
 * Chemister's Trick - Fixed a bug with overload that affected creature's not forced to attack.
 * Conquering Manticore - Added missing flying ability.
 * Curse of the Bloody Tome - Triggered ability triggers now in the correct phase.
@@ -38,6 +39,7 @@
 * Fiend of the Shadows - Playing the exiled cards checks now for the rules for playing that card (e.g. 
 timig restriction).
 * Greatbow Doyen - Its triggered ability for Archers works now also for creatures with changeling.
+* Miran Mettle - Metalcraft condition will now only considered when the spell resolves and not also later in that turn.
 * Nissas's Chosen - Its triggered ability applies now only for itself.
 * Primal Clay - Fixed that the P/T of the chosen comes into play type were not applied in the correct layer, leading to wrong results if combined with other layered effects.
 * Prophetic Prism - Fixed mana ability.
@@ -45,6 +47,8 @@ timig restriction).
 * Restoration Angel - AI uses now the enters the battlefield ability correct.
 * Somberwald Sage - Gives now 3 mana of one color and game won't be locked anymore if used. 
 * Serra Avenger - Corrected redundant tooltip text and restriction effect implementation.
+* Tragic Slip - Morbid condition will now only considered when the spell resolves and not also later in that turn.
+* Tomb Hex - Landfall condition will now only considered when the spell resolves and not also later in that turn.
 * Vampire Hexmage - Counters are removed correctly now.
 * Volrath's Stronghold - A bug was fixed that led to a ClassCastException.
 
