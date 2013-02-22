@@ -9,5 +9,5 @@ Also you have an additional button (smiley) inside the small player status box t
 
 ## The "Mage Tests" project 
 Within the Mage Tests projects can be created automatic tests, that run if you build the project.
-So if you made chnages to the MAGE core, it is recommend to run this tests, to see, if your changes break any other logic that is checked with the test cases implementes in the Mage Tests project.
-It's also recommended to create a new test for errors that are not yet covered by the existing tests. If you created a new test, that points out a error, to run this test is an easy way to check, if the error is fixed by a change you made to fix ist. Also does this test help other developers to get aware, if changes they made lead again to this king of error.
+So if you made changes to the MAGE core, it is recommended to run these tests to see,if your changes have broken any other logic that is checked with the test cases implemented in the Mage Tests project.
+It's also recommended to create a new test for errors that are not yet covered by the existing tests. If you've created a new test that points out an error, to run this test is an easy way to check, if the error is fixed by a change you made to fix it. This test does also help other developers to get aware, if changes they made lead again to this kind of error.
