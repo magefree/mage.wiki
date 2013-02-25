@@ -62,7 +62,7 @@ timig restriction).
 * Restoration Angel - AI uses now the enters the battlefield ability correct.
 * Somberwald Sage - Gives now 3 mana of one color and game won't be locked anymore if used. 
 * Serra Avenger - Corrected redundant tooltip text and restriction effect implementation.
-* Torpor Orb - Enteres the battlefield triggered abilities for creatures are correctly suppressed now.
+* Torpor Orb - Enters the battlefield triggered abilities for creatures are correctly suppressed now.
 * Tragic Slip - Morbid condition will now only considered when the spell resolves and not also later in that turn.
 * Tomb Hex - Landfall condition will now only considered when the spell resolves and not also later in that turn.
 * Urabrask the Hidden - The replace effect does no longer remove the enter the battlefield event but only modify it.
