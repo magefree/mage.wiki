@@ -33,7 +33,7 @@
 * Devour and Unleash - The replace effect does no longer remove the enter the battlefield event but only modify it.
 
 **Cards**
-* Alchemist's Refuge - It no longer allows to cast cards from zones where it's regulary not allowed to 
+* Alchemist's Refuge - It no longer allows to cast cards from zones where it's regularly not allowed to 
 cast the cards from.
 * All Is Dust * Now permanents from all players are destroyed not only the ones from controller of All Is Dust.
 * Angel of Serenity - Fixed a bug that the enters the battlefield triggered ability was not resolved if all possible targets were selected. 
@@ -45,22 +45,22 @@ cast the cards from.
 * Consume Spirit - Gain life effect works now correct.
 * Dragon Broodmother - The devour ability of the tokens triggers now also for tokens beyond the first one.
 * Due Respect - The replace effect does no longer remove the enter the battlefield event but only modify it.
-* Electrolyze - Deals now corretly 2 instead of 3 damages.
+* Electrolyze - Deals now correctly 2 instead of 3 damages.
 * Evil Twin - Fixed a bug that the twin did not get its except ability.
 * Feast of Worms - Wrong card number was corrected (leaded to downloading of the wrong image).
 * Fiend of the Shadows - Playing the exiled cards checks now for the rules for playing that card (e.g. 
-timig restriction).
+timing restriction).
 * Geistcatchers Rig - Its triggered ability works now.
 * Greatbow Doyen - Its triggered ability for Archers works now also for creatures with changeling.
 * Infinite Reflection - Fixed that the copy effect was applied also to the enchanted creature itself and to token permanents.
-* Jace, Architect of Thougt - It's first ability triggers now also if an own planeswalker or an ally or its planeswalker is attacked.
+* Jace, Architect of Thought - It's first ability triggers now also if an own planeswalker or an ally or its planeswalker is attacked.
 * Karn Liberated - The restart the game effect of the third ability does now work with the correct cards (without Sideboard) and game abilities and effects now work after the restart.
 * Miran Mettle - Metalcraft condition will now only considered when the spell resolves and not also later in that turn.
 * Nissas's Chosen - Its triggered ability applies now only for itself.
 * Orb of Dreams - The replace effect does no longer remove the enter the battlefield event but only modify it.
 * Primal Clay - Fixed that the P/T of the chosen comes into play type were not applied in the correct layer, leading to wrong results if combined with other layered effects.
 * Prophetic Prism - Fixed mana ability.
-* Refelecting Pool - Fixed the mana ability.
+* Reflecting Pool - Fixed the mana ability.
 * Restoration Angel - AI uses now the enters the battlefield ability correct.
 * Somberwald Sage - Gives now 3 mana of one color and game won't be locked anymore if used. 
 * Serra Avenger - Corrected redundant tooltip text and restriction effect implementation.
@@ -76,7 +76,7 @@ timig restriction).
 **General**
 * Added first parts for supporting a Commander Mode
 * The add basic land function from deck editor for sealed or draft tournaments adds now the appropriate basic land for the sets of the selected boosters.
-* All Gatcrash cards were added to the card pool.
+* All Gatecrash cards were added to the card pool.
 * Gatecrash and the old Alpha, Beta, Revised and Unlimited sets were added to the set selection.
 
 **Game**
