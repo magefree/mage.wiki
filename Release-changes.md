@@ -12,7 +12,7 @@
 * A new sort mode for piles was added that distincts the color combinations of multicolor cards.
 
 **Game**
-* Flipped cards from the Kamigawa Cycle are properly displayed now in game.
+* Flipped cards from the Kamigawa cycle are properly displayed now in game.
 * The tooltip text of exiled cards is no longer shown behind the card itself in the exile window.
 * The tooltip text window is closed now, if the corresponding card under the mouse pointer moves away (e.g. from hand to battlefield).
 * Shown target or connection arrows are removed from panel now properly after game ends or you if you switch to another panel/window.
