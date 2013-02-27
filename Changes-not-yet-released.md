@@ -1,4 +1,4 @@
-## Release 0.10.X
+## Release 1.0.X
 ### Fixes
 **General**
 
