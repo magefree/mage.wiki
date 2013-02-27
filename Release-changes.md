@@ -17,7 +17,7 @@
 * The tooltip text window is closed now, if the corresponding card under the mouse pointer moves away (e.g. from hand to battlefield).
 * Shown target or connection arrows are removed from panel now properly after game ends or you if you switch to another panel/window.
 * The display of the hand area is now properly resized and repositioned after changing the size of the mage window.
-* The size of the tooltip window will now be increased if the text does not fit in the window using the default size.
+* The size of the tooltip window will now be increased if the text does not fit in the window using the default size (not working perfect yet).
 
 **AI**
 * Minor improvements to the blocking behaviour.
