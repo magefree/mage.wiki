@@ -8,9 +8,6 @@
 * Conflux set icons will be shown properly now.
 * Cards from the 8th and 9th box set edition were removed that interfere the regular cards from 8th and 9th edition.
 
-**Card Editor**
-* A new sort mode for piles was added that distincts the color combinations of multicolor cards.
-
 **Game**
 * Flipped cards from the Kamigawa cycle are properly displayed now in game.
 * The tooltip text of exiled cards is no longer shown behind the card itself in the exile window.
@@ -78,6 +75,9 @@ timing restriction).
 * The add basic land function from deck editor for sealed or draft tournaments adds now the appropriate basic land for the sets of the selected boosters.
 * All Gatecrash cards were added to the card pool.
 * Gatecrash and the old Alpha, Beta, Revised and Unlimited sets were added to the set selection.
+
+**Card Editor**
+* A new sort mode for piles was added that distincts the color combinations of multicolor cards.
 
 **Game**
 * It's now possible to show the command zone for each player.
