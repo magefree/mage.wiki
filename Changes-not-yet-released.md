@@ -7,7 +7,7 @@
 **Card Editor**
 
 **Game**
-* Dual lands check now if it's obvious which mana the user wants to produce and don't ask always which mana ability the player want to use.
+* Dual lands check now if it's obvious which mana the user wants to produce and don't ask in this cases  which mana ability the player want to use.
 * Tooltip rule text of cards in the select pile dialog will be shown in the foreground now and not behind the dialog.
 
 
