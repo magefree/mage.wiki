@@ -52,12 +52,12 @@
 * Wall of Roots - The mana ability is now really handled as mana ability.
 
 ### Enhancements
-**AI **
+**AI**
 
 **General**
 * The server runs now a periodical job that removes all tables that are older than a definable time span to get rid of corrupt table entries.
 
-**Card Editor **
+**Card Editor**
 Import uses now always the newest released version of a card instead of a random select from all existing versions for each single card.
 
 **Game**
