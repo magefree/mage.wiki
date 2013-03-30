@@ -2,14 +2,24 @@
 ### Fixes
 **General**
 * The player joins chat message in the chat window won't be repeated every time you go to the tables panel
-* It's no longer possible to post empty messages in the chat windows
+* It's no longer possible to post empty messages in the chat windows.
+* If a player is disconnected, a " (discon.)" suffix is added to the name of the player.
+* A bug was fixed, that the list of players was sometimes not correctly updated.  
+* New Background images.
+* The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken.
+* The state of a tournament table is updated now correctly. Information about the number of seats was added.
+* For normal matches the information about the number of wins was added.
+* Finished matches and tournaments are shown now in the lower area with results.
 
 **Card Editor**
+* The view, the selected order and the pile toggle for the deck area are saved now in the java preferences (used for sideboarding, during a draft or deck building). 
 
 **Game**
+* Tapped lands can now be untapped as long as the mana was not used for a spell.
 * Dual lands check now if it's obvious which mana the user wants to produce and don't ask in this cases  which mana ability the player want to use.
 * Tooltip rule text of cards in the select pile dialog will be shown in the foreground now and not behind the dialog.
-
+* The hotkeys F4 and F9 can now be interrupted by pressing F3. F4 stops now also for declaring attackers. The new hotkey F2 can also be used to confirm messages.
+* The placeholder {this} and {source} for selection of replacement effect order are replaced now with the correct names.
 
 **AI**
 * AI should now be better in targeting good effects to own targets and bad effects to opponent targets.
@@ -19,12 +29,15 @@
 **Abilities/Effects**
 * Fixed a bug that abilities (like all Merfolk creatures get +1/+1) weren't applied correct after the creature with that ability was controlled by opponent and the controll effect ended.
 * If a source added a +1/+1 counter to a target, the effect should no longer fail, if the source isn't on the battlefield when the effect resolves.
+* Convoke -  Fixed a bug that permanent tokens didn't work with Convoke.
 * Drege - Updated rule texts with reminder and for order selection of the replacement effect a better text is shown.
+* Echo - fixed the casting bug that was added with the 1.0.0 version.
 * Extort - Decision and payment is handled now during resolution.
 * Evolve - If triggerung creature has left the battlefield before resoltuion, the last known information from triggering creature is used.
 * Flashback - Cost reduction effects should work now with Flashback
 * Persist - Reminder text was added.
 * Retrace - Cost reduction effects should work now with Retrace
+* Split Second - Does work now also for activated abilities (not only spells).
 
 **Cards**
 * Alms Beast - The lifelink ability is now a static ability instead of a triggered ability.
@@ -32,14 +45,18 @@
 * Blood feud - The spell fizzles now, if one of the targets is no longer legal during resolution. The second target must be different from the selected first taget now. The targets are mandatory now.
 * Cryptic Command - The tap effect applies now only to opponent creatures instead to all.
 * Domri rade - Its second ability fizzles now, if one of the targets is no longer legal during resolution. The second target must be different from the selected first taget now. The targets are mandatory now.
+* Dread Slaver - Fixed a bug that the returned creature didn't get subtype Zombie and color black in addition to its colors and subtypes.
 * Ember Beast - Can't attack or block alone abilities are handled correct now.
 * Ethersworn Adjudicator - The destroy ability can now also target not controlled creatures or enchantments.
 * Executioner's Swing - Improved target handling.
 * Geist of Saint Traft - It's possible now to select who will be attacked by the token if defending player has one or more planeswalker on the battlefield.
 * Grafted Exoskeleton - The triggered sacrifice ability should work now.
 * Hero of Bladehold - It's possible now to select who will be attacked by the token if defending player has one or more planeswalker on the battlefield.
+* Kabira Evangel - The protection ability works now also correctly if triggered multiple times during one turn.
 * Kessig Cagebreakers - It's possible now to select who will be attacked by the tokens if defending player has one or more planeswalker on the battlefield.
 * Mana Bloom - The mana ability is now really handled as mana ability.
+* Mirrorworks - Fixed a bug that it didn't work for triggering artefacts that are still on the battlefield.
+* Moonmist - Added the missing part of the tooltip rule text.
 * Ogre Slumlord - The triggered ability triggers now for all dying nontoken creatures not only for controlled ones and is optional.
 * Orim's Thunder - Fixed target handling.
 * Pit fight - The spell fizzles now, if one of the targets is no longer legal during resolution. The second target must be different from the selected first taget now. The targets are mandatory now.
@@ -64,6 +81,7 @@
 
 **Newly supported keywords**
 * Suspend
+* Champion
 
 **Example Decks**
 * More example decks for different formats
