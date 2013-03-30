@@ -1,25 +1,18 @@
 ## Release 1.0.X
 ### Fixes
 **General**
-* The player joins chat message in the chat window won't be repeated every time you go to the tables panel
-* It's no longer possible to post empty messages in the chat windows.
-* If a player is disconnected, a " (discon.)" suffix is added to the name of the player.
 * A bug was fixed, that the list of players was sometimes not correctly updated.  
-* New Background images.
-* The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken.
 * The state of a tournament table is updated now correctly. Information about the number of seats was added.
-* For normal matches the information about the number of wins was added.
-* Finished matches and tournaments are shown now in the lower area with results.
+* The player joins message in chat window will be shown now only, if the player isn't already in the room.
 
 **Card Editor**
-* The view, the selected order and the pile toggle for the deck area are saved now in the java preferences (used for sideboarding, during a draft or deck building). 
 
 **Game**
-* Tapped lands can now be untapped as long as the mana was not used for a spell.
-* Dual lands check now if it's obvious which mana the user wants to produce and don't ask in this cases  which mana ability the player want to use.
 * Tooltip rule text of cards in the select pile dialog will be shown in the foreground now and not behind the dialog.
 * The hotkeys F4 and F9 can now be interrupted by pressing F3. F4 stops now also for declaring attackers. The new hotkey F2 can also be used to confirm messages.
 * The placeholder {this} and {source} for selection of replacement effect order are replaced now with the correct names.
+* The number of cards left in the deck is correctly displayed now also if the number is greater than 99.
+* Fixed that sometimes at the begin of a turn creatures got mistakenly the optical effect for not beeing under its controller's control continuously since his or her most recent turn began.
 
 **AI**
 * AI should now be better in targeting good effects to own targets and bad effects to opponent targets.
@@ -54,6 +47,7 @@
 * Hero of Bladehold - It's possible now to select who will be attacked by the token if defending player has one or more planeswalker on the battlefield.
 * Kabira Evangel - The protection ability works now also correctly if triggered multiple times during one turn.
 * Kessig Cagebreakers - It's possible now to select who will be attacked by the tokens if defending player has one or more planeswalker on the battlefield.
+* Lord of the Undead - Boosts now all Zombies instead of only controlled Zombies.
 * Mana Bloom - The mana ability is now really handled as mana ability.
 * Mirrorworks - Fixed a bug that it didn't work for triggering artefacts that are still on the battlefield.
 * Moonmist - Added the missing part of the tooltip rule text.
@@ -72,12 +66,22 @@
 **AI**
 
 **General**
+* The player joins chat message in the chat window won't be repeated every time you go to the tables panel
+* It's no longer possible to post empty messages in the chat windows.
+* If a player is disconnected, a " (discon.)" suffix is added to the name of the player.
 * The server runs now a periodical job that removes all tables that are older than a definable time span to get rid of corrupt table entries.
+* New Background images.
+* The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken.
+* For normal matches the information about the number of wins was added.
+* Finished matches and tournaments are shown now in the lower area with results.
 
 **Card Editor**
 * Import uses now always the newest released version of a card instead of a random select from all existing versions for each single card.
+* The view, the selected order and the pile toggle for the deck area are saved now in the java preferences (used for sideboarding, during a draft or deck building).
 
 **Game**
+* Tapped lands can now be untapped as long as the mana was not used for a spell.
+* Dual lands check now if it's obvious which mana the user wants to produce and don't ask in this cases  which mana ability the player want to use.
 
 **Newly supported keywords**
 * Suspend
