@@ -4,8 +4,7 @@
 * A bug was fixed, that the list of players was sometimes not correctly updated.  
 * The state of a tournament table is updated now correctly. Information about the number of seats was added.
 * The player joins message in chat window will be shown now only, if the player isn't already in the room.
-
-**Card Editor**
+* The missing sound files are now included in client/plugin/sounds directory.
 
 **Game**
 * Tooltip rule text of cards in the select pile dialog will be shown in the foreground now and not behind the dialog.
@@ -28,6 +27,7 @@
 * Extort - Decision and payment is handled now during resolution.
 * Evolve - If triggerung creature has left the battlefield before resoltuion, the last known information from triggering creature is used.
 * Flashback - Cost reduction effects should work now with Flashback
+* Miracle - Fixed a bug that the miracle card could be cast for the reduced miracle costs, if the casts by miracle was canceled. 
 * Persist - Reminder text was added.
 * Retrace - Cost reduction effects should work now with Retrace
 * Split Second - Does work now also for activated abilities (not only spells).
@@ -36,6 +36,7 @@
 * Alms Beast - The lifelink ability is now a static ability instead of a triggered ability.
 * Balustrade spy - Target player is mandatory now.
 * Blood feud - The spell fizzles now, if one of the targets is no longer legal during resolution. The second target must be different from the selected first taget now. The targets are mandatory now.
+* Carpet of Flowers - Added missing part of the rule tooltip text.
 * Cryptic Command - The tap effect applies now only to opponent creatures instead to all.
 * Domri rade - Its second ability fizzles now, if one of the targets is no longer legal during resolution. The second target must be different from the selected first taget now. The targets are mandatory now.
 * Dread Slaver - Fixed a bug that the returned creature didn't get subtype Zombie and color black in addition to its colors and subtypes.
@@ -47,6 +48,7 @@
 * Hero of Bladehold - It's possible now to select who will be attacked by the token if defending player has one or more planeswalker on the battlefield.
 * Kabira Evangel - The protection ability works now also correctly if triggered multiple times during one turn.
 * Kessig Cagebreakers - It's possible now to select who will be attacked by the tokens if defending player has one or more planeswalker on the battlefield.
+* Lazav, Dimir Mastermind - The copy effect works now as intended (we hope so :-))
 * Lord of the Undead - Boosts now all Zombies instead of only controlled Zombies.
 * Mana Bloom - The mana ability is now really handled as mana ability.
 * Mirrorworks - Fixed a bug that it didn't work for triggering artefacts that are still on the battlefield.
@@ -63,8 +65,6 @@
 * Wall of Roots - The mana ability is now really handled as mana ability.
 
 ### Enhancements
-**AI**
-
 **General**
 * The player joins chat message in the chat window won't be repeated every time you go to the tables panel
 * It's no longer possible to post empty messages in the chat windows.
@@ -72,8 +72,10 @@
 * The server runs now a periodical job that removes all tables that are older than a definable time span to get rid of corrupt table entries.
 * New Background images.
 * The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken.
+* For a table are now shown the name of all players that joined the table.
 * For normal matches the information about the number of wins was added.
 * Finished matches and tournaments are shown now in the lower area with results.
+* Added the "Modern" format to the list of available formats.
 
 **Card Editor**
 * Import uses now always the newest released version of a card instead of a random select from all existing versions for each single card.
