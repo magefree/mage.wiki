@@ -4,7 +4,7 @@
 ## Release 1.0.1 (01.04.2013)
 ### Fixes
 **General**
-* A bug was fixed, that the list of players was sometimes not correctly updated.  
+* A bug was fixed, that the list of players in the room of tables was sometimes not correctly updated.  
 * The state of a tournament table is updated now correctly. Information about the number of seats was added.
 * The player joins message in chat window will be shown now only, if the player isn't already in the room.
 * The missing sound files are now included in client/plugin/sounds directory.
