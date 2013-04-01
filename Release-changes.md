@@ -95,8 +95,7 @@
 **Example Decks**
 * More example decks for different formats
 
-** New cards (60):**
-
+**New cards (60):**
  * FUT: [River of Tears](http://magiccards.info/query?q=River of Tears)
  * LRW: [Ancient Amphitheater](http://magiccards.info/query?q=Ancient Amphitheater); [Auntie's Hovel](http://magiccards.info/query?q=Auntie's Hovel); [Doran, the Siege Tower](http://magiccards.info/query?q=Doran, the Siege Tower); [Gilt-Leaf Palace](http://magiccards.info/query?q=Gilt-Leaf Palace); [Mistbind Clique](http://magiccards.info/query?q=Mistbind Clique); [Secluded Glen](http://magiccards.info/query?q=Secluded Glen); [Spellstutter Sprite](http://magiccards.info/query?q=Spellstutter Sprite); [Wanderwine Hub](http://magiccards.info/query?q=Wanderwine Hub)
  * ONS: [Weathered Wayfarer](http://magiccards.info/query?q=Weathered Wayfarer)
