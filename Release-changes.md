@@ -95,7 +95,33 @@
 **Example Decks**
 * More example decks for different formats
 
-**New cards (xxx):**
+** New cards (60):**
+ * FUT: [River of Tears](http://magiccards.info/query?q=River of Tears)
+ * LRW: [Ancient Amphitheater](http://magiccards.info/query?q=Ancient Amphitheater); [Auntie's Hovel](http://magiccards.info/query?q=Auntie's Hovel); [Doran, the Siege Tower](http://magiccards.info/query?q=Doran, the Siege Tower); [Gilt-Leaf Palace](http://magiccards.info/query?q=Gilt-Leaf Palace); [Mistbind Clique](http://magiccards.info/query?q=Mistbind Clique); [Secluded Glen](http://magiccards.info/query?q=Secluded Glen); [Spellstutter Sprite](http://magiccards.info/query?q=Spellstutter Sprite); [Wanderwine Hub](http://magiccards.info/query?q=Wanderwine Hub)
+ * ONS: [Weathered Wayfarer](http://magiccards.info/query?q=Weathered Wayfarer)
+ * ATQ: [Hurkyl's Recall](http://magiccards.info/query?q=Hurkyl's Recall)
+ * ARB: [Igneous Pouncer](http://magiccards.info/query?q=Igneous Pouncer); [Jhessian Zombies](http://magiccards.info/query?q=Jhessian Zombies); [Pale Recluse](http://magiccards.info/query?q=Pale Recluse); [Sanctum Plowbeast](http://magiccards.info/query?q=Sanctum Plowbeast); [Valley Rannet](http://magiccards.info/query?q=Valley Rannet)
+ * EVE: [Figure of Destiny](http://magiccards.info/query?q=Figure of Destiny)
+ * ALA: [Resounding Roar](http://magiccards.info/query?q=Resounding Roar); [Resounding Scream](http://magiccards.info/query?q=Resounding Scream); [Resounding Silence](http://magiccards.info/query?q=Resounding Silence); [Resounding Thunder](http://magiccards.info/query?q=Resounding Thunder); [Resounding Wave](http://magiccards.info/query?q=Resounding Wave)
+ * 10E: [Hurkyl's Recall](http://magiccards.info/query?q=Hurkyl's Recall); [Rule of Law](http://magiccards.info/query?q=Rule of Law)
+ * SCG: [Chartooth Cougar](http://magiccards.info/query?q=Chartooth Cougar); [Elvish Aberration](http://magiccards.info/query?q=Elvish Aberration); [Noble Templar](http://magiccards.info/query?q=Noble Templar); [Shoreline Ranger](http://magiccards.info/query?q=Shoreline Ranger); [Twisted Abomination](http://magiccards.info/query?q=Twisted Abomination); [Wirewood Guardian](http://magiccards.info/query?q=Wirewood Guardian)
+ * MOR: [Countryside Crusher](http://magiccards.info/query?q=Countryside Crusher); [Deglamer](http://magiccards.info/query?q=Deglamer)
+ * DDF: [Echoing Truth](http://magiccards.info/query?q=Echoing Truth)
+ * TSB: [Twisted Abomination](http://magiccards.info/query?q=Twisted Abomination)
+ * GPT: [Repeal](http://magiccards.info/query?q=Repeal)
+ * 5ED: [Hurkyl's Recall](http://magiccards.info/query?q=Hurkyl's Recall)
+ * MRD: [Rule of Law](http://magiccards.info/query?q=Rule of Law); [Second Sunrise](http://magiccards.info/query?q=Second Sunrise)
+ * SHM: [Augury Adept](http://magiccards.info/query?q=Augury Adept); [Fracturing Gust](http://magiccards.info/query?q=Fracturing Gust); [Mistveil Plains](http://magiccards.info/query?q=Mistveil Plains); [Prison Term](http://magiccards.info/query?q=Prison Term); [Sygg, River Cutthroat](http://magiccards.info/query?q=Sygg, River Cutthroat)
+ * 5DN: [Condescend](http://magiccards.info/query?q=Condescend)
+ * HOP: [Corpse Harvester](http://magiccards.info/query?q=Corpse Harvester); [Prison Term](http://magiccards.info/query?q=Prison Term)
+ * CSP: [Martyr of Sands](http://magiccards.info/query?q=Martyr of Sands)
+ * 4ED: [Hurkyl's Recall](http://magiccards.info/query?q=Hurkyl's Recall)
+ * 9ED: [Weathered Wayfarer](http://magiccards.info/query?q=Weathered Wayfarer)
+ * DST: [Echoing Truth](http://magiccards.info/query?q=Echoing Truth); [Sundering Titan](http://magiccards.info/query?q=Sundering Titan)
+ * 3ED: [Hurkyl's Recall](http://magiccards.info/query?q=Hurkyl's Recall)
+ * PLC: [Sulfur Elemental](http://magiccards.info/query?q=Sulfur Elemental)
+ * TSP: [Flagstones of Trokair](http://magiccards.info/query?q=Flagstones of Trokair); [Locket of Yesterdays](http://magiccards.info/query?q=Locket of Yesterdays); [Lotus Bloom](http://magiccards.info/query?q=Lotus Bloom); [Spell Burst](http://magiccards.info/query?q=Spell Burst); [Sudden Spoiling](http://magiccards.info/query?q=Sudden Spoiling); [Trickbind](http://magiccards.info/query?q=Trickbind)
+ * LGN: [Corpse Harvester](http://magiccards.info/query?q=Corpse Harvester)
 
 ## Release 1.0.0 (27.02.2013)
 ### Fixes
