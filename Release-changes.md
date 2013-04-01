@@ -74,9 +74,9 @@
 * If a player is disconnected, a " (discon.)" suffix is added to the name of the player.
 * The server runs now a periodical job that removes all tables that are older than a definable time span to get rid of corrupt table entries.
 * New Background images.
-* The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken.
-* For a table are now shown the name of all players that joined the table.
-* For normal matches the information about the number of wins was added.
+* The creator of a table can now remove the table by using the remove action from the list of tables (can be used to remove matches that became somehow broken).
+* For a table are shown now the names of all players that (already) joined that table.
+* For normal matches the information about the number of wins was added. For tournaments will be also shown the number of seats and the round currently running.
 * Finished matches and tournaments are shown now in the lower area with results.
 * Added the "Modern" format to the list of available formats.
 
