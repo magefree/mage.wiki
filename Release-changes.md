@@ -24,7 +24,7 @@
 **Abilities/Effects**
 * Fixed a bug that abilities (like all Merfolk creatures get +1/+1) weren't again applied correct after the creature with that ability was controlled by opponent and the control effect ended.
 * If a source added a +1/+1 counter to a target, the effect should no longer fail, if the source isn't on the battlefield when the effect resolves.
-* Convoke -  Fixed a bug that permanent tokens didn't work with Convoke.
+* Convoke -  Fixed a bug that permanent tokens couldn't be used with Convoke.
 * Drege - Updated rule texts with reminder and for order selection of the replacement effect a better text is shown.
 * Echo - fixed the casting bug that was added with the 1.0.0 version.
 * Extort - Decision and payment is handled now during resolution.
