@@ -22,7 +22,7 @@
 * AI announces now also the values for X spells. That mean that dependant targets will now be shown, when the spell is on the stack.
 
 **Abilities/Effects**
-* Fixed a bug that abilities (like all Merfolk creatures get +1/+1) weren't applied correct after the creature with that ability was controlled by opponent and the controll effect ended.
+* Fixed a bug that abilities (like all Merfolk creatures get +1/+1) weren't again applied correct after the creature with that ability was controlled by opponent and the control effect ended.
 * If a source added a +1/+1 counter to a target, the effect should no longer fail, if the source isn't on the battlefield when the effect resolves.
 * Convoke -  Fixed a bug that permanent tokens didn't work with Convoke.
 * Drege - Updated rule texts with reminder and for order selection of the replacement effect a better text is shown.
