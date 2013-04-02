@@ -30,7 +30,7 @@
 * Extort - Decision and payment is handled now during resolution.
 * Evolve - If triggerung creature has left the battlefield before resoltuion, the last known information from triggering creature is used.
 * Flashback - Cost reduction effects should work now with Flashback
-* Miracle - Fixed a bug that the miracle card could be cast for the reduced miracle costs, if the casts by miracle was canceled. 
+* Miracle - Fixed a bug that the miracle card could be cast late in the turn for the reduced miracle costs, if the attempt to casts the spell by miracle was canceled. 
 * Persist - Reminder text was added.
 * Retrace - Cost reduction effects should work now with Retrace
 * Split Second - Does work now also for activated abilities (not only spells).
