@@ -14,7 +14,7 @@
 * Elf Tokens - Created tokens have now the correct name enabling images for the created tokens.
 
 **AI**
-* In games against the AI spells cast by the human player with target cards in graveyard or hand do no more sometimes fizzle without reasonable cause. 
+* In games against the AI spells cast by a human player with target cards in graveyard or hand do no more sometime fizzle without a reasonable cause. 
 
 **Abilities/Effects**
 * Living Weapon - added reminder text for tooltip rule text.
