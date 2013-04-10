@@ -2,6 +2,7 @@
 ### Fixes
 **General**
 * The tooltip rule text is more precise to start with uppercase characters.
+* Missing modern format and some constructed formats are added to the formats available on the public server.
 
 **Game**
 * Fixed a bug that FreeForAll multiplayer games were never finished because no player got wins counted. Only losses were counted.
@@ -60,6 +61,6 @@
 **Newly supported keywords**
 
 **Example Decks**
-More sample decks.
+* More sample decks.
 
 **New cards (xxx):**
