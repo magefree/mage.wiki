@@ -3,6 +3,9 @@
 **General**
 * The tooltip rule text is more precise to start with uppercase characters.
 * Missing modern format and some constructed formats are added to the formats available on the public server.
+**Online play**
+* If a user disconnects with the disconnect or close button of MAGE, he is removed from the list of players immediately.
+* If a user disconnects from a server, the table chat window content is cleared now.
 
 **Game**
 * Fixed a bug that FreeForAll multiplayer games were never finished because no player got wins counted. Only losses were counted.
@@ -49,8 +52,14 @@
 * Zarichi Tiger - Fixed wrong card name (was ZarichiTiger).
 
 ### Enhancements
+**General**
+*Added Dragon's Maze as a set.
+**Online Play**
+* Used Username is shown in the Titelbar of the MAGE window.
+* Username length can now be defined in the server configuration (set to 4 -14 chars for public server).
 
 **Card Editor**
+* Dragon's Maze boosters are generated with the special land card slot
 
 **Game**
 * The game log shows now at the start of each game a match score, listing all involved players of the match and the number of their wins and losses.
