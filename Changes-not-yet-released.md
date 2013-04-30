@@ -3,6 +3,7 @@
 **General**
 * The tooltip rule text is more precise to start with uppercase characters.
 * Missing modern format and some constructed formats are added to the formats available on the public server.
+
 **Online play**
 * If a user disconnects with the disconnect or close button of MAGE, he is removed from the list of players immediately.
 * If a user disconnects from a server, the table chat window content is cleared now.
@@ -53,7 +54,8 @@
 
 ### Enhancements
 **General**
-*Added Dragon's Maze as a set.
+* Added Dragon's Maze as a set.
+
 **Online Play**
 * Used Username is shown in the Titelbar of the MAGE window.
 * Username length can now be defined in the server configuration (set to 4 -14 chars for public server).
