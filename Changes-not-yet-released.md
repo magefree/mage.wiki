@@ -28,7 +28,7 @@
 * Blood Vassal - The ability with sacrifice Blood Vassal costs is now a mana ability.
 * Creakwood Liege - Created tokens have now the correct name enabling images for the created tokens.
 * Curse of the Nightly Hunt - Curse is now applied to the correct player.
-* Forbidden Orchard - Fixed wrong card name (was Forbidden Orchad).
+* Forbidden Orchard - Fixed wrong card name (was Forbidden Orchad). Second ability triggers now also, if Forbidden Orchard gains another mana ability and it is used.
 * Goblin Trenches - Created tokens have now the correct name enabling images for the created tokens.
 * Gorilla Warrior - Fixed wrong card name (was GorillaWarrior).
 * Greenweaver Druid - The mana producing ability is now handled as mana ability.
