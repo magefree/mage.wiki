@@ -19,6 +19,7 @@
 
 **AI**
 * In games against the AI spells cast by a human player with target cards in graveyard or hand do no more sometime fizzle without a reasonable cause. 
+* AI will no longer attack with creatures at 0 power.
 
 **Abilities/Effects**
 * Living Weapon - added reminder text for tooltip rule text.
@@ -32,6 +33,7 @@
 * Goblin Trenches - Created tokens have now the correct name enabling images for the created tokens.
 * Gorilla Warrior - Fixed wrong card name (was GorillaWarrior).
 * Greenweaver Druid - The mana producing ability is now handled as mana ability.
+* Hidden Strings - Handling is fixed to rules.
 * Isperia's Skywatch - Fixed wrong card name (was Isperias Skywatch).
 * Joraga Treespeaker - The ability assigned to elves is now a mana ability.
 * Kazuul, Tyrant of the Cliffs - Created tokens have now the correct name enabling images for the created tokens.
@@ -49,12 +51,15 @@
 * Restoration Angel - Fixed not correct text to select Restoration Angel's target.
 * Sachi, Daughter of Seshiro - The gained ability is now a mana ability.
 * Scarecrone - To draw a card you have to sacrifice now a Scarecrow creature instead of a Scarecrone.
+* Terror of Krion Pass - Its effect concerns now only werewolves of the controller of Terror of Krion Pass.
+* Turn Aside - fixed that turn Aside did not allow to target spells with more than one target object.
 * Wand of the Elements - Created tokens have now the correct name enabling images for the created tokens.
 * Zarichi Tiger - Fixed wrong card name (was ZarichiTiger).
 
 ### Enhancements
 **General**
 * Added Dragon's Maze as a set.
+* Updated banned and restricted cards of the implemented formats.
 
 **Online Play**
 * Used Username is shown in the Titelbar of the MAGE window.
@@ -70,8 +75,12 @@
 * Setting of the new table dialog like game type, wins etc. are saved and used again, if you craete a table after you restarted MAGE.
 
 **Newly supported keywords**
+* Split cards are supported (some comparing rules are not yet correctly supported - example rule 708.6a).
+* Fuse of split cards is supported.
 
 **Example Decks**
+* Dragon's Maze intro packs and event decks.
 * More sample decks.
 
 **New cards (xxx):**
+Dragon Maze set (without Trait Doctoring)
