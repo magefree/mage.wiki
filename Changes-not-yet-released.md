@@ -1,4 +1,4 @@
-## Release 1.0.3
+## Release 1.0.3 dev
 ### Fixes
 **General**
 * The windows start .bat files are updated to check also for the default JRE7 directory and to use it if no JRE6 directory exists. 
