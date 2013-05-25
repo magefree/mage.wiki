@@ -35,7 +35,6 @@
 * Predator's Rapport - Fixed that it only gains life equal to creature's power instead power plus toughness.
 * Sage's Row Denizen - Fixed bug triggering for all instead of controlled creatures entering the battlefield.
 * Species Gorger - Fixed bug where the target was not set ro required.
-* Sphinx of Uthuun - uses better select pile dialog now.
 * Tribute to Hunger - Fixed that target was not required.
 * Warped Physique - Fixed bug that it was giving +x/+x instead of +x/-x.
 * Wayfaring Temple - Fixed that P/T was not set correctly.
@@ -58,5 +57,8 @@
 
 **Example Decks**
 * More sample decks.
+
+**Cards
+* Sphinx of Uthuun - Uses better select pile dialog now.
 
 **New cards (xxx):**
