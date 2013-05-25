@@ -58,7 +58,7 @@
 **Example Decks**
 * More sample decks.
 
-**Cards
+**Cards**
 * Sphinx of Uthuun - Uses better select pile dialog now.
 
 **New cards (xxx):**
