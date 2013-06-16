@@ -1,6 +1,6 @@
 # Code templates in Netbeans
 It's handy to use code templates for code constructs you need often. The code templates can be defined here: _Tools -> Options -> Editor -> Code Templates (Language=Java)_.
-You define an "Abbreviation" the "Expand Text" and optional a description.
+You define an "Abbreviation" the "Expand Text" and optional a description. (This looks cool - what IDE is this for?)
 As you enter the abbreviation followed by a tab in the code, the netbeans editor changes the abbreviation to the expand text.  
 
 ## Examples  
