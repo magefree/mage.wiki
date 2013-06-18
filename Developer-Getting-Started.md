@@ -3,7 +3,7 @@
 We recommend using NetBeans or IntelliJ for developing. You can still use Eclipse if you want to. 
 
 ## Java
-Install the latest JAVA SE JDK 7 package 
+Install the latest JAVA SE JDK 7 package<br/> 
 [Java SE JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 ## Netbeans
