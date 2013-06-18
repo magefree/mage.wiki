@@ -46,6 +46,6 @@ The first command fetches the latest changes from origin. The second command rew
 
 ## Perl
 
-In the Utils directory from the projects root directory you will find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager). Please make sure to read the readme.txt. This file isn't large but contains very usefull information. ([template.pm](http://perl.plover.com/Template/Template.txt)
+In the Utils directory from the projects root directory you will find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager). Please make sure to read the readme.txt. This file isn't large but contains very usefull information. ([template.pm](http://perl.plover.com/Template/Template.txt))
 
 The script you should definetly be using from here is **gen-card.pl**. This is used to generate the java file for a card. Don't forget to create a file named author.txt in which you write your username. This will be used for @author in the generated file.
