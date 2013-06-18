@@ -43,7 +43,7 @@ This is the versioning tool we are using. You can get it from [here](http://git-
 When cloning the repository you will have a branch located on your PC. The commits you make will be on your local branch. If you want to send your changes to the server you have the following commands:  
 `fetch` <- it gets the latest changes, usually from the master branch (they aren't applied yet)  
 `merge <branch>` <- it merges the changes you've got using fetch within your local branch  
-`pull` <- it does a fetch immediately followed by e merge  
+`pull` <- it does a fetch immediately followed by a merge  
 `rebase <branch>` <- it applies your commits on top of the specified branch  
 `push` <- it pushes your commits to the server (master branch)
 
