@@ -2,13 +2,21 @@
 # IDE
 We recommend using NetBeans or IntelliJ for developing. You can still use Eclipse if you want to. 
 
+## Java
+Install the latest JAVA SE JDK 7 package 
+[Java SE JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+
 ## Netbeans
-### Steps
+### Steps to retrieve, build and run MAGE
 1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.2 because it has git support by default. 
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `git@github.com:magefree/mage.git`
  * select the master branch
-3. Now you can use _File -> Open Project_ and point to the location where you downloaded mage to open the project.
+3. Now you can use _File -> Open Project_ and point to the location where you downloaded MAGE to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the MAGE projects should be opened and shown in the "Projects" view.
+5. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu.
+6. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
+7. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local MAGE server you started and check if all works as intended.
+8. That's it. Now you can start to improve MAGE and send us your code additions.
 
 ### Notes
 Even though Netbeans has native support for both maven and git, it is still useful to have them installed external to the IDE too.
