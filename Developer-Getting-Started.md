@@ -1,10 +1,11 @@
 # IDE
+## Java
+* Install the latest JAVA SE JDK 7 package
+* Link: [Java SE JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+* There are also Java SE Development Kit (JDK) Cobundles that include Java JDK and Netbeans that you can use.
+
 # IDE
 We recommend using NetBeans or IntelliJ for developing. You can still use Eclipse if you want to. 
-
-## Java
-Install the latest JAVA SE JDK 7 package<br/> 
-[Java SE JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 ## Netbeans
 ### Steps to retrieve, build and run MAGE
