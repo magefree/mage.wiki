@@ -157,7 +157,7 @@
 **Cards**
 * Sphinx of Uthuun - Uses better select pile dialog now.
 
-* Added cards (460):
+* Added cards (462):
  * JUD: [Krosan Verge](http://magiccards.info/query?q=Krosan Verge); [Nullmage Advocate](http://magiccards.info/query?q=Nullmage Advocate)
  * EVE: [Cold-Eyed Selkie](http://magiccards.info/query?q=Cold-Eyed Selkie); [Worm Harvest](http://magiccards.info/query?q=Worm Harvest)
  * 10E: [Squee, Goblin Nabob](http://magiccards.info/query?q=Squee, Goblin Nabob)
