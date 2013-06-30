@@ -1,4 +1,28 @@
-## Release 1.0.3 dev
+## Release 1.0.3 dev 20130630
+**General**
+* Added a close button, tournament header infos, name in window item and movable divider bars to the tournament panel.
+* Posting a message to the tournament panel, if a player submits his deck. So you may know if your opponents already submitted their decks.
+* Tournament construction time - Fixed that the selected value was not used.
+
+**Abilities**
+* Kicker - Fixed a bug that you could cast the kicker card with kicker without paying costs.
+* Splice onto arcane - Fixed a bug that splice cards of opponents were counted as own splice cards. Leading to lock down the client.
+
+**Cards**
+* Ethersworn Adjudicator - Removed the wrongly granted Legendary supertype.
+* Genesis Wave - Fixed a bug.
+* Leechridden Swamp - Fixed missing tap source cost.
+* Mold Shambler - Made target mandatory. 
+* Petal of Insight - Fixed the wrong card handling.
+* Prison Term - Fixed tht the enchantment did not move to new creature.
+* Rathi Trapper - Fixed missing tap source cost.
+* Relic of Progenitus - Fixed missing mana costs of second ability.
+* Swamps of Ice Age set - Corrected wrong collector numbers (were shown as Sulforous Springs).
+* Thirst for Knowlege - Fixed a bug of the dicard handling.
+* Truefire Paladin - Fixed a bug that the first strike did not end at end of turn.
+* Walker of the Grove - The triggered ability was a enters battlefield instead of correctly beeing a leaves battlefield triggered ability.
+
+## Release 1.0.3 dev older
 ### Fixes
 **General**
 * The windows start .bat files are updated to check also for the default JRE7 directory and to use it if no JRE6 directory exists. 
