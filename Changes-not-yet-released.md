@@ -4,8 +4,8 @@
 * In multiplayer matches, the macth is no longer directly removed if the host leaves the match.
 * Matches in the list of finished matches won't be removed automatically if the host leaves Mage.
 * New option to quit a complete match (not only concede a game).
-* Client is more decoupled from server. Client should start faster now.
-* We can update now server with new cards without th need to update the client.
+* Removed many dependencies from the client. Now it is smaller and should start faster.
+* The server can be updated with bug fixes and new cards without needing to update the client.
 * About 200 M14 cards.
 * New sample decks.
 * Added the display of the object type to the card tooltip text.
