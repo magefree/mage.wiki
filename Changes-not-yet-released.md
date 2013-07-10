@@ -1,3 +1,42 @@
+## Release 1.0.3 dev 20130710
+**General**
+* Match timer works now for the complete match.
+* In multiplayer matches, the macth is no longer directly removed if the host leaves the match.
+* Matches in the list of finished matches won't be removed automatically if the host leaves Mage.
+* New option to quit a complete match (not only concede a game).
+* Client is more decoupled from server. Client should start faster now.
+* We can update now server with new cards without th need to update the client.
+* About 200 M14 cards.
+* New sample decks.
+* Added the display of the object type to the card tooltip text.
+* New tables list shows also the amount of match time selected.
+* Added a player state to tournament panel.
+* Improved preferences setting for the automatic music during games.
+
+**Abilities**
+* Prowl ability - Fixed the bug, that creatures with Changeling did not count for Prowl.
+
+**Cards**
+* Advent of the Wurm - Card was shown as RTR card.
+* Amrou Seekers - Fixed the not working can't be blocked ability.
+* Assemble the Legion - Fixed that the token is only white and not red.
+* Avalanche Riders - Fixed missing haste ability.
+* Awakener Druid - Fixed that becomes creature effect did not end if Awakener Druid left battlefield.
+* Blinding Beam - Fixed second mode where target was missing.
+* Faithful Squire - Removed the incorrect EntersTheBattlefieldAbility that gave 2 KI counters.
+* Feudkiller's Verdict - Fixed missing Giant subtype of the created token.
+* Kithkin Greatheart - Fixed that the second ability (first strike) was not conditional.
+* Liliana Vess - Fixed that her put into play effect didn't check for players in range.
+* Mana Bloom - Fixed that Mana Bloom couldn't be used after cancel or undo (fixes #255).
+* Ready // Willing - Fixed tooltip text.
+* Rag Dealer - Fixed target handling for AI.
+* Serene Reembrance - Fixed target handling for AI.
+* Sower of Temptation - Fixed that control effect did not end if Sower of Temptation left battlefield.
+* Spectral Prison - Fixed that it's ability also triggered for abilities and not only spells.
+* Sunhome Guildmage - Fixed that the token is only white and not red.
+* Venser, the Sojourner - Fixed emblem handling.
+* Fixed tooltip text of 4 hatchling creatures.
+
 ## Release 1.0.3 dev 20130630
 **General**
 * Added a close button, tournament header infos, name in window item and movable divider bars to the tournament panel.
