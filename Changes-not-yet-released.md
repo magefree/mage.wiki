@@ -1,3 +1,27 @@
+## Release 1.0.3 dev 20130716
+**General**
+* Tournaments with AIs and Matches with option Wins > 1 won't finish the tournament round.
+* On the tournament start dialog one can allow spectators.
+* It's possible to see the result panel of a tournament for all users.
+* If spectators are allowed, it's possible to watch games from a tournament.
+* All cards from Magic 2014.
+* New Legendary rule is implemented.
+* New Planeswalker rule is implemented.
+* New Sideboarding rule is implemented.
+
+**Card fixes**
+* Cavern of Souls - Fix a bug causes that spells of the choosen creature type could be countered.
+* Deadbridge Chant - Fixed a bug that happened if abilit yis on the stack but permanent has left battlefield.
+* Fiendslayer Paladin - Fixed that it gave his "can't be targeted" ability not only to itself.
+* Grixis Grimblade - Fixed a bug that abilities checked for creatures instead of permanents.
+* Master of Diversion - Fixed a bug that the target was not set properly.
+* Pact of Negation - Fixed that the cost haven't to be paid at the beginning of your next turn.
+* Pardic Dragon - Fixed that the time counter was not added [M14].
+* Shadowborn Demon - Fixed that it only checked for cards instead creature cards in graveyard.
+* Sporemound - Fixed that it triggered for land of all players instead of only the controlling player.
+* Towering Thunderfist - Fixed that Vigilance last while Towering Thunderfist was on the battlefield instad end of turn
+* Voracious Dragon - Fixed possible exception if cast without using Devour. 
+
 ## Release 1.0.3 dev 20130710
 **General**
 * Match timer works now for the complete match.
