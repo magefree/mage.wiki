@@ -1,6 +1,6 @@
 ## Release 1.0.3 dev 20130716
 **General**
-* Tournaments with AIs and Matches with option Wins > 1 won't finish the tournament round.
+* Tournaments with AIs and Matches with option Wins > 1 will now finish the tournament round.
 * On the tournament start dialog one can allow spectators.
 * It's possible to see the result panel of a tournament for all users.
 * If spectators are allowed, it's possible to watch games from a tournament.
