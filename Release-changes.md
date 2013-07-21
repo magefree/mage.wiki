@@ -2,7 +2,6 @@
 [in development](https://github.com/magefree/mage/wiki/Changes-not-yet-released)
 
 ## Release 1.0.3 (21.07.2013)
-## Release 1.0.3
 
 ### Enhancements
 
