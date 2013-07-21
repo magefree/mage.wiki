@@ -203,7 +203,8 @@
 * Wayfaring Temple - Fixed that P/T was not set correctly.
 * Werewolf Ransacker - Fixed wrong tooltip rule text.
 * Zhur-Taa Druid -Fixed bug that it was dealing 2 damage to opponents instead of the correct 1 damage. 
-* Added cards (867):
+
+**Added cards (867):**
  * ALA: [Lich's Mirror](http://magiccards.info/query?q=Lich's Mirror); [Minion Reflector](http://magiccards.info/query?q=Minion Reflector); [Qasali Ambusher](http://magiccards.info/query?q=Qasali Ambusher); [Realm Razer](http://magiccards.info/query?q=Realm Razer); [Sedraxis Specter](http://magiccards.info/query?q=Sedraxis Specter); [Sigil Blessing](http://magiccards.info/query?q=Sigil Blessing); [Stoic Angel](http://magiccards.info/query?q=Stoic Angel); [Thoughtcutter Agent](http://magiccards.info/query?q=Thoughtcutter Agent); [Tidehollow Sculler](http://magiccards.info/query?q=Tidehollow Sculler)
  * ALL: [Pyrokinesis](http://magiccards.info/query?q=Pyrokinesis)
  * APC: [Goblin Ringleader](http://magiccards.info/query?q=Goblin Ringleader); [Last Stand](http://magiccards.info/query?q=Last Stand)
