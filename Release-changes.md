@@ -34,6 +34,9 @@
 * It's possible to see the result panel of a tournament for all users.
 * Added a player state to tournament panel.
 * Number of wins can now also be set for tournaments. 
+* Commander format is playable (maybe not perfect yet).
+* Tornament handles now better if player leave during construction phase (not perfect yet).
+* Divider locations of split panels from the table and tournament panels are saved and restored now.
 
 **Game**
 * Blocking - If a human player does not set a legal block, the blockers are removed and the player can set new blockers (before the game continued with the next step, giving the player no chance to block in another way).
@@ -82,6 +85,8 @@
 * Fixed a bug that in a matches with more that one game, life and the effect that the top card is revelead was used from the last game at the start of the match revealing the top card from a player in the next match.
 * Avatar image should now always be shown.
 * Token copied from permanents (e.g. Giant Adephage) show now the image of the permanent.
+* Fixed that attacking creature with deathtouch and trample had to assign more than 1 damage to blocker if only blocked by one.
+* Discard each player effects are handled simultaneously
 
 **Abilities/Effects**
 * Convoke - Fixed a bug concerning convoke loosing the x value if using creatures with colored mana that can be used to reduce the colored spell costs.
@@ -94,6 +99,7 @@
 * Sunburst Ability - Fixed wrong reminder text for non creature cards.
 * Undying - Counters are giving now to the right time so that e.g. Evoke works as intened.
 * UnearthAbility - Fixed that unearthed creatures had no haste.
+* Fixed a bug that permanents with "Activated once per Turn" activated abilities could only be used once per game and turn instead of once per permanent and turn (concerns Putrid Leech, Patron of the Orochi, Akki Avalanchers, Brutal Deceiver, Callous Deceiver, Cruel Deceiver, Feral Deceiver, Harsh Deceiver, Viashino Slaughtermaster, Krallenhorde Killer, Wolfbitten Captive, Beetleform Mage. Twinblade Slasher, Frilled Oculus, Ghor-Clan Bloodscale, Darkthicket Wolf, Skinshifter, Steel Hellkite, Wirewood Symbiote, Knight of the Skyward Eye, Rootwalla, Basking Rootwalla, Quirion Ranger).
 
 
 **Cards**
@@ -105,6 +111,7 @@
 * Assemble the Legion - Fixed that the token is only white and not red.
 * Augur of Bolas - Fixed that the cards were not returned to the bottom of the library.
 * Avalanche Riders - Fixed missing haste ability.
+* Awaken the Ancient - Fixed that enchanted land cannot become a giant.
 * Awakener Druid - Fixed that becomes creature effect did not end if Awakener Druid left battlefield.
 * Bala-Ged Thief - Fixed bug in inform players message text.
 * Belligerent Hatchling - Fixed the comes into play effect beeing a replacement instead of a triggered effect.
@@ -130,6 +137,7 @@
 * Faithful Squire - Removed the incorrect EntersTheBattlefieldAbility that gave 2 KI counters.
 * Festercreep - Fixed that the counter was added too late and Festercreep died as he enters the battlefield if not boosted by other effects.
 * Festering Goblin - Its ability to select a creature for the -1/-1 counter is now mandatory.
+* Frostwielder - Fixed that the exile effect did only work during the turn the creature came into play.
 * Genesis Wave - Fixed a bug.
 * Gnat Miser's - Fixed wrong casting cost from {U} to {B}.
 * Goblin Assault - The created tokens have now haste. 
@@ -141,6 +149,8 @@
 * Howlpack Alpha - Fixed that it giving its boost also if not the active face.
 * Ichor Explosion - The effect locks now in the creatures that are effected when cast.
 * Kataki Wars Wage - Fixed tooltip rule text.
+* Kumano, Master Yamabushi - Fixed that the exile effect did only work during the turn the creature came into play.
+* Kumano's Pupils - Fixed that the exile effect did only work during the turn the creature came into play.
 * Koth of the Hammer - The emblem is now shown in the command zone.
 * Lavinia of the Tenth - The detain effect locks now in the permanents when he enters the battlefield. Later cast permanents are no more effected.
 * Liliana Vess - Fixed that her put into play effect didn't check for players in range.
