@@ -11,6 +11,7 @@
 * New Legendary rule is implemented.
 * New Planeswalker rule is implemented.
 * New Sideboarding rule is implemented.
+* Indestructible - Changed indestructible to an ability according new rule change. Also fixed that for indestructible permanents destroy events were triggered what led to bugs with abilities like Totem Armor.
 * Added a close button, tournament header infos, name in window item and movable divider bars to the tournament panel.
 * Improved preferences setting for the automatic music during games.
 * Removed many dependencies from the client. Now it is smaller and should start faster.
@@ -92,7 +93,6 @@
 * Convoke - Fixed a bug concerning convoke loosing the x value if using creatures with colored mana that can be used to reduce the colored spell costs.
 * Detain - Detain checks now correct, if a creature was e.g. exiled and returned to game to not applie the detain effect anymore. 
 * Eqip  - Added reminder text.
-* Indestructible - Changed indestructible to an ability according new rule change. Also fixed that for indestructible permanents destroy events were triggered what led to bugs with abilities like Totem Armor.
 * Kicker - Fixed a bug that you could cast the kicker card with kicker without paying costs.
 * Persist - Counters are giving now to the right time so that e.g. Evoke works as intened.
 * Split Cards - Name handling of Split cards was improved (now 2 differnt names).
