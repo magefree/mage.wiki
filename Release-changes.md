@@ -2,7 +2,208 @@
 [in development](https://github.com/magefree/mage/wiki/Changes-not-yet-released)
 
 ## Release 1.0.3 (21.07.2013)
+## Release 1.0.3
 
+### Enhancements
+
+**General**
+* Added the complete Modern Masters and Magic 2014 set.
+* Background pictures for play table and battlefield are selectable in the preferences.
+* New Legendary rule is implemented.
+* New Planeswalker rule is implemented.
+* New Sideboarding rule is implemented.
+* Added a close button, tournament header infos, name in window item and movable divider bars to the tournament panel.
+* Improved preferences setting for the automatic music during games.
+* Removed many dependencies from the client. Now it is smaller and should start faster.
+* The server can be updated with bug fixes and new cards without needing to update the client.
+
+**Online Play**
+* New tables list shows also the amount of match time selected.
+* Current score of running matches is shown in the table list
+* The list of completed matches and tournaments shows now also columns with start and end time.
+* The list of open tables shows now the codes of boosters selected for sealed or draft tournaments in the deck type column.
+* A sound is now played, if a human player joins a table opened by you.
+* Construction time - It's possible now to change the available construction time for drafts and sealed tournaments.
+* New option to quit a complete match (not only concede a game).
+* A message is posted to the tournament panel, if a player submits his deck after contruction. So you may know if your opponents already submitted their decks.
+* It's possible now to set a number of free mulligans for a match or a tournament. 
+* Time running down (deck building, sideboarding) is shown now in minutes and seconds.
+* Match Time - Now it's optional possible to set a maximum match time. Left time for each player is shown on the avatar image. If the time runs out for a player, he loses the game.
+* Some simple logic to suggest lands to add in the add land dialog.
+* On the tournament start dialog one can allow spectators.
+* If spectators are allowed, it's possible to watch games from a tournament.
+* It's possible to see the result panel of a tournament for all users.
+* Added a player state to tournament panel.
+* Number of wins can now also be set for tournaments. 
+
+**Game**
+* Blocking - If a human player does not set a legal block, the blockers are removed and the player can set new blockers (before the game continued with the next step, giving the player no chance to block in another way).
+* Added a small icon for token permanents and the text "Token" is shown under the set icon in the tooltip text. 
+* Mulligan messages show now the number of cards the player has after the mulligan.
+* If a player has to discard in the cleanup phase, the message shows, how many cards the player has still to discard.
+* Added the display of the object type to the card tooltip text.
+* Mage can now play music during game play, if the defined musicfolder contains music files (e.g. mp3s). Put the audio files under plugins\sounds\music, random song will be played sequentially if game is active.
+
+**Newly supported keywords**
+* Delve
+* Entwine
+* Evoke
+* Haunt
+* Prowl
+* Splice onto Arcane
+
+**Imporoved Keyword abilities**
+* Detain - The detained permanents have now an added text, that they are detained.
+* Infect - Added reminder text.
+* Retrace - Added reminder text.
+* Sunburst - Added reminder text.
+* Transmute - Added reminder text.
+
+**Example Decks**
+* More sample decks.
+
+
+### Fixes
+
+**General**
+* The windows start .bat files are updated to check also for the default JRE7 directory and to use it if no JRE6 directory exists. 
+* Fixed that PC2 mythic expansion symbol was not loaded and shown.
+
+**Online play**
+* The check if a card is legal to a format works now also for reprinted cards.
+* Tournaments with AIs and Matches with option Wins > 1 will now finish the tournament round.
+* In multiplayer matches, the match is no longer directly removed if the host leaves the match.
+* Matches in the list of finished matches won't be removed automatically if the host leaves Mage.
+
+**Game**
+* Fixed a bug in FFA games if player has lost and had cards in exile zones causing NPE.
+* Fixed a bug in FFA games that lead to error when a player lost.
+* Fixed a bug that amount of life gain was not always correct for dependant effects.
+* Fixed a bug that sometimes cards with transform kept shown on the stack for the rest of the game.
+* Fixed a bug that in a matches with more that one game, life and the effect that the top card is revelead was used from the last game at the start of the match revealing the top card from a player in the next match.
+* Avatar image should now always be shown.
+* Token copied from permanents (e.g. Giant Adephage) show now the image of the permanent.
+
+**Abilities/Effects**
+* Convoke - Fixed a bug concerning convoke loosing the x value if using creatures with colored mana that can be used to reduce the colored spell costs.
+* Detain - Detain checks now correct, if a creature was e.g. exiled and returned to game to not applie the detain effect anymore. 
+* Eqip  - Added reminder text.
+* Indestructible - Changed indestructible to an ability according new rule change. Also fixed that for indestructible permanents destroy events were triggered what led to bugs with abilities like Totem Armor.
+* Kicker - Fixed a bug that you could cast the kicker card with kicker without paying costs.
+* Persist - Counters are giving now to the right time so that e.g. Evoke works as intened.
+* Split Cards - Name handling of Split cards was improved (now 2 differnt names).
+* Sunburst Ability - Fixed wrong reminder text for non creature cards.
+* Undying - Counters are giving now to the right time so that e.g. Evoke works as intened.
+* UnearthAbility - Fixed that unearthed creatures had no haste.
+
+
+**Cards**
+* Advent of the Wurm - Card was shown as RTR card.
+* Alpha Authority - Block restriction works now correct.
+* Abrupt Decay - Fixed the not working can't be countered ability (Issue #238). 
+* Archaeomancer - Fixed a bug that the game was locked if other players hat Instant/Sorcery cards in graveyard but not the controller.
+* Armed // Dangerous - Fixed rule text of Dangerous, Ability lasts until end of combat (not 100% correct).
+* Assemble the Legion - Fixed that the token is only white and not red.
+* Augur of Bolas - Fixed that the cards were not returned to the bottom of the library.
+* Avalanche Riders - Fixed missing haste ability.
+* Awakener Druid - Fixed that becomes creature effect did not end if Awakener Druid left battlefield.
+* Bala-Ged Thief - Fixed bug in inform players message text.
+* Belligerent Hatchling - Fixed the comes into play effect beeing a replacement instead of a triggered effect.
+* Binding Angel - Fixed the bug, that the "skip next combat phase" ability did not work. 
+* Breaking // Entering - Fixed wrong casting costs.
+* Cavern of Souls - Fix a bug causes that spells of the choosen creature type could be countered.
+* Deadbridge Chant - Fixed a bug that happened if ability is on the stack but permanent has left battlefield.
+* Chandra the Firebrand - Fixed the third ability that only did damage to one target instead of up to six. The Second ability did last over the turns end. 
+* Crypt Incursion - Fixed that ot exiled all non creature cards instead of creature cards and giving life to target player instead controller.
+* Cloudstone Curio -Fixed bug that it also triggered for opponents permanents entering the battlefield and not bringing back permanents.
+* Condescent - Fixed that no spell could be targeted.
+* Consume Spirit - Fixed the bugs not giving live to its controller and not forcing to use black mana.
+* Conversion Chamber - Fixed the exile artifact handling that's now an effect and the effect can target artifacts in any graveyard.
+* Countryside Crusher - Fixed card reveal logic.  
+* Copperline George - Fixed wrong tooltip rule text.
+* Council of the Absolute- Fixed a bug allowing it to select all card names instead the correct not land and not creature names.
+* Debt to the Deathless - Fixed bug that it was only dealing 1 * X damage instead of 2 * X.
+* Deputy of Acquittals - Fixed that it could target any creature instead of only controlled creatures.
+* Drown In Filth - Targets are mandatory now. 
+* Elvish Piper - Removed double selection of target creature card.  
+* Ethersworn Adjudicator - Removed the wrongly granted Legendary supertype.
+* Explosive Revelation - Targets are mandatory now.
+* Faithful Squire - Removed the incorrect EntersTheBattlefieldAbility that gave 2 KI counters.
+* Festercreep - Fixed that the counter was added too late and Festercreep died as he enters the battlefield if not boosted by other effects.
+* Festering Goblin - Its ability to select a creature for the -1/-1 counter is now mandatory.
+* Genesis Wave - Fixed a bug.
+* Gnat Miser's - Fixed wrong casting cost from {U} to {B}.
+* Goblin Assault - The created tokens have now haste. 
+* Grisly Spectacle - Fixed a bug that no card milling was done, if the target was not destroyed (e.g. regenerated). 
+* Guttersnipe - Fixed a bug that the triggered damage to opponents did not trigger ability of Curiosity if it enchanted Guttersnipe.
+* Haazda Snare Squad - Removed the uneccassary use ability check. 
+* Hellkite Igniter - The boost ability counts now only the controlled artifacts instead all artifacts.
+* Hired Torturer - Fixed missing tap source cost.
+* Howlpack Alpha - Fixed that it giving its boost also if not the active face.
+* Ichor Explosion - The effect locks now in the creatures that are effected when cast.
+* Kataki Wars Wage - Fixed tooltip rule text.
+* Koth of the Hammer - The emblem is now shown in the command zone.
+* Lavinia of the Tenth - The detain effect locks now in the permanents when he enters the battlefield. Later cast permanents are no more effected.
+* Liliana Vess - Fixed that her put into play effect didn't check for players in range.
+* Leechridden Swamp - Fixed missing tap source cost.
+* Lodestone Myr - Fixed allowing only to target creature artifacts instead of all controlled artifacts.
+* Mana Bloom - Fixed that Mana Bloom couldn't be used after cancel or undo.
+* Martial Glory - Added missing effects.
+* Master of Diversion - Fixed a bug that the target was not set properly.
+* Master Transmuter - Fixed that the artifact from the hand had to be selected during casting instead correctly during resolving of Master Transmuter's activated ability.
+* Maze's end - Fixed a bug about checking the win condition
+* Melek, Izzet Paragon - Fixed bug allowing it to cast sorceries that shouldn't be castable with Melek.
+* Mirran Spy - Added the missing flying ability.
+* Mold Shambler - Made target mandatory. 
+* Mogg War Marshal - Fixed the triggered ability. 
+* Noxious Hatchling - Fixed the comes into play effect beeing a replacement instead of a triggered effect.
+* Mul Daya Channelers - Fixed a bug that the mana givng ability did not work as mana ability.
+* Mutilate - The effect locks now in the creatures that are effected when cast.
+* Myr Galvanizer - Fixed wrong tooltip rule text.
+* Necromancer's Covenant -  Fixed that all instead of only creature cards were exiled from the graveyard.
+* Ogre Menial - Added the missing infect ability.
+* Pact of Negation - Fixed that the cost haven't to be paid at the beginning of your next turn.
+* Paladin en-Vec - Fixed protection ability. 
+* Patron of Kitsune - Fixed wrong toughness.
+* Predator's Rapport - Fixed that it only gains life equal to creature's power instead power plus toughness.
+* Prison Term - Fixed tht the enchantment did not move to new creature.
+* Propagand - Fixed a bug that it also triggered for own creatures attacking.
+* Quest for the Gemblades - Triggers now only if creatures of the controller of Gemblade made combat damage to other creatures.
+* Rag Dealer - Fixed target handling for AI.
+* Ready // Willing - Fixed tooltip text.
+* Renegade Doppelganger - Fixed a bug that the copy effect did not end at end of turn and the copy was permanently renewed.
+* Sage's Row Denizen - Fixed bug triggering for all instead of controlled creatures entering the battlefield.
+* Sarkhan Vol - Fixed third ability that only created one token instead of five. 
+* Seasinger - Fixed a bug that the controlling effect of target creature was reactivated if Seasinger was tapped again, also if not the same creature was targeted again. So Seasinger could control multiple creatures with untapping and using the control ability again.
+* Search for Tomorrow - Fixed that the land was brought tapped into play.
+* Serene Reembrance - Fixed target handling for AI.
+* Sphinx of Uthuun - Uses better select pile dialog now.
+* Sigarda, Host of Herons - Fixed that her ability prevented all players to sacrifice permanents.
+* Sovereigns of Lost Alara - Fixed a bug that the effect attaching the aura to the attacking creature throws an error. 
+* Sower of Temptation - Fixed that control effect did not end if Sower of Temptation left battlefield.
+* Species Gorger - Fixed bug where the target was not set ro required.
+* Spectral Prison - Fixed that it's ability also triggered for abilities and not only spells.
+* Spellskite - Fixed a bug that it didn't work correctly for abilities.
+* SpireTracer - Fixed a bug of the blocking ability (creature must be either flying or reach, not both sumiltaneously).
+* Stitcher's Apprentice - Fixed the missing tap itself costs. 
+* Sturdy Hatchling - Fixed the comes into play effect beeing a replacement instead of a triggered effect.
+* Sunhome Guildmage - Fixed that the token is only white and not red.
+* Swamps of Ice Age set - Corrected wrong collector numbers (were shown as Sulforous Springs).
+* Thirst for Knowlege - Fixed a bug of the dicard handling.
+* Thoughtseize - Targets are now mandatory.
+* Towering Thunderfist - Fixed that Vigilance last while Towering Thunderfist was on the battlefield instad end of turn
+* Tribute to Hunger - Fixed that target was not required.
+* Truefire Paladin - Fixed a bug that the first strike did not end at end of turn.
+* Urban Burgeoning - Is no longer a triggered effect but a static ability.
+* Valakut the Molten Pinnacle - Fixed that it counted all moutains in range instead of only controlled mountains for its ability.
+* Venser, the Sojourner - Fixed emblem handling.
+* Voice of Resourgence - Fixed bug in the rule text of the token.
+* Voracious Dragon - Fixed possible exception if cast without using Devour. 
+* Voracious Hatchling - Fixed the comes into play effect beeing a replacement instead of a triggered effect.
+* Warped Physique - Fixed bug that it was giving +x/+x instead of +x/-x.
+* Wayfaring Temple - Fixed that P/T was not set correctly.
+* Werewolf Ransacker - Fixed wrong tooltip rule text.
+* Zhur-Taa Druid -Fixed bug that it was dealing 2 damage to opponents instead of the correct 1 damage. 
 * Added cards (867):
  * ALA: [Lich's Mirror](http://magiccards.info/query?q=Lich's Mirror); [Minion Reflector](http://magiccards.info/query?q=Minion Reflector); [Qasali Ambusher](http://magiccards.info/query?q=Qasali Ambusher); [Realm Razer](http://magiccards.info/query?q=Realm Razer); [Sedraxis Specter](http://magiccards.info/query?q=Sedraxis Specter); [Sigil Blessing](http://magiccards.info/query?q=Sigil Blessing); [Stoic Angel](http://magiccards.info/query?q=Stoic Angel); [Thoughtcutter Agent](http://magiccards.info/query?q=Thoughtcutter Agent); [Tidehollow Sculler](http://magiccards.info/query?q=Tidehollow Sculler)
  * ALL: [Pyrokinesis](http://magiccards.info/query?q=Pyrokinesis)
