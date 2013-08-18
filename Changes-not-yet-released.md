@@ -3,6 +3,7 @@
 ### Enhancements
 **General**
 * Added a game end dialog, that shows the result of the finished game.
+* The deck generation function can now generate 60 or 40 cards decks.
 
 ### Fixes
 **Abilities/Effects**
