@@ -2,24 +2,9 @@
 
 ### Enhancements
 **General**
-
-**Card Editor**
-
-**Online Play**
-
-**Abilities**
-
-**Cards**
+Added a game end dialog, that shows the result of the finished game.
 
 ### Fixes
-**General**
-
-**Online play**
-
-**Game**
-
-**AI**
-
 **Abilities/Effects**
 * Kicker and Multikicker - Fixed a bug that the kicked status was not reset if needed (e.g. a Quag Vampires returning from exile of Fiend Hunter had again +1/+1 counters if he was kicked before).
 * Fixed that win effect did not work if winning player was not first player in player list.
