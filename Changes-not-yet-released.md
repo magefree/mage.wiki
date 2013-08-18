@@ -2,7 +2,7 @@
 
 ### Enhancements
 **General**
-Added a game end dialog, that shows the result of the finished game.
+* Added a game end dialog, that shows the result of the finished game.
 
 ### Fixes
 **Abilities/Effects**
