@@ -1,5 +1,44 @@
-## Release 1.1.0 dev 20130818 
+## Release 1.1.0 dev 20130901
+### Enhancements
+* New sounds were added for lost and won game. Also if player left tournament or submitted a deck during tournament.
+### Fixes
+**Abilities/Effects**
+* Fixed text of cards with tooltip text containing  "Other Other" and "you control you control" text parts.
+* Anhilator Ability - Fixed a bug hat could happen if multiple creatures with Annihilator were on the battlefield (fixes #287).
+* ConvokeAbility - Fixed that Convoke checks correctly for the colors of the tapped creature
+instead of the colored mana costs of it (fixes #299). 
+* Detain effect - Fixed that detained permanents stayed detained until end of game if the controller of the detain effect left/lost the game before detain effect did end (fixes #304).  
 
+**Cards**
+* Akoum Battlesinger - Fixed missing haste ability.
+* Blinding Beam - Fixed that the players creatures don't untap effect lasted until end of game instead until the next untap phase of target player.
+* Butcher of Malakir - Fixed that ability triggers for any dying creature instead of only controlled creatures.
+* Doubling Season - Fixed that doubled counters were created named with all uppercase letters.
+* Figure of Destiny - Fixed that effects didn't work correctly if Figure returned to battlefield.
+* Fury Charm - Fixed that Suspended Cards could not be cast, if last counter was removed with Fury Charm.
+* Progenitor Mimic - Fixed that the created copies could select a new target.
+* Razia, Boros Archangel - Fixed wrong casting costs.
+* Reach of Branches - Fixed wrong color and subtypes of the created token.
+* Summoning Trap - Fixed error that occured if countered with Remand and fixed check that the counter was cast by opponent.
+* Tolsimir Wolfblood - Fixed missing attribute of created token (token was no creature).
+* Village Survivors - Fixed wrong condtion (Morbid instead of Fateful hour).
+* Vorel of the Hull Clade - Fixed the bug, that only always one new counter was put on the target permanent of any type of counter that was already on the permanent instead of the amount that was already on the permanent before.
+
+* Added cards (18):
+ * VIS: [Helm of Awakening](http://magiccards.info/query?q=Helm of Awakening)
+ * CMD: [Alliance of Arms](http://magiccards.info/query?q=Alliance of Arms); [Collective Voyage](http://magiccards.info/query?q=Collective Voyage); [Minds Aglow](http://magiccards.info/query?q=Minds Aglow); [Shared Trauma](http://magiccards.info/query?q=Shared Trauma)
+ * MMQ: [Horn of Plenty](http://magiccards.info/query?q=Horn of Plenty); [Hunted Wumpus](http://magiccards.info/query?q=Hunted Wumpus)
+ * ODY: [Abandoned Outpost](http://magiccards.info/query?q=Abandoned Outpost); [Aegis of Honor](http://magiccards.info/query?q=Aegis of Honor)
+ * ALL: [Phelddagrif](http://magiccards.info/query?q=Phelddagrif)
+ * 8ED: [Hunted Wumpus](http://magiccards.info/query?q=Hunted Wumpus)
+ * UDS: [Rofellos, Llanowar Emissary](http://magiccards.info/query?q=Rofellos, Llanowar Emissary)
+ * 9ED: [Hunted Wumpus](http://magiccards.info/query?q=Hunted Wumpus)
+ * PCY: [Shield Dancer](http://magiccards.info/query?q=Shield Dancer)
+ * 10E: [Hunted Wumpus](http://magiccards.info/query?q=Hunted Wumpus)
+ * STH: [Horn of Greed](http://magiccards.info/query?q=Horn of Greed)
+ * USG: [Titania's Boon](http://magiccards.info/query?q=Titania's Boon); [Titania's Chosen](http://magiccards.info/query?q=Titania's Chosen) 
+
+## Release 1.1.0 dev 20130818 
 ### Enhancements
 **General**
 * Added a game end dialog, that shows the result of the finished game.
