@@ -1,6 +1,7 @@
 ## Release 1.1.0 dev 20130901
 ### Enhancements
 * New sounds were added for lost and won game. Also if player left tournament or submitted a deck during tournament.
+
 ### Fixes
 **Abilities/Effects**
 * Fixed text of cards with tooltip text containing  "Other Other" and "you control you control" text parts.
