@@ -1,6 +1,6 @@
 ## Release 1.1.0 dev 20130901
 ### Enhancements
-* New sounds were added for lost and won game. Also if player left tournament or submitted a deck during tournament.
+* New sounds were added for lost and won games. Also if a player left a tournament or submitted the constructed deck during tournament.
 
 ### Fixes
 **Abilities/Effects**
