@@ -1,4 +1,4 @@
-## Release 1.0.4 dev (not released yet)
+## Release 1.1.0 dev (not released yet)
 [in development](https://github.com/magefree/mage/wiki/Changes-not-yet-released)
 
 ## Release 1.0.3 (21.07.2013)
