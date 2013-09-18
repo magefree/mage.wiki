@@ -1,6 +1,4 @@
 ## Release 1.1.0 dev 20130918
-### Enhancements
-* Search library effects show the cards of the library sorted by name now.
 
 ### Fixes
 **Game**
@@ -34,8 +32,14 @@
 * Thraximundar - Fixed that the second ability to sacrifice a creature didn't trigger.
 * Wirewood Lodge - Fixed that the land produces correctly colorless mana instead of green mana.
 
+### Enhancements
+**General**
+* Added Theros Set and all Theros cards.
 
-* Added cards (294):
+**Game**
+* Search library effects show the cards of the library sorted by name now.
+
+**Added cards (294):**
  * LRW: [Elvish Harbinger](http://magiccards.info/query?q=Elvish Harbinger); [Jagged-Scar Archers](http://magiccards.info/query?q=Jagged-Scar Archers); [Merrow Commerce](http://magiccards.info/query?q=Merrow Commerce); [Treefolk Harbinger](http://magiccards.info/query?q=Treefolk Harbinger); [Wanderwine Prophets](http://magiccards.info/query?q=Wanderwine Prophets)
  * DIS: [Windreaver](http://magiccards.info/query?q=Windreaver)
  * TOR: [Putrid Imp](http://magiccards.info/query?q=Putrid Imp)
