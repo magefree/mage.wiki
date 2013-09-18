@@ -6,7 +6,7 @@
 
 **Abilities/Effects**
 * Detain effect - Fixed the bug that detain effect ended a turn earlier as intended.
-#
+
 **Cards**
 * Aegis Angel - Fixed handling of given Idestructible ability.
 * Bant Sureblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
