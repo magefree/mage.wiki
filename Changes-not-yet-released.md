@@ -3,9 +3,13 @@
 * Search library effects show the cards of the library sorted by name now.
 
 ### Fixes
+**Game**
 * Fixed a bug that players that left a match before the match was started were not removed correctly from the match.
-* Detain effect - Fixed the bug that detain effect ended a turn earlier as intended.
 
+**Abilities/Effects**
+* Detain effect - Fixed the bug that detain effect ended a turn earlier as intended.
+#
+**Cards**
 * Aegis Angel - Fixed handling of given Idestructible ability.
 * Bant Sureblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
 * Broodwarden - Fixed that Eldrazi Spawn creatures got +1/+1 instead of correctly +2/+1.
