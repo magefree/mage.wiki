@@ -1,5 +1,163 @@
-## Release 1.1.0 dev (not released yet)
+## Release 1.2.0 dev (not released yet)
 [in development](https://github.com/magefree/mage/wiki/Changes-not-yet-released)
+
+## Release 1.1.0 (12.10.2013)
+
+### Fixes
+
+**Deck Editor**
+* Optimized loading times of deck editor.
+
+**Match/Tournament handling**
+* Deck generator - Fixed a bug that the selection of lands did favor the overall most needed land way too much, leading to bad mana ratio.
+* Tournament and generate deck settings are saved and restored if you restart the Client.
+* Fixed wrong mythic ratio of older sets leading sometimes to missing rare card for booster creation.
+
+**Game**
+* Fixed that timeout for autoconcede is only applied if the player has priority. This prevents that player autoconcede if other players need more time to finish their turns.
+* Fixed that if a player left/lost in a FFA game, the players in range for all other players are updated immediately.
+* Blocking requirements - If a creature is forced to block an attacker it's no more possible to block no attacker. If a creature must be blocked by at least one creature the blocker is now forced to block this creature, if there are no other blocking requirements to fulfill.
+* Fixed that win effect did not work if winning player was not first player in player list.
+* Fix for the sometimes not shown "Done" button. We'll see if it works.
+* Fixed multiple reasons for null pointer excepations.
+
+**Abilities/Effects**
+* Anhilator Ability - Fixed a bug hat could happen if multiple creatures with Annihilator were on the battlefield (fixes #287).
+* ConvokeAbility - Fixed that Convoke checks correctly for the colors of the tapped creature
+instead of the colored mana costs of it (fixes #299). 
+* Detain effect - Fixed that detained permanents stayed detained until end of game if the controller of the detain effect left/lost the game before detain effect did end (fixes #304).  
+* Kicker and Multikicker - Fixed a bug that the kicked status was not reset if needed (e.g. a Quag Vampires returning from exile of Fiend Hunter had again +1/+1 counters if he was kicked before).
+* Fixed wrong tooltip text of cards that could flip (Kamigawa cycle).
+* Fixed that for some of the day / night cards the night side instead of the day side was found if the card was read from repository.
+* Fixed text of cards with tooltip text containing  "Other Other" and "you control you control" text parts.
+
+
+**Cards**
+* Aegis Angel - Fixed handling of given Idestructible ability.
+* Akoum Battlesinger - Fixed missing haste ability.
+* Balancing Act - Fixed that range of players was ignored.
+* Bant Sureblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
+* Battlegrace Angel - Fixed that fot the second effect all targets were gathered and reused next time the lifelink effect was gained.
+* Black Lotus - Fixed wrong card number (shows wrong card image because of that).
+* Blinding Beam - Fixed that creatures did not untap one time later that were not tapped in the next untap phase.
+* Blinding Beam - Fixed that the players creatures don't untap effect lasted until end of game instead until the next untap phase of target player.
+* Broodwarden - Fixed that Eldrazi Spawn creatures got +1/+1 instead of correctly +2/+1.
+* Burning Earth - Fixed that the ability was triggered by basic lands instead of non basic lands.
+* Butcher of Malakir - Fixed that ability triggers for any dying creature instead of only controlled creatures.
+* Confessor - Made triggered ability optional.
+* Coordinated Assault - Fixed missing target definition, so the effects can be applied to targets.
+* Cutthroat Maneuver - Fixed tooltip text saying +2/+2 instead of correctly +1/+1.
+* Death Denied - Fixed the bug that only the first targeted card was returned to hand.
+* Defend of Hearth - Fixd that prevention effect was applied also to permanents instead only to players.
+* Deity of Scars - Fixed that the enters the battlefield effect is now a replacement effect instead of a triggered effect.
+* Descendant of Soramaro - Fixed uncomplete tooltip text.
+* Devouring Rage - Fixed that it was not possible to sacrifice 0 spirits.
+* Disciple of Phenax - It shows no longer an empty window, if target player has no cards in hand.
+* Doran, the Siege Tower - Fixed handling of use toughness instead of power for damage effect. Prevention effects work now always for the correct amount of damage.
+* Doubling Season - Fixed a bug that doubling boosting counters (+1/+1) created an error.
+* Doubling Season - Fixed that doubled counters were created named with all uppercase letters.
+* Echoing Truth - Fixed that only the targeted permanent was returned and not all other permanents with the same name.
+* Esper Stormblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
+* Exhume - Fixed that player has to and could select creature in Exhume controllers graveyard. Now he can only select a creature in his own graveyard and only if one exists there.
+* Feed from the Real [SOK] - Fixed wrong rarity.
+* Feudkiller's Verdict - Fixed wrong name of created token.
+* Figure of Destiny - Fixed that effects didn't work correctly if Figure returned to battlefield.
+* Figure of Destiny - Fixed that the activated updates also lasts if Figure left battlefield and returned to it in some way.
+* Finest Hour - Fixed handling of attacks alone triggered ability.
+* Fixed Swerve, Misdirection and Ricochet Trap to target only spells with exactly one target and allowing to replace it with exactly one different valid target.
+* Flameblast Dragon - Fixed X cost payment of triggered ability.
+* Fury Charm - Fixed that Suspended Cards could not be cast, if last counter was removed with Fury Charm.
+* Guul Draz Vampire - Fixed that boost and Intimidate were applied if equiped with an equipment instead correctly an opponent had 10 or less life.
+* Harmonic Sliver - Fixed that the ability was given to artefacts instead to slivers and target was not require.
+* Horobi, Death's Wail - Fixed wrong rarity.
+* Imposing Sovereign - Fixed that it wasn't applied to tokens coming into play
+* Jund Hackblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
+* Krosan Warchief - Fixed that the regnerate ability could target any creature type.
+* Maelstrom Archangel - Fixed that more than one spell could be cast after the ability had triggered.
+* Maelstrom Nexus - Fixed bug that for cascade effect of Maelstrom Nexus always the casting cost of Maelstrom Nexus itself were used to compare if cascade applies instead of the casting cost of the spell that triggered the effect.
+* Marsh Flitter - Fixed that it's ability gave +3/+3 instead of making Marsh Flitter to a 3/3.
+* Master Thief - Fixed control effect duration.
+* Mayael the Anima - Fixed that the selected card was moved to hand instead correctly to the battlefield.
+* Mayael's Aria - Fixed that all creatures instead of correctly controlled creatures were taken into account and boosted.
+* Meletis Charlatan - Fixed the activated ability of Meletis Charlatan.
+* Mindsparker - Fixed that the ability did not trigger for the correct card types and colors.
+* Mold Adder - Fixed a bug that Mold Adder did not get the +1/+1 counter from it's ability.
+* Mold Adder - Fixed that the ability did not trigger for the correct card types and colors.
+* Mox Diamond - Fixed handling and wrong behaviour if you don't sacrifice a land.
+* Mutavault - Fixed that it gains abilities e.g. from Slivers.
+* Naya Hushblade - Fixed getting his boost now correctly also from controlled non creature multicolored permanents.
+* Nemesis of Mortals - Fixed wrong cost calculation of monstrosity ability.
+* Oath of the Ancient Wood - Fixed that the ability was not optional.
+* Obsidian Fireheart - Fixed wrong mana costs to activate its ability.
+* Obzedat, Ghost Council - Fixed a bug that Obzedat came alo back to battlefield if it was exiled by another effect responding to his own exile effect.
+* Odric, Master Tactician - Fixed that his attacking triggered ability last until end of game instead of correctly until end of combat.
+* Otherworldly Journey - Fixed the missing Arcane subtype.
+* Penumbra Spider - Fixed that it's ability triggerd if the Spider left battlefield instead of only if he dies.
+* Progenitor Mimic - Fixed that the created copies could select a new target.
+* Progenitus - Fixed the not working protection ability.
+* Psychic Strike - Fixed that second effect will be correctly applied also if targeted spell can't be countered.
+* Rafiq of the Many - Fixed handling of attacks alone triggered ability.
+* Razia, Boros Archangel - Fixed wrong casting costs.
+* Reach of Branches - Fixed that its ability was also triggered by forests played by other players.
+* Reach of Branches - Fixed wrong color and subtypes of the created token.
+* Restore Balance - Fixed that range of players was ignored.
+* Reveillark - Fixed that only one creature was put to battlefield when two were selected.
+* Rusted Relic - Fixed that Rusted Relic didn't become an artifact.
+* Scion of Oona - Fixed that shroud for Faeries did not work.
+* Scourge of Geier Reach - Fixed incomplete tooltip text.
+* Sleight of Hand - Fixed that the card was send to graveyard instead of correctly to library.
+* Sower of Temptation - Fixed control effect duration.
+* Student of Elements - Fixed possible null pointer exception.
+* Summoning Trap - Fixed error that occured if countered with Remand and fixed check that the counter was cast by opponent.
+* Test of Faith - Fixed that +1/+1 counters that a blocker got during combat already counted for damage dealt to the attacker.
+* Thraximundar - Fixed that the second ability to sacrifice a creature didn't trigger.
+* Tolsimir Wolfblood - Fixed missing attribute of created token (token was no creature).
+* Trained Condor - Fixed that the gain flying ability could also target the condor itself.
+* Training Grounds - Fixed that Training Grounds did not reduce the X costs of activated abilities.
+* Traumatize [M14] - Fixed wrong rarity (was Mythic instead of rare).
+* Verdeloth the Ancient - Fixed that it didn't effect Saprolings.
+* Verdeloth the Ancient - Fixed that Verdeloth did not get +1/+1 if he becomes a Saproling.
+* Village Survivors - Fixed wrong condtion (Morbid instead of Fateful hour).
+* Vorel of the Hull Clade - Fixed the bug, that only always one new counter was put on the target permanent of any type of counter that was already on the permanent instead of the amount that was already on the permanent before.
+* Warren Weirding - Fixed that only Goblins could be sacrificed instead of correctly all subtypes of creatures.
+* Warriors' Lesson - Fixed that the duration of the given effect correctly lasts only until end of turn.
+* Warriors' Lesson - Fixed that you can correctly draw 1 card instead of 2 if a creature deals combat damage to a palyer.
+* Weathered Wayfarer - Added missing tap cost to the activated ability.
+* Wild Celebrants - Fixed missing target definition.
+* Windreader Sphinx - Fixed that the draw ability has to be optional.
+* Wirewood Lodge - Fixed that the land produces correctly colorless mana instead of green mana.
+* Yeva's Forcemage - Made target of triggered ability mandatory.
+* Yosei, the Morning Star - Added missing "Legendary" supertype.
+
+### Enhancements
+
+**Sets**
+* Added Theros Set and all Theros cards.
+* Added Heroes vs. Monsters
+* More sample decks.
+ 
+**General**
+* Added a game end dialog, that shows the result of the finished game.
+* The deck generation function can now generate 60 or 40 cards decks.
+* New sounds were added for lost and won games. Also if a player left a tournament or submitted the constructed deck during tournament.
+* Download if images can be limited to images for standard format.
+* New option in preferences to automatically save game logs to ../Mage.client/gamelogs/.
+
+**Match/Tournament handling**
+* Player list is now sorted case unsensitive and the number of connected players is shown in the header.
+* Finished limited tournaments show now which sets were used. 
+* Number of AI players can be limited in server config.xml.
+
+
+**Game**
+* Search library effects show the cards of the library sorted by name now.
+* Added info about the timeout duration in seconds to timeout message.
+* Game log - Added infos about active player, life of palyers at start of turn, infos about attacking and blocking creatures.
+* Changes to handling of token images.
+
+**Abilities/Effects**
+* Added Bestow ability
+* Added Monstrousity ability
 
 ## Release 1.0.3 (21.07.2013)
 
