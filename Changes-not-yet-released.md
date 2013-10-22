@@ -5,6 +5,8 @@
 **Game**
 * Deck generator - Fixed a bug that during the deck generation cards with multiple colored mana symbols of the same color were unintended rated higher. So all generated decks tend to include more or nearly only cards with double or tripple colored mana symbols and so ignoring other cards.
 * Pop up menu - Set correct popup menu for the watcher of a game.
+* Fixed a bug that tournament player was not removed correctly, if he left the tournament start panel.
+* Fixed a bug that sometimes a conceding player could be wrongly set as the winner of the game. 
 
 **Abilities/Effects**
 * Fixed a bug of mass destruction class (DestroyAllEffect) that the no regeneration allowed option was not applied (concerns ~50 cards).
