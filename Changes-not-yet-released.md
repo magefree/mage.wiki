@@ -20,4 +20,4 @@
 * Xathrid Gorgon - Fixed that the targeted creatures didn't get colorless.
 
 ### Enhancements
-* PopUp Menus -Added F2/F3/F4/F9 to menu.
+* Pop up menus -Added F2/F3/F4/F9 to menu.
