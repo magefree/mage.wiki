@@ -4,6 +4,7 @@
 
 **Game**
 * Deck generator - Fixed a bug that during the deck generation cards with multiple colored mana symbols of the same color were unintended rated higher. So all generated decks tend to include more or nearly only cards with double or tripple colored mana symbols and so ignoring other cards.
+* Pop up menu - Set correct popup menu for the watcher of a game.
 
 **Abilities/Effects**
 * Fixed a bug of mass destruction class (DestroyAllEffect) that the no regeneration allowed option was not applied (concerns ~50 cards).
@@ -19,3 +20,4 @@
 * Xathrid Gorgon - Fixed that the targeted creatures didn't get colorless.
 
 ### Enhancements
+* PopUp Menus -Added F2/F3/F4/F9 to menu.
