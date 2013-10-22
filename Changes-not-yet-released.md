@@ -7,6 +7,7 @@
 * Pop up menu - Set correct popup menu for the watcher of a game.
 * Fixed a bug that tournament player was not removed correctly, if he left the tournament start panel.
 * Fixed a bug that sometimes a conceding player could be wrongly set as the winner of the game. 
+* Fixed more while loops running endless if a player left game at this time.
 
 **Abilities/Effects**
 * Fixed a bug of mass destruction class (DestroyAllEffect) that the no regeneration allowed option was not applied (concerns ~50 cards).
