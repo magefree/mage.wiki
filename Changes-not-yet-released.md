@@ -27,8 +27,8 @@
 **Deck editor**
 * Text import ignores now summary lines with content like "20 creatures" or "10 other spells".
 
-**
-* User list shows in how many games/tornaments a player is active.
+**Game list**
+* User list shows in how many active games/tournaments a player has joined.
 
 **Game**
 * Added a new option to preferences to show player names permanently on game panel.
