@@ -4,7 +4,11 @@
 **game**
 * Commander - Fixed that the player was not always asked to move the commander to the command zone if commander was exiled or went to graveyard.
 * Commander - Fixed a NPE (hanging client and server) if change control effects are used during commander game.
+* Commander - Fixed that cost reduction did not work for commander casting.
 * Theros gods - Fixed that a god was not removed from the combat if he stopped beeing a creature
+* Fixed a bug that Bestow creatures came back assigned to enchanted creature instead as creature if e.g. exiled and returned with Flickerform.
+* Game log - Messages during multiplayer combat were improved/fixed. Choices are logged also.
+* Ability picker shows now the name of the object instead of {this} ability text.
 
 **cards**
 * Chronicler of Heroes - Fixed a bug that wrongly was not only checked at resolving time, if a creature with a +1/+1 counter did exist.
@@ -25,6 +29,7 @@
 ### Enhancements
 **Other**
 * New sample decks (4 commander decks).
+* Added M14 links to download token and emblem images.
 
 **Added cards (536)**
  * 2ED: [Basalt Monolith](http://magiccards.info/query?q=Basalt Monolith)
