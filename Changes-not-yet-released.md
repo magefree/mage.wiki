@@ -37,6 +37,7 @@
 * Added the cards of BNG 162/165. Three cards are not implemented yet.
 * Limited Tournaments - Cube format was added (3 prefefined cubes are added). It's not yet possible to use a deck as cube, if you start the tournament, you can only use the cubes installed on the server.
 * Added a swiss like format to tournaments, so players are not eliminated after they loss a match. They play against other opponents with about equivalent amount of points.
+* Draft - Card images of the dards to select from are displayed now with variable size. 
 * Main player lobby - Has a new column to show a short note that the user can set.
 * Chat - Added commands to set the user not and to whisper to other users.
 * Chat - Some color changes.
