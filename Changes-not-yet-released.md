@@ -4,8 +4,12 @@
 * Memory Leaks - The memory handling of the client is improved (not finished completely yet but out of memory errors should happen much less frequently or you have to play much longer to let it happen). 
 * Chat time - Fixed a bug that the chat time was not updated.
 * BestowAbility - Fixed that bestow creature cast fizzled instead to enter battlefield as creature enchantment if target left battlefield before resolve of the bestow ability.
+* startServer.sh/startClient.sh are now executable on Linux.
+* Changed location of memory arguments in startscripts to work correctly with Oracle/Sun JDK 1.7 version, the memory arguments should be located early in the command line. Should fix errors like: "Exception in thread "main"
+Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler in thread "main""
+* Restoring last sortBy setting in deck editor should work better now.
 
-**Cards**
+**Cards from Born of the Gods**
 * Acolyte's Reward - Fixed that the prevented damage was not dealt to second target.
 * Fall of the Hammer - Fixed that both targets got the damage instead correctly only the second.
 * Fearsome Temper - Fixed wrong block restriction effect.
@@ -18,12 +22,15 @@
 * Hunter's Prowess - Fixed that no target creature could be selected.
 * Mortal's Resolve - Fixed missing target definition.
 * Nessian Wilds Ravager - Fight effect did not work properly.
-* Pack Rat - Fixed bug that copy effect did not work if source was removed from battlefield meanwhile.
 * Ragemonger - Fixed a bug that the casting cost reduction did not work correctly.
 * Searing Blood - Fixed missing target definition.
 * Servant of Tymaret - Added missing regenerate ability.
 * Tromokratis does force defender to block with all or none creatures (it's still probably possible to create locks if you force defenders to block certain creatures).
 * Whims of the Fates - Implemented the card logic.
+
+**Other Cards**
+* Breaching Hippocamp - Fixed that the target has to be "another" creature.
+* Pack Rat - Fixed bug that copy effect did not work if source was removed from battlefield meanwhile.
 
 ## Release 1.3.0 dev2014-01-25
 
