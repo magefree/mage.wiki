@@ -8,6 +8,7 @@
 * Changed location of memory arguments in startscripts to work correctly with Oracle/Sun JDK 1.7 version, the memory arguments should be located early in the command line. Should fix errors like: "Exception in thread "main"
 Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler in thread "main""
 * Restoring last sortBy setting in deck editor should work better now.
+* AnnihilatorAbility - Fixed possible Java error (NPE).
 
 **Cards from Born of the Gods**
 * Acolyte's Reward - Fixed that the prevented damage was not dealt to second target.
