@@ -9,6 +9,7 @@
 Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler in thread "main""
 * Restoring last sortBy setting in deck editor should work better now.
 * AnnihilatorAbility - Fixed possible Java error (NPE).
+* Born of the Gods images can now be downloaded normally.
 
 **Cards from Born of the Gods**
 * Acolyte's Reward - Fixed that the prevented damage was not dealt to second target.
