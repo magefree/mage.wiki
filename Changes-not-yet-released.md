@@ -1,3 +1,30 @@
+## Release 1.3.0 dev2014-02-03
+
+### Fixes
+* Memory Leaks - The memory handling of the client is improved (not finished completely yet but out of memory errors should happen much less frequently or you have to play much longer to let it happen). 
+* Chat time - Fixed a bug that the chat time was not updated.
+* BestowAbility - Fixed that bestow creature cast fizzled instead to enter battlefield as creature enchantment if target left battlefield before resolve of the bestow ability.
+
+**Cards**
+* Acolyte's Reward - Fixed that the prevented damage was not dealt to second target.
+* Fall of the Hammer - Fixed that both targets got the damage instead correctly only the second.
+* Fearsome Temper - Fixed wrong block restriction effect.
+* Gild - Added missing choice to the gold token that causes error on use of mana ability.
+* Griffin Dreamfinder - Corrected toolt ip text for target.
+* Hunter's Prowess - Fixed that damage info was not set for effect leading to NPE.
+* Hunter's Prowess - Added missing trample ability.
+* Karametra, God of Harvests - Fixed that the land comes into play tapped.
+* Nullify - Fixed that Nullify could only counter enchantments instead of creatures.
+* Hunter's Prowess - Fixed that no target creature could be selected.
+* Mortal's Resolve - Fixed missing target definition.
+* Nessian Wilds Ravager - Fight effect did not work properly.
+* Pack Rat - Fixed bug that copy effect did not work if source was removed from battlefield meanwhile.
+* Ragemonger - Fixed a bug that the casting cost reduction did not work correctly.
+* Searing Blood - Fixed missing target definition.
+* Servant of Tymaret - Added missing regenerate ability.
+* Tromokratis does force defender to block with all or none creatures (it's still probably possible to create locks if you force defenders to block certain creatures).
+* Whims of the Fates - Implemented the card logic.
+
 ## Release 1.3.0 dev2014-01-25
 
 ### Fixes
