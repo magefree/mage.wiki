@@ -30,6 +30,25 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 * Sundering Titan - Fixed that its triggered ability did not trigger as the Titan left the battlefield.
 * Xenagos, God of Revels - Fixed that it gave the toughness to the toughness instead of the power.
 
+**Added cards (31)**
+ * 10E: [Shunt](http://magiccards.info/query?q=Shunt)
+ * 5ED: [Deflection](http://magiccards.info/query?q=Deflection)
+ * 6ED: [Deflection](http://magiccards.info/query?q=Deflection)
+ * 7ED: [Deflection](http://magiccards.info/query?q=Deflection)
+ * 8ED: [Choke](http://magiccards.info/query?q=Choke); [Deflection](http://magiccards.info/query?q=Deflection)
+ * ATQ: [Transmute Artifact](http://magiccards.info/query?q=Transmute Artifact)
+ * CMD: [Szadek, Lord of Secrets](http://magiccards.info/query?q=Szadek, Lord of Secrets); [Vow of Duty](http://magiccards.info/query?q=Vow of Duty); [Vow of Flight](http://magiccards.info/query?q=Vow of Flight); [Vow of Lightning](http://magiccards.info/query?q=Vow of Lightning); [Vow of Malice](http://magiccards.info/query?q=Vow of Malice); [Vow of Wildness](http://magiccards.info/query?q=Vow of Wildness)
+ * DIS: [Momir Vig, Simic Visionary](http://magiccards.info/query?q=Momir Vig, Simic Visionary); [Proclamation of Rebirth](http://magiccards.info/query?q=Proclamation of Rebirth)
+ * DST: [Genesis Chamber](http://magiccards.info/query?q=Genesis Chamber); [Shunt](http://magiccards.info/query?q=Shunt)
+ * EVE: [Canker Abomination](http://magiccards.info/query?q=Canker Abomination)
+ * ICE: [Deflection](http://magiccards.info/query?q=Deflection)
+ * LRW: [Dauntless Dourbark](http://magiccards.info/query?q=Dauntless Dourbark); [Nath of the Gilt-Leaf](http://magiccards.info/query?q=Nath of the Gilt-Leaf)
+ * PLC: [Imp's Mischief](http://magiccards.info/query?q=Imp's Mischief)
+ * RAV: [Sisters of Stone Death](http://magiccards.info/query?q=Sisters of Stone Death); [Szadek, Lord of Secrets](http://magiccards.info/query?q=Szadek, Lord of Secrets)
+ * SOK: [Endless Swarm](http://magiccards.info/query?q=Endless Swarm); [Enduring Ideal](http://magiccards.info/query?q=Enduring Ideal); [Eternal Dominion](http://magiccards.info/query?q=Eternal Dominion); [Neverending Torment](http://magiccards.info/query?q=Neverending Torment); [Undying Flames](http://magiccards.info/query?q=Undying Flames)
+ * TMP: [Choke](http://magiccards.info/query?q=Choke)
+ * TOR: [Ichorid](http://magiccards.info/query?q=Ichorid)
+
 ## Release 1.3.0 dev2014-02-03
 
 ### Fixes
