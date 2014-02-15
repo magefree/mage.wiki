@@ -8,7 +8,7 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 * Waiting for players dialog has a more usefull default size.
 
 ### Fixes
-* If multiple permanents come to battlefield at the same time, they are aware now of each other. (e.g. useful for for Valakut, the Molten Pinnacle).
+* If multiple permanents come to battlefield at the same time, they are aware now of each other. (e.g. useful for enters the battlefield effect of Valakut, the Molten Pinnacle).
  * Fixed a bug that abilities of sacrificed permanents did trigger if the spell they where sacrificed for triggered their triggered ability. (e.g. a Valakut sacrificed for a Scapeshift did still trigger if enough mountains where on the battlefield).
 * Fixed some problems with spell target(s) changing effects (e.g. Pyromancer Ascension) concerning spells with multiple modes (e.g. Cryptic Command), amount (e.g. Electrolyze) and single target change.
 * Fixed some library search effects that didn't showed the library sorted by name and didn't take search limitations into account (Aven Mindcensor).
