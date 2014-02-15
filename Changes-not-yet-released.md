@@ -5,7 +5,7 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 ### Enhancements
 * New preferences option - To enable game and other sound clips separately.
 * New preferences option - To force the ability picker appear for 0 casting costs spells or non mana abilities of permananets that only have tap source costs.
-* Waiting for players dialog has a more usefull default size.
+* Waiting for players dialog has a more useful default size.
 
 ### Fixes
 * If multiple permanents come to battlefield at the same time, they are aware now of each other. (e.g. useful for enters the battlefield effect of Valakut, the Molten Pinnacle).
@@ -14,6 +14,9 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 * Fixed some library search effects that didn't showed the library sorted by name and didn't take search limitations into account (Aven Mindcensor).
 * Scry - Fixed that if you play with the top card of library revealed you didn't reveal the next card during scry effect.
 * Fixed a bug of defenders that have "can attack as though it didn't have defender" abilities. If the abilitiy was triggered it was applied to all defenders.
+* The block check no longer creates a lock if a creature is forced to block a attacking creature that can only be blocked by at least two creatures (It's not handled yet automatically that if you can block with two, you are forced to) .  
+* Game log - The announced value for X costs is now posted to the log at a later point in time to avoid posting canceled announcements.
+* The user status info is changed. There is now also shown, if a user is currently sideboarding.
 
 **Cards**
 * Acolyte's Reward - Fixed a bug that always were prevented all damage instead only devotion to white amount.
