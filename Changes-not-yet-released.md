@@ -6,6 +6,8 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 * New preferences option - To enable game and other sound clips separately.
 * New preferences option - To force the ability picker appear for 0 casting costs spells or non mana abilities of permananets that only have tap source costs.
 * Waiting for players dialog has a more useful default size.
+* Added gain life info to game log. 
+
 
 ### Fixes
 * If multiple permanents come to battlefield at the same time, they are aware now of each other. (e.g. useful for enters the battlefield effect of Valakut, the Molten Pinnacle).
@@ -17,9 +19,13 @@ This release needs Java 7 to work. Java 6 is no longer supported.
 * The block check no longer creates a lock if a creature is forced to block a attacking creature that can only be blocked by at least two creatures (It's not handled yet automatically that if you can block with two, you are forced to) .  
 * Game log - The announced value for X costs is now posted to the log at a later point in time to avoid posting canceled announcements.
 * The user status info is changed. There is now also shown, if a user is currently sideboarding.
+* Fixed some token names for images to download.
+* Fixed some bugs of cards with destroy effects where the second effect was not applied if the target was not destroyed (e.g. because of indestructibility) but should be applied.
+* Fixed a bug that occured if a copied spell was countered and should be moved to another zone as graveyard.
 
 **Cards**
 * Acolyte's Reward - Fixed a bug that always were prevented all damage instead only devotion to white amount.
+* Curse of Echoes - Fixed a bug, that Curse of Echoes only worked for the first spell the opponent casted
 * Felhide Spiritbinder - Fixed a bug that the copied token did not have a supertype (e.g. Legendary).
 * Garruk, Caller of Beasts - Fixed that target for second ability was chosen before resolution.
 * Kiora, the Crashing Wave - Fixed possible java error of the prevention effect (NPE).
