@@ -14,7 +14,7 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
  * this is the URL for the repository: `github.com/magefree/mage.git/`
  * select the master branch
 3. Now you can use _File -> Open Project_ and point to the location where you downloaded MAGE to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the MAGE projects should be opened and shown in the "Projects" view.
-5. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu.
+5. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on windows systems it's neccessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
 6. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
 7. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local MAGE server you started and check if all works as intended.
 8. That's it. Now you can start to improve MAGE and send us your code additions.
