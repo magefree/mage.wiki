@@ -1,3 +1,60 @@
+Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+
+## Release 1.3.0 dev2014-03-15
+
+### Enhancements
+* Tooltip window - Window is not forced to close as game state is updated.
+* More changes to the game log.
+* Split cards are now shown rotated by 90° in the enlarged image view (mousewheel up/dwon).
+* Added Born of the Gods URL's for download token images.
+* Draft - Added "Quit Tournament" button to draft panel.
+* Added more sample decks. 
+* Added Elves vs. Goblins, Jace vs. Chandra, Divine vs. Demonic and Garruk vs. Liliana as sets and the already implemented cards for this sets.
+
+### Fixes
+* Fixed a bug that during sideboarding the display of the card the mouse hoovered on did stop to show in the big card panel.
+* Changes to image handling of copied permanents (image is more often shown now, still some sitautions left the image is not shown).
+* Battlefield layout - Permanents getting creatures and vice versa move now always immediately to the correct area / row on the battlefield
+* Fixed alternate casting costs of shoal spells (e.g. Blazing Shoal).
+* ReturnFromGraveyardToBattlefieldTargetEffect fixed that the target creature came back always under the owner control instead of under control of the controller of the effect (fixed cards: Fated Return, Rise from the Grave, Nighteyes The Desecrator, Debtors' Knell, Grim Return, Ashen Powder, Beacon of Unrest, Reanimate).
+* Hideaway - Fixed wrong timing restrictions of playing the with hideaway exiled card.
+* Fixed that ThoughtAs effects could be used by any player instead of only the controller of the effect. (Fixes e.g. that Misthollow Griffin could be cast by any player from exile).
+* Reworked non mana costs with variable amount. The values have now to be announced before targeting. Fixed some wrong implementations (Firestorm, Myr Battlesphere, Skeletal Scrying).
+* Improved handling of enlarged images. Added new mode (mouse wheel down / ALT-s) to show other side of flipped or transformed cards. Added icon for copied cards and possibility to show enlarged original or copied card.
+* Flip continiuous effect has now time stamp of time the card flipped so it works also correctly if a copied card flips.
+* AI player - Fixed a bug that sometimes valid targets were not taken into account.
+* Added missing token image definition Dragon Egg.
+* Linux - Fixed that the battlefield popup menu also works when running on a linux system.
+* Hideaway - Fixed wrong timing restrictions of playing the with hideaway exiled card.
+
+* Artisan of Kozilek - Fixed that the ability correctly only triggers if the spell is cast.
+* Banisher Priest - Fixed a bug that the leaves battlefield event of Banisher Priest was triggered if the return from the exiled creature had a dies or leaves triggered ability on creatures.
+* Bojuka Bog - Made target player selection mandatory.
+* Chained to the Rocks - Fixed that target was also exiled if Chained to the Rocks was no longer on the battlefield as the exile effect resolves.
+* Banisher Priest, Colossal Whale - Fixed that target was wrongly also exiled if source permanent was no more on the battlefield as the exile effect resolves.
+* Cavern of Souls - Fixed a bug that caused that every spell could not be countered that was cast using the first (colorless) mana ability.
+* Chained to The Rocks - Fixed a bug that the leaves battlefield event of Chained to The Rocks was triggered if the return from the exiled creature had a permanent leaves battlefield triggered ability.
+* Colossal Whale - Fixed a bug that the leaves battlefield event of Colossal Whale was triggered if the return from the exiled creature had a dies or leaves triggered ability on creatures.
+* Delver Of Secrets - Fixed that the Reveal and to ask player did not happen during the resolving of the abilitys effect.
+* Feral Animist - Added this missing card from Dragon's Maze.
+* Fire Whip - fixed wrong tap symbol.
+* Grand Coliseum - Added missing any mana ability to the land.
+* Kormus Bell - Fixed that the effect was wrongly applied to all lands instead of to only swamps.
+* Mindslaver - Fixed a bug that instead the cards from opponents hand only your own cards were showed as you switch hand.
+* Murkfiend Liege , Prophet of Kruphix, Quest for Renewal - Changed the untap effects from a triggered ability to a continious rule changing effect not going to stack.
+* Not of This World - Fixed cost reduction, tooltip wording and the missing possibility to target also abilities.
+* Necrotic Plague - Fixed that the second ability was a ability of the enchanted creature instead of the enchantment. Fixed that the new target creature was choosen during resolution instead of already set on stack.
+* Polis Crusher - Fixed that it was possible for enchantment spells to target Polish Crusher. 
+* Polis Crusher - Fixed that the targeted enchantment of it's second ability was chosen too late (during resolution now while effect is on the stack).
+* Red Elemental Blast - Fixed that it did not work for blue targets.
+* Reflecting Pool - Fixed possible NPE.
+* Restoration Angel - Made target creature selection mandatory.
+* Stoic Rebuttal - Fixed cost reduction, that did not work in a proper way.
+* Urborg Syphon-Mage - Fixed that the activated ability could not be activated on battlefield.
+* Whip of Erebos - Fixed a bug that if returned creature already left battlefield, the card was still moved to common exile zone (causing e.g. problems with Obzedat, Ghost council).
+* Yomiji, Who Bars the Way - Fixed a NPE bug of the triggered ability.
+
+
 ## Release 1.3.0 dev2014-02-15
 
 This release needs Java 7 to work. Java 6 is no longer supported.
