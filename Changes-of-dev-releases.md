@@ -27,6 +27,7 @@ Before a release will be released as a stable release, changes are released as d
 * Linux - Fixed that the battlefield popup menu also works when running on a linux system.
 * Hideaway - Fixed wrong timing restrictions of playing the with hideaway exiled card.
 
+#### Fixes for specific cards
 * Artisan of Kozilek - Fixed that the ability correctly only triggers if the spell is cast.
 * Banisher Priest - Fixed a bug that the leaves battlefield event of Banisher Priest was triggered if the return from the exiled creature had a dies or leaves triggered ability on creatures.
 * Bojuka Bog - Made target player selection mandatory.
@@ -40,7 +41,7 @@ Before a release will be released as a stable release, changes are released as d
 * Fire Whip - fixed wrong tap symbol.
 * Grand Coliseum - Added missing any mana ability to the land.
 * Kormus Bell - Fixed that the effect was wrongly applied to all lands instead of to only swamps.
-* Mindslaver - Fixed a bug that instead the cards from opponents hand only your own cards were showed as you switch hand.
+* Mindslaver - Fixed a bug that instead the cards from opponents hand only your own cards were shown as you switch the displayed hand.
 * Murkfiend Liege , Prophet of Kruphix, Quest for Renewal - Changed the untap effects from a triggered ability to a continious rule changing effect not going to stack.
 * Not of This World - Fixed cost reduction, tooltip wording and the missing possibility to target also abilities.
 * Necrotic Plague - Fixed that the second ability was a ability of the enchanted creature instead of the enchantment. Fixed that the new target creature was choosen during resolution instead of already set on stack.
