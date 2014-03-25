@@ -1,7 +1,46 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
-## Release 1.3.0 dev2014-03-15
+# Release 1.3.0 dev2014-03-15
+## FIXES RELEASED - MAGE Dev 2014-03-15v4 (2014-03-26)
+* Multiplayer "Free for all" games - Fixed a bug that controller of a spell was sometimes affected by effects that should only be applied to opponents (e.g. Mogis, God of Slaughter's triggered ability).
+* Variable loyality payment - Fixed a bug that the -X payment of loyality counters was added insted subtracted. Prevented the possibility to announce x loyality counter payment, if already one planeswalker ability was used this turn.
+* Player Hexproof - Fixed that the Player Hexproof prevented that the player could be attacked.
+* Prowl Ability - Fixed a bug in tooltip txt generation.
+* Cycling effects - Added missing reveal effect, added missing reminder text.
+* Vivid Lorwyn lands - Fixed enters battlefield ability tooltip text.
+* Player types - If you connect to another MAGE server, the available player types are updated now correctly. Removed some redundant update of server information in client.
 
+* Counterbalance - Fixed that the counter effect did not correctly work.
+* Goblin Welder - Fixed that second target of Goblin Welder was not handled by AI player.
+* Malfegor - Fixed the enters the battlefield triggered ability that did not work correctly.
+* Stormtide Leviathan - Fixed that the Islands could not produce U mana. Fixed bug in the attack restriction effect.
+
+## FIXES RELEASED - MAGE Dev 2014-03-15v3 (2014-03-22)
+* Combat blocking - Fixed that blocking of multiple attackers by one creature did not work (e.g. for Guardian of the Gateless).
+* Block triggered ability - fixed that creatures or enchantments with triggered abilities that should trigger only once as they or the enchanted creature blocks (also multiple creatures e.g. Guardian of the Gateless) really only trigger once. They triggered wrongly per blocked creature before.
+* Fixed possible null pointer exception for EntersBattlefieldAllTriggeredAbility.
+
+
+* Druids' Repository - Fixed that Druids' Repository was wrongly tapped, if the mana ability was activated.
+* Electropotence -  Fixed that it did not trigger for tokens and mana payment is now correctly during resolution.
+* Eviscerator - Fixed not working lose life effect. 
+* Filthy Cur - Fixed not working lose life effect.
+* Master of Cruelties - Fixed that it worked correctly if put attacking onto battlefield by effect (e.g.  Kaalia of the Vast ) during combat. 
+* Not of This World - Fixed wrong target describtion. 
+* Spell Pierce - Fixed bug that caused "java.lang.ClassCastException: mage.filter.predicate.ObjectPlayer cannot be cast to mage.filter.predicate.ObjectSourcePlayer" error.
+* Vampiric Spirit - Fixed not working lose life effect.
+
+
+## FIXES RELEASED - MAGE Dev 2014-03-15v2
+* Fixed the "can only block flying creatures effect" (e.g. Vaporkin ). It was implemented as replacement effect instead of restriction effect which leads to dead locks in combat if it was forced to block a non flyer.
+* Fixed that modes of modal spells resolved also if all targeted modes of a spell had no more legal targets and there were targeted modes (e.g. Cryptic Command). Should also fix same problem for parts of a fused spell.
+* Triggered abilities are now posted to the game log with target information and by the time they go to the stack instead of the time they resolve. So targets in graveyard can be read in the log if not recognizable by graphical targets(e.g. Snapcaster Mage ).
+
+* Budoka Gardener - Fixed that ability was targeted but shouldn't. Used new flip effect working correctly with copy effects.
+* Serpent Warrior - Fixed that the lose life effect did no work.
+* Thoughtseize - Fixed that game lock could happen if target player had no non land cards on hand. 
+
+## Dev 2014-03-15v1
 ### Enhancements
 * Tooltip window - Window is not forced to close as game state is updated.
 * More changes to the game log.
