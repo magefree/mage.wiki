@@ -1,6 +1,20 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
-
 # Release 1.3.0 dev2014-03-15
+## FIXES RELEASED - MAGE Dev 2014-03-15v5 (2014-03-28)
+* Bushido - Fixed a bug that for bushido X (Fumiko, the Lowblood) , the value was not locked in as bushido ability resolved (still a problem with X and Takeno, Samurai Gernal left).
+* Fixed a problem that abilities of cards could not be cast /played / activated if they had no mana costs (e.g. Cabal Therapy and Crucible of Worlds).
+* Editor / Add Lands - Fixed that land from sets could be selected (e.g. if you played MMA Sealed /Draft), that doesn't have all type of basic lands (e.g. Duel Sets). So sometimes it was not possible to add any type of basic land to the deck for sealed / draft match.
+* Fixed a bug of CanBlockOnlyFlyingAbility that prevented other creatures with flying on the battlefield to block (Gloomwidow, Scrapskin Drake, Stormbound Geist, Skywinder Drake, Cloud Elemental, Cloud Sprite, Vaporkin, Welkin Tern).
+* Select card window (client) - Fixed a bug that the window (also if reqiured) was closed, if you clicked on the frame of the window (e.g. to resize). Now the window is not closed in this case and can also be resized. However if the target is not set to required, the window is not modal and clicking anywhere beside the window, will still close the window without having made a selection.
+* Enlarged View (Client) - Mousewheel down shows now the original image of the source card if used for an ability on stack or select window (Mouswheel up uses like before the text overlay with the ability text).
+* Flashback ability - Fixed that flashback abilities with non mana costs (e.g. Cabal Therapy) added the costs wrongly again as additional costs to the tooltip text of the card.
+
+* Ashiok, Nightmare Weaver - Fixed a bug that the first ability did not work after a change recently made.
+* Goblin Raider -Removed the Goblin Raider from 9th Edition set becuase it was only released in 9th Edition box set, which is not implemented yet in MAGE* Knight of New Alara - Fixed that Knight got wrongly boost from it's own ability.
+* Hallowed Burial - Fixed possible NPE.
+* Leyline of the Void - Fixed a bug that also cards could be exiled that go to controllers graveyard.
+* Warren Weirding - Fixed that created tokens got haste ability wrongly permanent instead only util end of turn.
+
 ## FIXES RELEASED - MAGE Dev 2014-03-15v4 (2014-03-26)
 * Multiplayer "Free for all" games - Fixed a bug that controller of a spell was sometimes affected by effects that should only be applied to opponents (e.g. Mogis, God of Slaughter's triggered ability).
 * Variable loyality payment - Fixed a bug that the -X payment of loyality counters was added insted subtracted. Prevented the possibility to announce x loyality counter payment, if already one planeswalker ability was used this turn.
