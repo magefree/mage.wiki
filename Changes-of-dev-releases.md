@@ -1,5 +1,29 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+## FIXES RELEASED - MAGE Dev 2014-03-15v7 (2014-04-05)
+* Added simple preference setting to download the card images in the preferred language from magiccards.info.
+* Discard - Fixed a bug that forced palyer to discard the complete hand instead of the defined amount if discarded card was exiled instead of put into graveyard (e.g. Leyline of the Void and Blightning ).
+* Split Second - Fixed a bug that if more than one split second card was in the game, the zone of the owning card ould not be retrieved correctly.
+ * Sacrifice cost - Fixed a bug that made wrongly sacrificing invalid, because sacrificed permanent did not go to graveyard (e.g. Rest in Peace in play).
+ * Fixed a bug that prevented most continuous effects from recognizing if a permanent made zone changes and so the permanent was considered as a valid target even if the permanent changed zones (e.g. was Cloudshifted).
+
+* Gemstone Mine - Fixed that the sacrifice affect was a triggered ability instead of correctly an effect of the mana ability.
+* Golgari Thug - Fixed that card in graveyard was not a mandatory target.
+* Runed Halo - Fixed a bug that controlling player had protection from every name.
+* Searchlight Geist - Fixed that deathtouch did not end on turns end.
+
+## FIXES RELEASED - MAGE Dev 2014-03-15v6 (2014-04-01)
+* Attacking Planeswalker - Fixed a bug that it was not able to attack a planeswalker that had hexproof.
+* Reconnect time (running down from 3 minutes) is now shown for disconneted players on player list and tournament panel. 
+* You can now reconnect (during the 3 minutes) to a tournament also if meanwhile a new game (after sideboarding ended) or a new round was started. 
+* Conceding the complete match in a tournament can no longer result in a draw, if you won games before. 
+* Quitting a tournament does now always end all active games of that quitting player.
+* Fixed that after reconnecting to draft /sealed tournament the construct panel was beside game panel wrongly opened again.
+* Zombie 2/2 token images - Fixed that token images were not always shown.
+
+* Cabal Coffers - Fixd that the activated ability was no mana ability.
+* Vedalken Shackles - Added missing {2} mana cost to activate.
+ 
 ## FIXES RELEASED - MAGE Dev 2014-03-15v5 (2014-03-28)
 * Bushido - Fixed a bug that for bushido X (Fumiko, the Lowblood) , the value was not locked in as bushido ability resolved (still a problem with X and Takeno, Samurai Gernal left).
 * Fixed a problem that abilities of cards could not be cast /played / activated if they had no mana costs (e.g. Cabal Therapy and Crucible of Worlds).
