@@ -2,7 +2,7 @@ Before a release will be released as a stable release, changes are released as d
 # Release 1.3.0 dev2014-03-15
 ## FIXES RELEASED - MAGE Dev 2014-03-15v7 (2014-04-05)
 * Added simple preference setting to download the card images in the preferred language from magiccards.info.
-* Discard - Fixed a bug that forced palyer to discard the complete hand instead of the defined amount if discarded card was exiled instead of put into graveyard (e.g. Leyline of the Void and Blightning ).
+* Discard - Fixed a bug that forced player to discard the complete hand instead of the defined amount if discarded card was exiled instead of put into graveyard (e.g. Leyline of the Void and Blightning ).
 * Split Second - Fixed a bug that if more than one split second card was in the game, the zone of the owning card ould not be retrieved correctly.
 * Sacrifice cost - Fixed a bug that made wrongly sacrificing invalid, because sacrificed permanent did not go to graveyard (e.g. Rest in Peace in play).
 * Fixed a bug that prevented most continuous effects from recognizing if a permanent made zone changes and so the permanent was considered as a valid target even if the permanent changed zones (e.g. was Cloudshifted).
