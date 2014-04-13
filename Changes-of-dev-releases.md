@@ -1,5 +1,27 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+
+## FIXES RELEASED - MAGE Dev 2014-03-15v8 (2014-04-13)
+Added 46 Journey into Nyx cards.
+
+* Bestow - Fixed a bug that casting a bestow creature as enchantment aura triggered enters the battlefield events as creatures (e.g. triggering evolve).
+* Echo ability - Fixed that echo had not to be paid if permanent came into play by other abilities (e.g. Living End).
+* Suspend - Fixed that cards with suspend but without costs (e.g. Living End) could be cast for no costs (without Suspend).
+* Faeries count - Fixed some abilities that did not count non creature Faeries permanents (e.g. Spellslutter Sprite).
+* Tournament play - Player state set to "Eliminated" as soon as he lost a match in an elimination tournament. Points for a Bye for player are shown immediately. Players finishing the last round are set to Finishedinstead of wating for next round.
+* Tournament play - Fixed that player match time was not reset at the beginning of a new tournament round.
+* Tournament play - Fixed that AI players were unintended removed from combat at the start of a new tournament round.
+
+* Desecration Demon - Made AI not using the sacrifice ability any more.
+* Festercreep - Fixed bug that it dies the moment it was put onto battlefield.
+* Kavu Predator - Fixed that the triggered add counter ability did not work.
+* Neightveil Spector - Fixed a bug that casting with the Spector exiled Enchantment Auras were not handled correctly.
+* Silent Sentinel - Fixed that enchantment returned wrongly tapped onto the battlefield.
+* Tezzeret the Seeker - Fixed a bug that the X ability could only search for artifacts with exactly X converted mana costs instead of X or less.
+* Toxic Deluge - Fixed that the x costs were not calculated corectly.
+* Wrench Mind - Fixed a bug that locked the UI while discarding.
+
+
 ## FIXES RELEASED - MAGE Dev 2014-03-15v7 (2014-04-05)
 * Added simple preference setting to download the card images in the preferred language from magiccards.info.
 * Discard - Fixed a bug that forced player to discard the complete hand instead of the defined amount if discarded card was exiled instead of put into graveyard (e.g. Leyline of the Void and Blightning ).
