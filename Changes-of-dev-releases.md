@@ -1,8 +1,15 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+## FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-14)
+Added 57/165 Journey into Nyx cards.
+
+* Countersqall - Fixed that spell controller did not lose the 2 life (fixes #410).
+* Extirpate - Fixed bug of moving cards to exile. Now all cards are shown in the exile window.
+* JOU Booster temporary are generated with 6 rare 6 uncommon 3 common cards to make it easier to test the already implemented cards with sealed or draft games (because very less commons are previewed yet).
+* Some changes to user handling and its logging to narrow down cause of that nasty bug, that breaks sometimes user handling on server.
 
 ## FIXES RELEASED - MAGE Dev 2014-03-15v8 (2014-04-13)
-Added 46 Journey into Nyx cards.
+Added 46/165 Journey into Nyx cards.
 
 * Bestow - Fixed a bug that casting a bestow creature as enchantment aura triggered enters the battlefield events as creatures (e.g. triggering evolve).
 * Echo ability - Fixed that echo had not to be paid if permanent came into play by other abilities (e.g. Living End).
