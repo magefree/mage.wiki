@@ -1,5 +1,8 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+## RELEASED - MAGE Dev 2014-03-15v11 (2014-04-18)
+* Added all missing Journey into Nyx cards.
+
 ## FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-18)
 * Added 81/165 Journey into Nyx cards.
 * Some fixes to game logging.
