@@ -1,5 +1,19 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+## RELEASED - MAGE Dev 2014-03-15v12 (2014-04-20)
+* Fixed wrong card nmbers of some cards (Dicate of Erebos, Kiora's Dismissal, Squelching Leeches, War-Wing Siren.
+* Bestow  ability - Fixed that bestow could wrongly be cast with instant timing.
+
+* Akroan Mastiff - Added missing tap cost for its ability.
+* Armament of Nyx - Fixed not working damage prevention effect.
+* Athreos, God of Passage - Fixed that creature went back to hand if life cost was paid instead as if was not paid.
+* Counterflux - Fixed not working "Can't be countered ability.
+* Leonin Iconoclast - Fixed spelling error in its name.
+* Pin to Earth - Fixed wrong P/T modification values from -0/-6 to -6/-0.
+* Slaughter Games - Fixed not working "Can't be countered ability.
+* Sundering Titan - Fixed that lands target were wrongly restricted to supertype "Basic".
+* Surpreme Verdict - Fixed not working "Can't be countered ability.
+
 ## RELEASED - MAGE Dev 2014-03-15v11 (2014-04-18)
 * Added all missing Journey into Nyx cards.
 
