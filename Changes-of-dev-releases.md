@@ -1,5 +1,14 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 # Release 1.3.0 dev2014-03-15
+## RELEASED - MAGE Dev 2014-03-15v13 (2014-04-21)
+* Fixed some wrong card numbers of JOU cards. Causing booster creation to add too much rares.
+* Consign to Dust - Fixed that no targets could be selected.
+* Desecration Plague - Fixed that the spell could wrongly only target enchantment creatures.
+* Leonin Iconoclast - Fixed wrong rarity.
+* Oppressive Rays - Fixed that the attacking costs haven't to be payed from the owner of the enchanted creature.
+* Phalanx Formation - Fixed wrong rarity.
+* War-Wing Siren - Fixed wrong casting costs and ability.
+
 ## RELEASED - MAGE Dev 2014-03-15v12 (2014-04-20)
 * Fixed wrong card nmbers of some cards (Dicate of Erebos, Kiora's Dismissal, Squelching Leeches, War-Wing Siren.
 * Bestow  ability - Fixed that bestow could wrongly be cast with instant timing.
