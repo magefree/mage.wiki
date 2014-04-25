@@ -2,10 +2,9 @@ Before a release will be released as a stable release, changes are released as d
 # Release 1.3.0 dev2014-04-25
 * JOU images can now be downloaded from the image sides.
 * Added new image download side with HQ images.
-
 * Workaround for the player handling bug (connection lost xx:xx).
 
-* Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from garveyard" to tooltip text of first mode
+* Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from graveyard" to tooltip text of first mode.
 * Training Grounds - Fixed bug that locked the game if activated ability of own creature had no mana costs.
 
 # Release 1.3.0 dev2014-03-15
