@@ -3,8 +3,10 @@ Before a release will be released as a stable release, changes are released as d
 # Release 1.3.0 dev2014-05-03
 * AI player - Fixed a problem that AI uses Sphinx of Jwar Isle ability in an endless loop.
 * FlashbackAbility - Fixed that for flashbacked spells additional optional costs did not work (e.g. Buyback, Replicate, Kicker). Fixes also Problems that cost increase effects did not work if spell could be cast with no mana costs (e.g. Trinisphere and card cast with suspend).
-* Tournaments -Fixed that in tournament is locked, if player does not submit a deck in time. An automatically generated deck will be submitted now.
-
+* Tournaments -Fixed that a tournament was locked, if a player does not submit a deck in time. An automatically generated deck will be submitted now containing all cards and appropriate amount of land.
+* Tournaments - The remaining construction time and duration of the curretn round is now shown on the tournament panel.
+* Match Handling - A match now ends without creating more games, if a player runs out of time or looses because of beeing idle for too long.
+* Fixed a bug (I believe so) that sometime if a player conceded a game his opponent lost the game and the conceding player won the game.
 
 * Ad Nauseam - Fixed log output of revealed and moved cards.
 * Athreos, God of Passage - Fixed that the triggered effect did not work correctly.
@@ -19,14 +21,6 @@ Before a release will be released as a stable release, changes are released as d
 * Stormchaser Chimera - Fixed that the boost from the activated ability did not work.
 * Unexpectedly Absent - Fixed that card was not moved to the correct position inlibrary.
 * War-Wing Siren - Add missing Flying ability.
-
-# Release 1.3.0 dev2014-04-25
-* JOU images can now be downloaded from the image sides.
-* Added new image download side with HQ images.
-* Workaround for the player handling bug (connection lost xx:xx).
-
-* Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from graveyard" to tooltip text of first mode.
-* Training Grounds - Fixed bug that locked the game if activated ability of own creature had no mana costs.
 
 * Added cards (37):
  * ALL: [Kaysa](http://magiccards.info/query?q=Kaysa); [Lord of Tresserhorn](http://magiccards.info/query?q=Lord of Tresserhorn)
@@ -43,6 +37,14 @@ Before a release will be released as a stable release, changes are released as d
  * SOK: [Sakura-Tribe Scout](http://magiccards.info/query?q=Sakura-Tribe Scout)
  * TSB: [Nicol Bolas](http://magiccards.info/query?q=Nicol Bolas)
  * TSP: [Conflagrate](http://magiccards.info/query?q=Conflagrate)
+
+# Release 1.3.0 dev2014-04-25
+* JOU images can now be downloaded from the image sides.
+* Added new image download side with HQ images.
+* Workaround for the player handling bug (connection lost xx:xx).
+
+* Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from graveyard" to tooltip text of first mode.
+* Training Grounds - Fixed bug that locked the game if activated ability of own creature had no mana costs.
 
 # Release 1.3.0 dev2014-03-15
 ## RELEASED - MAGE Dev 2014-03-15v13 (2014-04-21)
