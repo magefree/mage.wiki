@@ -28,6 +28,22 @@ Before a release will be released as a stable release, changes are released as d
 * Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from graveyard" to tooltip text of first mode.
 * Training Grounds - Fixed bug that locked the game if activated ability of own creature had no mana costs.
 
+* Added cards (37):
+ * ALL: [Kaysa](http://magiccards.info/query?q=Kaysa); [Lord of Tresserhorn](http://magiccards.info/query?q=Lord of Tresserhorn)
+ * CSP: [Fury of the Horde](http://magiccards.info/query?q=Fury of the Horde); [Lightning Storm](http://magiccards.info/query?q=Lightning Storm); [Ohran Viper](http://magiccards.info/query?q=Ohran Viper)
+ * DDM: [Ohran Viper](http://magiccards.info/query?q=Ohran Viper)
+ * GPT: [Gigadrowse](http://magiccards.info/query?q=Gigadrowse); [Leap of Flame](http://magiccards.info/query?q=Leap of Flame); [Pyromatics](http://magiccards.info/query?q=Pyromatics); [Shattering Spree](http://magiccards.info/query?q=Shattering Spree); [Siege of Towers](http://magiccards.info/query?q=Siege of Towers); [Train of Thought](http://magiccards.info/query?q=Train of Thought); [Vacuumelt](http://magiccards.info/query?q=Vacuumelt)
+ * INV: [Tsabo Tavoc](http://magiccards.info/query?q=Tsabo Tavoc)
+ * JUD: [Flash of Insight](http://magiccards.info/query?q=Flash of Insight)
+ * LEG: [Nicol Bolas](http://magiccards.info/query?q=Nicol Bolas); [Reset](http://magiccards.info/query?q=Reset); [Xira Arien](http://magiccards.info/query?q=Xira Arien)
+ * LRW: [Ashling the Pilgrim](http://magiccards.info/query?q=Ashling the Pilgrim)
+ * MOR: [Ink Dissolver](http://magiccards.info/query?q=Ink Dissolver); [Kithkin Zephyrnaut](http://magiccards.info/query?q=Kithkin Zephyrnaut); [Leaf-Crowned Elder](http://magiccards.info/query?q=Leaf-Crowned Elder); [Mudbutton Clanger](http://magiccards.info/query?q=Mudbutton Clanger); [Nightshade Schemers](http://magiccards.info/query?q=Nightshade Schemers); [Pyroclast Consul](http://magiccards.info/query?q=Pyroclast Consul); [Rage Forger](http://magiccards.info/query?q=Rage Forger); [Sensation Gorger](http://magiccards.info/query?q=Sensation Gorger); [Squeaking Pie Grubfellows](http://magiccards.info/query?q=Squeaking Pie Grubfellows); [Wandering Graybeard](http://magiccards.info/query?q=Wandering Graybeard); [Waterspout Weavers](http://magiccards.info/query?q=Waterspout Weavers); [Winnower Patrol](http://magiccards.info/query?q=Winnower Patrol); [Wolf-Skull Shaman](http://magiccards.info/query?q=Wolf-Skull Shaman)
+ * PTK: [Sun Quan, Lord of Wu](http://magiccards.info/query?q=Sun Quan, Lord of Wu)
+ * SHM: [Vexing Shusher](http://magiccards.info/query?q=Vexing Shusher)
+ * SOK: [Sakura-Tribe Scout](http://magiccards.info/query?q=Sakura-Tribe Scout)
+ * TSB: [Nicol Bolas](http://magiccards.info/query?q=Nicol Bolas)
+ * TSP: [Conflagrate](http://magiccards.info/query?q=Conflagrate)
+
 # Release 1.3.0 dev2014-03-15
 ## RELEASED - MAGE Dev 2014-03-15v13 (2014-04-21)
 * Fixed some wrong card numbers of JOU cards. Causing booster creation to add too much rares.
