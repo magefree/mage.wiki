@@ -1,4 +1,25 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+
+# Release 1.3.0 dev2014-05-03
+* AI player - Fixed a problem that AI uses Sphinx of Jwar Isle ability in an endless loop.
+* FlashbackAbility - Fixed that for flashbacked spells additional optional costs did not work (e.g. Buyback, Replicate, Kicker). Fixes also Problems that cost increase effects did not work if spell could be cast with no mana costs (e.g. Trinisphere and card cast with suspend).
+* Tournaments -Fixed that in tournament is locked, if player does not submit a deck in time. An automatically generated deck will be submitted now.
+
+
+* Ad Nauseam - Fixed log output of revealed and moved cards.
+* Athreos, God of Passage - Fixed that the triggered effect did not work correctly.
+* Consign to Dust - Fixed that only creature enchantments could be selected as target.
+* Entomb - Fixed that the search was restricted to creatures instead for any card.
+* Felhide Petrifier - Added missing Deathtouch ability.
+* Laboratory Maniac - Fixed that it makes you also win now (if you draw from empty library) if you don't lose the game for having 0 or less life and have 0 or less life.
+* Mortal Obstinacy - Mortal Obstinacy was not sacrificed as the triggered effect was used. Decision to sacrifice Mortal Obstinacy takes place now during resolution instead of while ability goes to stack.
+* Oppressive Rays - Fixed that it did not work for blocking of enchanted creature.
+* Quarry Colossus - Fixed that card was not moved to the correct position inlibrary.
+* Ragemonger - Fixed that cost reduction did not work for hybrid mana.
+* Stormchaser Chimera - Fixed that the boost from the activated ability did not work.
+* Unexpectedly Absent - Fixed that card was not moved to the correct position inlibrary.
+* War-Wing Siren - Add missing Flying ability.
+
 # Release 1.3.0 dev2014-04-25
 * JOU images can now be downloaded from the image sides.
 * Added new image download side with HQ images.
