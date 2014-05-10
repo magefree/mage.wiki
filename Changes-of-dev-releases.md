@@ -1,5 +1,21 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+# Release 1.3.0 dev2014-05-10
+* Deck editor - Improved handling of card removing/adding between deck, sideboard and card selector. During deck building (not in tournament) you can now set the number of cards directly in the quantity column.
+* Evoke - Fixed that the check if creature came into play with evoke was always true if it came again to play later when it was evoked before.
+* Fix to handle returning effects correct if multiple objects return at the same time (e.g. two creatures with evolve return from exile because two Banisher Priests die by damage to all creatures effect).
+
+* Aegis of the Gods - Fixed toughness from 2 to 1.
+* Genju of the Fields fixed that the given triggered ability was wrongly only given one time instead as often the activated ability was used. 
+* Goblin Welder - Fixed that the artifact came into play for the owner of the artifact instead of the controller of Goblin Welder.
+* Imperial Recruiter - Fixed that the searched cards were put wrongly to battlefield instead to hand.
+* Kiki-Jiki, Mirror Breaker - Fixed missing legendary restriction for copy target.
+* Orcish Lumberjack - Fixed that the costs are not to sacrifice itself but a forest.
+* Raging Ravine fixed that the given triggered ability was wrongly only given one time instead as often the activated ability was used. * Silence the Believers - Fixed game exception.
+* Swarmborn Giant - Fixed a bug that locked the game if controller was dealt damage.
+* Triton Tactics - Fixed that the delayed effect is only applied in the current turn if possible not also in the next turn, if Triton Tactis was played after combat phase.
+* Vampiric Tutor - Fixed that library was not shuffeled after the search.
+
 # Release 1.3.0 dev2014-05-03
 * AI player - Fixed a problem that AI uses Sphinx of Jwar Isle ability in an endless loop.
 * FlashbackAbility - Fixed that for flashbacked spells additional optional costs did not work (e.g. Buyback, Replicate, Kicker). Fixes also Problems that cost increase effects did not work if spell could be cast with no mana costs (e.g. Trinisphere and card cast with suspend).
