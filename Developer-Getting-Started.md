@@ -59,7 +59,8 @@ The first command fetches the latest changes from origin. The second command rew
 
 In the Utils directory from the projects root directory you will find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager or copy it manually to ..\Perl\lib\Text\ and rename it to Template.pm). Please make sure to read the readme.txt. This file isn't large but contains very usefull information. ([template.pm](http://perl.plover.com/Template/Template.txt))
 
-The script you should definetly be using from here is **gen-card.pl**. This is used to generate the java file for a card. Don't forget to create a file named author.txt in which you write your username. This will be used for @author in the generated file.
+The script you should definetly be using from here is **gen-card.pl**. This is used to generate the basic java file for a card. It's a lot easier to create new cards with this script. Open a CMS/DOS window in you /project/utils/ directory and start gen-card.pl. You will be prompted to enter the card name. If you do, the scripts creates the basic java file for this cards (it also creates all the needed files, if the cards does exist multiple times in different sets).
+Don't forget to create a file named author.txt in which you write your username. This will be used for @author in the generated file.
 
 ## JBoss
 The client server communication of mage is done by JBoss Remoting 2.
