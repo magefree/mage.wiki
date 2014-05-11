@@ -11,7 +11,7 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 ### Steps to retrieve, build and run MAGE
 1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.2 because it has git support by default. 
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
- * this is the URL for the repository: `github.com/magefree/mage.git/`
+ * this is the URL for the repository: `https://github.com/magefree/mage.git/`
  * select the master branch
 3. Now you can use _File -> Open Project_ and point to the location where you downloaded MAGE to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the MAGE projects should be opened and shown in the "Projects" view.
 4. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on windows and linux systems it's neccessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
