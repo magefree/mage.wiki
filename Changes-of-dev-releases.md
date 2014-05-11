@@ -12,6 +12,7 @@ Before a release will be released as a stable release, changes are released as d
 * Kiki-Jiki, Mirror Breaker - Fixed missing legendary restriction for copy target.
 * Orcish Lumberjack - Fixed that the costs are not to sacrifice itself but a forest.
 * Raging Ravine fixed that the given triggered ability was wrongly only given one time instead as often the activated ability was used. * Silence the Believers - Fixed game exception.
+* Silence the Believers - Fix game exception caused by use.
 * Swarmborn Giant - Fixed a bug that locked the game if controller was dealt damage.
 * Triton Tactics - Fixed that the delayed effect is only applied in the current turn if possible not also in the next turn, if Triton Tactis was played after combat phase.
 * Vampiric Tutor - Fixed that library was not shuffeled after the search.
