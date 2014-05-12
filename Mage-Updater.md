@@ -29,7 +29,7 @@ These checksums should be generated with the following commands (example):
 
 `sha1sum mage-server/lib/*.jar > update-data.txt`
 
-**TODO: we need to create such scripts from scratch as seems it was lost**
+**TODO: we need to create such script from scratch as seems it was lost**
 **to do so at first we need to define what files need to be tracked on releases**
 
 # Tips
