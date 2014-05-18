@@ -1,5 +1,5 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
-# Release 1.3.0 dev2014-05-10v2 (2014/05/18)
+### Release 1.3.0 dev2014-05-10v2 (2014/05/18)
 * P/T defining static abilities - Fixed that the P/T is also set for the card if it's not a permanent (e.g. fixes that targeting a Nighmare with Margue Burst did always no damage).
 
 * Eidolon of Rhetoric - Fixed not working cast restriction.
@@ -7,7 +7,7 @@ Before a release will be released as a stable release, changes are released as d
 * Grand Abolisher - Fixed missing tooltip text.
 * Venser, Shaper Savant - Fixed a bug that only creatures instead of all permanents could be targeted.
 
-## Added cards (148):
+* Added cards (148):
  * 10E: [Overgrowth](http://magiccards.info/query?q=Overgrowth); [Time Stretch](http://magiccards.info/query?q=Time Stretch)
  * 2ED: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
  * 3ED: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
