@@ -1,4 +1,52 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+# Release 1.3.0 dev2014-05-10v2 (2014/05/18)
+* P/T defining static abilities - Fixed that the P/T is also set for the card if it's not a permanent (e.g. fixes that targeting a Nighmare with Margue Burst did always no damage).
+
+* Eidolon of Rhetoric - Fixed not working cast restriction.
+* Iroas, God of Victory - Fixed a bug that all damage to controlled creatures was prevented instead only to attacking creatures you control.
+* Grand Abolisher - Fixed missing tooltip text.
+* Venser, Shaper Savant - Fixed a bug that only creatures instead of all permanents could be targeted.
+
+## Added cards (148):
+ * 10E: [Overgrowth](http://magiccards.info/query?q=Overgrowth); [Time Stretch](http://magiccards.info/query?q=Time Stretch)
+ * 2ED: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * 3ED: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * 4ED: [Gaseous Form](http://magiccards.info/query?q=Gaseous Form); [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Rag Man](http://magiccards.info/query?q=Rag Man); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * 5DN: [Dawn's Reflection](http://magiccards.info/query?q=Dawn's Reflection)
+ * 5ED: [Forget](http://magiccards.info/query?q=Forget); [Gaseous Form](http://magiccards.info/query?q=Gaseous Form); [Hecatomb](http://magiccards.info/query?q=Hecatomb); [Mind Warp](http://magiccards.info/query?q=Mind Warp); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Rag Man](http://magiccards.info/query?q=Rag Man); [Recall](http://magiccards.info/query?q=Recall); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * 6ED: [Abduction](http://magiccards.info/query?q=Abduction); [Crystal Vein](http://magiccards.info/query?q=Crystal Vein); [Desertion](http://magiccards.info/query?q=Desertion); [Flash](http://magiccards.info/query?q=Flash); [Forbidden Crypt](http://magiccards.info/query?q=Forbidden Crypt); [Forget](http://magiccards.info/query?q=Forget); [Gaseous Form](http://magiccards.info/query?q=Gaseous Form); [Hecatomb](http://magiccards.info/query?q=Hecatomb); [Mana Short](http://magiccards.info/query?q=Mana Short); [Mind Warp](http://magiccards.info/query?q=Mind Warp); [Painful Memories](http://magiccards.info/query?q=Painful Memories); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Rag Man](http://magiccards.info/query?q=Rag Man); [Recall](http://magiccards.info/query?q=Recall); [Relearn](http://magiccards.info/query?q=Relearn); [Remedy](http://magiccards.info/query?q=Remedy); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage); [Soldevi Sage](http://magiccards.info/query?q=Soldevi Sage)
+ * 7ED: [Mana Short](http://magiccards.info/query?q=Mana Short); [Rag Man](http://magiccards.info/query?q=Rag Man); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * 9ED: [Overgrowth](http://magiccards.info/query?q=Overgrowth); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage); [Utopia Tree](http://magiccards.info/query?q=Utopia Tree)
+ * ALL: [Soldevi Sage](http://magiccards.info/query?q=Soldevi Sage)
+ * ARN: [Old Man of the Sea](http://magiccards.info/query?q=Old Man of the Sea)
+ * CMD: [Court Hussar](http://magiccards.info/query?q=Court Hussar); [Dreadship Reef](http://magiccards.info/query?q=Dreadship Reef); [Fungal Reaches](http://magiccards.info/query?q=Fungal Reaches)
+ * DDG: [Grasslands](http://magiccards.info/query?q=Grasslands)
+ * DDH: [Undermine](http://magiccards.info/query?q=Undermine)
+ * DDI: [Flood Plain](http://magiccards.info/query?q=Flood Plain)
+ * DIS: [Court Hussar](http://magiccards.info/query?q=Court Hussar)
+ * DRK: [Rag Man](http://magiccards.info/query?q=Rag Man)
+ * DST: [Flamebreak](http://magiccards.info/query?q=Flamebreak)
+ * GPT: [Tin Street Hooligan](http://magiccards.info/query?q=Tin Street Hooligan)
+ * HML: [Forget](http://magiccards.info/query?q=Forget)
+ * ICE: [Hecatomb](http://magiccards.info/query?q=Hecatomb); [Mind Warp](http://magiccards.info/query?q=Mind Warp); [Power Sink](http://magiccards.info/query?q=Power Sink)
+ * INV: [Archaeological Dig](http://magiccards.info/query?q=Archaeological Dig); [Bloodstone Cameo](http://magiccards.info/query?q=Bloodstone Cameo); [Bog Initiate](http://magiccards.info/query?q=Bog Initiate); [Crosis's Attendant](http://magiccards.info/query?q=Crosis's Attendant); [Darigaaz's Attendant](http://magiccards.info/query?q=Darigaaz's Attendant); [Drake-Skull Cameo](http://magiccards.info/query?q=Drake-Skull Cameo); [Dromar's Attendant](http://magiccards.info/query?q=Dromar's Attendant); [Lotus Guardian](http://magiccards.info/query?q=Lotus Guardian); [Nomadic Elf](http://magiccards.info/query?q=Nomadic Elf); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Phyrexian Altar](http://magiccards.info/query?q=Phyrexian Altar); [Phyrexian Lens](http://magiccards.info/query?q=Phyrexian Lens); [Quirion Sentinel](http://magiccards.info/query?q=Quirion Sentinel); [Rith's Attendant](http://magiccards.info/query?q=Rith's Attendant); [Seashell Cameo](http://magiccards.info/query?q=Seashell Cameo); [Tigereye Cameo](http://magiccards.info/query?q=Tigereye Cameo); [Treva's Attendant](http://magiccards.info/query?q=Treva's Attendant); [Troll-Horn Cameo](http://magiccards.info/query?q=Troll-Horn Cameo); [Undermine](http://magiccards.info/query?q=Undermine); [Utopia Tree](http://magiccards.info/query?q=Utopia Tree)
+ * JUD: [Hapless Researcher](http://magiccards.info/query?q=Hapless Researcher)
+ * LEA: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * LEB: [Mana Short](http://magiccards.info/query?q=Mana Short); [Phantasmal Terrain](http://magiccards.info/query?q=Phantasmal Terrain); [Power Sink](http://magiccards.info/query?q=Power Sink); [Reverse Damage](http://magiccards.info/query?q=Reverse Damage)
+ * LEG: [Gaseous Form](http://magiccards.info/query?q=Gaseous Form); [Moat](http://magiccards.info/query?q=Moat); [Recall](http://magiccards.info/query?q=Recall)
+ * MIR: [Bad River](http://magiccards.info/query?q=Bad River); [Crystal Vein](http://magiccards.info/query?q=Crystal Vein); [Flash](http://magiccards.info/query?q=Flash); [Flood Plain](http://magiccards.info/query?q=Flood Plain); [Forbidden Crypt](http://magiccards.info/query?q=Forbidden Crypt); [Grasslands](http://magiccards.info/query?q=Grasslands); [Mountain Valley](http://magiccards.info/query?q=Mountain Valley); [Painful Memories](http://magiccards.info/query?q=Painful Memories); [Power Sink](http://magiccards.info/query?q=Power Sink); [Rocky Tar Pit](http://magiccards.info/query?q=Rocky Tar Pit); [Teferi's Isle](http://magiccards.info/query?q=Teferi's Isle)
+ * MOR: [Murmuring Bosk](http://magiccards.info/query?q=Murmuring Bosk); [Thieves' Fortune](http://magiccards.info/query?q=Thieves' Fortune)
+ * NMS: [Accumulated Knowledge](http://magiccards.info/query?q=Accumulated Knowledge); [Flame Rift](http://magiccards.info/query?q=Flame Rift)
+ * ODY: [Bog Wreckage](http://magiccards.info/query?q=Bog Wreckage); [Crystal Quarry](http://magiccards.info/query?q=Crystal Quarry); [Darkwater Catacombs](http://magiccards.info/query?q=Darkwater Catacombs); [Deserted Temple](http://magiccards.info/query?q=Deserted Temple); [Mossfire Valley](http://magiccards.info/query?q=Mossfire Valley); [Ravaged Highlands](http://magiccards.info/query?q=Ravaged Highlands); [Seafloor Debris](http://magiccards.info/query?q=Seafloor Debris); [Shadowblood Ridge](http://magiccards.info/query?q=Shadowblood Ridge); [Skycloud Expanse](http://magiccards.info/query?q=Skycloud Expanse); [Sungrass Prairie](http://magiccards.info/query?q=Sungrass Prairie); [Timberland Ruins](http://magiccards.info/query?q=Timberland Ruins); [Time Stretch](http://magiccards.info/query?q=Time Stretch); [Werebear](http://magiccards.info/query?q=Werebear); [Zoologist](http://magiccards.info/query?q=Zoologist)
+ * PTK: [Ravages of War](http://magiccards.info/query?q=Ravages of War)
+ * RAV: [Bottled Cloister](http://magiccards.info/query?q=Bottled Cloister); [Congregation at Dawn](http://magiccards.info/query?q=Congregation at Dawn)
+ * STH: [Overgrowth](http://magiccards.info/query?q=Overgrowth)
+ * TMP: [Gaseous Form](http://magiccards.info/query?q=Gaseous Form); [Power Sink](http://magiccards.info/query?q=Power Sink)
+ * TSP: [Calciform Pools](http://magiccards.info/query?q=Calciform Pools); [Dreadship Reef](http://magiccards.info/query?q=Dreadship Reef); [Fungal Reaches](http://magiccards.info/query?q=Fungal Reaches); [Sage of Epityr](http://magiccards.info/query?q=Sage of Epityr); [Teferi, Mage of Zhalfir](http://magiccards.info/query?q=Teferi, Mage of Zhalfir)
+ * USG: [Power Sink](http://magiccards.info/query?q=Power Sink); [Smokestack](http://magiccards.info/query?q=Smokestack)
+ * VIS: [Desertion](http://magiccards.info/query?q=Desertion); [Impulse](http://magiccards.info/query?q=Impulse); [Remedy](http://magiccards.info/query?q=Remedy); [Shrieking Drake](http://magiccards.info/query?q=Shrieking Drake)
+ * WTH: [Abduction](http://magiccards.info/query?q=Abduction); [Pendrell Mists](http://magiccards.info/query?q=Pendrell Mists); [Relearn](http://magiccards.info/query?q=Relearn)
+
 
 # Release 1.3.0 dev2014-05-10
 * Deck editor - Improved handling of card removing/adding between deck, sideboard and card selector. During deck building (not in tournament) you can now set the number of cards directly in the quantity column.
