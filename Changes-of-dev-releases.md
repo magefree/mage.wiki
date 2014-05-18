@@ -48,7 +48,7 @@ Before a release will be released as a stable release, changes are released as d
  * WTH: [Abduction](http://magiccards.info/query?q=Abduction); [Pendrell Mists](http://magiccards.info/query?q=Pendrell Mists); [Relearn](http://magiccards.info/query?q=Relearn)
 
 
-# Release 1.3.0 dev2014-05-10
+### Release 1.3.0 dev2014-05-10
 * Deck editor - Improved handling of card removing/adding between deck, sideboard and card selector. During deck building (not in tournament) you can now set the number of cards directly in the quantity column.
 * Evoke - Fixed that the check if creature came into play with evoke was always true if it came again to play later when it was evoked before.
 * Fix to handle returning effects correct if multiple objects return at the same time (e.g. two creatures with evolve return from exile because two Banisher Priests die by damage to all creatures effect).
@@ -103,7 +103,7 @@ Before a release will be released as a stable release, changes are released as d
  * TSB: [Nicol Bolas](http://magiccards.info/query?q=Nicol Bolas)
  * TSP: [Conflagrate](http://magiccards.info/query?q=Conflagrate)
 
-# Release 1.3.0 dev2014-04-25
+### Release 1.3.0 dev2014-04-25
 * JOU images can now be downloaded from the image sides.
 * Added new image download side with HQ images.
 * Workaround for the player handling bug (connection lost xx:xx).
@@ -111,8 +111,8 @@ Before a release will be released as a stable release, changes are released as d
 * Dawn to Dusk - Fixed that wrongly only opponent enchantments could be destroyed. Added "from graveyard" to tooltip text of first mode.
 * Training Grounds - Fixed bug that locked the game if activated ability of own creature had no mana costs.
 
-# Release 1.3.0 dev2014-03-15
-## RELEASED - MAGE Dev 2014-03-15v13 (2014-04-21)
+### Release 1.3.0 dev2014-03-15
+#### RELEASED - MAGE Dev 2014-03-15v13 (2014-04-21)
 * Fixed some wrong card numbers of JOU cards. Causing booster creation to add too much rares.
 * Consign to Dust - Fixed that no targets could be selected.
 * Desecration Plague - Fixed that the spell could wrongly only target enchantment creatures.
@@ -121,7 +121,7 @@ Before a release will be released as a stable release, changes are released as d
 * Phalanx Formation - Fixed wrong rarity.
 * War-Wing Siren - Fixed wrong casting costs and ability.
 
-## RELEASED - MAGE Dev 2014-03-15v12 (2014-04-20)
+#### RELEASED - MAGE Dev 2014-03-15v12 (2014-04-20)
 * Fixed wrong card nmbers of some cards (Dicate of Erebos, Kiora's Dismissal, Squelching Leeches, War-Wing Siren.
 * Bestow  ability - Fixed that bestow could wrongly be cast with instant timing.
 * Akroan Mastiff - Added missing tap cost for its ability.
@@ -134,10 +134,10 @@ Before a release will be released as a stable release, changes are released as d
 * Sundering Titan - Fixed that lands target were wrongly restricted to supertype "Basic".
 * Surpreme Verdict - Fixed not working "Can't be countered ability".
 
-## RELEASED - MAGE Dev 2014-03-15v11 (2014-04-18)
+#### RELEASED - MAGE Dev 2014-03-15v11 (2014-04-18)
 * Added all missing Journey into Nyx cards.
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-18)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-18)
 * Added 81/165 Journey into Nyx cards.
 * Some fixes to game logging.
 * Table and finished Match list are sorted more logical now.
@@ -148,14 +148,14 @@ Before a release will be released as a stable release, changes are released as d
 * Spellheart Chimera - Fixed that power / toughness calulation was only made while on battlefield instead correctly in every zone.
 
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-14)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v9 (2014-04-14)
 * Added 57/165 Journey into Nyx cards.
 * Countersqall - Fixed that spell controller did not lose the 2 life (fixes #410).
 * Extirpate - Fixed bug of moving cards to exile. Now all cards are shown in the exile window.
 * JOU Booster temporary are generated with 6 rare 6 uncommon 3 common cards to make it easier to test the already implemented cards with sealed or draft games (because very less commons are previewed yet).
 * Some changes to user handling and its logging to narrow down cause of that nasty bug, that breaks sometimes user handling on server.
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v8 (2014-04-13)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v8 (2014-04-13)
 * Added 46/165 Journey into Nyx cards.
 * Bestow - Fixed a bug that casting a bestow creature as enchantment aura triggered enters the battlefield events as creatures (e.g. triggering evolve).
 * Echo ability - Fixed that echo had not to be paid if permanent came into play by other abilities (e.g. Living End).
@@ -175,7 +175,7 @@ Before a release will be released as a stable release, changes are released as d
 * Wrench Mind - Fixed a bug that locked the UI while discarding.
 
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v7 (2014-04-05)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v7 (2014-04-05)
 * Added simple preference setting to download the card images in the preferred language from magiccards.info.
 * Discard - Fixed a bug that forced player to discard the complete hand instead of the defined amount if discarded card was exiled instead of put into graveyard (e.g. Leyline of the Void and Blightning ).
 * Split Second - Fixed a bug that if more than one split second card was in the game, the zone of the owning card ould not be retrieved correctly.
@@ -187,7 +187,7 @@ Before a release will be released as a stable release, changes are released as d
 * Runed Halo - Fixed a bug that controlling player had protection from every name.
 * Searchlight Geist - Fixed that deathtouch did not end on turns end.
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v6 (2014-04-01)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v6 (2014-04-01)
 * Attacking Planeswalker - Fixed a bug that it was not able to attack a planeswalker that had hexproof.
 * Reconnect time (running down from 3 minutes) is now shown for disconneted players on player list and tournament panel. 
 * You can now reconnect (during the 3 minutes) to a tournament also if meanwhile a new game (after sideboarding ended) or a new round was started. 
@@ -199,7 +199,7 @@ Before a release will be released as a stable release, changes are released as d
 * Cabal Coffers - Fixd that the activated ability was no mana ability.
 * Vedalken Shackles - Added missing {2} mana cost to activate.
  
-## FIXES RELEASED - MAGE Dev 2014-03-15v5 (2014-03-28)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v5 (2014-03-28)
 * Bushido - Fixed a bug that for bushido X (Fumiko, the Lowblood) , the value was not locked in as bushido ability resolved (still a problem with X and Takeno, Samurai Gernal left).
 * Fixed a problem that abilities of cards could not be cast /played / activated if they had no mana costs (e.g. Cabal Therapy and Crucible of Worlds).
 * Editor / Add Lands - Fixed that land from sets could be selected (e.g. if you played MMA Sealed /Draft), that doesn't have all type of basic lands (e.g. Duel Sets). So sometimes it was not possible to add any type of basic land to the deck for sealed / draft match.
@@ -214,7 +214,7 @@ Before a release will be released as a stable release, changes are released as d
 * Leyline of the Void - Fixed a bug that also cards could be exiled that go to controllers graveyard.
 * Warren Weirding - Fixed that created tokens got haste ability wrongly permanent instead only util end of turn.
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v4 (2014-03-26)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v4 (2014-03-26)
 * Multiplayer "Free for all" games - Fixed a bug that controller of a spell was sometimes affected by effects that should only be applied to opponents (e.g. Mogis, God of Slaughter's triggered ability).
 * Variable loyality payment - Fixed a bug that the -X payment of loyality counters was added insted subtracted. Prevented the possibility to announce x loyality counter payment, if already one planeswalker ability was used this turn.
 * Player Hexproof - Fixed that the Player Hexproof prevented that the player could be attacked.
@@ -228,7 +228,7 @@ Before a release will be released as a stable release, changes are released as d
 * Malfegor - Fixed the enters the battlefield triggered ability that did not work correctly.
 * Stormtide Leviathan - Fixed that the Islands could not produce U mana. Fixed bug in the attack restriction effect.
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v3 (2014-03-22)
+#### FIXES RELEASED - MAGE Dev 2014-03-15v3 (2014-03-22)
 * Combat blocking - Fixed that blocking of multiple attackers by one creature did not work (e.g. for Guardian of the Gateless).
 * Block triggered ability - fixed that creatures or enchantments with triggered abilities that should trigger only once as they or the enchanted creature blocks (also multiple creatures e.g. Guardian of the Gateless) really only trigger once. They triggered wrongly per blocked creature before.
 * Fixed possible null pointer exception for EntersBattlefieldAllTriggeredAbility.
@@ -244,7 +244,7 @@ Before a release will be released as a stable release, changes are released as d
 * Vampiric Spirit - Fixed not working lose life effect.
 
 
-## FIXES RELEASED - MAGE Dev 2014-03-15v2
+#### FIXES RELEASED - MAGE Dev 2014-03-15v2
 * Fixed the "can only block flying creatures effect" (e.g. Vaporkin ). It was implemented as replacement effect instead of restriction effect which leads to dead locks in combat if it was forced to block a non flyer.
 * Fixed that modes of modal spells resolved also if all targeted modes of a spell had no more legal targets and there were targeted modes (e.g. Cryptic Command). Should also fix same problem for parts of a fused spell.
 * Triggered abilities are now posted to the game log with target information and by the time they go to the stack instead of the time they resolve. So targets in graveyard can be read in the log if not recognizable by graphical targets(e.g. Snapcaster Mage ).
@@ -253,7 +253,7 @@ Before a release will be released as a stable release, changes are released as d
 * Serpent Warrior - Fixed that the lose life effect did no work.
 * Thoughtseize - Fixed that game lock could happen if target player had no non land cards on hand. 
 
-## Dev 2014-03-15v1
+#### Dev 2014-03-15v1
 ### Enhancements
 * Tooltip window - Window is not forced to close as game state is updated.
 * More changes to the game log.
