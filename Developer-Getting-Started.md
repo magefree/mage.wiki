@@ -8,18 +8,18 @@
 We recommend using NetBeans or IntelliJ for developing. You can still use Eclipse if you want to. 
 
 ## Netbeans
-### Steps to retrieve, build and run MAGE
+### Steps to retrieve, build and run XMage
 1. Install [NetBeans](http://netbeans.org/). We recommend to install at least version 7.2 because it has git support by default. 
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `https://github.com/magefree/mage.git/`
  * select the master branch
-3. Now you can use _File -> Open Project_ and point to the location where you downloaded MAGE to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the MAGE projects should be opened and shown in the "Projects" view.
+3. Now you can use _File -> Open Project_ and point to the location where you downloaded XMage to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the XMage projects should be opened and shown in the "Projects" view.
 4. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on windows and linux systems it's neccessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
 * _If you use the Java 64-bit version you can get a "BUILD FAILURE" by compiling the "Mage Sets" project. Then the maven child process that compiles the project needs more memory to compile this project. You can raise the used memory for this task in the project properties. Open the Project properties of "Mage Sets" and select the "Actions". Select the action "Build project" and add the String "Env.MAVEN_OPTS=-Xms512m -Xmx512m" to the "Set Properties" field. Try again to build the project._
 (thanks to [Set MAVEN_OPTS within Netbeans](http://stackoverflow.com/questions/17348882/netbeans-7-3-how-to-set-maven-opts-e-g-maxpermsize)).
 5. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
-6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local MAGE server you started and check if all works as intended.
-7. That's it. Now you can start to improve MAGE and send us your code additions.
+6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
+7. That's it. Now you can start to improve XMage and send us your code additions.
 
 ### Notes
 Even though Netbeans has native support for both maven and git, it is still useful to have them installed external to the IDE too.
@@ -31,7 +31,7 @@ Using [[Code Templates]] can help you to code cards.
 
 MAGE is a [Maven](http://maven.apache.org/) project so it is a good idea to have it. A guide on installing it can be found [here](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
 
-To run a Maven task just open up a console/terminal and go to the root of MAGE (you'll see a pom.xml file there) and then type `mvn` and add any of the following parameters:  
+To run a Maven task just open up a console/terminal and go to the root of XMage (you'll see a pom.xml file there) and then type `mvn` and add any of the following parameters:  
 `clean` <- cleans the project  
 `install` <- builds the project  
 `-DskipTests` <- skips the tests
@@ -53,7 +53,7 @@ To avoid merge commits you can use rebase. You use this when someone pushed chan
 `git fetch origin`  
 `git rebase origin/master`
 
-The first command fetches the latest changes from origin. The second command rewinds your changes, applies the fetched changes and then recommits your changes on top of the new branch head. If there were merges that couldn't be automatically resolved you will still need to do them but the case where this is necessary is rare while working on MAGE.
+The first command fetches the latest changes from origin. The second command rewinds your changes, applies the fetched changes and then recommits your changes on top of the new branch head. If there were merges that couldn't be automatically resolved you will still need to do them but the case where this is necessary is rare while working on XMage.
 
 ## Perl
 
@@ -63,5 +63,5 @@ The script you should definetly be using from here is **gen-card.pl**. This is u
 Don't forget to create a file named author.txt in which you write your username. This will be used for @author in the generated file.
 
 ## JBoss
-The client server communication of mage is done by JBoss Remoting 2.
+The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
