@@ -1,4 +1,37 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+
+### Release 1.3.0 dev2014-05-30 
+* P/T defining static abilities - Fixed for the still not fixed cards (e.g. Traproot Kamit) hat the P/T is also set for the card if it's not a permanent.
+* Filter Lands - Fixed 6 filter lands (e.g. Flooded Grove ) that used always only colorless mana if possible when used during spell casting. Now the ability chooser is shown to select the desired mana combination ability.
+* Fixed that if a creature get attached to an object (e.g. because equipment becomes a creature), it gets unattached.
+* Fixed a bug that effects where applied to early and often (e.g. dying creature during combat damage step raised Nighthowler's toughness, so he survived lethal damage).
+* Fix for mulligan process to be according to the rules (rule 103.4).
+* AI Player - Fixed a bug that AI did not care about existing filter criterias for choosing cards from own hand.
+* Hideaway - Fixed that the hidden card stayed wrongly in face down state as it was played.
+* Fixed some game locking loops if a player concedes while resolving an effect (e.g. Scry, Discard). Some changes to game log for info about moving cards to library.
+* Flashback - Fixed that cost midification effects was applied twice.
+* Table / Games list - Selecting watch game for an already watched game brings the panel of the watched game to front.
+* Face down cards use now the cardback image. 
+* Tournament handling - Fixed player handling for swiss tournament. No more quit sound or wrong state if player already finished the tournament correctly.
+* Theros block format - Fixed wrong set code for Journey into Nyx.
+* Client - fixed wrong borders on some of the client menu bar items at the top of the window.
+
+*Cards*
+* Arrow Volley Trap - Fixed missing word in tooltip text.
+* Bloodcrazed Hoplite - Fixed his second ability that did not work.
+* Borrowing 100,000 Arrows - Fixed an exception bug if card drawing effect was applied.
+* Daring Thief - Fixed a bug that caused a java exception.
+* Flamespeaker's Will - Fixed that the Flamespeaker's Will was not sacrificed and that the decision was not made during resolution.
+* Gomazoa - Fixed that library of Gomazoa's owner was not shuffled. 
+* Hidden Strings - Simpified Tap/Untap effect only asking for the possible effect.
+* Jace, the Mind Sculptor - Added log info messages about cards moved between zones.
+* Jor Kadeen, the Prevailer - Fixed that his boost ability did not work for Jor Kadeen itself.
+* Kabira Evangel - Fixed that triggered ability also triggered from Allies not controlled by the controller of Kabira Evangel.
+* Progenitor Mimic - Fixed a bug that the every turn created token did not trigger "enters the battlefield" tiggers that checked for specific attributes. Added Test for that.
+* Rise of Eagles - Added missing enchantment card type to the created bird tokens.
+* Sage of Hours - Fixed a bug that the number of extra turns was not calulated correctly.
+* Tezzeret, Agent of Bolas - Fixed that the second ability did overwrite all already existing abilities of the target artifact.
+
 ### Release 1.3.0 dev2014-05-10v2 (2014/05/18)
 * P/T defining static abilities - Fixed that the P/T is also set for the card if it's not a permanent (e.g. fixes that targeting a Nighmare with Margue Burst did always no damage).
 
