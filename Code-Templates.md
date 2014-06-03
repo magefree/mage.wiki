@@ -11,7 +11,7 @@ As you enter the abbreviation followed by a tab in the code, the netbeans editor
 ```
 ### One Shot Effect (`ose`)
 ```java
-class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"}<${effectName}Effect> {
+class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"} {
 
     public ${effectName}Effect() {
         super(Outcome.Benefit);
@@ -36,7 +36,7 @@ class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abi
 
 ### Triggered Ability (`ta`)
 ```java
-class ${abilityName default="New"}TriggeredAbility extends ${trab type="mage.abilities.TriggeredAbilityImpl" default="TriggeredAbilityImpl" editable="false"}<${abilityName}TriggeredAbility> {
+class ${abilityName default="New"}TriggeredAbility extends ${trab type="mage.abilities.TriggeredAbilityImpl" default="TriggeredAbilityImpl" editable="false"} {
 
     public ${abilityName}TriggeredAbility() {
         super(Zone.BATTLEFIELD, null, false);
