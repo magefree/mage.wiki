@@ -1,14 +1,10 @@
-# Code templates in Netbeans
+# Code templates in NetBeans
 It's handy to use code templates for code constructs you need often. The code templates can be defined here: _Tools -> Options -> Editor -> Code Templates (Language=Java)_.
-You define an "Abbreviation" the "Expand Text" and optional a description. (This looks cool - what IDE is this for?)
-As you enter the abbreviation followed by a tab in the code, the netbeans editor changes the abbreviation to the expand text.  
+You define an "Abbreviation" the "Expand Text" and optional a description.
+As you enter the abbreviation followed by a tab in the code, the NetBeans editor changes the abbreviation to the expand text.  
 
 ## Examples  
 
-### public static final (`psf`)
-```java
-    ${no-format}public static final
-```
 ### One Shot Effect (`ose`)
 ```java
 class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"} {
