@@ -1,5 +1,16 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+### Release 2014-05-30v2 (2014-06-01)
+* Fixed tooltip text of Resistance Fighter, Crimson Hellkite and Maze of Ith.
+
+* D'Avenant Archer, Daraja Griffin - Fixed wrong card numbers for 6th edition.
+* Iroas, God of Victory - Added missing "Enchantment" cardtype, removed wrong supertype "Enhantment".
+* Lord of Atlantis - Fixed that the islandwalk was only given to controlled creatures.
+* Primal Clay - Added text to choice window.
+* Stromgald Cabal - Fixed that he could counter blue spells instead of correctly white spells.
+* Tarmogoyf - Fixed a bug that instead of different card types the number of all cards were counted.
+* Zombie Master - Fixed wrong mana costs of gained regenerate ability. Fixed tooltip text.
+
 ### Release 1.3.0 dev2014-05-30 
 * P/T defining static abilities - Fixed for the still not fixed cards (e.g. Traproot Kamit) hat the P/T is also set for the card if it's not a permanent.
 * Filter Lands - Fixed 6 filter lands (e.g. Flooded Grove ) that used always only colorless mana if possible when used during spell casting. Now the ability chooser is shown to select the desired mana combination ability.
