@@ -33,6 +33,43 @@ targeted.
 * Unstoppable Ash - Fixed that the boost effect did not work.
 * Windborn Muse - Fixed bug that the attacker was wrongly forced to pay cost also if he attacked a planeswalker.
 
+*Added cards (76)*
+ * 2ED: [Mind Twist](http://magiccards.info/query?q=Mind Twist)
+ * 3ED: [Mind Twist](http://magiccards.info/query?q=Mind Twist)
+ * 4ED: [Fellwar Stone](http://magiccards.info/query?q=Fellwar Stone); [Mind Twist](http://magiccards.info/query?q=Mind Twist)
+ * 5DN: [Guardian Idol](http://magiccards.info/query?q=Guardian Idol); [Mycosynth Golem](http://magiccards.info/query?q=Mycosynth Golem)
+ * 5ED: [Fellwar Stone](http://magiccards.info/query?q=Fellwar Stone)
+ * 9ED: [Fellwar Stone](http://magiccards.info/query?q=Fellwar Stone)
+ * CMD: [Akroma, Angel of Fury](http://magiccards.info/query?q=Akroma, Angel of Fury); [Chorus of the Conclave](http://magiccards.info/query?q=Chorus of the Conclave); [Fellwar Stone](http://magiccards.info/query?q=Fellwar Stone); [Goblin Cadets](http://magiccards.info/query?q=Goblin Cadets)
+ * CSP: [Coldsteel Heart](http://magiccards.info/query?q=Coldsteel Heart); [Mouth of Ronom](http://magiccards.info/query?q=Mouth of Ronom)
+ * DDG: [Silver Knight](http://magiccards.info/query?q=Silver Knight)
+ * DDM: [Future Sight](http://magiccards.info/query?q=Future Sight)
+ * DRK: [Fellwar Stone](http://magiccards.info/query?q=Fellwar Stone)
+ * DST: [Pristine Angel](http://magiccards.info/query?q=Pristine Angel); [Reap and Sow](http://magiccards.info/query?q=Reap and Sow)
+ * EXO: [Oath of Druids](http://magiccards.info/query?q=Oath of Druids); [Ravenous Baboons](http://magiccards.info/query?q=Ravenous Baboons)
+ * INV: [Restock](http://magiccards.info/query?q=Restock); [Yawgmoth's Agenda](http://magiccards.info/query?q=Yawgmoth's Agenda)
+ * JUD: [Genesis](http://magiccards.info/query?q=Genesis); [Mirari's Wake](http://magiccards.info/query?q=Mirari's Wake)
+ * LEA: [Mind Twist](http://magiccards.info/query?q=Mind Twist)
+ * LEB: [Mind Twist](http://magiccards.info/query?q=Mind Twist)
+ * LGN: [Krosan Cloudscraper](http://magiccards.info/query?q=Krosan Cloudscraper); [Nantuko Vigilante](http://magiccards.info/query?q=Nantuko Vigilante); [Wirewood Hivemaster](http://magiccards.info/query?q=Wirewood Hivemaster)
+ * LRW: [Crib Swap](http://magiccards.info/query?q=Crib Swap); [Oona's Prowler](http://magiccards.info/query?q=Oona's Prowler)
+ * MMQ: [High Market](http://magiccards.info/query?q=High Market)
+ * NMS: [Parallax Tide](http://magiccards.info/query?q=Parallax Tide); [Skyshroud Claim](http://magiccards.info/query?q=Skyshroud Claim); [Skyshroud Poacher](http://magiccards.info/query?q=Skyshroud Poacher)
+ * ODY: [Barbarian Ring](http://magiccards.info/query?q=Barbarian Ring); [Cabal Pit](http://magiccards.info/query?q=Cabal Pit); [Centaur Garden](http://magiccards.info/query?q=Centaur Garden); [Cephalid Coliseum](http://magiccards.info/query?q=Cephalid Coliseum); [Nomad Stadium](http://magiccards.info/query?q=Nomad Stadium)
+ * ONS: [Birchlore Rangers](http://magiccards.info/query?q=Birchlore Rangers); [Exalted Angel](http://magiccards.info/query?q=Exalted Angel); [Future Sight](http://magiccards.info/query?q=Future Sight); [Headhunter](http://magiccards.info/query?q=Headhunter); [Silent Specter](http://magiccards.info/query?q=Silent Specter); [Voidmage Prodigy](http://magiccards.info/query?q=Voidmage Prodigy)
+ * PLC: [Akroma, Angel of Fury](http://magiccards.info/query?q=Akroma, Angel of Fury)
+ * PO2: [Temporal Manipulation](http://magiccards.info/query?q=Temporal Manipulation)
+ * POR: [Devastation](http://magiccards.info/query?q=Devastation); [Personal Tutor](http://magiccards.info/query?q=Personal Tutor)
+ * PTK: [Burning of Xinye](http://magiccards.info/query?q=Burning of Xinye); [Capture of Jingzhou](http://magiccards.info/query?q=Capture of Jingzhou); [Three Visits](http://magiccards.info/query?q=Three Visits)
+ * RAV: [Chorus of the Conclave](http://magiccards.info/query?q=Chorus of the Conclave); [Compulsive Research](http://magiccards.info/query?q=Compulsive Research); [Sunforger](http://magiccards.info/query?q=Sunforger)
+ * SCG: [Silver Knight](http://magiccards.info/query?q=Silver Knight)
+ * SHM: [Blowfly Infestation](http://magiccards.info/query?q=Blowfly Infestation); [Boggart Arsonists](http://magiccards.info/query?q=Boggart Arsonists); [Crabapple Cohort](http://magiccards.info/query?q=Crabapple Cohort); [Devoted Druid](http://magiccards.info/query?q=Devoted Druid); [Mudbrawler Cohort](http://magiccards.info/query?q=Mudbrawler Cohort); [Smolder Initiate](http://magiccards.info/query?q=Smolder Initiate); [Umbral Mantle](http://magiccards.info/query?q=Umbral Mantle)
+ * TOR: [Mesmeric Fiend](http://magiccards.info/query?q=Mesmeric Fiend)
+ * TSB: [Krosan Cloudscraper](http://magiccards.info/query?q=Krosan Cloudscraper); [Voidmage Prodigy](http://magiccards.info/query?q=Voidmage Prodigy)
+ * TSP: [Fortune Thief](http://magiccards.info/query?q=Fortune Thief); [Plague Sliver](http://magiccards.info/query?q=Plague Sliver); [Prismatic Lens](http://magiccards.info/query?q=Prismatic Lens); [Thelonite Hermit](http://magiccards.info/query?q=Thelonite Hermit)
+ * UDS: [Heart Warden](http://magiccards.info/query?q=Heart Warden); [Masticore](http://magiccards.info/query?q=Masticore)
+ * USG: [Goblin Cadets](http://magiccards.info/query?q=Goblin Cadets); [Yawgmoth's Will](http://magiccards.info/query?q=Yawgmoth's Will)
+
 ### Release 2014-05-30v2 (2014-06-01)
 * Fixed tooltip text of Resistance Fighter, Crimson Hellkite and Maze of Ith.
 
