@@ -1,18 +1,18 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
 ### Fixed in version 2014-06-15v3 - Released 2014-06-18
-[b]Bugs that were caused by the general change of target handling:[/b]
+**Bugs that were caused by the general change of target handling:**
 * Fixed bug of Whims of the Fates, Liliana of the Veil, Fact or Fiction, Sphinx of Uthuun, Jace, Architect of Thought, Brilliant Ultimatum and Steam Augury that the player had to move all cards into one pile because the selection for the first pile could not be stopped until all cards are selected.
 * Commander - Fixed commander mulligan select card to exile can't stop bug.
 * Scroll Rack - Fixed Cancel select cards did not work.
 * Vendilion Clique - Allow to select no card so target player does not discard nor draw a card.
 
-[b]General fixes:[/b]
+**General fixes:**
 * Hideaway - Fixed a bug that the last returned card was put to the top instead of 
 the bottom of the library.
 * Commander - Fixed that commander could not be cast from command zone by using flash.
 
-[b]Fixes for cards:[/b]
+**Fixes for cards:**
 * Hellkite Hatchling - Fixed wrong P/T of 4/4 to 2/2.
 * Kuldotha Flamefiend - Fixed that sacrificing artifact did not work correctly.
 * Mana Bloom - Fixed a bug that returning it to hand did not work correctly.
