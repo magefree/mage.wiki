@@ -1,6 +1,6 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 ### Fixed in version 2014-06-19
-* Fixed a incompatibility between client and server that let the game hang (e.g. Thoughtseize).
+* Fixed a incompatibility between client and server that let the game hang if certain cards were played (e.g. Thoughtseize).
 
 * Ichorid - Fixed that the effect could not be canceled if other black creature was in the graveyard.
 * Kodama's Reach, Cultivate - Fixed possible NPE (null pointer exception) error.
