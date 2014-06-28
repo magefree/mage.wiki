@@ -18,6 +18,7 @@ Before a release will be released as a stable release, changes are released as d
 * Tidebinder Mage - Fixed that his ability prevented untapping of the targeted creature also if it's not the turn of the controller of the targeted creature.
 * Umezawa's Jitte - Fixed that combat damage triggered ability triggered wrongly multiple times, if damage of equipped create was dealt to different creatures.
 * Wickerbough Elder - Fixed first ability that has to be a replacement instead of a triggered effect.
+
 ### Fixed in version 2014-06-19
 * Fixed a incompatibility between client and server that let the game hang if certain cards were played (e.g. Thoughtseize).
 
