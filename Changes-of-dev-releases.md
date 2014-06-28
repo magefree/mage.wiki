@@ -1,5 +1,13 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 ### Release 2014-06-28
+* Sets -Added Vintage Masters and Conspiracy set. Not all cards are implemented yet!
+* Deck editor - The deck and sideboard area can now be scrolled down or to the right making all cards visible.
+* Handling of games that are a draw was fixed.
+* Client Windows - Name of game in windows sub menu is now build with player names.
+* Alternative casting costs - Added a check if costs can't be paid to don't ask player for usagage
+
+
+**Fixes**
 * Combat - Creatures forced to attack can no longer be removed from attack by using the undo button (e.g. Bident of Thassa).
 * Flashback - Fixed that costs reduction and increasement works correctly for flashbacked spells.
 * Table handling - Fixed that it was possible to join a table multiple times with the same user.
