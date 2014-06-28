@@ -5,7 +5,7 @@ Before a release will be released as a stable release, changes are released as d
 * Handling of games that are a draw was fixed.
 * Client Windows - Name of game in windows sub menu is now build with player names.
 * Alternative casting costs - Added a check if costs can't be paid to don't ask player for usagage
-
+* Order of sets for filtering in deck editor was changes.
 
 **Fixes**
 * Combat - Creatures forced to attack can no longer be removed from attack by using the undo button (e.g. Bident of Thassa).
