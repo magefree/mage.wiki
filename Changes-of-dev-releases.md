@@ -1,4 +1,27 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+
+
+### Release 2014-07-11
+* Complete Magic 2015 Set was added.
+
+* Reverted unintended and wrong changes to GetEmblemEffect.java. Get emblem abilities of planeswalker had a bug.
+
+### Release 2014-06-28v2 from 2014-07-08
+* Fixed a bug that you can't create tournaments with AI players (Showing the "You can join a table only one time." message).
+*  Fixed that in some cases the converted mana costs of spells were calculated without the value of X costs (e.g. Chalice of the Void).
+* Fixed that face down creatures (Morph) that left battlefield and returned came back wrongly again face down instead of face up.
+
+* Boil - Fixed that land selection was wrongly done with name instead of land subtype.
+* Cruel Ultimatum - Fixed that wrongly creatures in all graveyards could be selected.
+* Elephant Guide - Changed wrong effect duration.
+* Everbark Shaman - Fixed that land selection was wrongly done with name instead of land subtype.
+* Life from the Loam - fix TargetCardInYourGraveyard: zero cards can always be chosen.
+* Llanowar Druid - Fixed that land selection was wrongly done with name instead of land subtype.
+* Mycosynth Golem - Fixed wrong casting costs.
+* Patron of the Orochi - Fixed that land selection was wrongly done with name instead of land subtype.
+* Sylvan Library - Fixed that game was stuck if AI used it.
+* Tangle Wire - fix that enchantments could be tapped.
+
 ### Release 2014-06-28
 * Sets -Added Vintage Masters and Conspiracy set. Not all cards are implemented yet!
 * Deck editor - The deck and sideboard area can now be scrolled down or to the right making all cards visible.
