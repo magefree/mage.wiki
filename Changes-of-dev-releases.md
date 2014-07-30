@@ -1,5 +1,21 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+### Release 2014-07-30
+## Fixes
+* Tournament - Fixed a bug that prevented users from quitting a tournament. Also created some problems with users that were disconnected.
+* Fixed wrong rarity of about 25 Magic 2015 card.
+* Overload - Fixed that overload abilities of sorceries could be wrongly used with instant speed (Mizzium Mortars, Vandalblast and Teleportal). 
+
+
+* Burrenton Forge-Tender - Fixed that damage prevention did not work for sources that were stack objects. This was a common problem of TargetSource class.
+* Cone of Flame - Fixed that damage to player was wrongly marked as combat damage and it was not possible to redirect to planeswalker.
+* Cursed Scroll - Fixed target and damage handling.
+* Hallowed Burial - Fixed exception bug of spell effect.
+* Not of This World - Fixed a possible Null Pointer Exception.
+* Rakdos, Lord of Riots - Fixed that game was locked if Rakdos was on hand caused by the new show playable cards feature.
+* Show and Tell - Fixed that it was not optional to bring something onto the battlefield.
+* Spellskite - Fixed that target could wrongly not be changed to spellskite in some cases.
+
 ### Release 2014-07-19
 **Enhancements**
 * Order of cards on hand can be changed using drag and drop on cards.
