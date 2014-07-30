@@ -1,7 +1,7 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
 ### Release 2014-07-30
-**Fixes**
+**Bug Fixes**
 * Tournament - Fixed a bug that prevented users from quitting a tournament. Also created some problems with users that were disconnected.
 * Fixed wrong rarity of about 25 Magic 2015 card.
 * Overload - Fixed that overload abilities of sorceries could be wrongly used with instant speed (Mizzium Mortars, Vandalblast and Teleportal). 
