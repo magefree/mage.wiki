@@ -1,11 +1,10 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
 ### Release 2014-07-30
-## Fixes
+**Fixes**
 * Tournament - Fixed a bug that prevented users from quitting a tournament. Also created some problems with users that were disconnected.
 * Fixed wrong rarity of about 25 Magic 2015 card.
 * Overload - Fixed that overload abilities of sorceries could be wrongly used with instant speed (Mizzium Mortars, Vandalblast and Teleportal). 
-
 
 * Burrenton Forge-Tender - Fixed that damage prevention did not work for sources that were stack objects. This was a common problem of TargetSource class.
 * Cone of Flame - Fixed that damage to player was wrongly marked as combat damage and it was not possible to redirect to planeswalker.
