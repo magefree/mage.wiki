@@ -21,6 +21,19 @@ Before a release will be released as a stable release, changes are released as d
 * Show and Tell - Fixed that it was not optional to bring something onto the battlefield.
 * Spellskite - Fixed that target could wrongly not be changed to spellskite in some cases.
 
+**Added cards (23)**
+ * 10E: [Phage the Untouchable](http://magiccards.info/query?q=Phage the Untouchable)
+ * 5DN: [Plunge into Darkness](http://magiccards.info/query?q=Plunge into Darkness)
+ * CNS: [Dack's Duplicate](http://magiccards.info/query?q=Dack's Duplicate); [Enraged Revolutionary](http://magiccards.info/query?q=Enraged Revolutionary); [Grenzo's Cutthroat](http://magiccards.info/query?q=Grenzo's Cutthroat); [Marchesa's Emissary](http://magiccards.info/query?q=Marchesa's Emissary); [Marchesa's Infiltrator](http://magiccards.info/query?q=Marchesa's Infiltrator); [Marchesa's Smuggler](http://magiccards.info/query?q=Marchesa's Smuggler); [Marchesa, the Black Rose](http://magiccards.info/query?q=Marchesa, the Black Rose); [Phage the Untouchable](http://magiccards.info/query?q=Phage the Untouchable); [Scourge of the Throne](http://magiccards.info/query?q=Scourge of the Throne); [Treasonous Ogre](http://magiccards.info/query?q=Treasonous Ogre)
+ * LGN: [Phage the Untouchable](http://magiccards.info/query?q=Phage the Untouchable)
+ * LRW: [Favor of the Mighty](http://magiccards.info/query?q=Favor of the Mighty)
+ * MRD: [Disciple of the Vault](http://magiccards.info/query?q=Disciple of the Vault); [Vedalken Archmage](http://magiccards.info/query?q=Vedalken Archmage)
+ * RAV: [Shred Memory](http://magiccards.info/query?q=Shred Memory)
+ * SHM: [Curse of Chains](http://magiccards.info/query?q=Curse of Chains)
+ * STH: [Dream Halls](http://magiccards.info/query?q=Dream Halls)
+ * TSB: [Arena](http://magiccards.info/query?q=Arena)
+ * VMA: [Dack's Duplicate](http://magiccards.info/query?q=Dack's Duplicate); [Marchesa, the Black Rose](http://magiccards.info/query?q=Marchesa, the Black Rose); [Scourge of the Throne](http://magiccards.info/query?q=Scourge of the Throne)
+
 ### Release 2014-07-19
 **Enhancements**
 * Order of cards on hand can be changed using drag and drop on cards.
