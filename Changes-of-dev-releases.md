@@ -6,6 +6,7 @@ Before a release will be released as a stable release, changes are released as d
 * Table view is now loaded automatically after connecting to server.
 * Table view divider locations are restored correctly now.
 * A lot of rule changing effects that were handled as replacement effects are now handled in another way. The user has no longer to decide the order they resolve. 
+* Added icon for triggered and activated abilities on the stack to better distinct it from casting a card.
 
 **Bug Fixes**
 * Tournament - Fixed a bug that prevented users from quitting a tournament. It also caused some problems with users that were disconnected during tournament.
