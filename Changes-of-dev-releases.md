@@ -8,7 +8,7 @@ Before a release will be released as a stable release, changes are released as d
 * A lot of rule changing effects that were handled as replacement effects are now handled in another way. The user has no longer to decide the order they resolve. 
 
 **Bug Fixes**
-* Tournament - Fixed a bug that prevented users from quitting a tournament. Also created some problems with users that were disconnected.
+* Tournament - Fixed a bug that prevented users from quitting a tournament. It also caused some problems with users that were disconnected during tournament.
 * Fixed wrong rarity of about 25 Magic 2015 card.
 * Overload - Fixed that overload abilities of sorceries could be wrongly used with instant speed (Mizzium Mortars, Vandalblast and Teleportal). 
 
