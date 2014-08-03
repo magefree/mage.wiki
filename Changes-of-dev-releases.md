@@ -1,5 +1,17 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+### Release 2014-07-30v2 from 2014-08-03
+* Commander - Fixed that commander with flash wrongly couldn't be cast from command zone using flash.
+* Fixed some minor issues concerning cards searching for permanent cards and bringing them onto the battlefield.
+* ForcastAbility - Fixed that forecast ability wrongly did only work one time from hand for a card.
+* More effects that were handled as replacement effects until now are handled as rule modifying effects.
+* Fixed a bug that equipments and player curses were sometimes positioned wrongly on the battlefield.
+
+* Deicide - Fixed a bug that subtype was taken from permanent instead from card in exile. So Deicide did not allow to search for other God cards as long as the Theros God was only an enchantment as he was exiled. 
+* Genesis Hydra - Fixed that also non permanent cards had to be selected.
+* Glacial Crasher - Fix that can't attack effect being applied to all permanents on the battlefield.
+* Putrid Imp - Fixed duration of gain flying effect.
+
 ### Release 2014-07-30
 **Enhancements**
 * Hybrid mana use is simplified.
