@@ -19,6 +19,40 @@ Before a release will be released as a stable release, changes are released as d
 * Venser, the Sojourner - Fixed target of first ability to only allow to target permanents you own.
 * Steel Hellkite - Fixed that the activated destroy ability of a Steel Hellkite copied with Phantasmal Image did not work.
 
+**Added cards (65)**
+ * 10E: [Aura of Silence](http://magiccards.info/query?q=Aura of Silence); [Knight of Dusk](http://magiccards.info/query?q=Knight of Dusk); [Recover](http://magiccards.info/query?q=Recover)
+ * 2ED: [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * 3ED: [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * 4ED: [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * 5DN: [Thought Courier](http://magiccards.info/query?q=Thought Courier)
+ * 5ED: [Hydroblast](http://magiccards.info/query?q=Hydroblast)
+ * 8ED: [Maggot Carrier](http://magiccards.info/query?q=Maggot Carrier); [Sever Soul](http://magiccards.info/query?q=Sever Soul); [Sizzle](http://magiccards.info/query?q=Sizzle); [Trade Routes](http://magiccards.info/query?q=Trade Routes)
+ * 9ED: [Thought Courier](http://magiccards.info/query?q=Thought Courier); [Trade Routes](http://magiccards.info/query?q=Trade Routes); [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * ALL: [Tornado](http://magiccards.info/query?q=Tornado)
+ * APC: [Whirlpool Drake](http://magiccards.info/query?q=Whirlpool Drake)
+ * CMD: [Aura Shards](http://magiccards.info/query?q=Aura Shards); [Magus of the Vineyard](http://magiccards.info/query?q=Magus of the Vineyard); [The Mimeoplasm](http://magiccards.info/query?q=The Mimeoplasm)
+ * CNS: [Council's Judgment](http://magiccards.info/query?q=Council's Judgment); [Dack Fayden](http://magiccards.info/query?q=Dack Fayden); [Squirrel Nest](http://magiccards.info/query?q=Squirrel Nest)
+ * CSP: [Into the North](http://magiccards.info/query?q=Into the North); [Stromgald Crusader](http://magiccards.info/query?q=Stromgald Crusader)
+ * DDH: [Recoil](http://magiccards.info/query?q=Recoil)
+ * DIS: [Bond of Agony](http://magiccards.info/query?q=Bond of Agony); [Lyzolda, the Blood Witch](http://magiccards.info/query?q=Lyzolda, the Blood Witch); [Protean Hulk](http://magiccards.info/query?q=Protean Hulk); [Voidslime](http://magiccards.info/query?q=Voidslime)
+ * EXO: [Hatred](http://magiccards.info/query?q=Hatred)
+ * FUT: [Baru, Fist of Krosa](http://magiccards.info/query?q=Baru, Fist of Krosa); [Frenzy Sliver](http://magiccards.info/query?q=Frenzy Sliver); [Korlash, Heir to Blackblade](http://magiccards.info/query?q=Korlash, Heir to Blackblade); [Linessa, Zephyr Mage](http://magiccards.info/query?q=Linessa, Zephyr Mage); [Magus of the Vineyard](http://magiccards.info/query?q=Magus of the Vineyard); [Oriss, Samite Guardian](http://magiccards.info/query?q=Oriss, Samite Guardian); [Tarox Bladewing](http://magiccards.info/query?q=Tarox Bladewing)
+ * ICE: [Fire Covenant](http://magiccards.info/query?q=Fire Covenant); [Hydroblast](http://magiccards.info/query?q=Hydroblast)
+ * INV: [Aura Shards](http://magiccards.info/query?q=Aura Shards); [Recoil](http://magiccards.info/query?q=Recoil); [Recover](http://magiccards.info/query?q=Recover); [Sterling Grove](http://magiccards.info/query?q=Sterling Grove)
+ * JUD: [Mental Note](http://magiccards.info/query?q=Mental Note); [Riftstone Portal](http://magiccards.info/query?q=Riftstone Portal)
+ * LEA: [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * LEB: [Will-o'-the-Wisp](http://magiccards.info/query?q=Will-o'-the-Wisp)
+ * LRW: [Boggart Harbinger](http://magiccards.info/query?q=Boggart Harbinger)
+ * MMQ: [Sever Soul](http://magiccards.info/query?q=Sever Soul); [Sizzle](http://magiccards.info/query?q=Sizzle); [Trade Routes](http://magiccards.info/query?q=Trade Routes)
+ * ODY: [Squirrel Nest](http://magiccards.info/query?q=Squirrel Nest)
+ * ONS: [False Cure](http://magiccards.info/query?q=False Cure); [Riptide Laboratory](http://magiccards.info/query?q=Riptide Laboratory)
+ * PLC: [Blood Knight](http://magiccards.info/query?q=Blood Knight)
+ * PLS: [Maggot Carrier](http://magiccards.info/query?q=Maggot Carrier)
+ * RAV: [Copy Enchantment](http://magiccards.info/query?q=Copy Enchantment)
+ * TMP: [Eladamri's Vineyard](http://magiccards.info/query?q=Eladamri's Vineyard); [Knight of Dusk](http://magiccards.info/query?q=Knight of Dusk)
+ * TSP: [Firewake Sliver](http://magiccards.info/query?q=Firewake Sliver)
+ * VMA: [Council's Judgment](http://magiccards.info/query?q=Council's Judgment); [Dack Fayden](http://magiccards.info/query?q=Dack Fayden)
+ * WTH: [Aura of Silence](http://magiccards.info/query?q=Aura of Silence)
 
 ### Release 2014-07-30v2 from 2014-08-03
 * Commander - Fixed that commander with flash wrongly couldn't be cast from command zone using flash.
