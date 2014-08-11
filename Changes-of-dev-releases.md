@@ -1,5 +1,25 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+
+### Release 2014-08-11
+* Fixed some "enter the battlefield as a copy of " effects  (e.g. Phyrexian Metamorph, Quicksilver Gargantuan) that were handled targeted and so protection abilities could prevent that a permanent was selected.
+* Fixed a bug that prevented some continuous effects of permanents to work correctly if the permanents controller changed (e.g. play lands from your library with a controlled Courser of Kruphix).
+* Fixed that looking in the top x cards while playing with the top card revealed shows wrongly the next card in library
+* A potential workaround for the colored mana only gives colorless mana bug (we'll see if it is fixed). So commander format is available again.
+* Availabale attackers have now a blue frame instead of the yellow frame in declare attacker phase.
+
+
+* Abrupt Decay - Fixed that could it be countered by Kira, Great Glass-Spinner's ability.
+* Banisher Priest - Fixed a bug that if Banisher Priest was copied by a token, the target creature exiled by the token did not return as the token left the battlefield.
+* Cavern of Souls - Fixed that the "spell can't be countered" effect from the mana did not work when the cavern was no longer on the battlefield while the spell was cast.
+* Encrust - Fixed that to deny the use of abilities did not work.
+* Five-Alarm Fire - Fixed that the ability did not trigger.
+* Genesis Hydra - Fixed that if other Genesis Hydra cards were brought into play with its ability, they got wrongly the same number of +X/+X counters as the origin Genesis Hydra.
+* Hushwing Gryff - Fixed a bug that the effect was wrongly implemented as replacement effect with potential to repalce other replacement effects.
+* Venser, the Sojourner - Fixed target of first ability to only allow to target permanents you own.
+* Steel Hellkite - Fixed that the activated destroy ability of a Steel Hellkite copied with Phantasmal Image did not work.
+
+
 ### Release 2014-07-30v2 from 2014-08-03
 * Commander - Fixed that commander with flash wrongly couldn't be cast from command zone using flash.
 * Fixed some minor issues concerning cards searching for permanent cards and bringing them onto the battlefield.
