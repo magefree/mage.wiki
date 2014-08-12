@@ -92,4 +92,4 @@ In addition the logging level of the server can be changed to allow fewer or mor
 
 ## Debugging
 
-In case you use Debug mode in your IDE, you may start getting Mage.Client timeouts (mostly happens in IDEA, ok in Eclipse). To manage that use -Ddebug.mode VM argument when running Mage.Client.
+In case you use Debug mode in your IDE, you may start getting Mage.Client timeouts (mostly happens in IDEA, ok in Eclipse). To manage that use -Ddebug.mage VM argument when running Mage.Client.
