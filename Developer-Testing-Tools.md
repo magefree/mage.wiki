@@ -3,9 +3,9 @@
 Mage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the mage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`.  
 For doing this in Netbeans you select the MageServer project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=true`.
 
-This option gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory.
+This option gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. 
 
-Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during the match, mage adds cards to the hand, library or battlefield, that are defined in the file `init.txt` that has to be located in the `Mage.Server/config` directory. There already exists an init.txt.example file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in MAGE and get the cards you need in the zone you want to test your changes in.
+Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match, mage adds cards to the hand, library or battlefield, that are defined in the file `init.txt` that has to be located in the `Mage.Server/config` directory. This works also for matches not started with the "Quick Start" button. There already exists an init.txt.example file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in MAGE and get the cards you need in the zone you want to test your changes in.
 
 Here is a sample `init.txt`:
 
@@ -14,9 +14,11 @@ Here is a sample `init.txt`:
     graveyard:Computer:Plains:1
     hand:Human:Lightning Bolt:1
 
-To be able to use this test mode you also need 2 more deck files in the `Mage.Client` directory.
+To be able to use the "Quick Start" mode you also need 2 more deck files in the `Mage.Client` directory.
 * `test.dck` - a deck that will be loaded for both players (Human and Computer)
 * `cheat.dck` - can be empty
+
+A good first test is also looking at newly implemented cards in the deck editor. Check if the tooltip text is correct. In many cases this alone does point out problems of the card implementation. And don't forget to delete the Cards.h2 db files in client and server before you restart XMage after changes to get the tooltip text updated to refelct your last changes. Otherwise the old text is taken for tooltip generation in deck editor or for hand cards. The db text is only updated for already existing cards if you delete the db file of the server and client. (For sure something that can be and should improved in the future).
 
 ## The "Mage Tests" project 
 Within the Mage Tests projects can be created automatic tests, that run if you build the project.
