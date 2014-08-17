@@ -18,7 +18,7 @@ To be able to use the "Quick Start" mode you also need 2 more deck files in the 
 * `test.dck` - a deck that will be loaded for both players (Human and Computer)
 * `cheat.dck` - can be empty
 
-A good first test is also looking at newly implemented cards in the deck editor. Check if the tooltip text is correct. In many cases this alone does point out problems of the card implementation. And don't forget to delete the Cards.h2 db files in client and server before you restart XMage after changes to get the tooltip text updated to refelct your last changes. Otherwise the old text is taken for tooltip generation in deck editor or for hand cards. The db text is only updated for already existing cards if you delete the db file of the server and client. (For sure something that can be and should improved in the future).
+A good first test is also looking at newly implemented cards in the deck editor. Check if the tooltip text is correct. In many cases this alone does point out problems of the card implementation. And don't forget to delete the Cards.h2 db files in client and server before you restart XMage after changes to get the tooltip text updated to reflect your last changes. Otherwise the old text is taken for tooltip generation in deck editor or for showing text of hand cards. The text in the database for already existing cards is only updated if you delete the cards.h2 db files of the server and client (for sure something that can and should be improved in the future).
 
 ## The "Mage Tests" project 
 Within the Mage Tests projects can be created automatic tests, that run if you build the project.
