@@ -20,6 +20,8 @@ To be able to use the "Quick Start" mode you also need 2 more deck files in the 
 
 A good first test is also looking at newly implemented cards in the deck editor. Check if the tooltip text is correct. In many cases this alone does point out problems of the card implementation. And don't forget to delete the Cards.h2 db files in client and server before you restart XMage after changes to get the tooltip text updated to reflect your last changes. Otherwise the old text is taken for tooltip generation in deck editor or for showing text of hand cards. The text in the database for already existing cards is only updated if you delete the cards.h2 db files of the server and client (for sure something that can and should be improved in the future).
 
+Often it's helpful to start the client two times and create a match between two human players to test something. So you have the full control of playing something or attacking and blocking actions. As said before to add cards to the different zones of the palyers with the init.txt file works also in this kind of test matches.
+
 ## The "Mage Tests" project 
 Within the Mage Tests projects can be created automatic tests, that run if you build the project.
 So if you made changes to the MAGE core, it is recommended to run these tests to see, if your changes have broken any other logic that is checked with the test cases implemented in the Mage Tests project.
