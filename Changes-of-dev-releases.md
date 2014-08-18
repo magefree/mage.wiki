@@ -1,5 +1,72 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+### Release 2014-08-19
+* Fixed a bug that winning with alternate win condition (e.g. Biovisionary) did not set game end date. That leads to an null pointer exception in client.
+* Portal - Fixed collector card numbers of Mountains.
+* Convoke - Fixed that creatures with protection from color of convoke spell could not be tapped for convoke.
+* Fixed can't counter ability that did not work correctly.
+* Fixed a bug that mana source restrictins got lost with mana cost madification (e.g. cast Myr Superion while Etherium Sculptor in play).
+* BattleCry - Fixed that power boost did not last until end of turn.
+* Fixed a bug of each player sacrifice a creature/permanent effect, that permanent with shroud could not be sacrificed - locking the game (Barter in Blood, Akki Blizzard-Herder, Crack the Earth, Renounce the Guilds, Destructive Force, Smallpox, Death Cloud, Death Pit Offering, Tremble, Innocent Blood, Slum Reaper, Fleshbag Marauder,  Ember Swallower, Wildfire, Anowon, the Ruin Sage.
+* Combat - Fixed a bug were forced attackers could be set to not attacking.
+* Proliferate - Fixed a bug that only creatures could be used for the proliferate add counter effect.
+
+
+* Bubbling Cauldron - Fixed that the life loss was wrongly implemented as damage.
+* Counterbalance - Fixed that converted mana comparison of spilt cards did not work correctly.
+* Hisako, Minamp Sensai - Fixed that converted mana comparison of spilt cards did not work correctly.
+* Leyline of Anticipation - Fixed that it only worked for creatures instead of all nonland permanents.
+* Omniscience -Fixed that it now works as alternate casting costs (also with split/fused cards).
+* Trickbind and Stifle - Fixed that the spells could wronly also counter spells.
+* Voice of Resurgence - Fixed a bug that the triggered ability did not work if a token copy of Voice of Resurgence died.
+* Wall of Roots - Fixed that Wall could not be used after beeing exiled and returned with Momentary Blink.
+
+**Added cards (107)**
+ * 10E: [Guerrilla Tactics](http://magiccards.info/query?q=Guerrilla Tactics)
+ * 2ED: [Black Vise](http://magiccards.info/query?q=Black Vise); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Ironclaw Orcs](http://magiccards.info/query?q=Ironclaw Orcs); [Paralyze](http://magiccards.info/query?q=Paralyze); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * 3ED: [Black Vise](http://magiccards.info/query?q=Black Vise); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Paralyze](http://magiccards.info/query?q=Paralyze); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * 4ED: [Black Vise](http://magiccards.info/query?q=Black Vise); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Ironclaw Orcs](http://magiccards.info/query?q=Ironclaw Orcs); [Paralyze](http://magiccards.info/query?q=Paralyze); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * 5ED: [Brassclaw Orcs](http://magiccards.info/query?q=Brassclaw Orcs); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Ironclaw Orcs](http://magiccards.info/query?q=Ironclaw Orcs); [Paralyze](http://magiccards.info/query?q=Paralyze); [Ray of Command](http://magiccards.info/query?q=Ray of Command)
+ * 7ED: [Breath of Life](http://magiccards.info/query?q=Breath of Life); [Sacred Ground](http://magiccards.info/query?q=Sacred Ground)
+ * 8ED: [Cinder Wall](http://magiccards.info/query?q=Cinder Wall); [Cowardice](http://magiccards.info/query?q=Cowardice); [Guerrilla Tactics](http://magiccards.info/query?q=Guerrilla Tactics); [Mind Slash](http://magiccards.info/query?q=Mind Slash); [Sacred Ground](http://magiccards.info/query?q=Sacred Ground); [Sneaky Homunculus](http://magiccards.info/query?q=Sneaky Homunculus)
+ * 9ED: [Cowardice](http://magiccards.info/query?q=Cowardice); [Guerrilla Tactics](http://magiccards.info/query?q=Guerrilla Tactics); [Sacred Ground](http://magiccards.info/query?q=Sacred Ground); [Wanderguard Sentry](http://magiccards.info/query?q=Wanderguard Sentry); [Weird Harvest](http://magiccards.info/query?q=Weird Harvest)
+ * ALL: [Guerrilla Tactics](http://magiccards.info/query?q=Guerrilla Tactics)
+ * CMD: [Chaos Warp](http://magiccards.info/query?q=Chaos Warp); [Ray of Command](http://magiccards.info/query?q=Ray of Command)
+ * CNS: [Cinder Wall](http://magiccards.info/query?q=Cinder Wall)
+ * CSP: [Arctic Flats](http://magiccards.info/query?q=Arctic Flats); [Boreal Shelf](http://magiccards.info/query?q=Boreal Shelf); [Frost Marsh](http://magiccards.info/query?q=Frost Marsh); [Highland Weald](http://magiccards.info/query?q=Highland Weald); [Skred](http://magiccards.info/query?q=Skred); [Tresserhorn Sinks](http://magiccards.info/query?q=Tresserhorn Sinks)
+ * DDG: [Cinder Wall](http://magiccards.info/query?q=Cinder Wall); [Ghostfire](http://magiccards.info/query?q=Ghostfire)
+ * DDM: [Ray of Command](http://magiccards.info/query?q=Ray of Command)
+ * DIS: [Pillar of the Paruns](http://magiccards.info/query?q=Pillar of the Paruns)
+ * FEM: [Brassclaw Orcs](http://magiccards.info/query?q=Brassclaw Orcs)
+ * FUT: [Ghostfire](http://magiccards.info/query?q=Ghostfire); [Nimbus Maze](http://magiccards.info/query?q=Nimbus Maze)
+ * HOP: [Browbeat](http://magiccards.info/query?q=Browbeat); [Mask of Memory](http://magiccards.info/query?q=Mask of Memory)
+ * ICE: [Ray of Command](http://magiccards.info/query?q=Ray of Command)
+ * JUD: [Browbeat](http://magiccards.info/query?q=Browbeat); [Solitary Confinement](http://magiccards.info/query?q=Solitary Confinement)
+ * LEA: [Black Vise](http://magiccards.info/query?q=Black Vise); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Ironclaw Orcs](http://magiccards.info/query?q=Ironclaw Orcs); [Paralyze](http://magiccards.info/query?q=Paralyze); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * LEB: [Black Vise](http://magiccards.info/query?q=Black Vise); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Ironclaw Orcs](http://magiccards.info/query?q=Ironclaw Orcs); [Paralyze](http://magiccards.info/query?q=Paralyze); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * LEG: [Adun Oakenshield](http://magiccards.info/query?q=Adun Oakenshield); [Angus Mackenzie](http://magiccards.info/query?q=Angus Mackenzie)
+ * MIR: [Ray of Command](http://magiccards.info/query?q=Ray of Command); [Restless Dead](http://magiccards.info/query?q=Restless Dead)
+ * MMQ: [Caustic Wasps](http://magiccards.info/query?q=Caustic Wasps); [Cowardice](http://magiccards.info/query?q=Cowardice)
+ * MRD: [Leonin Elder](http://magiccards.info/query?q=Leonin Elder); [Mask of Memory](http://magiccards.info/query?q=Mask of Memory); [Rustmouth Ogre](http://magiccards.info/query?q=Rustmouth Ogre); [Wanderguard Sentry](http://magiccards.info/query?q=Wanderguard Sentry)
+ * NMS: [Mind Slash](http://magiccards.info/query?q=Mind Slash); [Sneaky Homunculus](http://magiccards.info/query?q=Sneaky Homunculus)
+ * ODY: [Predict](http://magiccards.info/query?q=Predict)
+ * ONS: [Blistering Firecat](http://magiccards.info/query?q=Blistering Firecat); [Weird Harvest](http://magiccards.info/query?q=Weird Harvest); [Words of War](http://magiccards.info/query?q=Words of War)
+ * PCY: [Rhystic Study](http://magiccards.info/query?q=Rhystic Study)
+ * PLC: [Aven Riftwatcher](http://magiccards.info/query?q=Aven Riftwatcher); [Piracy Charm](http://magiccards.info/query?q=Piracy Charm); [Shivan Meteor](http://magiccards.info/query?q=Shivan Meteor)
+ * PO2: [Breath of Life](http://magiccards.info/query?q=Breath of Life)
+ * POR: [Breath of Life](http://magiccards.info/query?q=Breath of Life)
+ * RAV: [Perplex](http://magiccards.info/query?q=Perplex)
+ * S00: [Breath of Life](http://magiccards.info/query?q=Breath of Life)
+ * S99: [Breath of Life](http://magiccards.info/query?q=Breath of Life)
+ * STH: [Sacred Ground](http://magiccards.info/query?q=Sacred Ground)
+ * TMP: [Mirri's Guile](http://magiccards.info/query?q=Mirri's Guile); [Skyshroud Elf](http://magiccards.info/query?q=Skyshroud Elf)
+ * TOR: [Chainer's Edict](http://magiccards.info/query?q=Chainer's Edict)
+ * TSB: [Browbeat](http://magiccards.info/query?q=Browbeat); [Disintegrate](http://magiccards.info/query?q=Disintegrate); [Uthden Troll](http://magiccards.info/query?q=Uthden Troll)
+ * TSP: [Ironclaw Buzzardiers](http://magiccards.info/query?q=Ironclaw Buzzardiers)
+ * UDS: [Replenish](http://magiccards.info/query?q=Replenish)
+ * VIS: [City of Solitude](http://magiccards.info/query?q=City of Solitude)
+ * VMA: [Breath of Life](http://magiccards.info/query?q=Breath of Life); [Chainer's Edict](http://magiccards.info/query?q=Chainer's Edict); [Chaos Warp](http://magiccards.info/query?q=Chaos Warp); [Paralyze](http://magiccards.info/query?q=Paralyze)
+ * WTH: [Cinder Wall](http://magiccards.info/query?q=Cinder Wall)
 
 ### Release 2014-08-11
 * Fixed some "enter the battlefield as a copy of " effects  (e.g. Phyrexian Metamorph, Quicksilver Gargantuan) that were handled targeted and so protection abilities could prevent that a permanent was selected.
