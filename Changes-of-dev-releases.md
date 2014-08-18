@@ -1,6 +1,7 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
 ### Release 2014-08-19
+**Fixes**
 * Fixed a bug that winning with alternate win condition (e.g. Biovisionary) did not set game end date. That leads to an null pointer exception in client.
 * Portal - Fixed collector card numbers of Mountains.
 * Convoke - Fixed that creatures with protection from color of convoke spell could not be tapped for convoke.
