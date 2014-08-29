@@ -26,7 +26,7 @@ Before a release will be released as a stable release, changes are released as d
 * Whirpool Rider -Fixed a concurent modifaction bug of his ability.
 
 
-[b]FIXED with XMage 1.3 2014-08-19v2[/b]
+### Release 2014-08-19v2 (2014-08-20)
 * Fixed a bug that caused mass boost / unboost of spells to be applied to objects coming into play later (e.g. Bile Blight).
 Fixed alternate cost handling to be able to only user alternate MANA costs (fixes Dream Halls, Fist of Suns and Omniscience to supress wrongly also additional costs instead of only mana costs).
 
