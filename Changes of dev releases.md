@@ -12,6 +12,7 @@ Before a release will be released as a stable release, changes are released as d
 * Ib Halfheart, Goblin Tactician - Fixed that the blocking creatures didn't get the 4 damage.
 * The AI consumes now time if you play with match timer agains it.
 * Added more server debug information to help for fixing still existing bugs.
+* Fixed deck text import to work with txt deck download from MTG Daily (recognizing now sideboard and split cards).
 
 ### Release 2014-08-30
 **New Functions**
