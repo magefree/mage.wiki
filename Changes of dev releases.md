@@ -10,6 +10,7 @@ Before a release will be released as a stable release, changes are released as d
 * Fixed that the reconnect prompt after a disconnect was shown multiple times.
 * Fixed a bug that killed matches that lasted longer than an hour.
 * Ib Halfheart, Goblin Tactician - Fixed that the blocking creatures didn't get the 4 damage.
+* The AI consumes now time if you play with match timer agains it.
 * Added more server debug information to help for fixing still existing bugs.
 
 ### Release 2014-08-30
