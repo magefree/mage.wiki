@@ -1,8 +1,12 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 ### Release 2014-09-04
-Fixed a bug that while a match or tournament was just starting a player could still leave the table (for a very short time period), setting the table / tournament / match to an undefined state. Now the player can only leave the Match / Tournament after it has started properly.
-* Fixed that the reconnect prompt after a disconnect was shown multiple times.
+**New Functions**
 * Added a connection speed information to the user list.
+* The columns of the user list are sortable now.
+
+**Fixes**
+*Fixed a bug that while a match or tournament was just starting a player could still leave the table (for a very short time period), setting the table / tournament / match to an undefined state. Now the player can only leave the Match / Tournament after it has started properly.
+* Fixed that the reconnect prompt after a disconnect was shown multiple times.
 * Fixed a bug that killed matches that lasted longer than an hour.
 * Ib Halfheart, Goblin Tactician - Fixed that the blocking creatures didn't get the 4 damage.
 * Added more debug information to help for fixing bugs.
