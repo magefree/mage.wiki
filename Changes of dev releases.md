@@ -6,6 +6,7 @@ Before a release will be released as a stable release, changes are released as d
 * Champion ability - Fixed that it did not work for non champion permanents with the according subtype.
 * Arsenal Thresher - Fixed a ClassCastException bug that happened as the player tried to show artifact cards from hand.
 * Goblin Guide - Fixed a bug that the ability did not trigger if a planeswalker was attacked.
+
 ### Release 2014-09-04
 **New Functions**
 * Added a connection speed information to the user list.
