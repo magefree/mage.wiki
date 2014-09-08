@@ -1,4 +1,14 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+### Release 2014-09-04v3-v8 (2014-09-09)
+* Changes to fix server exceptions/problems.
+* Pauper format - Allow basic lands to be included in deck.
+
+**CARDS**
+* Academy Rector - Fixed that the search ability was handled as targeted effect.
+* Gemstone Caverns - Fixed that it did not work with Refelecting Pool. Fixed that you always had to choose a color (also with no luck counter on it).
+* Liliana Vess - Fixed that the library was not shuffled if second ability was used.
+* River of Tears - Fixed that it did not work with Refelecting Pool.
+
 ### Release 2014-09-04v2 (2014-09-05)
 **Fixes**
 * Fixed a bug of handling of tournament sub tables if a user left disconnects causing server internal handling locks.
