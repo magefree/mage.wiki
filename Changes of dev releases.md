@@ -1,4 +1,6 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+### Release 2014-09-04v3-v9 (2014-09-09)
+* Fixed a NPE concerning match start time.
 ### Release 2014-09-04v3-v8 (2014-09-09)
 * Changes to fix server exceptions/problems.
 * Pauper format - Allow basic lands to be included in deck.
