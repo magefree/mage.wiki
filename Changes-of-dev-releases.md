@@ -1,4 +1,20 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
+### Release 2014-09-13
+
+**New Functions**
+* KTK set complete
+* Show symbols (e.g. mana, tap) in deck editor table view and game log.
+
+**FIXES**
+* Fixed a bug of counterhandling that could produced wrong amount of counters to add (e.g. Suspend).
+* Morph - fixed that face down cards stay face down after zone change.
+
+* Dauntless Escort - Fixed duration to "Until end of turn".
+* Chainer's Edict - Fixed missing target definition.
+* Gemstone Mine - Fixed that it did not produce mana anymore.
+* Karn Liberated - Fixed that the from exile brought back creatures could wrongly not attack during the first turn of the reset game.
+* Telepathy - Fixed that not the opponents hands were revealed .
+
 ### Release 2014-09-04v3-v9 (2014-09-09)
 * Fixed a NPE concerning match start time.
 
