@@ -1,4 +1,4 @@
-![XMage logo](![](https://github.com/magefree/mage/blob/master/Mage.Client/src/main/resources/label-xmage.png))
+![XMage logo](https://github.com/magefree/mage/blob/master/Mage.Client/src/main/resources/label-xmage.png)
 # MAGE - Magic, Another Game Engine
 
 MAGE allows you to play magic against one or more online players or computer opponents. It includes full rules enforcement for **>8700** unique cards (11418 in all). Starting with Zendikar, all regular sets have all the cards implemented ([status in detail](http://ct-magefree.rhcloud.com/stats)).
