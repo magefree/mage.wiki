@@ -4,7 +4,7 @@ Before a release will be released as a stable release, changes are released as d
 **New Functions**
 * Card name can now be written on the card (switch on/off in Preferences).
 * Phase stop logic is now handled on the server (should solve the unintended stops on phases).
-* Token images for M15 & Conspiracy are dwonloaded now.
+* Token images for M15 & Conspiracy are downloaded now.
 * Added F5 button to skip priority until end step of opponent.
 
 **FIXES**
