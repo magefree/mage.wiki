@@ -1,6 +1,6 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
-### Release 2014-09-13
+### Release 2014-09-26
 **New Functions**
 * Card name can now be written on the card (switch on/off in Preferences).
 * Phase stop logic is now handled on the server (should solve the unintended stops on phases).
