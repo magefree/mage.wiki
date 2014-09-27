@@ -16,10 +16,11 @@ You can visit the official MAGE forum [here](http://www.slightlymagic.net/forum/
 
 ## Installation
 Download the latest release from [here](http://download.magefree.com). You need this to be able to play on the official server.
+More details step description can be found [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632).
 
 After you extract the contents of the arhive, you will find batch files to start the client/server in the corresponding directories. See the included readme files for more instructions.
 
-You will need to have the [Java Runtime Environment](http://java.com/en/) Version 6 Update 24 or greater.
+You will need to have the [Java Runtime Environment](http://java.com/en/) Version 7 or greater.
  
 Here you can find a log of the latest changes: [[Release changes]]
 
