@@ -23,4 +23,32 @@
 * Pine Walker - Fixed that the turned face up ability did also trigger for other creatures if Pine Walker was face down.
 * See the Unwritten - Fixed that if a creature with power 4 or more was put into play if there was none before on battlefield, the Ferocious effect was resolved after too.
 
-**Added Cards**
+**Added Cards (51)**
+ * 10E: [Root Maze](http://magiccards.info/query?q=Root Maze)
+ * 3ED: [Energy Flux](http://magiccards.info/query?q=Energy Flux)
+ * 4ED: [Energy Flux](http://magiccards.info/query?q=Energy Flux)
+ * 5DN: [Fangren Pathcutter](http://magiccards.info/query?q=Fangren Pathcutter); [Ferocious Charge](http://magiccards.info/query?q=Ferocious Charge); [Rite of Passage](http://magiccards.info/query?q=Rite of Passage); [Sylvok Explorer](http://magiccards.info/query?q=Sylvok Explorer); [Tel-Jilad Justice](http://magiccards.info/query?q=Tel-Jilad Justice); [Tel-Jilad Lifebreather](http://magiccards.info/query?q=Tel-Jilad Lifebreather); [Tornado Elemental](http://magiccards.info/query?q=Tornado Elemental); [Tyrranax](http://magiccards.info/query?q=Tyrranax); [Viridian Lorebearers](http://magiccards.info/query?q=Viridian Lorebearers)
+ * 5ED: [Energy Flux](http://magiccards.info/query?q=Energy Flux); [Magus of the Unseen](http://magiccards.info/query?q=Magus of the Unseen)
+ * 7ED: [Tolarian Winds](http://magiccards.info/query?q=Tolarian Winds)
+ * 9ED: [Form of the Dragon](http://magiccards.info/query?q=Form of the Dragon); [Greater Good](http://magiccards.info/query?q=Greater Good)
+ * ALL: [Dystopia](http://magiccards.info/query?q=Dystopia)
+ * ARN: [City in a Bottle](http://magiccards.info/query?q=City in a Bottle)
+ * ATQ: [Energy Flux](http://magiccards.info/query?q=Energy Flux)
+ * CMD: [Karador, Ghost Chieftain](http://magiccards.info/query?q=Karador, Ghost Chieftain); [Nin, the Pain Artist](http://magiccards.info/query?q=Nin, the Pain Artist)
+ * CSP: [Rune Snag](http://magiccards.info/query?q=Rune Snag)
+ * DIS: [Crypt Champion](http://magiccards.info/query?q=Crypt Champion); [Dovescape](http://magiccards.info/query?q=Dovescape)
+ * DST: [Lich's Tomb](http://magiccards.info/query?q=Lich's Tomb)
+ * FUT: [Gibbering Descent](http://magiccards.info/query?q=Gibbering Descent)
+ * GPT: [Leyline of Lifeforce](http://magiccards.info/query?q=Leyline of Lifeforce); [Leyline of Lightning](http://magiccards.info/query?q=Leyline of Lightning); [Leyline of the Meek](http://magiccards.info/query?q=Leyline of the Meek)
+ * HOP: [Tornado Elemental](http://magiccards.info/query?q=Tornado Elemental)
+ * ICE: [Magus of the Unseen](http://magiccards.info/query?q=Magus of the Unseen)
+ * LRW: [Wren's Run Packmaster](http://magiccards.info/query?q=Wren's Run Packmaster)
+ * MMQ: [Energy Flux](http://magiccards.info/query?q=Energy Flux); [Pulverize](http://magiccards.info/query?q=Pulverize); [Soothsaying](http://magiccards.info/query?q=Soothsaying)
+ * MRD: [Proteus Staff](http://magiccards.info/query?q=Proteus Staff)
+ * ONS: [Riptide Shapeshifter](http://magiccards.info/query?q=Riptide Shapeshifter)
+ * PLS: [Phyrexian Tyranny](http://magiccards.info/query?q=Phyrexian Tyranny)
+ * SCG: [Form of the Dragon](http://magiccards.info/query?q=Form of the Dragon); [Long-Term Plans](http://magiccards.info/query?q=Long-Term Plans)
+ * SOK: [Ivory Crane Netsuke](http://magiccards.info/query?q=Ivory Crane Netsuke); [Meishin, the Mind Cage](http://magiccards.info/query?q=Meishin, the Mind Cage); [O-Naginata](http://magiccards.info/query?q=O-Naginata); [Scroll of Origins](http://magiccards.info/query?q=Scroll of Origins); [Soratami Cloud Chariot](http://magiccards.info/query?q=Soratami Cloud Chariot)
+ * TMP: [Root Maze](http://magiccards.info/query?q=Root Maze)
+ * TSP: [Chronatog Totem](http://magiccards.info/query?q=Chronatog Totem); [Dralnu, Lich Lord](http://magiccards.info/query?q=Dralnu, Lich Lord)
+ * USG: [Greater Good](http://magiccards.info/query?q=Greater Good); [Tolarian Winds](http://magiccards.info/query?q=Tolarian Winds)
