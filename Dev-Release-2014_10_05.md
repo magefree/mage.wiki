@@ -1,3 +1,12 @@
+### Release 2014-10-05v2 (2014-10-09)
+**Fixes**
+* Added player life to tooltip of small player name label (if no avatar images is shown). So life can be shown (at least with tooltip) if the top card of library is turned face up.
+* Fixed a bug that happens on start of game sometimes prevented to start the game and blocking a game thread.
+
+* Ebony Owl Netsuke - Fixed that a new effect was added every turn.
+* Kresh the Bloodbraided - Fixed that the counters were not added to Kresh.
+* Kalitas, Bloodchief of Ghet - Fixed that the token was not created for destroyed tokens.
+
 ### Release 2014-10-05
 **New Functions**
 * Added F7 to skip until next main phase. Added some preference options to skip handling. Clicking on phase bar opens now phase bar preferences.
