@@ -1,3 +1,24 @@
+### Release 2014-10-05v4 (2014-10-11)
+* Fixed a bug that tables waiting for players were removed unintended during table health check (running every 10 minutes).
+* Fixed that the startMage.sh script was not added to the release archive.
+* Fixed a bug, that if a spell with a spell cast triggered ability (e.g. Ulamog, the Infinite Gyre) was successfully countered, the triggered ability was unintended removed from the stack with the spell.
+* Skip phase of preferences will only be applied if the stack is empty.
+* Fixed that converted mana costs for stack objects were not always calculated correctly (e.g. a Mental Misstep could counter a Chalice of the Void with X=1).
+* Exile dialog - Fixed that cards from exile windows with mixed owners were not all shown in exile dialog.
+
+
+* Aetherspouts - Fixed that the order the cards go to top or bottom (if more than one) could not be selected.
+* Hundred-Talon Strike - Fixed missing target definition.
+* Izzet Staticaster - Fixed wrong subtype Wizzard to Wizard.
+* Keranos, God of Storms - Fixed a bug that it's triggered ability could trigger multiple times during one turn.
+* Scourge of Fleets - Fixed that instead of Thoughness the Power of the creatures was compared.
+* See the Unwritten - Fxed that the selection of creatures was not optional.
+
+
+### Release 2014-10-05v3 (2014-10-09)
+* Fixed a bug that stopped the match because table was wrongly removed. Happened only during sideboarding phase.
+* Join the Ranks - Fixed that the created tokens had no Ally subtype.
+
 ### Release 2014-10-05v2 (2014-10-09)
 **Fixes**
 * Added player life to tooltip of small player name label (if no avatar images is shown). So life can be shown (at least with tooltip) if the top card of library is turned face up.
