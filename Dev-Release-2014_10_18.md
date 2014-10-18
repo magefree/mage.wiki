@@ -3,11 +3,16 @@
 * Constructed tournaments
 * Tournaments and matches can now set a password that is needed to join the table.
 * Battlefield has now some buttons for the skip hotkeys and old buttons are moved to this new area.
+* Draft - Show draft time and draft progress in draft tournament panel.
 
 **Fixes**
 * Fixed Miracle handling (it's now also a triggered ability).
 * Madness - Reworked Madness completely to be more rule accurate.
 * F4/F5/F7 can also be used now without having priority.
+* Tooltip of modal cards are now formatted with bullets per option.
+* Fixed handling of CleanUp step if abilities trigger in that step (e.g. discard card with Madness)
+* Fixed a bug of BecomesCreatureTargetEffect that to the target permanent the subtypes were not applied always.
+
 
 **Fixed cards**
 * Brigid, Hero of Kinsbaile - Fixed that the damage ability had no correct source reference.
