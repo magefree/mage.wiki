@@ -1,4 +1,12 @@
-## Release 1.3.dev 2014-10-18
+### Release 1.3.dev 2014-10-18v2
+**Fixes**
+* Reverted chat focus handling change.
+* Fixed empty mana pool handling to handle multiple effects at the same time correctly.
+
+* Artisan of Forms - Fixed that the copy effect did the copied creature not target.
+* Changed draw message if a revealed card is drawn (e.g. Courser of Kruphix in play).
+
+### Release 1.3.dev 2014-10-18
 **New features**
 * Constructed tournaments
 * Tournaments and matches can now set a password that is needed to join the table.
