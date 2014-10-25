@@ -3,7 +3,7 @@
 * Player state in tournament panel shows now if a player is currently sideboarding.
 * Set **Betrayers of Kamigawa** is complete now.
 
-**Fixeds**
+**Fixes**
 * Fixes to put token onto the battlefield that's a copy of creature on the battlefield effects that copy creatures that already copy other creatures.
 * Updated banned card list for commander.
 * Fixed that a check for the submitted deck was wrongly also made for limited tournaments.
