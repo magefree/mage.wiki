@@ -27,7 +27,7 @@ leading to error.
 * Surgical Extraction - Fixed search library handling so search can be prevented by replacement effect.
 * Booster draft swiss - Fixed a bug that the draft object was not set to the tournament object. So the current booster / card was not shown in the tournament panel.
 
-### Release 1.3.dev 2014-10-18v2
+### Release 1.3.dev 2014-10-18v2 (2014-10-20)
 **Fixes**
 * Reverted chat focus handling change.
 * Fixed empty mana pool handling to handle multiple effects at the same time correctly.
