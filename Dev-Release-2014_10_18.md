@@ -1,3 +1,5 @@
+[[All release notes|Changes-of-dev-releases]]
+
 ### Release 1.3.dev 2014-10-18v3 (2014-10-25)
 **New**
 * Player state in tournament panel shows now if a player is currently sideboarding.
