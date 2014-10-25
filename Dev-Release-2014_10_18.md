@@ -1,3 +1,32 @@
+### Release 1.3.dev 2014-10-18v3 (2014-10-25)
+**New**
+* Player state in tournament panel shows now if a player is currently sideboarding.
+* Set **Betrayers of Kamigawa** is complete now.
+
+**Fixeds**
+* Fixes to put token onto the battlefield that's a copy of creature on the battlefield effects that copy creatures that already copy other creatures.
+* Updated banned card list for commander.
+* Fixed that a check for the submitted deck was wrongly also made for limited tournaments.
+* Commander - Fixed that a countered commander could not be moved instead to command zone if he left the stack.
+* Overload - Fixed that Overload ability can't be used to cast a spell without mana to pay.
+* Fixed bug of player handling if player left during sideboarding.
+* Fixed ChatPanel transparency setting.
+* Fixed player names text building for tournament match info.
+
+**Fixed cards**
+* Academy Rector - Fixed that the triggered abiliy did never work.
+* Bile Blight - Fixed a bug that the object was not correctly copied
+leading to error.
+* Bow of Nylea - Fixed put on buttom of library effect.
+* Iname Life Aspect - Fixed that the triggered abiliy did not work correctly.
+* Loam Dweller - Fixed that no land could be selected for Loam Dwellers triggered ability.
+* Obstinate Baloth - Fixed a bug that EntersBattlefieldTriggeredAbilities did not work if the triggering creature entered and left the battlefield during the resolution of an effect.
+* Prossh, Skyraider of Kher - Fixed that the tokens were not created if the spell was countered.
+* Roar of Jukai - Fixed that boost was assigned to blocking instead to blocked creatures.
+* Scrivener - Fixed that also cards from other graveyards than from the controller could be selected.
+* Surgical Extraction - Fixed search library handling so search can be prevented by replacement effect.
+* Booster draft swiss - Fixed a bug that the draft object was not set to the tournament object. So the current booster / card was not shown in the tournament panel.
+
 ### Release 1.3.dev 2014-10-18v2
 **Fixes**
 * Reverted chat focus handling change.
