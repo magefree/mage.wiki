@@ -58,3 +58,22 @@ leading to error.
 * Masako the Humorless - Fixed that the thought as ability also worked unintended for creatures of opponents.
 * Vastwood Animist - Fixed a bug that the activated ability was not correctly implemented as a P/T setting effect.
 * Vile Requiem - Fixed bug that no targets could be choosen.
+
+
+### Added cards
+ * 10E: [Abundance](http://magiccards.info/query?q=Abundance)
+ * 2ED: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * 3ED: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * 4ED: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * 5ED: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * 7ED: [Darkest Hour](http://magiccards.info/query?q=Darkest Hour)
+ * BOK: [Call for Blood](http://magiccards.info/query?q=Call for Blood); [Enshrined Memories](http://magiccards.info/query?q=Enshrined Memories); [Iwamori of the Open Fist](http://magiccards.info/query?q=Iwamori of the Open Fist); [Kodama of the Center Tree](http://magiccards.info/query?q=Kodama of the Center Tree); [Kyoki, Sanity's Eclipse](http://magiccards.info/query?q=Kyoki, Sanity's Eclipse); [Lifespinner](http://magiccards.info/query?q=Lifespinner); [Loam Dweller](http://magiccards.info/query?q=Loam Dweller); [Mark of Sakiko](http://magiccards.info/query?q=Mark of Sakiko); [Matsu-Tribe Sniper](http://magiccards.info/query?q=Matsu-Tribe Sniper); [Minamo's Meddling](http://magiccards.info/query?q=Minamo's Meddling); [Ogre Marauder](http://magiccards.info/query?q=Ogre Marauder); [Roar of Jukai](http://magiccards.info/query?q=Roar of Jukai); [Sakiko, Mother of Summer](http://magiccards.info/query?q=Sakiko, Mother of Summer); [Sakura-Tribe Springcaller](http://magiccards.info/query?q=Sakura-Tribe Springcaller); [Scourge of Numai](http://magiccards.info/query?q=Scourge of Numai); [Shinka Gatekeeper](http://magiccards.info/query?q=Shinka Gatekeeper); [Shizuko, Caller of Autumn](http://magiccards.info/query?q=Shizuko, Caller of Autumn); [Stir the Grave](http://magiccards.info/query?q=Stir the Grave); [Takenuma Bleeder](http://magiccards.info/query?q=Takenuma Bleeder); [Tomorrow, Azami's Familiar](http://magiccards.info/query?q=Tomorrow, Azami's Familiar); [Twist Allegiance](http://magiccards.info/query?q=Twist Allegiance); [Veil of Secrecy](http://magiccards.info/query?q=Veil of Secrecy); [Ward of Piety](http://magiccards.info/query?q=Ward of Piety); [Yukora, the Prisoner](http://magiccards.info/query?q=Yukora, the Prisoner)
+ * CMD: [Stranglehold](http://magiccards.info/query?q=Stranglehold)
+ * LEA: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * LEB: [Tsunami](http://magiccards.info/query?q=Tsunami)
+ * LRW: [Vigor](http://magiccards.info/query?q=Vigor)
+ * MOR: [Cream of the Crop](http://magiccards.info/query?q=Cream of the Crop)
+ * RAV: [Twilight Drover](http://magiccards.info/query?q=Twilight Drover)
+ * TSP: [Stonebrow, Krosan Hero](http://magiccards.info/query?q=Stonebrow, Krosan Hero)
+ * USG: [Abundance](http://magiccards.info/query?q=Abundance); [Darkest Hour](http://magiccards.info/query?q=Darkest Hour); [Meltdown](http://magiccards.info/query?q=Meltdown)
+  
