@@ -1,5 +1,7 @@
 Before a release will be released as a stable release, changes are released as dev versions, to test the new features.
 
+[[Dev Release 2014-11-01|Dev-Release-2014_11_01]]
+
 [[Dev Release 2014-10-18|Dev-Release-2014_10_18]]
 
 [[Dev Release 2014-10-05|Dev-Release-2014_10_05]]
