@@ -1,0 +1,35 @@
+[[All release notes|Changes-of-dev-releases]]
+
+### Release 1.3.dev 2014-11-01
+**New features**
+* Tables - Some changes to table and match view (less columns, columns sortable). 
+* Draft - Added display of player order to the draft panel.
+* Draft - Added tray info for next card to pick if the XMage window is not active.
+* Draft - Added possibility to mark a card to draft on timeout. 
+* Draft - Added sounds to draft  (5 seconds warning, card picked).
+* Example decks - Some legacy example decks from championship Philadelphia.
+* Game - Added acustic an optical signals for use of skip buttons. 
+* Game - Added logic to be able to auto select replacement effects.
+* Swiss tournament - Set minimum possible number of swiss rounds in relation to number of players.
+
+**Fixes**
+* Outlast ability - Fixed typo of tooltip text.
+* Conditional Mana- Fixed that conditional mana was not emptied at end of phase step.
+* BecomesCreatureTargetEffect - Fixed a bug that type changing effects (e.g. 1st ability of Nissan Worldwaker) did wrongly always overwrite all subtypes.
+* Fixed order of extra turns. Extra turns of a player were only performed before and after that players turn. That didn't handle the order of extra turns correctly.
+* Morph - Fixed that copying a morph creature always copied the creature like it was face down.
+* Fixed attack triggered ability. That could also trigger if the attack was undone before (e.g. Geist of Saint Traft).
+* Fixed a bug that changing player type on new tournament panel started unwanted cascading change loop that needed longer time to resolve.
+* Draft fixed a bug that mismatched the player draft order if a player was replaced by draftbot.
+
+**Fixed cards**
+* Angelic Arbiter - Fixed handling of the restriction effects.
+* Copy Enchantment - Fixed a bug that it could not copy non aura enchantments.
+* Chancellor of the Annex - Fixed second abilty that only triggered but did nothing.
+* Living Death - Fixed bug that happened as graveyard was empty if Living Death was cast.
+* Old Man of the Sea - Removed the wrong activation cost of {2}.
+* Opt - Fixed missing reveal window.
+* Painwracker Oni - Fixed typo of subtype check.
+* Skirk Drill Sergeant - Fixed that all kind of permanents could be brought onto battlefield instead of only Goblin permanents.
+
+### Added cards
