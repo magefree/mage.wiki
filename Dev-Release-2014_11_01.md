@@ -11,6 +11,7 @@
 * Game - Added acustic an optical signals for use of skip buttons. 
 * Game - Added logic to be able to auto select replacement effects.
 * Swiss tournament - Set minimum possible number of swiss rounds in relation to number of players.
+* Cubes - Added [Ben's Cube](http://cubetutor.com/viewcube/1) and the cube from www.mtgcube.com.
 
 **Fixes**
 * Outlast ability - Fixed typo of tooltip text.
