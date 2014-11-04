@@ -1,6 +1,6 @@
 [[All release notes|Changes-of-dev-releases]]
 
-### Release 1.3.dev 2014-11-01v2 (2014-11-04)
+### Release 1.3.dev 2014-11-01v3 (2014-11-04)
 **New features**
 * Added MTGO Legacy Cube
 * Alarm sound (60 seconds before auto submit) will now be played during deck constructing and sideboarding.
