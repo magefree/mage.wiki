@@ -1,5 +1,19 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2014-11-01v2 (2014-11-04)
+**New features**
+* Added MTGO Legacy Cube
+* Alarm sound (60 seconds before auto submit) will now be played during deck constructing and sideboarding.
+
+**Fixes**
+* Try to fix server problem that sometimes causes stop to update the list of open tables.
+* Some minor changes to content of list of open tables.
+* Fixed a bug that the real tournament start time was not saved.
+* Alarm sound (6 seconds before auto pick) will now only played if no card was picked yet.
+
+### Release 1.3.dev 2014-11-01v2 (2014-11-02)
+* Fixed a bug with table sort that caused the list of tables not to be updated.
+
 ### Release 1.3.dev 2014-11-01
 **New features**
 * Tables - Some changes to table and match view (less columns, columns sortable). 
