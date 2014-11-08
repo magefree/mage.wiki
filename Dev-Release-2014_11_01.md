@@ -1,5 +1,30 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2014-11-01v4 (2014-11-08)
+
+**New features**
+* Added Duel Commander format.
+
+**Fixes**
+* Fixed a bug that continuous effects of cards that were put onto battlefield not under owner control could be applied using the owner as controller. Fixes #604 (I guess).
+* Fixed a bug that set wrong or did not reset to owner the controllerId of card abilities (lead to cards on hand that could not be cast because of put to battlefield from opponent before (e.g. with Bribery) than bounced to own hand, but owner is not able to play the card).
+* Fixed misspelled card names of MTGO Legacy Cube (~300 cards with a trailing blank) and Ben's Cube (3 typos).
+* Fixed commander format check. It ignores now mana symbols of reminder text like used for Extort (fixes #553).
+* Fixed Batwing Brume, Cankerous Thirst, Invert the Skies, Moonhold, Unnerving Assault, Tin Street Hooligan, Dawnglow Infusion, Firespout where the condition if a special kind of mana was paid was always false.
+* Commander - Players no longer go to a sideboarding phase during commander matches.
+* Changed handling of tooltip size calculation.
+
+**Fixed cards**
+* Appetite for Brains - Fixed a bug that it could wrongly only exile creature cards.
+* Aura Finesse - Fixed that the aura was wrongly also moved if the target creature was no valid target for the moved aura.
+* Duskmantle Guildmage - Fixed possible NPE.
+* Genesis Wave - Fixed that the cards were not revealed and it was not optional to put permanents to the battlefield.
+* Living Death - Fixed a bug that wrongly all creatures were put onto battlefield under control of spell controller.
+* Living End - Fixed a bug that wrongly all creatures were put onto battlefield under control of spell controller.
+* Relic of Progenitus - Fixed cost from sacrifice to exile Relic of Progenitus.
+* Squelch - Fixed that wrongly spells could be targeted.
+* Suspension Field - Fixed that the enters the battlefield effect was not optional.
+
 ### Release 1.3.dev 2014-11-01v3 (2014-11-04)
 **New features**
 * Added MTGO Legacy Cube
