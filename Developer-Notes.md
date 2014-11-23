@@ -39,7 +39,7 @@ Another design goal was server modularity. The server loads several different ty
 
 The Mage project contains all common game logic. The primary classes of interest are:
 * mage.game.GameImpl - entry point for a game, contains logic common to all game types
-* mage.Game.GameState - holds the current game state
+* mage.game.GameState - holds the current game state
 * mage.players.PlayerImpl - contains logic common to all player types
 * mage.cards.CardImpl - contains logic common to all card types
 * mage.game.permanent.PermanentImpl - contains logic common to all permanents
