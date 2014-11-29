@@ -1,3 +1,5 @@
+[[All release notes|Changes-of-dev-releases]]
+
 ### Release 1.3.dev 2014-11-29v1
 
 **NEW FEATURES**
@@ -12,7 +14,7 @@
 * XMage Server list - Added pref configuration for server list URL. Server list will now be saved to client dir and used if configured URL is not reachable.
 * Added F10 to skip priority while the stack resolves.
 
-**FIXES*
+**FIXES**
 * Fixed shares subtype check.
 * Fixed SubtypePredicate so that Mutavault does not count as every basic land type.
 * Fixed some ConcurrentModificationException's (e.g. Molten Psyche).
