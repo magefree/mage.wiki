@@ -13,6 +13,7 @@
 * Draft - Non hidden picked cards go to the deck. Hidden cards to sideboard.
 * XMage Server list - Added pref configuration for server list URL. Server list will now be saved to client dir and used if configured URL is not reachable.
 * Added F10 to skip priority while the stack resolves.
+* Added the cube [The Peasant's Toolbox (800 cards)](http://www.cubetutor.com/viewcube/10358)
 
 **FIXES**
 * Fixed shares subtype check.
