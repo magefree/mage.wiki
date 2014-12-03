@@ -1,4 +1,55 @@
 [[All release notes|Changes-of-dev-releases]]
+### Release 1.3.dev 2014-11-29v2
+
+**NEW FEATURES**
+* Commander 2014 Set complete.
+* Added all 2014 Commander decklists.
+
+**FIXES**
+* Vanishing - Fixed that the sacrifice works again if all time counters are removed.
+* Fixed a bug of user lock handling for XMage server.
+
+**CARD FIXES**
+* Astral Cornucopia - Fixed that always no mana was produced when used.
+* Bloodline Keeper - Fixed missing color of night side creature (Lord of Loneage).
+* Celestial Crusader - Fixed that the boost was wrongly only given to own white creatures.
+* Disciple of Bolas - Fixed that the sacrifice was wrongly targeted and not during resolution.
+* Dream Halls - Fixed that it only was applied to the controller instead of all players in range of he controller.
+* Energy Field - Fixed sometimes wrong detection of card going to own graveyard.
+* Essence Sliver - Fixed that the life gain did not work.
+* Gather Specimens - Fixed that it did not work for token creatures the opponent brought onto the battlefield.
+* Gideon Jura - Fixed that first ability was still applied also if Gideon left battlefield meanwhile.
+* Jeering Instigator - Fixed that the condition was wrongly checked on effect level instead of not triggering if it#s not the turn of the controller.
+* Kheru Spellsnatcher - Fixed possible null pointer exception.
+* Lumengrid Drake - Added missing flying ability.
+* Mana Drain - Fixed that the mana was in some cases provided during the wrong phase.
+* Manamorphose - Fixed that color choice was not made during resolving the spell (fixed also some other cards).
+* Marrow-Gnawer - Added missing supertype "Legendary" attribute.
+* Nahiri, the Lithomancer - Fixed that he starts with 3 instead of 30 loyality counters.
+* Narset, Enlightened Master - Fixed that it was also wrongly allowed to play exiled lands.
+* Ob Nixilis of the Black Oath - Fixed first ability doing wrongly damage instead of lose life.
+* Song of the Dryads - Fixed that the enchanted permanent loses all other abilities and card types.
+* Teferi, Temporal Archmage - fixed that the untap ability could only target creatures instead of permanents.
+* Viridian Revel - Fixed that it wrongly also triggerd for cards going to your own graveyard.
+* Xathrid Gorgon - Fixed that it's activated ability was wrongly applied to all permanents.
+
+### Added cards (36) since 2014-11-29v1
+ * 9ED: [Gift of Estates](http://magiccards.info/query?q=Gift of Estates)
+ * C14: [Angel of the Dire Hour](http://magiccards.info/query?q=Angel of the Dire Hour); [Armistice](http://magiccards.info/query?q=Armistice); [Benevolent Offering](http://magiccards.info/query?q=Benevolent Offering); [Bitter Feud](http://magiccards.info/query?q=Bitter Feud); [Comeuppance](http://magiccards.info/query?q=Comeuppance); [Containment Priest](http://magiccards.info/query?q=Containment Priest); [Deploy to the Front](http://magiccards.info/query?q=Deploy to the Front); [Feldon of the Third Path](http://magiccards.info/query?q=Feldon of the Third Path); [Fell the Mighty](http://magiccards.info/query?q=Fell the Mighty); [Gift of Estates](http://magiccards.info/query?q=Gift of Estates); [Impact Resonance](http://magiccards.info/query?q=Impact Resonance); [Incite Rebellion](http://magiccards.info/query?q=Incite Rebellion); [Jazal Goldmane](http://magiccards.info/query?q=Jazal Goldmane); [Junk Diver](http://magiccards.info/query?q=Junk Diver); [Masterwork of Ingenuity](http://magiccards.info/query?q=Masterwork of Ingenuity); [Scrap Mastery](http://magiccards.info/query?q=Scrap Mastery); [Sylvan Offering](http://magiccards.info/query?q=Sylvan Offering); [Volcanic Offering](http://magiccards.info/query?q=Volcanic Offering); [Warmonger Hellkite](http://magiccards.info/query?q=Warmonger Hellkite); [Whitemane Lion](http://magiccards.info/query?q=Whitemane Lion); [Word of Seizing](http://magiccards.info/query?q=Word of Seizing); [Zoetic Cavern](http://magiccards.info/query?q=Zoetic Cavern)
+ * CMD: [Zoetic Cavern](http://magiccards.info/query?q=Zoetic Cavern)
+ * CSP: [Commandeer](http://magiccards.info/query?q=Commandeer)
+ * DDI: [Whitemane Lion](http://magiccards.info/query?q=Whitemane Lion)
+ * DIS: [Guardian of the Guildpact](http://magiccards.info/query?q=Guardian of the Guildpact)
+ * DST: [Razor Golem](http://magiccards.info/query?q=Razor Golem)
+ * FUT: [Zoetic Cavern](http://magiccards.info/query?q=Zoetic Cavern)
+ * GPT: [Izzet Guildmage](http://magiccards.info/query?q=Izzet Guildmage)
+ * MMQ: [Armistice](http://magiccards.info/query?q=Armistice)
+ * PLC: [Whitemane Lion](http://magiccards.info/query?q=Whitemane Lion)
+ * POR: [Gift of Estates](http://magiccards.info/query?q=Gift of Estates)
+ * RAV: [Rolling Spoil](http://magiccards.info/query?q=Rolling Spoil)
+ * TSP: [Word of Seizing](http://magiccards.info/query?q=Word of Seizing)
+ * UDS: [Junk Diver](http://magiccards.info/query?q=Junk Diver)
+
 
 ### Release 1.3.dev 2014-11-29v1
 
