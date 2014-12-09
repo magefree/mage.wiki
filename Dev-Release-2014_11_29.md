@@ -9,6 +9,8 @@
 * Fixed some problems that game hanged if a player left XMage while game was starting.
 * Bestow Ability - Fixed that a card cast with Bestow will be recognized as Aura for cost reduction (e.g. Hero of Iroas).
 * Some handling changes to session handling.
+* Some fixes for hanging games if players disconnected/lost connections during game start.
+
 
 **CARD FIXES**
 * Brave the Elements - Fixed not working choose color effect.
