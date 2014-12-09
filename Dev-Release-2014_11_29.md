@@ -1,10 +1,14 @@
 [[All release notes|Changes-of-dev-releases]]
 ### Release 1.3.dev 2014-11-29v3 (2014-12-10)
 
+**NEW FEATURES**
+* Added a sound as a game starts.
+
 **FIXES**
 * Fixed that face down cards moved from exile to hand are wrongly revealed in the game log (e.g. Necropotence).
 * Fixed some problems that game hanged if a player left XMage while game was starting.
 * Bestow Ability - Fixed that a card cast with Bestow will be recognized as Aura for cost reduction (e.g. Hero of Iroas).
+* Some handling changes to session handling.
 
 **CARD FIXES**
 * Brave the Elements - Fixed not working choose color effect.
