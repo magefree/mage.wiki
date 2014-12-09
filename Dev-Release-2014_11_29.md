@@ -14,7 +14,7 @@
 * Teferi, Temporal Archmage - Fixed that the emblem effect did wrongly only work the turn the emblem was created and could not be used at instant time.
 * Wirewood Hivemaster - Fixed that the ability did not trigger for Elves of other players entering the battlefield.
 
-### Added cards (44) since 2014-11-29v3
+### Added cards (44) since 2014-11-29v2
  * 5ED: [Dust to Dust](http://magiccards.info/query?q=Dust to Dust)
  * 7ED: [Sanctimony](http://magiccards.info/query?q=Sanctimony)
  * 8ED: [Sanctimony](http://magiccards.info/query?q=Sanctimony)
