@@ -1,4 +1,39 @@
 [[All release notes|Changes-of-dev-releases]]
+### Release 1.3.dev 2014-11-29v3 (2014-12-10)
+
+**FIXES**
+* Fixed that face down cards moved from exile to hand are wrongly revealed in the game log (e.g. Necropotence).
+* Fixed some problems that game hanged if a player left XMage while game was starting.
+* Bestow Ability - Fixed that a card cast with Bestow will be recognized as Aura for cost reduction (e.g. Hero of Iroas).
+
+**CARD FIXES**
+* Brave the Elements - Fixed not working choose color effect.
+* Budoka Gardener - Fixed missing put land into play ability.
+* Molten Disaster - Fixed that Split Second ability did not work.
+* Scavenging Ooze - Fixed that the life gain was wrongly also appied if the exiled card was no creature card.
+* Teferi, Temporal Archmage - Fixed that the emblem effect did wrongly only work the turn the emblem was created and could not be used at instant time.
+* Wirewood Hivemaster - Fixed that the ability did not trigger for Elves of other players entering the battlefield.
+
+### Added cards (44) since 2014-11-29v3
+ * 5ED: [Dust to Dust](http://magiccards.info/query?q=Dust to Dust)
+ * 7ED: [Sanctimony](http://magiccards.info/query?q=Sanctimony)
+ * 8ED: [Sanctimony](http://magiccards.info/query?q=Sanctimony)
+ * CMD: [Razorjaw Oni](http://magiccards.info/query?q=Razorjaw Oni)
+ * DD2: [Spire Golem](http://magiccards.info/query?q=Spire Golem)
+ * DIS: [Gobhobbler Rats](http://magiccards.info/query?q=Gobhobbler Rats)
+ * DRK: [Dust to Dust](http://magiccards.info/query?q=Dust to Dust)
+ * DST: [Arcbound Reclaimer](http://magiccards.info/query?q=Arcbound Reclaimer); [Chittering Rats](http://magiccards.info/query?q=Chittering Rats); [Spire Golem](http://magiccards.info/query?q=Spire Golem)
+ * FUT: [Delay](http://magiccards.info/query?q=Delay)
+ * LRW: [Eyes of the Wisent](http://magiccards.info/query?q=Eyes of the Wisent)
+ * SHM: [Wheel of Sun and Moon](http://magiccards.info/query?q=Wheel of Sun and Moon)
+ * SOK: [Adamaro, First to Desire](http://magiccards.info/query?q=Adamaro, First to Desire); [Deathknell Kami](http://magiccards.info/query?q=Deathknell Kami); [Deathmask Nezumi](http://magiccards.info/query?q=Deathmask Nezumi); [Death of a Thousand Stings](http://magiccards.info/query?q=Death of a Thousand Stings); [Exile into Darkness](http://magiccards.info/query?q=Exile into Darkness); [Feral Lightning](http://magiccards.info/query?q=Feral Lightning); [Gaze of Adamaro](http://magiccards.info/query?q=Gaze of Adamaro); [Inner Fire](http://magiccards.info/query?q=Inner Fire); [Into the Fray](http://magiccards.info/query?q=Into the Fray); [Jiwari, the Earth Aflame](http://magiccards.info/query?q=Jiwari, the Earth Aflame); [Kagemaro, First to Suffer](http://magiccards.info/query?q=Kagemaro, First to Suffer); [Kagemaro's Clutch](http://magiccards.info/query?q=Kagemaro's Clutch); [Kiku's Shadow](http://magiccards.info/query?q=Kiku's Shadow); [Kuon, Ogre Ascendant](http://magiccards.info/query?q=Kuon, Ogre Ascendant); [Maga, Traitor to Mortals](http://magiccards.info/query?q=Maga, Traitor to Mortals); [Measure of Wickedness](http://magiccards.info/query?q=Measure of Wickedness); [One with Nothing](http://magiccards.info/query?q=One with Nothing); [Pain's Reward](http://magiccards.info/query?q=Pain's Reward); [Rally the Horde](http://magiccards.info/query?q=Rally the Horde); [Raving Oni-Slave](http://magiccards.info/query?q=Raving Oni-Slave); [Razorjaw Oni](http://magiccards.info/query?q=Razorjaw Oni); [Sokenzan Renegade](http://magiccards.info/query?q=Sokenzan Renegade); [Sokenzan Spellblade](http://magiccards.info/query?q=Sokenzan Spellblade)
+ * STH: [Dauthi Trapper](http://magiccards.info/query?q=Dauthi Trapper)
+ * TMP: [Dauthi Embrace](http://magiccards.info/query?q=Dauthi Embrace); [Shadow Rift](http://magiccards.info/query?q=Shadow Rift)
+ * TSP: [Gauntlet of Power](http://magiccards.info/query?q=Gauntlet of Power); [Traitor's Clutch](http://magiccards.info/query?q=Traitor's Clutch)
+ * UDS: [Sanctimony](http://magiccards.info/query?q=Sanctimony)
+ * USG: [Scald](http://magiccards.info/query?q=Scald)
+ * WTH: [Goblin Vandal](http://magiccards.info/query?q=Goblin Vandal)
+
 ### Release 1.3.dev 2014-11-29v2
 
 **NEW FEATURES**
