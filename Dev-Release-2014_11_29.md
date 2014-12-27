@@ -10,7 +10,7 @@
 * Finally the Flyer can be blocked by non Flyer bug is fixed (at least I think so). Same fix should work for the same bug with other Abilities like (Intimidate or Fear).
 * Commander - Commanders are no already in the command zone as you are asked to mulligan.
 * Declare blockers - Fixed that stop to block for defender beyond the first in multiplayer games were skipped.
-* Commander - Fixed not working commander replacement effect.
+* Commander - Fixed not working commander mana replacement effect.
 * Persist - Fixed that the permanent returns now correctly under owner control after dying.
 * Fixed a bug of Exchange control were activated abilities got the wrong controller.
 * Tournament password - Fixed that the dialog to enter the password was not opened.
