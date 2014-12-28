@@ -1,5 +1,15 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2014-11-29v6 (2014-12-28)
+
+**FIXES**
+* Judge Promo Set - Fixed wrong set code (from CMD to JR) that caused that Commander (2012) cards are not available for games.
+* Fixed a bug that abilities gained from enchantments (e.g. regeneration from Molting Snakeskin) to enchanted permanent did not work.
+
+**CARD FIXES**
+* Arsenal Thresher - Fixed a bug of the enters the battlefield ability.
+* Galvanic Blast - Fixed that it wrongly did 2 + 2 damage instead of 4 if Metalcraft condition was true.
+
 ### Release 1.3.dev 2014-11-29v5 (2014-12-27)
 
 **FIXES**
