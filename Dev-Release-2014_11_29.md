@@ -1,5 +1,25 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2014-11-29v7 (2015-01-01)
+
+**FIXES**
+* Fixed possible null pointer exception for add land dialog.
+* Fixed set definitions with wrong info about included basic lands.
+* Duel Commander - Fixed that for duel commander muliplayer games the specific (e.g. starting life) duel commander rule changes did not take place.
+* Commander - Fixed that the starting player in commander two player duel did not skip the draw step.
+* Undo attack - Fixed a bug that prevented to work undo attack correctly (e.g. Sidisi, Brood Tyrant triggered although its attack was undone).
+* Fixed a bug of PlayTheTopCardEffect that allowed all players to play the top card. (concerned Oracle of Mul-Daya, Garruk's Horde, Future Sight, Courser of Kruphix, Melek Izzet Paragon, Magus of the Future).
+
+**CARD FIXES**
+* Bitter Feud - Fixed a bug that it did not work for damage dealt by Planeswalker.
+* Epochrasite - Fixed that it did not get the suspend ability after beeing exiled.
+* Force Away - Fixed that the draw / discard effect was not optional.
+*Knacksaw Clique - Fixed that exiled card could also be played by opponent.
+
+**Added cards (31)**
+ * FUT: [Virulent Sliver](http://magiccards.info/query?q=Virulent Sliver)
+ * FRF: [Bloodfell Caves](http://magiccards.info/query?q=Bloodfell Caves); [Blossoming Sands](http://magiccards.info/query?q=Blossoming Sands); [Dismal Backwater](http://magiccards.info/query?q=Dismal Backwater); [Ethereal Ambush](http://magiccards.info/query?q=Ethereal Ambush); [Goblin Heelcutter](http://magiccards.info/query?q=Goblin Heelcutter); [Gurmag Angler](http://magiccards.info/query?q=Gurmag Angler); [Honor's Reward](http://magiccards.info/query?q=Honor's Reward); [Jeskai Sage](http://magiccards.info/query?q=Jeskai Sage); [Jungle Hollow](http://magiccards.info/query?q=Jungle Hollow); [Rugged Highlands](http://magiccards.info/query?q=Rugged Highlands); [Sandsteppe Mastodon](http://magiccards.info/query?q=Sandsteppe Mastodon); [Scoured Barrens](http://magiccards.info/query?q=Scoured Barrens); [Soul Summons](http://magiccards.info/query?q=Soul Summons); [Swiftwater Cliffs](http://magiccards.info/query?q=Swiftwater Cliffs); [Temporal Trespass](http://magiccards.info/query?q=Temporal Trespass); [Thornwood Falls](http://magiccards.info/query?q=Thornwood Falls); [Tranquil Cove](http://magiccards.info/query?q=Tranquil Cove); [Wind-Scarred Crag](http://magiccards.info/query?q=Wind-Scarred Crag)
+
 ### Release 1.3.dev 2014-11-29v6 (2014-12-28)
 
 **FIXES**
