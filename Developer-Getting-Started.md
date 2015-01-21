@@ -1,6 +1,6 @@
 # IDE
 ## Java
-* Install the latest JAVA SE JDK 7 package
+* Install the latest JAVA SE JDK 7 or JDK 8 package
 * Link: [Java SE JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 * There are also Java SE Development Kit (JDK) Cobundles that include Java JDK and Netbeans that you can use.
 
