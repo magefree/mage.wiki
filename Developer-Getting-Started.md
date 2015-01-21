@@ -18,6 +18,8 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 * _If you use the Java 64-bit version you can get a "BUILD FAILURE" by compiling the "Mage Sets" project. Then the maven child process that compiles the project needs more memory to compile this project. You can raise the used memory for this task in the project properties. Open the Project properties of "Mage Sets" and select the "Actions". Select the action "Build project" and add the String "Env.MAVEN_OPTS=-Xms512m -Xmx512m" to the "Set Properties" field. Try again to build the project._
 (thanks to [Set MAVEN_OPTS within Netbeans](http://stackoverflow.com/questions/17348882/netbeans-7-3-how-to-set-maven-opts-e-g-maxpermsize)).
 5. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
+Maybe you need to set some options for the virtual machine in the run section of the project properties to avoid **out of memory exceptions**.  
+e.g. `-Xss16m -Xms256m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none` 
 6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
 7. That's it. Now you can start to improve XMage and send us your code additions.
 
