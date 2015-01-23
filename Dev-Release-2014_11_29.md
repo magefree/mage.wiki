@@ -2,6 +2,8 @@
 
 ### Release 1.3.dev 2014-11-29v10 (2015-01-23)
 
+* Updated Banned & Restriced List
+
 **FIXES**
 * Fixed a recently added bug of AttacksIfAbleAllEffect (e.g. causing Goblin Rabblemaster to not working correctly).
 * Untap restricting effects - Fixed that the selection of the permanent to untap was wrongly handled targeted. So something with protection from red could not be untapped while e.g. Smoke was into play.
