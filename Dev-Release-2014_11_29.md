@@ -24,6 +24,24 @@
 * Vaultbreaker - Fixed hat the discard was wrongly random.
 * Write into Being - Added game log info where the controller puts the other card.
 
+**Added cards (28)**
+ * 9ED: [Fishliver Oil](http://magiccards.info/query?q=Fishliver Oil)
+ * APC: [Urborg Uprising](http://magiccards.info/query?q=Urborg Uprising)
+ * ARN: [Fishliver Oil](http://magiccards.info/query?q=Fishliver Oil)
+ * CSP: [Balduvian Rage](http://magiccards.info/query?q=Balduvian Rage); [Haakon, Stromgald Scourge](http://magiccards.info/query?q=Haakon, Stromgald Scourge)
+ * DIS: [Novijen, Heart of Progress](http://magiccards.info/query?q=Novijen, Heart of Progress)
+ * FEM: [Feral Thallid](http://magiccards.info/query?q=Feral Thallid); [Thallid Devourer](http://magiccards.info/query?q=Thallid Devourer); [Thorn Thallid](http://magiccards.info/query?q=Thorn Thallid)
+ * FUT: [Veilstone Amulet](http://magiccards.info/query?q=Veilstone Amulet)
+ * GPT: [Ink-Treader Nephilim](http://magiccards.info/query?q=Ink-Treader Nephilim)
+ * LRW: [Dolmen Gate](http://magiccards.info/query?q=Dolmen Gate)
+ * MRD: [Scrabbling Claws](http://magiccards.info/query?q=Scrabbling Claws)
+ * PLC: [Psychotrope Thallid](http://magiccards.info/query?q=Psychotrope Thallid); [Vitaspore Thallid](http://magiccards.info/query?q=Vitaspore Thallid)
+ * RAV: [Breath of Fury](http://magiccards.info/query?q=Breath of Fury); [Rally the Righteous](http://magiccards.info/query?q=Rally the Righteous)
+ * SHM: [Din of the Fireherd](http://magiccards.info/query?q=Din of the Fireherd); [Everlasting Torment](http://magiccards.info/query?q=Everlasting Torment); [Grief Tyrant](http://magiccards.info/query?q=Grief Tyrant); [Kulrath Knight](http://magiccards.info/query?q=Kulrath Knight); [Manaforge Cinder](http://magiccards.info/query?q=Manaforge Cinder); [Mercy Killing](http://magiccards.info/query?q=Mercy Killing); [Poison the Well](http://magiccards.info/query?q=Poison the Well); [Sootwalkers](http://magiccards.info/query?q=Sootwalkers)
+ * TSP: [Deathspore Thallid](http://magiccards.info/query?q=Deathspore Thallid); [Savage Thallid](http://magiccards.info/query?q=Savage Thallid)
+ * VMA: [Urborg Uprising](http://magiccards.info/query?q=Urborg Uprising)
+
+
 ### Release 1.3.dev 2014-11-29v9 (2015-01-17)
 Fate Reforged complete!
 
