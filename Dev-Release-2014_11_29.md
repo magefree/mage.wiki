@@ -1,5 +1,29 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2014-11-29v10 (2015-01-23)
+
+**FIXES**
+* Fixed a recently added bug of AttacksIfAbleAllEffect (e.g. causing Goblin Rabblemaster to not working correctly).
+* Untap restricting effects - Fixed that the selection of the permanent to untap was wrongly handled targeted. So something with protection from red could not be untapped while e.g. Smoke was into play.
+* Fixed that lose restricting effects were also replaced (e.g. by Abyssal Persecutor's ability) if the player has conceded or left the match. Fixed that "can't win" or "can't lose" messages where repeated send to the players if such an effect activly prevents a player from losing or winning.
+* Fixed that replacement or rule modifying effects of cards played with morph were wrongly applied on the stack (e.g. can't be countered of Akroma, Angel of Fury).
+* Fixed AddManaOfAnyColorEffect to send TAPPED_FOR_MANA event correctly (fixed that City of Brass did not work with Heartbeat of Spring).
+* Fixed that ETB abilities of manifested cards did wrongly trigger (e.g. the Constellation ability of Doomwake Giant manifested by Reality Shift).
+
+**CARD FIXES**
+* Arcbond - Fixed that as damage source was wrongly set Arcbond instead of the targeted creature.
+* Archive Trap - Fixed that Archiv Traps's alternate casting cost did not care about Trinisphere like effects.
+* Brutal Hordechief - Fixed that damage was dealt instead of life loss and creatures were forced to attack instead of block.
+* Cunning Strike - Fixed amount of damage dealt to creature and player from 1 to 2.
+* Enigma Sphinx - Fixed that it was no Artifact type.
+* Enigma Sphinx - Fixed that it now only is put to third of library if it was controlled by its owner before it went to the graveyard.
+* Ghave, Guru of Spores - Fixed that +1/+1 counters couldn't be removed from creatures that had protection from Ghave.
+* Honor Guard - Fixed that it did boost power instead of correctly toughness.
+* Kaervek the Merciless - Fixed converted mana costs calculation (X spells).
+* Mardu Woe-Reaper - Fixed that it triggered not just for warriors or itself going to graveyard.
+* Vaultbreaker - Fixed hat the discard was wrongly random.
+* Write into Being - Added game log info where the controller puts the other card.
+
 ### Release 1.3.dev 2014-11-29v9 (2015-01-17)
 Fate Reforged complete!
 
