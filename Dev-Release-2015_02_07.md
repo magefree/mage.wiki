@@ -2,6 +2,8 @@
 
 ### Release 1.3.dev 2014-11-29v10 (2015-01-23)
 
+* Added a small counter (below phase bar) that shows the number of spells called during the current turn (storm counter).
+
 
 **FIXES**
 * Fixed that devotion value was wrongly calculated with manifested/morphed creatures as beeing face up.
@@ -19,6 +21,8 @@
 * Fixed handling of Split cards cast with Flashback (e.g. Snapcaster Mage) if not both sides had valid targets.
 * Manifest - Fixed that turn face up costs of creatures with bestow were the bestow costs instead of the normal casting costs without bestow.
 * Fixed that for "Shoal" spells a wrong CMC was calculated while on the stack, if alternate casting cost was used.
+* Reworked calculation of available mana that can be a source of heavy server load.
+* Fixed that PriorityTimer was not canceled. 
 
 **CARD FIXES**
 
