@@ -3,7 +3,7 @@
 ### Release 1.3.dev 2014-11-29v10 (2015-01-23)
 
 * Added a small counter (below phase bar) that shows the number of spells called during the current turn (storm counter).
-
+* Text importer - If available the most recent version of a card from expansion or core set type is used.
 
 **FIXES**
 * Fixed that devotion value was wrongly calculated with manifested/morphed creatures as beeing face up.
