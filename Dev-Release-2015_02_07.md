@@ -2,7 +2,7 @@
 
 ### Release 1.3.dev 2015-02-07v2 (2015-02-08)
 
-- Fixed a bug that tournament tables waiting for players to join where removed by the table healthy checker running every 10 minutes (Releasing fix later today 2014-02-08).
+* Fixed a bug that tournament tables waiting for players to join where removed by the table healthy checker running every 10 minutes (Releasing fix later today 2014-02-08).
 * Fixed spelling error for Fire // Ice card of Holiday Cube 2014.
 
 * Rings of Brighthearth - Fixed that it triggered on every ability, not only your own.
