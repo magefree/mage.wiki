@@ -1,6 +1,13 @@
 [[All release notes|Changes-of-dev-releases]]
 
-### Release 1.3.dev 2014-11-29v10 (2015-01-23)
+### Release 1.3.dev 2015-02-07v2 (2015-02-08)
+
+- Fixed a bug that tournament tables waiting for players to join where removed by the table healthy checker running every 10 minutes (Releasing fix later today 2014-02-08).
+* Fixed spelling error for Fire // Ice card of Holiday Cube 2014.
+
+* Rings of Brighthearth - Fixed that it triggered on every ability, not only your own.
+
+### Release 1.3.dev 2015-02-07v1
 
 * Added a small counter (below phase bar) that shows the number of spells called during the current turn (storm counter).
 * Text importer - If available the most recent version of a card from expansion or core set type is used.
