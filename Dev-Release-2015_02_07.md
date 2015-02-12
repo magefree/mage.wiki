@@ -1,5 +1,21 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-02-07v3 (2015-02-12)
+
+**FIXES**
+* Fixed a bug in calculation of available mana, that caused high CPU load by unintened looping (e.g. Chromatic Sphere or Chromatic Star cause this).
+* Fixed some problems with filtering nonbasic lands (e.g. Fulminator Mage).
+* Fixed a bug that mana sources that could produce any mana (e.g. Forbidden Orchard) did trigger the TAPPED_FO_MANA event twice.
+* Fixed a possible endless loop while player left game during damage distribution.
+* Fixed a possible null pointer exception concerning Aura enchantments without targets log message.
+* Fixed that manifested or morphed creatures did wrongly trigger "enters the battlefield" abilities with their card attributes (e.g red card manifested triggered Foundry Street Denizen's boost ability).
+
+**CARD FIXES**
+* Benevolent Offering - Fixed that the number of creatures were not multiplied by 2 for life gain.
+* Mesmeric Fiend - Fixed that the exiled card did not get back to hand of target opponent as Mesmeric Fiend left battlefield.
+
+
+
 ### Release 1.3.dev 2015-02-07v2 (2015-02-08)
 
 * Fixed a bug that tournament tables waiting for players to join where removed by the table healthy checker running every 10 minutes (Releasing fix later today 2014-02-08).
@@ -32,7 +48,6 @@
 * Fixed that PriorityTimer was not canceled. 
 
 **CARD FIXES**
-
 * Alchemist's Refuge - Fixed that the ability was restricted to creature cards instead of only nonland cards.
 * Arcbond - Fixed that Arcbond fizzled if targeted creature died before arcbonds delayed triggered ability resolved.
 * Cunning Strike - Fixed that double damage (2 x 2 to each target) was dealt.
