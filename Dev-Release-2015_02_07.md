@@ -14,7 +14,21 @@
 * Benevolent Offering - Fixed that the number of creatures were not multiplied by 2 for life gain.
 * Mesmeric Fiend - Fixed that the exiled card did not get back to hand of target opponent as Mesmeric Fiend left battlefield.
 
-
+**Added cards (18)**
+ * 4ED: [Oasis](http://magiccards.info/query?q=Oasis)
+ * ARN: [Oasis](http://magiccards.info/query?q=Oasis)
+ * CMD: [Mana-Charged Dragon](http://magiccards.info/query?q=Mana-Charged Dragon)
+ * DD2: [Quicksilver Dragon](http://magiccards.info/query?q=Quicksilver Dragon)
+ * DDJ: [Vigor Mortis](http://magiccards.info/query?q=Vigor Mortis)
+ * DST: [Pulse of the Grid](http://magiccards.info/query?q=Pulse of the Grid)
+ * MOR: [Knowledge Exploitation](http://magiccards.info/query?q=Knowledge Exploitation)
+ * ONS: [Gratuitous Violence](http://magiccards.info/query?q=Gratuitous Violence); [Quicksilver Dragon](http://magiccards.info/query?q=Quicksilver Dragon)
+ * PLC: [Wistful Thinking](http://magiccards.info/query?q=Wistful Thinking)
+ * RAV: [Dimir Machinations](http://magiccards.info/query?q=Dimir Machinations); [Golgari Brownscale](http://magiccards.info/query?q=Golgari Brownscale); [Vigor Mortis](http://magiccards.info/query?q=Vigor Mortis)
+ * STH: [Scapegoat](http://magiccards.info/query?q=Scapegoat)
+ * TSP: [Magus of the Disk](http://magiccards.info/query?q=Magus of the Disk); [Nether Traitor](http://magiccards.info/query?q=Nether Traitor)
+ * UDS: [Thran Foundry](http://magiccards.info/query?q=Thran Foundry)
+ * USG: [Contamination](http://magiccards.info/query?q=Contamination)
 
 ### Release 1.3.dev 2015-02-07v2 (2015-02-08)
 
