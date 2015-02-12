@@ -3,6 +3,22 @@
 ### Release 1.3.dev 2015-02-07v3 (2015-02-12)
 
 **FIXES**
+* Fixed FRF booster generation were sometimes common cards were missing.
+* Fixed CPU load caused by calculation of available mana.
+
+**Added cards (8)**
+ * 2ED: [Siren's Call](http://magiccards.info/query?q=Siren's Call)
+ * 3ED: [Siren's Call](http://magiccards.info/query?q=Siren's Call)
+ * 4ED: [Siren's Call](http://magiccards.info/query?q=Siren's Call)
+ * CMD: [Azorius Guildmage](http://magiccards.info/query?q=Azorius Guildmage)
+ * DIS: [Azorius Guildmage](http://magiccards.info/query?q=Azorius Guildmage)
+ * LEA: [Siren's Call](http://magiccards.info/query?q=Siren's Call)
+ * LEB: [Siren's Call](http://magiccards.info/query?q=Siren's Call)
+ * POR: [Taunt](http://magiccards.info/query?q=Taunt)
+
+### Release 1.3.dev 2015-02-07v3 (2015-02-12)
+
+**FIXES**
 * Fixed a bug in calculation of available mana, that caused high CPU load by unintened looping (e.g. Chromatic Sphere or Chromatic Star cause this).
 * Fixed some problems with filtering nonbasic lands (e.g. Fulminator Mage).
 * Fixed a bug that mana sources that could produce any mana (e.g. Forbidden Orchard) did trigger the TAPPED_FO_MANA event twice.
