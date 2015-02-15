@@ -20,7 +20,10 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 5. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
 Maybe you need to set some options for the virtual machine in the run section of the project properties to avoid **out of memory exceptions**.  
 e.g. `-Xss16m -Xms256m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none` 
+Since Java 8 the MaxPermSize is no longer needed because the memory handling was changed.
 6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
+It can be useful to set some run options in the project properties.
+`-Xverify:none -client -Xss2m -Xms512m -Xmx512m -XX:+PerfBypassFileSystemCheck`
 7. That's it. Now you can start to improve XMage and send us your code additions.
 
 ### Notes
