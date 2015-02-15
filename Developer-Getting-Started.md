@@ -22,7 +22,7 @@ Maybe you need to set some options for the virtual machine in the run section of
 e.g. `-Xss16m -Xms512m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none`    
 Since Java 8 the MaxPermSize is no longer needed because the memory handling was changed.
 6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
-It can be useful to set some run options in the project properties.   
+It can be useful to set some VM Options in the Run tab of the project properties.   
 `-Xverify:none -client -Xss2m -Xms512m -Xmx512m -XX:+PerfBypassFileSystemCheck`  
 This speeds up the application start and assigns the available memory for the JVM.
 7. That's it. Now you can start to improve XMage and send us your code additions.
