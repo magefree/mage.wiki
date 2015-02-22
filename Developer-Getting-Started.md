@@ -71,3 +71,6 @@ Don't forget to create a file named author.txt in which you write your username.
 ## JBoss
 The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
+
+## How to test
+[Documentation](https://github.com/magefree/mage/wiki/Developer-Testing-Tools)
