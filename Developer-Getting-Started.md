@@ -73,4 +73,4 @@ The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
 
 ## How to test
-[Documentation](https://github.com/magefree/mage/wiki/Developer-Testing-Tools)
+Here are some information how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
