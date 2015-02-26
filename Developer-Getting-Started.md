@@ -30,13 +30,15 @@ This speeds up the application start and assigns the available memory for the JV
 ### Notes
 Even though Netbeans has native support for both maven and git, it is still useful to have them installed external to the IDE too.
 
-Using [[Code Templates]] can help you to code cards.
+
 
 ## Where to go from here
+Good starting point is to look for some simple cards that are not implemented yet and try to implement them (user always the perl script to generate the java body of the new card). Look for similar cards that are already implemented to know what you have to code in the card class. Best use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards that are already implemented. If you finish the coding for cards you can do a pull request to commit the new cards or fixes to the XMage main repository. We will take a look at your commited code and merge it or give you some feedback, what should be changed.
+
 Read about the used tool on this page (take notice of the gen-card.pl sript in the Perl section).  
 Read the [Developer Notes](Developer-Notes).  
 Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
-Read about using [Code Templates](Code-Templates).  
+Read about using [Code Templates](Code-Templates) that can help you to code cards.  
 
 # Tools
 ## Maven
