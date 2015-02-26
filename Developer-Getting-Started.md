@@ -32,6 +32,12 @@ Even though Netbeans has native support for both maven and git, it is still usef
 
 Using [[Code Templates]] can help you to code cards.
 
+## Where to go from here
+Read about the used tool on this page (take notice of the gen-card.pl sript in the Perl section).
+Read the [Developer Notes](Developer-Notes).
+Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
+Read about using [Code Templates](Code-Templates).
+
 # Tools
 ## Maven
 
@@ -71,6 +77,3 @@ Don't forget to create a file named author.txt in which you write your username.
 ## JBoss
 The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
-
-## How to test
-Here are some information how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
