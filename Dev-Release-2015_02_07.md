@@ -3,7 +3,7 @@
 ### Release 1.3.dev 2015-02-07v7 (2015-02-27)
 
 **FIXES**
-Fixed a bug of attack restriction effect that did not allow to attack even if the needed condition was fulfilled (Dandan, Godhunter Octopus, Serpent of the Endless Sea, Sea Serpent, Pirate Ship, Whimwader, Sea Monster, Dreamwinder, Sealock Monster).
+* Fixed a bug of attack restriction effect that did not allow to attack even if the needed condition was fulfilled (Dandan, Godhunter Octopus, Serpent of the Endless Sea, Sea Serpent, Pirate Ship, Whimwader, Sea Monster, Dreamwinder, Sealock Monster).
 * Holiday Cube 2014 - Removed additional blank in the name of "Hero of Oxid Ridge" that prevented the use of this card in the cube.
 * Reworked Delve and Convoke to be more rule conform.
 * Fixed that commander mana sources could not produce mana where the symbols were only included in the rule text (Command Tower, Commanders Sphere, Opal Palace).
@@ -92,6 +92,7 @@ Fixed a bug of attack restriction effect that did not allow to attack even if th
  * WTH: [Abyssal Gatekeeper](http://magiccards.info/query?q=Abyssal Gatekeeper); [Scorched Ruins](http://magiccards.info/query?q=Scorched Ruins)
 
 ### Release 1.3.dev 2015-02-07v6 (2015-02-14)
+
 **FIXES**
 * Fixed more CPU load caused by endless loops in calculation of available mana (e.g. combination of Nykthos, Shrine to Nyx + Sylvan Caryatid + 1 land caused a endless loop).
 
@@ -99,9 +100,13 @@ Fixed a bug of attack restriction effect that did not allow to attack even if th
 * Vedalken Engineer - Fixed that the choice for the mana color selection was not shown.
 
 ### Release 1.3.dev 2015-02-07v5 (2015-02-12)
+
+**FIXES**
 * Fixed more CPU load caused by calculation of available mana.
 
 ### Release 1.3.dev 2015-02-07v4 (2015-02-12)
+
+**FIXES**
 * Fixed FRF booster generation were sometimes common cards were missing.
 * Fixed CPU load caused by calculation of available mana.
 
