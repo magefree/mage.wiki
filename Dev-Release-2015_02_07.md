@@ -92,8 +92,18 @@ Fixed a bug of attack restriction effect that did not allow to attack even if th
  * WTH: [Abyssal Gatekeeper](http://magiccards.info/query?q=Abyssal Gatekeeper); [Scorched Ruins](http://magiccards.info/query?q=Scorched Ruins)
 
 ### Release 1.3.dev 2015-02-07v6 (2015-02-14)
+**FIXES**
+* Fixed more CPU load caused by endless loops in calculation of available mana (e.g. combination of Nykthos, Shrine to Nyx + Sylvan Caryatid + 1 land caused a endless loop).
+
+**CARD FIXES**
+* Vedalken Engineer - Fixed that the choice for the mana color selection was not shown.
+
 ### Release 1.3.dev 2015-02-07v5 (2015-02-12)
+* Fixed more CPU load caused by calculation of available mana.
+
 ### Release 1.3.dev 2015-02-07v4 (2015-02-12)
+* Fixed FRF booster generation were sometimes common cards were missing.
+* Fixed CPU load caused by calculation of available mana.
 
 ### Release 1.3.dev 2015-02-07v3 (2015-02-12)
 
