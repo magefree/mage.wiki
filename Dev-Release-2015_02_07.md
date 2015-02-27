@@ -1,5 +1,100 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-02-07v7 (2015-02-27)
+
+**FIXES**
+Fixed a bug of attack restriction effect that did not allow to attack even if the needed condition was fulfilled (Dandan, Godhunter Octopus, Serpent of the Endless Sea, Sea Serpent, Pirate Ship, Whimwader, Sea Monster, Dreamwinder, Sealock Monster).
+* Holiday Cube 2014 - Removed additional blank in the name of "Hero of Oxid Ridge" that prevented the use of this card in the cube.
+* Reworked Delve and Convoke to be more rule conform.
+* Fixed that commander mana sources could not produce mana where the symbols were only included in the rule text (Command Tower, Commanders Sphere, Opal Palace).
+* 5 Primordial cards (e.g. Diluvian Primordial) - Fixed a bug that it only was able to cast a card from one opponent (last handled) in a multiplayer game.
+* Miracle - Fixed that the Miracle ability was also checked for inital card draw.
+* Bestow - Fixed that the converted mana costs were calculated from the bestow costs instead of the base cost of the spell (concerns also Overload ability).
+* Undying - Fixed that the creature with undying returnd under the control of the previous controller instead of the card owner.
+* Fixed some cards where it was possible to sacrifice not controlled permanents (e.g. Fireblast).
+
+**CARD FIXES**
+* Brain Maggot - Fixed that the exiled cards were not returned to opponents hand.
+* Bramblewood Paragon - Fixed subtype check (not working for Changeling).
+* Brutal Hordechief - Fixed that the activated ability to decide how to block did not work.
+* Contaminated Bond - Fixed that the damage was wrongly dealt to aura controller instead of enchanted creatures controller.
+* Contamination - Fixed that it also replaced mana from non land sources.
+* Cranial Archive - Fixed that the cost was defined as sacrifice instead of correctly exile Cranial Archive.
+* Defend the Hearth - Fixed that also non combat damage to the player was prevented.
+* Frontier Siege - Fixed that the second ability (Kahns) was not optional.
+* Garruk, Apex Predator - Fixed that the third abilit did not apply the life gain if the target creature did not die (e.g. because of indestructable).
+* Ghostway - Fixed that the creatures returned wrongly tapped.
+* Goblin Charbelcher - Fixed that the revealed land was taken into account to determine the damage to deal.
+* Hellkite Tyrant - Fixed that the control effect did end if Hellkite Tyrant left the battlefield.
+* Karona, False God - Fixed that the untap effect was applied continuous.
+* Nether Traitor - Fixed that it did trigger for every card instead only for creature cards.
+* Penumbra Wurm - Fixed wrong P/T of created token from 3/3 to 6/6.
+* Praetor's Grasp - Fixed that the cast and reveal effects did not work.
+* Runic Repetition - Fixed that exiled cards not in the default exile window could not be selected as target.
+* Sharding Sphinx - Fixed that ability also triggered for damage not done to players, added missing color to created token.
+* Shimian Specter - Fixed that the triggered ability did not work.
+* Skirk Fire Marshal - Fixed that Skirk Fire Marshal could not tap Goblins with protection from red.
+* Soulflayer - Fixed a bug that Soulflayer had abilities from previous casts when leaving and returning to battlefield.
+* Sphinx Sovereign - Fixed that the life loss was also applied to the controller.
+* Stoneforge Mystic - Fixed that all artifacts cards could be brought into play instead of only equipment artifacts.
+* Tidehollow Sculler - Fixed that the exiled card did not return to opponents hand.
+* Training Grounds - Fixed that the reduction did not work correctly with hybrid mana. Fixed the check what ability is an activated ability.
+* Tuktuk Scrapper - Fixed that the triggered ability did not work.
+* Vengeful Pharaoh - Fixed that it triggered for every creature doing simultaneously combat damage. Fixed that it wrongly also worked, if Vengeful Pharaoh already left the graveyard.
+
+**ADDED CARDS (132)**
+ * 10E: [Flowstone Slide](http://magiccards.info/query?q=Flowstone Slide); [Mortal Combat](http://magiccards.info/query?q=Mortal Combat); [Reminisce](http://magiccards.info/query?q=Reminisce)
+ * 2ED: [Force of Nature](http://magiccards.info/query?q=Force of Nature); [Fork](http://magiccards.info/query?q=Fork)
+ * 3ED: [Force of Nature](http://magiccards.info/query?q=Force of Nature); [Fork](http://magiccards.info/query?q=Fork)
+ * 4ED: [Force of Nature](http://magiccards.info/query?q=Force of Nature)
+ * 5DN: [Armed Response](http://magiccards.info/query?q=Armed Response); [Ensouled Scimitar](http://magiccards.info/query?q=Ensouled Scimitar); [Eon Hub](http://magiccards.info/query?q=Eon Hub); [Retaliate](http://magiccards.info/query?q=Retaliate); [Stasis Cocoon](http://magiccards.info/query?q=Stasis Cocoon); [Summoner's Egg](http://magiccards.info/query?q=Summoner's Egg); [Summoning Station](http://magiccards.info/query?q=Summoning Station)
+ * 5ED: [Force of Nature](http://magiccards.info/query?q=Force of Nature)
+ * 7ED: [Foul Imp](http://magiccards.info/query?q=Foul Imp); [Serra Advocate](http://magiccards.info/query?q=Serra Advocate); [Sisay's Ring](http://magiccards.info/query?q=Sisay's Ring)
+ * 9ED: [Flowstone Slide](http://magiccards.info/query?q=Flowstone Slide); [Force of Nature](http://magiccards.info/query?q=Force of Nature); [Foul Imp](http://magiccards.info/query?q=Foul Imp); [Reminisce](http://magiccards.info/query?q=Reminisce)
+ * ARC: [Torrent of Souls](http://magiccards.info/query?q=Torrent of Souls)
+ * CMD: [Reiver Demon](http://magiccards.info/query?q=Reiver Demon); [Righteous Cause](http://magiccards.info/query?q=Righteous Cause)
+ * CSP: [Garza Zol, Plague Queen](http://magiccards.info/query?q=Garza Zol, Plague Queen)
+ * DDC: [Abyssal Gatekeeper](http://magiccards.info/query?q=Abyssal Gatekeeper); [Charging Paladin](http://magiccards.info/query?q=Charging Paladin); [Demon's Jester](http://magiccards.info/query?q=Demon's Jester); [Foul Imp](http://magiccards.info/query?q=Foul Imp); [Reiver Demon](http://magiccards.info/query?q=Reiver Demon); [Righteous Cause](http://magiccards.info/query?q=Righteous Cause); [Serra Advocate](http://magiccards.info/query?q=Serra Advocate); [Serra's Boon](http://magiccards.info/query?q=Serra's Boon)
+ * DDE: [Phyrexian Negator](http://magiccards.info/query?q=Phyrexian Negator); [Treva, the Renewer](http://magiccards.info/query?q=Treva, the Renewer)
+ * DDH: [Sapseep Forest](http://magiccards.info/query?q=Sapseep Forest)
+ * DDJ: [Reminisce](http://magiccards.info/query?q=Reminisce)
+ * DDK: [Torrent of Souls](http://magiccards.info/query?q=Torrent of Souls)
+ * DIS: [Demon's Jester](http://magiccards.info/query?q=Demon's Jester); [Hellhole Rats](http://magiccards.info/query?q=Hellhole Rats); [Sporeback Troll](http://magiccards.info/query?q=Sporeback Troll)
+ * DRK: [Holy Light](http://magiccards.info/query?q=Holy Light); [Niall Silvain](http://magiccards.info/query?q=Niall Silvain)
+ * DST: [Myr Landshaper](http://magiccards.info/query?q=Myr Landshaper)
+ * EXO: [Charging Paladin](http://magiccards.info/query?q=Charging Paladin)
+ * FUT: [Cloud Key](http://magiccards.info/query?q=Cloud Key); [Mystic Speculation](http://magiccards.info/query?q=Mystic Speculation)
+ * ICE: [Songs of the Damned](http://magiccards.info/query?q=Songs of the Damned)
+ * INV: [Treva, the Renewer](http://magiccards.info/query?q=Treva, the Renewer)
+ * JUD: [Commander Eesha](http://magiccards.info/query?q=Commander Eesha)
+ * LEA: [Force of Nature](http://magiccards.info/query?q=Force of Nature); [Fork](http://magiccards.info/query?q=Fork)
+ * LEB: [Force of Nature](http://magiccards.info/query?q=Force of Nature); [Fork](http://magiccards.info/query?q=Fork)
+ * LEG: [Arena of the Ancients](http://magiccards.info/query?q=Arena of the Ancients); [Bartel Runeaxe](http://magiccards.info/query?q=Bartel Runeaxe); [Dakkon Blackblade](http://magiccards.info/query?q=Dakkon Blackblade); [Gwendlyn Di Corci](http://magiccards.info/query?q=Gwendlyn Di Corci); [Jacques le Vert](http://magiccards.info/query?q=Jacques le Vert); [Lady Evangela](http://magiccards.info/query?q=Lady Evangela); [Ragnar](http://magiccards.info/query?q=Ragnar); [Tetsuo Umezawa](http://magiccards.info/query?q=Tetsuo Umezawa)
+ * LGN: [Daru Mender](http://magiccards.info/query?q=Daru Mender)
+ * MIR: [Dwarven Miner](http://magiccards.info/query?q=Dwarven Miner); [Village Elder](http://magiccards.info/query?q=Village Elder)
+ * MMQ: [Rushwood Herbalist](http://magiccards.info/query?q=Rushwood Herbalist)
+ * MRD: [Blinkmoth Urn](http://magiccards.info/query?q=Blinkmoth Urn); [Reiver Demon](http://magiccards.info/query?q=Reiver Demon)
+ * NMS: [Flowstone Slide](http://magiccards.info/query?q=Flowstone Slide)
+ * ONS: [Reminisce](http://magiccards.info/query?q=Reminisce); [Righteous Cause](http://magiccards.info/query?q=Righteous Cause)
+ * PLC: [Mirri the Cursed](http://magiccards.info/query?q=Mirri the Cursed); [Serra's Boon](http://magiccards.info/query?q=Serra's Boon)
+ * PLS: [Ertai, the Corrupted](http://magiccards.info/query?q=Ertai, the Corrupted); [Skyship Weatherlight](http://magiccards.info/query?q=Skyship Weatherlight)
+ * POR: [Charging Paladin](http://magiccards.info/query?q=Charging Paladin)
+ * PTK: [Control of the Court](http://magiccards.info/query?q=Control of the Court)
+ * S99: [Charging Paladin](http://magiccards.info/query?q=Charging Paladin)
+ * SCG: [Decree of Annihilation](http://magiccards.info/query?q=Decree of Annihilation); [Dragon Mage](http://magiccards.info/query?q=Dragon Mage)
+ * SHM: [Advice from the Fae](http://magiccards.info/query?q=Advice from the Fae); [Barkshell Blessing](http://magiccards.info/query?q=Barkshell Blessing); [Blazethorn Scarecrow](http://magiccards.info/query?q=Blazethorn Scarecrow); [Burn Trail](http://magiccards.info/query?q=Burn Trail); [Cauldron of Souls](http://magiccards.info/query?q=Cauldron of Souls); [Chainbreaker](http://magiccards.info/query?q=Chainbreaker); [Disturbing Plot](http://magiccards.info/query?q=Disturbing Plot); [Furystoke Giant](http://magiccards.info/query?q=Furystoke Giant); [Ghastly Discovery](http://magiccards.info/query?q=Ghastly Discovery); [Giantbaiting](http://magiccards.info/query?q=Giantbaiting); [Grim Poppet](http://magiccards.info/query?q=Grim Poppet); [Heartmender](http://magiccards.info/query?q=Heartmender); [Illuminated Folio](http://magiccards.info/query?q=Illuminated Folio); [Impromptu Raid](http://magiccards.info/query?q=Impromptu Raid); [Inescapable Brute](http://magiccards.info/query?q=Inescapable Brute); [Lockjaw Snapper](http://magiccards.info/query?q=Lockjaw Snapper); [Madblind Mountain](http://magiccards.info/query?q=Madblind Mountain); [Medicine Runner](http://magiccards.info/query?q=Medicine Runner); [Moonring Island](http://magiccards.info/query?q=Moonring Island); [Morselhoarder](http://magiccards.info/query?q=Morselhoarder); [Mudbrawler Raiders](http://magiccards.info/query?q=Mudbrawler Raiders); [Puca's Mischief](http://magiccards.info/query?q=Puca's Mischief); [Rattleblaze Scarecrow](http://magiccards.info/query?q=Rattleblaze Scarecrow); [Raven's Run Dragoon](http://magiccards.info/query?q=Raven's Run Dragoon); [Rosheen Meanderer](http://magiccards.info/query?q=Rosheen Meanderer); [Sapseep Forest](http://magiccards.info/query?q=Sapseep Forest); [Scrapbasket](http://magiccards.info/query?q=Scrapbasket); [Scuttlemutt](http://magiccards.info/query?q=Scuttlemutt); [Tatterkite](http://magiccards.info/query?q=Tatterkite); [Tattermunge Witch](http://magiccards.info/query?q=Tattermunge Witch); [Thornwatch Scarecrow](http://magiccards.info/query?q=Thornwatch Scarecrow); [Torrent of Souls](http://magiccards.info/query?q=Torrent of Souls); [Traitor's Roar](http://magiccards.info/query?q=Traitor's Roar); [Tyrannize](http://magiccards.info/query?q=Tyrannize); [Valleymaker](http://magiccards.info/query?q=Valleymaker); [Watchwing Scarecrow](http://magiccards.info/query?q=Watchwing Scarecrow); [Wicker Warcrawler](http://magiccards.info/query?q=Wicker Warcrawler)
+ * STH: [Foul Imp](http://magiccards.info/query?q=Foul Imp)
+ * TMP: [Helm of Possession](http://magiccards.info/query?q=Helm of Possession)
+ * TOR: [Mortal Combat](http://magiccards.info/query?q=Mortal Combat)
+ * TSP: [Pit Keeper](http://magiccards.info/query?q=Pit Keeper)
+ * UDS: [Aura Thief](http://magiccards.info/query?q=Aura Thief); [Serra Advocate](http://magiccards.info/query?q=Serra Advocate)
+ * VIS: [Sisay's Ring](http://magiccards.info/query?q=Sisay's Ring)
+ * WTH: [Abyssal Gatekeeper](http://magiccards.info/query?q=Abyssal Gatekeeper); [Scorched Ruins](http://magiccards.info/query?q=Scorched Ruins)
+
+### Release 1.3.dev 2015-02-07v6 (2015-02-14)
+### Release 1.3.dev 2015-02-07v5 (2015-02-12)
+### Release 1.3.dev 2015-02-07v4 (2015-02-12)
+
 ### Release 1.3.dev 2015-02-07v3 (2015-02-12)
 
 **FIXES**
