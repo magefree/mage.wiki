@@ -2,8 +2,11 @@
 
 ### Release 1.3.dev 2015-03-14v1
 
-**ADDED**
-* Dragons of Tarkir Set 179 of 264 cards included
+**New Features**
+* Dragons of Tarkir Set (179 of 264 cards included)
+* New Format - Tiny Leaders (you need to write the name of your Tiny Leader in the deck name!)
+* MTGO Legacy Cube 2015
+* You can switch on/off the spell counter for storm
 
 **FIXES**
 * Fixed a bug that replacemet effects did not work if the source object of the replacemet effect also changed zone.
