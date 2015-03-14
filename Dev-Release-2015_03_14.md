@@ -40,7 +40,7 @@
 * Surgical Extraction - Fixed that non basic lands could not be selected.
 * True-Name Nemesis - Fixed that the protection ability did not work correctly concerning abilities of cards of target player in graveyard (e.g. Vengeful Pharaoh).
 
-**ADDED CARDS (???)**
+**ADDED CARDS (335)**
  * 10E: [Stun](http://magiccards.info/query?q=Stun)
  * 4ED: [Sandstorm](http://magiccards.info/query?q=Sandstorm)
  * 5ED: [The Wretched](http://magiccards.info/query?q=The Wretched)
