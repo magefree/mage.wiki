@@ -3,7 +3,7 @@
 ### Release 1.3.dev 2015-03-14v1
 
 **ADDED**
-* Dragons of Tarkir Set 179/264 Karten enthalten
+* Dragons of Tarkir Set 179 of 264 cards included
 
 **FIXES**
 * Fixed a bug that replacemet effects did not work if the source object of the replacemet effect also changed zone.
