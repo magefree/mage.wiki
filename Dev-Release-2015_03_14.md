@@ -10,6 +10,11 @@
 * Kaalia of the Vast - Fixed that the creature put into play was not tapped.
 * Loyal Sentry - Fixed a bug that the blocked creature was not destroyed.
 
+**Added cards (13)**
+ * DTK: [Arashin Sovereign](http://magiccards.info/query?q=Arashin Sovereign); [Atarka's Command](http://magiccards.info/query?q=Atarka's Command); [Death Wind](http://magiccards.info/query?q=Death Wind); [Dragon Hunter](http://magiccards.info/query?q=Dragon Hunter); [Dragonlord Dromoka](http://magiccards.info/query?q=Dragonlord Dromoka); [Dragonlord Kolaghan](http://magiccards.info/query?q=Dragonlord Kolaghan); [Gleam of Authority](http://magiccards.info/query?q=Gleam of Authority); [Narset Transcendent](http://magiccards.info/query?q=Narset Transcendent); [Orator of Ojutai](http://magiccards.info/query?q=Orator of Ojutai); [Qarsi Deceiver](http://magiccards.info/query?q=Qarsi Deceiver); [Scale Blessing](http://magiccards.info/query?q=Scale Blessing)
+ * HML: [Cemetery Gate](http://magiccards.info/query?q=Cemetery Gate)
+ * SCG: [Dragonstalker](http://magiccards.info/query?q=Dragonstalker)
+
 ### Release 1.3.dev 2015-03-14v2 (2015-03-18)
 
 * Added cards (81):
