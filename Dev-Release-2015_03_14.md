@@ -1,5 +1,15 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-03-14v3 (2015-03-19)
+
+* Changed font for feedback area from "times" to logical java font "Dialog".
+* Fixed a bug of Tiny Leaders format that user was disconnected as he submitted his deck after sideboarding.
+* DTK 264/264 cards included.
+
+* Grizzly Fate - Fixed that Beast instead of Bear tokens were created.
+* Kaalia of the Vast - Fixed that the creature put into play was not tapped.
+* Loyal Sentry - Fixed a bug that the blocked creature was not destroyed.
+
 ### Release 1.3.dev 2015-03-14v2 (2015-03-18)
 
 * Added cards (81):
