@@ -1,5 +1,25 @@
 [[All release notes|Changes-of-dev-releases]]
 
+
+### Release 1.3.dev 2015-03-14v4 (2015-03-20)
+
+* Added option to set the order if multiple cards going to graveyard at the same time.
+* Tiny Leaders Format - Fixed a bug that happened as you did not set the Leader name to the deck name.
+* Manifest - Fixed that the name of the manifested card was shown in the game log.
+
+* Arashin Foremost - Fixed that it wrongly targeted any warrior instead of another warrior.
+* Deathmist Raptor - Fixed a bug that the ability to return it from graveyard did not trigger.
+* Dragon Whisperer - Fixed that its firebreathing wrongly cost R instead of 1R.
+* Dragonlord Kolaghan - Fixed wrong power (was 5 instead of 6).
+* Elusive Spellfist - Fixed that the can't be block effect did not end on turns end.
+* Ojutai's Summons - Fixed tooltip text ("with flying" was missing).
+* Revealing Wind - Fixed that the selected card was not revealed.
+* Scale Blessing - Fixed that the second effect was not applied.
+* Scaleguard Sentinels - Fixed that the +1/+1 counter was not added if a dragon from hand was revealed.
+* Surrak, the Hunt Caller - Fixed wrong tooltip.
+* Savage Ventmaw - Fixed that it produced UUURRR instead of GGGRRR.
+* The Chain Veil - Fixed that the activated ability did not only last until end of turn.
+
 ### Release 1.3.dev 2015-03-14v3 (2015-03-19)
 
 * Changed font for feedback area from "times" to logical java font "Dialog".
