@@ -45,6 +45,35 @@ Fixed that to manifest an aura enchantments did not work correctly.
 * The Abyss - Fixed wrong collectors number (number of Recall).
 * Undiscovered Paradise - Fixed that the return to hand effect did wrongly use the stack.
 
+**Added cards (66)**
+ * 7ED: [Phyrexian Colossus](http://magiccards.info/query?q=Phyrexian Colossus)
+ * 8ED: [Phyrexian Colossus](http://magiccards.info/query?q=Phyrexian Colossus)
+ * APC: [Gerrard Capashen](http://magiccards.info/query?q=Gerrard Capashen)
+ * ARC: [Skirk Marauder](http://magiccards.info/query?q=Skirk Marauder)
+ * DDE: [Darigaaz, the Igniter](http://magiccards.info/query?q=Darigaaz, the Igniter); [Gerrard Capashen](http://magiccards.info/query?q=Gerrard Capashen); [Hornet Cannon](http://magiccards.info/query?q=Hornet Cannon); [Phyrexian Battleflies](http://magiccards.info/query?q=Phyrexian Battleflies); [Phyrexian Colossus](http://magiccards.info/query?q=Phyrexian Colossus); [Phyrexian Processor](http://magiccards.info/query?q=Phyrexian Processor); [Phyrexian Totem](http://magiccards.info/query?q=Phyrexian Totem); [Sanguine Guard](http://magiccards.info/query?q=Sanguine Guard); [Sunscape Battlemage](http://magiccards.info/query?q=Sunscape Battlemage); [Thornscape Apprentice](http://magiccards.info/query?q=Thornscape Apprentice); [Thornscape Battlemage](http://magiccards.info/query?q=Thornscape Battlemage)
+ * DDH: [Agonizing Demise](http://magiccards.info/query?q=Agonizing Demise); [Fleetfoot Panther](http://magiccards.info/query?q=Fleetfoot Panther); [Morgue Toad](http://magiccards.info/query?q=Morgue Toad); [Ogre Savant](http://magiccards.info/query?q=Ogre Savant); [Steamcore Weird](http://magiccards.info/query?q=Steamcore Weird)
+ * DDJ: [Ogre Savant](http://magiccards.info/query?q=Ogre Savant); [Steamcore Weird](http://magiccards.info/query?q=Steamcore Weird)
+ * DIS: [Anthem of Rakdos](http://magiccards.info/query?q=Anthem of Rakdos)
+ * DST: [Retract](http://magiccards.info/query?q=Retract)
+ * EXO: [Slaughter](http://magiccards.info/query?q=Slaughter)
+ * GPT: [Cry of Contrition](http://magiccards.info/query?q=Cry of Contrition); [Ogre Savant](http://magiccards.info/query?q=Ogre Savant); [Steamcore Weird](http://magiccards.info/query?q=Steamcore Weird)
+ * ICE: [Wall of Pine Needles](http://magiccards.info/query?q=Wall of Pine Needles)
+ * INV: [Agonizing Demise](http://magiccards.info/query?q=Agonizing Demise); [Darigaaz, the Igniter](http://magiccards.info/query?q=Darigaaz, the Igniter); [Phyrexian Battleflies](http://magiccards.info/query?q=Phyrexian Battleflies); [Thornscape Apprentice](http://magiccards.info/query?q=Thornscape Apprentice)
+ * JUD: [Balthor the Defiled](http://magiccards.info/query?q=Balthor the Defiled); [Phantom Tiger](http://magiccards.info/query?q=Phantom Tiger); [Wormfang Drake](http://magiccards.info/query?q=Wormfang Drake)
+ * LGN: [Lowland Tracker](http://magiccards.info/query?q=Lowland Tracker); [Skirk Marauder](http://magiccards.info/query?q=Skirk Marauder)
+ * MRD: [Empyrial Plate](http://magiccards.info/query?q=Empyrial Plate); [Scythe of the Wretched](http://magiccards.info/query?q=Scythe of the Wretched)
+ * ONS: [Broodhatch Nantuko](http://magiccards.info/query?q=Broodhatch Nantuko); [Death Pulse](http://magiccards.info/query?q=Death Pulse); [Haunted Cadaver](http://magiccards.info/query?q=Haunted Cadaver); [Symbiotic Beast](http://magiccards.info/query?q=Symbiotic Beast)
+ * PLS: [Fleetfoot Panther](http://magiccards.info/query?q=Fleetfoot Panther); [Morgue Toad](http://magiccards.info/query?q=Morgue Toad); [Sunscape Battlemage](http://magiccards.info/query?q=Sunscape Battlemage); [Thornscape Battlemage](http://magiccards.info/query?q=Thornscape Battlemage)
+ * PO2: [Coastal Wizard](http://magiccards.info/query?q=Coastal Wizard)
+ * PTK: [Lady Sun](http://magiccards.info/query?q=Lady Sun)
+ * SCG: [Treetop Scout](http://magiccards.info/query?q=Treetop Scout)
+ * STH: [Hornet Cannon](http://magiccards.info/query?q=Hornet Cannon)
+ * TMP: [Sadistic Glee](http://magiccards.info/query?q=Sadistic Glee)
+ * TOR: [Faceless Butcher](http://magiccards.info/query?q=Faceless Butcher); [Shade's Form](http://magiccards.info/query?q=Shade's Form)
+ * TSB: [Faceless Butcher](http://magiccards.info/query?q=Faceless Butcher); [Thornscape Battlemage](http://magiccards.info/query?q=Thornscape Battlemage)
+ * TSP: [Phyrexian Totem](http://magiccards.info/query?q=Phyrexian Totem)
+ * USG: [Phyrexian Colossus](http://magiccards.info/query?q=Phyrexian Colossus); [Phyrexian Processor](http://magiccards.info/query?q=Phyrexian Processor); [Treetop Rangers](http://magiccards.info/query?q=Treetop Rangers)
+
 ### Release 1.3.dev 2015-03-14v4 (2015-03-20)
 **FIXES**
 * Added option to set the order if multiple cards going to graveyard at the same time.
