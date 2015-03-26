@@ -1,8 +1,52 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-03-14v5 (2015-03-26)
+**FIXES**
+* Dynamic mana effects - Fixed that dynamic mana effects (e.g. Cabal Coffers, Elvish Archdruid) did not benefit from mana manipulation effects like Mana Reflection.
+Fixed that to manifest an aura enchantments did not work correctly.
+* Convoke - Fixed that it was not possible to pay with convoke mana costs containing no colorless mana.
+* Fixed handling of singleton abilities gained to face down creatures (fixes Cloudform not giving Flying and Hexproof to enchanted permanent correctly).
+* Combat - Fixed a bug that creatures that have to block were not forced to block.
+* Fixed not working Raid condition.
+* CantBeCounteredControlledEffect - Fixed a bug that the counter source was not cheched correctly (e.g. it was possible to counter spells with blue counters after Autumn's Veil).
+
+
+* Ashcloud Phoenix - Fixed that the dies triggered abilitiy worked if he died face down.
+* Blood-Chin Rager - Fixed that the can't be blocked effect did last until game end.
+* Brutal Hordechief - Fixed a bug that prevented controller from making block decisions.
+* Call the Skybreaker - Fixed wrong Retrace costs.
+* Cavern of Souls - Fixed a bug of the can't be countered handling.
+* Chorus of the Conclave - Fixed that the counter were not added to the creature cast.
+* Den Protector - Fixed that the triggered ability was missing.
+* Devout Witness - Fixed missing discard card cost.
+* Diluvian Primordial - Fixed a bug that the game was stuck after casting a spell from opponents graveyard.
+* Dragon-Scarred Bear - Fixed wrong sub- and supertype.
+* Dragonlord Dromoka - Fixed that the can't cast ability did not work.
+* Dromoka's Command - Fixed second mode that was not restricted to enchantments but permanents.
+* Dromoka's Command - Fixed that mode 3 is applied before mode 4 resolves.
+* Evershrike - Fixed wrong mana cost to cast.
+* Fracturing Gust - Fixed that the life gain did not work if permanent with life gain preventing effect was destroyed.
+* Foul Renewal - Fixed that the X value was set fix to 4 instead of toughness of the returned creature.
+* Hardened Berserker - Fixed that the cost reduction did only work if no spell cast was canceled.
+* Keeper of the Lens - Fixed wrong rarity (was uncommon instead of common).
+* Leyline of Singularity - Fixed that also lands wrongly became legendary.
+* Liliana of the Veil - Fixed that for the third ability permanents with hexproof could not be selected.
+* Martyr of Sands - Fixed that a player got only a maximum of 3 life also if he tried to reveal more cards.
+* Mikaeus, the Unhallowed - Fixed that the given undying ability did not trigger.
+* Necropotence - Fixed that the face down card going to hand was revealed in game log.
+* Path to Exile - Fixed that zone change replacement effects prevented the search effect to happen.
+* Pyxis of Pandemonium - Fixed that the exiled permanents were not put to battlefield.
+* Salt Road Quartermasters - Fixed missing cardType and wrong super/subtypes.
+* Scroll of the Masters - Fixed activated ability (did add counter instaed of doing a boost until end of turn).
+* Shorecrasher Elemental - Fixed that the choice how to boost was not made during resolutiuon.
+* Silumgar's Command - Fixed tooltip text of first mode.
+* Soulfire Grand Master - Fixed that lifegain did not work correctly.
+* Spitting Image - Fixed wrong Retrace costs.
+* The Abyss - Fixed wrong collectors number (number of Recall).
+* Undiscovered Paradise - Fixed that the return to hand effect did wrongly use the stack.
 
 ### Release 1.3.dev 2015-03-14v4 (2015-03-20)
-
+**FIXES**
 * Added option to set the order if multiple cards going to graveyard at the same time.
 * Tiny Leaders Format - Fixed a bug that happened as you did not set the Leader name to the deck name.
 * Manifest - Fixed that the name of the manifested card was shown in the game log.
@@ -21,7 +65,7 @@
 * The Chain Veil - Fixed that the activated ability did not only last until end of turn.
 
 ### Release 1.3.dev 2015-03-14v3 (2015-03-19)
-
+**FIXES**
 * Changed font for feedback area from "times" to logical java font "Dialog".
 * Fixed a bug of Tiny Leaders format that user was disconnected as he submitted his deck after sideboarding.
 * DTK 264/264 cards included.
