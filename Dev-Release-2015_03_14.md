@@ -1,5 +1,51 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-03-14v6 (2015-04-11)
+* Added Tempest Remastered Set
+* Added a deck hash code that is shown in the game log for each deck so you can verify if a deck is changed.
+
+**FIXES**
+* Fixed some problems with order selection of triggered abilities not showing the card images.
+* Exploit - Fixed that Exploit also triggered if the creature with Exploit left the battlefield before the first ability of Exploit resolved.
+* Morph/Megamorph - Fixed that morph cards that where manifested could only be turned face up for its morphcosts. They can now also be turned face up for the manifest turn face up costs.
+* Fixed some problems with transform triggering on the wrong card side.
+* Fixed that continuous effects of copied cards with limited duration stop to work as the copied card stops to exist.
+* Fixed that to allow watchers of a game to see the hand cards of players did not work correctly.
+* Fixed that modes (if more than one was selected) did not resolve in the order they are written on the card but in order of selection by user.
+
+
+* Arashin Sovereign - Fixed that the player had no option to let the card go to the graveyard.
+* Chained Throatseeker - Fixed that it could not attack if defending player hat a poison counter.
+* Chord of Calling - Fixed that it was mandatory to find a card if it did exist.
+* Deadeye Navigator - Fixed that the return effect was always done independant from zone changes that happended.
+* Eyes of the Wisent - Fixed that the triggered effect was not optional.
+* Feldon of the Third Path - Fixed that to the token was no Artifact card type added.
+* Fleetfoot Panther - Fixed filter condition for creature to return.
+* Foul Renewal - Fixed that the value  was added instead of subtracted to taget's power/toughness.
+* Frontier Siege - Fixed the dragon ability did not fire the fighting event.
+* Harabaz Druid - FIxed allowing any combinations of colors instead of any one color.
+* Humble Defector - Fixed that if its activated ability is on the stack and the Humble Defector left battlefield and returned before resolving the control of it changed regardless.
+* Lightkeeper of Emeria - Fixed that the lifegain was not multiplied by two.
+* Loyal Cathar - Fixed that dies triggered ability also triggered for the night side card.
+* Obscuring AEther - Fixed that the turn face down ability did not work.
+* Orator of Ojutai - Fixed that triggered ability did not work if Orator of Ojutai was destroyed before resolution.
+* Orator of Ojutai - Fixed that the card draw did not work always as expected.
+* Necropotence - Fixed that the name of the exiled cards was shown in the log.
+* Nether Traitor - Fixed that the last ability did not trigger if a Token creature died.
+* Polymorphous Rush - Fixed missing filter (controlled creatures).
+* Rise // Fall - Fixed a bug that the discard of Fall did not work correctly.
+* Ruinous Minotaur - Fixed that the sacrifice was optional.
+* Scaleguard Sentinels - Fixed that triggered ability did not work if Scaleguard Sentinels was destroyed before resolution.
+* Self-Inflicted Wound - Fixed that controller instead of target opponent got damage.
+* Shorecrasher Elemental - Fixed that the creature was not correctly exiled and returned face down to battlefield.
+* Skyshroud Cutter - Fixed wrong live gain from 6 to correctly 5.
+* Wirewood Channeler - Fixed allowing any combinations of colors instead of any one color.
+* Worldgorger Dragon - Fixed that the exiled permanents did not return after Worldgorger Dragon left the battlefield.
+* Yomiji, Who Bars the Way - Fixed that the return effect did not work.
+
+**Added cards ()**
+
+
 ### Release 1.3.dev 2015-03-14v5 (2015-03-26)
 **FIXES**
 * Dynamic mana effects - Fixed that dynamic mana effects (e.g. Cabal Coffers, Elvish Archdruid) did not benefit from mana manipulation effects like Mana Reflection.
