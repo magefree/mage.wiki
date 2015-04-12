@@ -1,5 +1,11 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-03-14v7 (2015-04-12)
+**FIXES**
+* Fixed a bug that user data was not set for players of tournaments leading to UI bugs if tournament games starts.
+* Fixed basic land image download from gatherer.
+* Fixed handling of Anthology Duel Decks.
+
 ### Release 1.3.dev 2015-03-14v6 (2015-04-11)
 * Added Tempest Remastered Set
 * Added a deck hash code that is shown in the game log for each deck so you can verify if a deck is changed.
