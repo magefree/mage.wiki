@@ -1,5 +1,49 @@
 [[All release notes|Changes-of-dev-releases]]
 
+### Release 1.3.dev 2015-03-14v8 (2015-04-18)
+**FIXES**
+* Fixed a bug that if power/toughness was set from a creature itself (e.g. Marsh Flitter) the effect was still applied if the creature left the battlefield and returned within the duration of the effect.
+* Fixed attack tap handling - You can no longer attack with a mana producing creature that will get tapped for attacking and use the creature itself to produce mana to pay for effects like Ghostly Prison if the mana ability has the cost to tap the creature.
+* Fixed that card name text was covered by next card beneath if cards are displayed close together (library search).
+* Raid - Fixed that attacking with Meandering Towershell does fulfill the Raid condition.
+
+**CARD FIXES**
+* Cavern of Souls - Fixed a bug where spells cast with first ability can't be countered.
+* Clone Legion - Fixed that the created tokens came into play under control of the target player instead of the controller.
+* Clout of the Dominus - Fixed wrong tooltip text.
+* Commune with Lava - Fixed that it did not last until your next turn if it was cast during your turn.
+* Delay - Fixed that suspend of the xiled spell did not work.
+* Gigapede - Fixed that discard was forcced also if you didn't want to use the return effect.
+* Grindstone - Fixed a bug causing target player to lose game by grindstone effect itself.
+* Icefall Regent - Fixed that all untapping in uzntap steps were prevented instead of only the untapping in the untap step of the creature controller.
+* Jazal Goldmane - Fixed that the effect of the activated ability did not end on the turn's end.
+* Leonin Arbiter - Fixed a bug if Leonin Arbiter left battlefield.
+* Lurking Arynx - Fixed that for the activated ability no target could be selected.
+* Mirror Mockery - Fixed that the copy effect did not work for enchanted tokens.
+* Mogg Conscripts and Goblib Cohort - Fixed that using watchers with the same name could lead to cast errors.
+* Putrid Imp - Fixed that the can't block restriction did not work correctly.
+* Sacred Mesa - Fixed wrong creature type that can be sacrificed.
+* Servant of the Scale - Fixed that the counters were not added to the target creature.
+* Shared Animosity - Fixed that also creatures with all creature types (e.g. Mutavault) get the power bonus.
+* Sidisi, Brood Tyrant - Fixed that the second ability did wrongly trigger, if Sidisi left battlefield before first ability did resolve.
+* Soulfire Grand Master - Fixed that a countered spell did wrongly return to hand if second ability was used.
+* Tapestry of the Ages - Fixed wrong condition check of activated ability.
+* Tooth and Nail - Fixed that the searched cards were not revealed and not shown in the log.
+* Worldgorger Dragon - Fixed that the return from exile effect did not work if Worldgorger Dragon was a token copy.
+
+**Added cards (18)**
+ * 5ED: [Abbey Gargoyles](http://magiccards.info/query?q=Abbey Gargoyles)
+ * ALL: [Aesthir Glider](http://magiccards.info/query?q=Aesthir Glider)
+ * EXO: [Pandemonium](http://magiccards.info/query?q=Pandemonium)
+ * HML: [Abbey Gargoyles](http://magiccards.info/query?q=Abbey Gargoyles); [Abbey Matron](http://magiccards.info/query?q=Abbey Matron)
+ * ICE: [Adarkar Sentinel](http://magiccards.info/query?q=Adarkar Sentinel)
+ * ONS: [Accursed Centaur](http://magiccards.info/query?q=Accursed Centaur)
+ * STH: [Cannibalize](http://magiccards.info/query?q=Cannibalize); [Silver Wyvern](http://magiccards.info/query?q=Silver Wyvern)
+ * TMP: [Coffin Queen](http://magiccards.info/query?q=Coffin Queen); [Trumpeting Armodon](http://magiccards.info/query?q=Trumpeting Armodon)
+ * TPR: [Cannibalize](http://magiccards.info/query?q=Cannibalize); [Coffin Queen](http://magiccards.info/query?q=Coffin Queen); [Pandemonium](http://magiccards.info/query?q=Pandemonium); [Silver Wyvern](http://magiccards.info/query?q=Silver Wyvern)
+ * TSB: [Pandemonium](http://magiccards.info/query?q=Pandemonium)
+ * TSP: [Bonesplitter Sliver](http://magiccards.info/query?q=Bonesplitter Sliver); [Fury Sliver](http://magiccards.info/query?q=Fury Sliver)
+
 ### Release 1.3.dev 2015-03-14v7 (2015-04-12)
 **FIXES**
 * Fixed a bug that user data was not set for players of tournaments leading to UI bugs if tournament games starts.
