@@ -1,6 +1,11 @@
 [[All release notes|Changes-of-dev-releases]]
 
 ### Release 1.3.dev 2015-03-14v9 (2015-05-02)
+
+** NEW **
+* Filtering of the active tables by format or tourney type.
+* The column size and order is saved and restrored on XMage client start.
+
 **FIXES**
 * Fixed wrong collectors number of Phyrexian Colossus (had number of Phyrexian Processor).
 * Added missing creature types  not appearing on type lines of cards. Removed wrong creature type Forest.
