@@ -1,5 +1,26 @@
-## Release 1.3.0 (released as dev version)
-[in development](https://github.com/magefree/mage/wiki/Changes-of-dev-releases)
+## Release 1.4.0
+
+
+## Release 1.3.0
+[[Release 2015-03-14|Dev-Release-2015_03_14]]
+
+[[Release 2015-02-07|Dev-Release-2015_02_07]]
+
+[[Release 2014-11-29|Dev-Release-2014_11_29]]
+
+[[Release 2014-11-08|Dev-Release-2014_11_08]]
+
+[[Release 2014-11-01|Dev-Release-2014_11_01]]
+
+[[Release 2014-10-18|Dev-Release-2014_10_18]]
+
+[[Release 2014-10-05|Dev-Release-2014_10_05]]
+
+[[Release 2014-09-26|Dev-Release-2014_09_26]]
+
+[[Release 2014-09-13|Dev-Release-2014_09_13]]
+
+[[Older Releases|Dev-Release-2014_09_04-and-older]]
 
 ## Release 1.2.0 (December 31, 2013)
 ### Fixes
