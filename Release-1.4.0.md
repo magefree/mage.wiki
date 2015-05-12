@@ -1,4 +1,4 @@
-### Release 1.4.0v0 (2015-05-12)
+### Release 1.4.0v0 (2015-05-13)
 
 **NEW FEATURES**
 * Names in game log and messages are colored by the object color.
