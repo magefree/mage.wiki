@@ -1,6 +1,6 @@
 ### Release 1.4.0v0 (2015-05-12)
 
-** NEW **
+**NEW FEATURES**
 * Names in game log and messages are colored by the object color.
 * Objects have now a identifier id after there name in game log and tooltip to exactly know which object is targeted or referenced.
 * New skill level filter for tables. The skill level can be set when a new table is created.
