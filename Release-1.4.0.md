@@ -6,6 +6,7 @@
 * New skill level filter for tables. The skill level can be set when a new table is created.
 * Added Modern Masters 2 set.
 * Added a new download source mythicspoiler.com for early card image download.
+* The choice window saves it's size for the complete game if the user did change the size.
 
 **FIXES**
 * Dredge Ability - The effect is no longer active (e.g. for choosing the order of resolution) if not enough cards left in the library.
