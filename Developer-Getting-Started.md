@@ -76,6 +76,12 @@ In the Utils directory from the projects root directory you will find a couple o
 
 The script you should definetly be using from here is **gen-card.pl**. This is used to generate the basic java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window in your /[your_project_dir]/utils/ directory and start "gen-card.pl". You will be prompted to enter a card name. If you do, the scripts creates the basic java file for this card (it also creates all the needed files, if the cards does exist multiple times in different sets). After that you "only" have to implement the abilities of the card.
 Don't forget to create a file named author.txt in which you write your username. This will be used for @author in the generated file.
+## H2 Database
+XMage uses a H2 database in the client, server and test project, that includes card and extension/set data to provide a faster access to the needed card data.
+If don't you see a newly implemented card after building the needed projects it's probably because the card is not added to the client H2 db. The deck editor works with the H2 client db to show the included cards.
+After adding new cards in the IDE you have to check the "force database update" check box in the connect dialog window of the client to get the client db updated. Alternatively you can delete all files in the db folder of the client before connecting leading also to a db copy of the server db.
+As the xmage server program is started, all missing card entries for the card db are generated from the card classes. For all already existing card records nothing happens this way.
+That means if you change the implementation of a card that has influence of the db record, you have to delete the db files of the server before starting the xmage server, so the changes to the card class will be reflected to the db file of the server.
 
 ## JBoss
 The client server communication of XMage is done by JBoss Remoting 2.
