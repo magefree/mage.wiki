@@ -1,3 +1,74 @@
+### Release 1.4.0v1 (2015-05-24)
+
+**FIXES**
+* Fixed a bug that the AI did most of the time choose the wrong mana color if producing mana from any or multiple mana effects.
+* Fixed that cards in graveyard did not show their id in tooltip.
+* Retrace - Fixed that retrace did not work correctly with cost modifications.
+* Fixed that named searches (e.g. Surgical Extraction) work also if the selected card is a split card.
+* Game timer - Fixed that the timer count down was not shown while selecting the starting player and deciding for mulligan.
+* Fixed a bug in table sort that could produce a cast error if tables are sorted by skill level.
+* Fixed that the AI used activated abilities even if they were forbidden by a restriction effect like Arrest.
+* A lot of fixes that cards that go simultanously to graveyard can be ordered.
+* Fixed target handling of AI for TargetPermanentOrPlayer.
+* Fixed ConcurrentModificationException of TriggeredAblities.
+
+**CARD SPECIFIC FIXES**
+* Angelic Destiny - Fixed that the enchantment did not return from graveyard to hand.
+* Combust - Fixed rarity (was common instead of uncommon).
+* Deranged Assistant - Disallowed possible undo to prevent cheating with otherwise hidden information (top card of library).
+* Dolmen Gate - Fixed that it was not checked if the creates were attacking creatures for damage prevention.
+* Dragonlord Kolaghan - Fixed that morphed cast spells where compared with its origin name with cards in the graveyard.
+* Drooling Groodion - Fixed that the same creature could be targeted from both targets of the activated ability.
+* Endrek Sahr, Master Breeder - Fixed Thrull creating ability that did not work when the triggering spell was countered.
+* Flickerwisp - Fixed that Flickerwisp could target itself.
+* Ghastlord of Fugue - Fixed the not working triggered ability.
+* Goblin Tinkerer - Fixed the not working activated ability.
+* Hindering Light - Fixed that target check did not work correctly for modal spells (e.g. Cryptic Command).
+* Hollowsage - Fixed that it wrongly triggered on tapping insteadof untapping.
+* Intimidator Initiate - Added missing target definition.
+* Jareth, Leonine Titan - Fixed that the protection giving ability did not work correctly.
+* Mortarpod - Fixed tooltip text.
+* Narcolepsy - Fixed Narcolepsy's intervening if clause.
+* Necrogenesis - Fixed tooltip text.
+* Otherworldly Journey - Fixed that the returning creature did not get the +1/+1 counter.
+* Overwhelming Stampede - Fixed that the boost value was not correctly calculated and applied.
+* Puppeteer Clique - Fixed that the ability also tiggered without a valid target.
+* Quckling - Fixed that it was not optional to return another creature.
+* Satyr Firedancer - Fixed that its ability did also trigger for damage from other sources than iinstant or sorcery spells.
+* Sidisi, Brood Tyrant - Fixed that multiple cards going to graveyard by replacement effects (e.g. Dredge) trigger Sidisi ability only once.
+* Sigil Blessing - Fixed tooltip and internal handling.
+* Sliver Overlord - Fixed that the searched card was not revealed.
+* Stranglehold - Fixed that the can't search effect did not work correctly.
+* Surrak, the Hunt Caller - Fixed tooltip text.
+* Taj-Nar Swordsmith - Fixed that the searched card was returned to hand instead correctly to battlefield.
+* Thrive - Fixed tooltip text.
+
+**Added cards (56)**
+ * 10E: [Sleeper Agent](http://magiccards.info/query?q=Sleeper Agent)
+ * 2ED: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * 3ED: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * 4ED: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * 5DN: [Auriok Windwalker](http://magiccards.info/query?q=Auriok Windwalker); [Chimeric Coils](http://magiccards.info/query?q=Chimeric Coils); [Disruption Aura](http://magiccards.info/query?q=Disruption Aura); [Infused Arrows](http://magiccards.info/query?q=Infused Arrows); [Leonin Squire](http://magiccards.info/query?q=Leonin Squire); [Raksha Golden Cub](http://magiccards.info/query?q=Raksha Golden Cub); [Roar of Reclamation](http://magiccards.info/query?q=Roar of Reclamation); [Skullcage](http://magiccards.info/query?q=Skullcage); [Tangle Asp](http://magiccards.info/query?q=Tangle Asp)
+ * 5ED: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * ARC: [Skullcage](http://magiccards.info/query?q=Skullcage)
+ * DST: [Arcbound Slith](http://magiccards.info/query?q=Arcbound Slith)
+ * FUT: [Bitter Ordeal](http://magiccards.info/query?q=Bitter Ordeal); [Nihilith](http://magiccards.info/query?q=Nihilith); [Sliversmith](http://magiccards.info/query?q=Sliversmith)
+ * GPT: [Hissing Miasma](http://magiccards.info/query?q=Hissing Miasma); [Poisonbelly Ogre](http://magiccards.info/query?q=Poisonbelly Ogre)
+ * HOP: [Arcbound Slith](http://magiccards.info/query?q=Arcbound Slith)
+ * INV: [Kavu Lair](http://magiccards.info/query?q=Kavu Lair)
+ * LEA: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * LEB: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord); [Plague Rats](http://magiccards.info/query?q=Plague Rats)
+ * LGN: [Caller of the Claw](http://magiccards.info/query?q=Caller of the Claw)
+ * MED: [Keldon Warlord](http://magiccards.info/query?q=Keldon Warlord)
+ * MOR: [Recross the Paths](http://magiccards.info/query?q=Recross the Paths)
+ * MRD: [Psychogenic Probe](http://magiccards.info/query?q=Psychogenic Probe)
+ * ODY: [Animal Boneyard](http://magiccards.info/query?q=Animal Boneyard)
+ * PLC: [Cautery Sliver](http://magiccards.info/query?q=Cautery Sliver); [Dormant Sliver](http://magiccards.info/query?q=Dormant Sliver); [Frenetic Sliver](http://magiccards.info/query?q=Frenetic Sliver); [Spitting Sliver](http://magiccards.info/query?q=Spitting Sliver); [Synchronous Sliver](http://magiccards.info/query?q=Synchronous Sliver)
+ * RAV: [Blazing Archon](http://magiccards.info/query?q=Blazing Archon); [Strands of Undeath](http://magiccards.info/query?q=Strands of Undeath)
+ * TMP: [Mindwhip Sliver](http://magiccards.info/query?q=Mindwhip Sliver); [Rootwater Diver](http://magiccards.info/query?q=Rootwater Diver)
+ * TSP: [Basal Sliver](http://magiccards.info/query?q=Basal Sliver); [Ghostflame Sliver](http://magiccards.info/query?q=Ghostflame Sliver); [Opaline Sliver](http://magiccards.info/query?q=Opaline Sliver); [Psionic Sliver](http://magiccards.info/query?q=Psionic Sliver); [Pulmonic Sliver](http://magiccards.info/query?q=Pulmonic Sliver); [Screeching Sliver](http://magiccards.info/query?q=Screeching Sliver); [Sedge Sliver](http://magiccards.info/query?q=Sedge Sliver); [Shadow Sliver](http://magiccards.info/query?q=Shadow Sliver); [Telekinetic Sliver](http://magiccards.info/query?q=Telekinetic Sliver); [Watcher Sliver](http://magiccards.info/query?q=Watcher Sliver)
+ * USG: [Sleeper Agent](http://magiccards.info/query?q=Sleeper Agent)
+
 ### Release 1.4.0v0 (2015-05-13)
 
 **NEW FEATURES**
