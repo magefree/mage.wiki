@@ -60,6 +60,7 @@
  * TOR: [Devastating Dreams](http://magiccards.info/query?q=Devastating Dreams)
  * VIS: [Griffin Canyon](http://magiccards.info/query?q=Griffin Canyon)
  * WTH: [Lotus Vale](http://magiccards.info/query?q=Lotus Vale); [Spinning Darkness](http://magiccards.info/query?q=Spinning Darkness)
+
 ### Release 1.4.0v1 (2015-05-24)
 
 **FIXES**
