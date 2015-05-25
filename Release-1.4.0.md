@@ -1,3 +1,65 @@
+### Release 1.4.0v2 (2015-05-26)
+**FIXES**
+* Fixed that player names for damage assigning during combat had html tags.
+* Changeling - Fixed that some non creature subtypes of cards (e.g. Arcane) were positive filtered for Changeling.
+* Proliferate - Fixed that in some cases permanents that had counters before could be choosen to proliferate.
+* Unearth - Fixed the not working replacement effect of unearth that exiles the creature if neccessary.
+* Mana Tapping - Fixed a bug that prevented to undo mana tapping done without paying for a spell or ability.
+
+**CARD SPECIFIC FIXES**
+* Commune with the Gods - Fixed that the choosen card went wrongly to graveyard instead to hand as intended.
+* Early Harvest - Fixed that it wrongly only untaps non basic lands instead of basic lands.
+* Flicker - Added missing implementation.
+* Flickering Spirit - Added missing implementation.
+* Dawn Charm - Fixed that the prevention effect did prevent all damage not only combat damage.
+* Eldrazi Temple - Fixed that the first ability was automatically used for spells also if second ability would be better. Now the ability selector is shown.
+* Mindcrank - Fixed that the triggered effect did not work.
+* Reflecting Pool - Fixed that it did not work correctly with lands that produce conditional mana (e.g. Sliver Hive or Caverns of Soul)
+
+**Added cards (81)**
+ * 10E: [Cephalid Constable](http://magiccards.info/query?q=Cephalid Constable)
+ * 4ED: [Mana Clash](http://magiccards.info/query?q=Mana Clash)
+ * 5DN: [Silent Arbiter](http://magiccards.info/query?q=Silent Arbiter)
+ * 5ED: [Bottomless Vault](http://magiccards.info/query?q=Bottomless Vault); [Dwarven Hold](http://magiccards.info/query?q=Dwarven Hold); [Hollow Trees](http://magiccards.info/query?q=Hollow Trees); [Icatian Store](http://magiccards.info/query?q=Icatian Store); [Mana Clash](http://magiccards.info/query?q=Mana Clash); [Sand Silos](http://magiccards.info/query?q=Sand Silos)
+ * 7ED: [Mana Clash](http://magiccards.info/query?q=Mana Clash)
+ * 8ED: [Mana Clash](http://magiccards.info/query?q=Mana Clash)
+ * 9ED: [Boiling Seas](http://magiccards.info/query?q=Boiling Seas); [Mana Clash](http://magiccards.info/query?q=Mana Clash)
+ * ALL: [School of the Unseen](http://magiccards.info/query?q=School of the Unseen); [Sheltered Valley](http://magiccards.info/query?q=Sheltered Valley)
+ * ARC: [Makeshift Mannequin](http://magiccards.info/query?q=Makeshift Mannequin); [Nantuko Monastery](http://magiccards.info/query?q=Nantuko Monastery)
+ * ARN: [Elephant Graveyard](http://magiccards.info/query?q=Elephant Graveyard); [Island of Wak-Wak](http://magiccards.info/query?q=Island of Wak-Wak)
+ * CHK: [Untaidake, the Cloud Keeper](http://magiccards.info/query?q=Untaidake, the Cloud Keeper)
+ * CMD: [Svogthos, the Restless Tomb](http://magiccards.info/query?q=Svogthos, the Restless Tomb)
+ * CNS: [Silent Arbiter](http://magiccards.info/query?q=Silent Arbiter)
+ * DD2: [Keldon Megaliths](http://magiccards.info/query?q=Keldon Megaliths)
+ * DD3: [Keldon Megaliths](http://magiccards.info/query?q=Keldon Megaliths)
+ * DDJ: [Svogthos, the Restless Tomb](http://magiccards.info/query?q=Svogthos, the Restless Tomb)
+ * DRK: [City of Shadows](http://magiccards.info/query?q=City of Shadows); [Mana Clash](http://magiccards.info/query?q=Mana Clash)
+ * DST: [Arcbound Crusher](http://magiccards.info/query?q=Arcbound Crusher)
+ * FEM: [Bottomless Vault](http://magiccards.info/query?q=Bottomless Vault); [Dwarven Hold](http://magiccards.info/query?q=Dwarven Hold); [Hollow Trees](http://magiccards.info/query?q=Hollow Trees); [Icatian Store](http://magiccards.info/query?q=Icatian Store); [Sand Silos](http://magiccards.info/query?q=Sand Silos)
+ * FUT: [Keldon Megaliths](http://magiccards.info/query?q=Keldon Megaliths)
+ * HML: [An-Havva Township](http://magiccards.info/query?q=An-Havva Township); [Aysen Abbey](http://magiccards.info/query?q=Aysen Abbey); [Castle Sengir](http://magiccards.info/query?q=Castle Sengir); [Koskun Keep](http://magiccards.info/query?q=Koskun Keep); [Wizards' School](http://magiccards.info/query?q=Wizards' School)
+ * HOP: [Arcbound Crusher](http://magiccards.info/query?q=Arcbound Crusher)
+ * ICE: [Land Cap](http://magiccards.info/query?q=Land Cap); [Lava Tubes](http://magiccards.info/query?q=Lava Tubes); [Mystic Remora](http://magiccards.info/query?q=Mystic Remora); [River Delta](http://magiccards.info/query?q=River Delta); [Timberline Ridge](http://magiccards.info/query?q=Timberline Ridge); [Veldt](http://magiccards.info/query?q=Veldt)
+ * JUD: [Cephalid Constable](http://magiccards.info/query?q=Cephalid Constable); [Nantuko Monastery](http://magiccards.info/query?q=Nantuko Monastery)
+ * LEG: [Urborg](http://magiccards.info/query?q=Urborg)
+ * LRW: [Makeshift Mannequin](http://magiccards.info/query?q=Makeshift Mannequin)
+ * ME3: [City of Shadows](http://magiccards.info/query?q=City of Shadows); [Urborg](http://magiccards.info/query?q=Urborg)
+ * ME4: [Elephant Graveyard](http://magiccards.info/query?q=Elephant Graveyard)
+ * MED: [Island of Wak-Wak](http://magiccards.info/query?q=Island of Wak-Wak); [Mystic Remora](http://magiccards.info/query?q=Mystic Remora)
+ * MMQ: [Fountain of Cho](http://magiccards.info/query?q=Fountain of Cho); [Henge of Ramos](http://magiccards.info/query?q=Henge of Ramos); [Mercadian Bazaar](http://magiccards.info/query?q=Mercadian Bazaar); [Rushwood Grove](http://magiccards.info/query?q=Rushwood Grove); [Saprazzan Cove](http://magiccards.info/query?q=Saprazzan Cove); [Subterranean Hangar](http://magiccards.info/query?q=Subterranean Hangar)
+ * MOR: [Primal Beyond](http://magiccards.info/query?q=Primal Beyond)
+ * MRD: [Tel-Jilad Stylus](http://magiccards.info/query?q=Tel-Jilad Stylus)
+ * NMS: [Rath's Edge](http://magiccards.info/query?q=Rath's Edge)
+ * ODY: [Chance Encounter](http://magiccards.info/query?q=Chance Encounter)
+ * ONS: [Feeding Frenzy](http://magiccards.info/query?q=Feeding Frenzy); [Seaside Haven](http://magiccards.info/query?q=Seaside Haven); [Starlit Sanctum](http://magiccards.info/query?q=Starlit Sanctum); [Unholy Grotto](http://magiccards.info/query?q=Unholy Grotto)
+ * PCY: [Wintermoon Mesa](http://magiccards.info/query?q=Wintermoon Mesa)
+ * PLC: [Life and Limb](http://magiccards.info/query?q=Life and Limb); [Vampiric Link](http://magiccards.info/query?q=Vampiric Link)
+ * PLS: [Forsaken City](http://magiccards.info/query?q=Forsaken City); [Meteor Crater](http://magiccards.info/query?q=Meteor Crater); [Terminal Moraine](http://magiccards.info/query?q=Terminal Moraine)
+ * POR: [Boiling Seas](http://magiccards.info/query?q=Boiling Seas)
+ * RAV: [Svogthos, the Restless Tomb](http://magiccards.info/query?q=Svogthos, the Restless Tomb)
+ * TOR: [Devastating Dreams](http://magiccards.info/query?q=Devastating Dreams)
+ * VIS: [Griffin Canyon](http://magiccards.info/query?q=Griffin Canyon)
+ * WTH: [Lotus Vale](http://magiccards.info/query?q=Lotus Vale); [Spinning Darkness](http://magiccards.info/query?q=Spinning Darkness)
 ### Release 1.4.0v1 (2015-05-24)
 
 **FIXES**
