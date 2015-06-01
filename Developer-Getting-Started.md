@@ -36,7 +36,7 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
 
-Read about the used tool on this page (take notice of the gen-card.pl sript in the Perl section).  
+Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
 Read the [Developer Notes](Developer-Notes).  
 Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
 Read about using [Code Templates](Code-Templates) to help you code cards.  
@@ -46,7 +46,7 @@ Read about using [Code Templates](Code-Templates) to help you code cards.
 
 MAGE is a [Maven](http://maven.apache.org/) project so it’s a good idea to have it. A guide on installing it can be found [here](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
 
-To run a Maven task just open up a console/terminal and go to the root of XMage (you'll see a pom.xml file there) and then type `mvn` and add any of the following parameters:  
+To run a Maven task, just open up a console/terminal, go to XMage's root (you'll see a pom.xml file there), type `mvn`, and add any of the following parameters:  
 `clean` <- cleans the project  
 `install` <- builds the project  
 `-DskipTests` <- skips the tests
@@ -55,7 +55,7 @@ For example, you can use the following command:
 `mvn clean install -DskipTests`
 
 ## Git
-This is the versioning tool we're using. You can get it from [here](http://git-scm.com/). If you aren't familiar with it here is a quick rundown.
+This is the versioning tool we're using. You can get it from [here](http://git-scm.com/). If you aren't familiar with it, here is a quick rundown.
 
 When cloning the repository you'll have a branch located on your PC. The commits you make will be on your local branch. If you want to send your changes to the server you have the following commands:  
 `fetch` <- it gets the latest changes, usually from the master branch (they aren't applied yet)  
