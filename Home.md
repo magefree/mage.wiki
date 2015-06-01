@@ -1,7 +1,7 @@
 ![XMage logo](https://github.com/magefree/mage/blob/master/Mage.Client/src/main/resources/label-xmage.png)
 # MAGE - Magic, Another Game Engine
 
-MAGE allows you to play magic against one or more online players or computer opponents. It includes full rules enforcement for **>8700** unique cards (11418 in all). Starting with Zendikar, all regular sets have all the cards implemented ([status in detail](http://ct-magefree.rhcloud.com/stats)).
+MAGE allows you to play Magic against one or more online players or computer opponents. It includes full rules enforcement for **>8700** unique cards (11418 in all). Starting with Zendikar, all regular sets have all the cards implemented ([status in detail](http://ct-magefree.rhcloud.com/stats)).
 
 There's at least one public server where you can play MAGE against other players. Apart from this, you can also host your own server to play against the AI and/or your friends.
 
@@ -10,7 +10,7 @@ You can visit the official MAGE forum [here](http://www.slightlymagic.net/forum/
 ## Features
 * Basic computer AI opponent available
 * Play either a two player duel or a multiplayer free-for-all game with up to 8 players
-* Two tournament types supported, which can be played with up to 16 players:
+* Two tournament types supported, which can be played with up to 16 players
  * Booster Draft (4-16)
  * Sealed (2-16)
 
