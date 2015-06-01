@@ -34,7 +34,7 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 
 
 ## Where to go from here
-A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find cards that are already implemented. If you finish the coding for cards, you can do a pull request to commit the new cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
+A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
 
 Read about the used tool on this page (take notice of the gen-card.pl sript in the Perl section).  
 Read the [Developer Notes](Developer-Notes).  
@@ -64,7 +64,7 @@ When cloning the repository you'll have a branch located on your PC. The commits
 `rebase <branch>` <- it applies your commits on top of the specified branch  
 `push` <- it pushes your commits to the server (master branch)
 
-To avoid merge commits you can use rebase. You use this when someone pushed changes to the server and you didn't have them locally when you commited. The GUI doesn't offer this feature so you'll have to use the Git bash. Here are the commands you'll have to execute one after the other to do it:  
+To avoid merge commits, you can use `rebase`. You use this when someone pushed changes to the server and you didn't have them locally when you commited. The GUI doesn't offer this feature, so you'll have to use the Git bash. Here are the commands you'll have to execute one after the other:  
 `git fetch origin`  
 `git rebase origin/master`
 
