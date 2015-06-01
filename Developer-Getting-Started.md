@@ -34,7 +34,7 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 
 
 ## Where to go from here
-A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. Best use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards that are already implemented. If you finish the coding for cards you can do a pull request to commit the new cards or fixes to the XMage main repository. We will take a look at your committed code and merge it – or give you some feedback on what should be changed.
+A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find cards that are already implemented. If you finish the coding for cards, you can do a pull request to commit the new cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
 
 Read about the used tool on this page (take notice of the gen-card.pl sript in the Perl section).  
 Read the [Developer Notes](Developer-Notes).  
@@ -68,13 +68,13 @@ To avoid merge commits you can use rebase. You use this when someone pushed chan
 `git fetch origin`  
 `git rebase origin/master`
 
-The first command fetches the latest changes from origin. The second command rewinds your changes, applies the fetched changes and then recommits your changes on top of the new branch head. If there were merges that couldn't be automatically resolved you'll still need to do them, but this is rarely necessary while working on XMage.
+The first command fetches the latest changes from origin. The second command rewinds your changes, applies the fetched changes, and then recommits your changes on top of the new branch head. If there were merges that couldn't be automatically resolved, you'll still need to do them; however, this is rarely necessary while working on XMage.
 
 ## Perl
 
 In the `Utils` directory from the `projects` root directory you'll find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager or copy it manually to `..\Perl\lib\Text\` and rename it to Template.pm). Please make sure to read the readme.txt. This file isn't large but contains very useful information. ([template.pm](http://perl.plover.com/Template/Template.txt))
 
-The script you should definitely be using from here is **gen-card.pl**. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window in your `/[your_project_dir]/utils/ directory` and start `gen-card.pl`. You'll be prompted to enter a card name. If you do, the scripts creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you "only" have to implement the abilities of the card.
+The script you should definitely be using from here is **gen-card.pl**. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window in your `/[your_project_dir]/utils/ directory` and start `gen-card.pl`. You'll be prompted to enter a card name. If you do, the script creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you only have to implement the abilities of the card.
 Don't forget to create a file named `author.txt` in which you write your username. This will be used for @author in the generated file.
 ## H2 Database
 XMage uses an H2 database in the client, server, and test project; it includes card and extension/set data to provide a faster access to the needed card data.
