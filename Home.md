@@ -8,8 +8,8 @@ There's at least one public server where you can play MAGE against other players
 You can visit the official MAGE forum [here](http://www.slightlymagic.net/forum/viewforum.php?f=70).
 
 ## Features
-* Basic computer AI opponent available.
-* Play either a two player duel or a multiplayer free-for-all game with up to 8 players.
+* Basic computer AI opponent available
+* Play either a two player duel or a multiplayer free-for-all game with up to 8 players
 * Two tournament types supported, which can be played with up to 16 players:
  * Booster Draft (4-16)
  * Sealed (2-16)
