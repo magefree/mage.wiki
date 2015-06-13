@@ -59,8 +59,9 @@ Grave Pact, Dictate of Erebos, Butcher of Malakir, Agent of the Fates, Tribute t
 * Recurring Insight - FIxed target handling.
 * Refraction Trap - Fixed a bunch of problems with that card.
 * Skarrgan Firebird - Fixed that the condtion check of the activated ability was inverted.
+* Soul Foundry - Fixed that the activation cost for the ability to put a copy of the imprinted card to the battlefield was calculated wrongly.
 * Sphinx Summoner - Fixed that the searched card was not revealed.
-* Soul Foundry - Fixed that the activation cost for the ability to put a copy of the imprinted card to the battlefield was calculated wrongly (fixes #1019).
+* Stromkirk Noble - Fixed missing tooltip text.
 * Tajuru Preserver - Fixed that also opponent was not able to sacrifice permants due to the effect.
 * Teferi, Mage of Zhalfir - Fixed that Flash was not given to cards in the libraray (so e.g. Mystical Teachings did not work for creatures that did not have Flash by itself).
 * The Mimeoplasm - Fixed that if a Mimeoplasm was copied (e.g. by Clone) that not the target copied by Mimeoplasm was copied but instead the Mimeoplasm itself.
