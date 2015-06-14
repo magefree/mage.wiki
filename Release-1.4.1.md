@@ -1,11 +1,11 @@
 ### Release 1.4.1v0 (2015-06-14)
 **ADDED FEATURES**
-* Country icon selectable on connection and shown in user list.
-* Option to start tables with an roll back option to the start of one the last turns if all players agree.
+* Country flag icon selectable on connection dialog and the country flag a user has selected is shown in the user list for each user.
+* Option to start matches and tournaments with a rollback option to rollback to the start of one the last turns (only if all players agree).
 * Option to disable the request if a player wants to set the order cards go to graveyard.
-* Option to not use mana already in the pool automatically.
-* Add lands dialog allows to select a set (within the limits of the event) the lands are taken from.
-* Add lands dialog can be used in the free deck edit mode.
+* Additional option to not use mana that is already in the mana pool automatically.
+* Add lands dialog allows now to select a set (within the limits of the event) the lands are taken from.
+* Add lands dialog can now also be used in the free deck edit mode to add lands to custom decks.
 
 **FIXES**
 * Added missing world enchantments rule.
