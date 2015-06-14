@@ -1,3 +1,7 @@
+### Release 1.4.1v1 (2015-06-14)
+**FIXES**
+* Fixed a problem of the client with the country flags causing severe graphical problems for the client UI.
+
 ### Release 1.4.1v0 (2015-06-14)
 **ADDED FEATURES**
 * Country flag icon selectable on connection dialog and the country flag a user has selected is shown in the user list for each user.
