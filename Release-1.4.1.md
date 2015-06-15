@@ -13,6 +13,7 @@
 ### Release 1.4.1v0 (2015-06-14)
 **ADDED FEATURES**
 * Country flag icon selectable on connection dialog and the country flag a user has selected is shown in the user list for each user.
+* The column order and column size of the user table are saved on program quit and resused on the next start.
 * Option to start matches and tournaments with a rollback option to rollback to the start of one the last turns (only if all players agree).
 * Option to disable the request if a player wants to set the order cards go to graveyard.
 * Additional option to not use mana that is already in the mana pool automatically (available from the context menu of the battlefield).
