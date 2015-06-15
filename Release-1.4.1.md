@@ -1,3 +1,11 @@
+### Release 1.4.1v2 (2015-06-15)
+**FIXES**
+* Fixed that by some effects that move permanents from battlefield to other zones, the object was not moved and was still on the battlefield but also shown in the target zone.
+
+**CARD SPECIFIC FIXES**
+* Searing Blaze - Fixed that damage was not raised to 3 if the controller played a land before.
+* Teferi, Mage of Zhalfir - Fixed that the flash ability was not applied to commander in command zone.
+
 ### Release 1.4.1v1 (2015-06-14)
 **FIXES**
 * Fixed a problem of the client with the country flags causing severe graphical problems for the client UI.
