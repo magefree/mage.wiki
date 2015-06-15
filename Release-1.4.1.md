@@ -7,7 +7,8 @@
 * Country flag icon selectable on connection dialog and the country flag a user has selected is shown in the user list for each user.
 * Option to start matches and tournaments with a rollback option to rollback to the start of one the last turns (only if all players agree).
 * Option to disable the request if a player wants to set the order cards go to graveyard.
-* Additional option to not use mana that is already in the mana pool automatically.
+* Additional option to not use mana that is already in the mana pool automatically (available from the context menu of the battlefield).
+* Optional warning if mana is still in your mana pool and you confirm priority with an empty stack. Default for this option is on. Can be adjusted in the preferences.
 * Add lands dialog allows now to select a set (within the limits of the event) the lands are taken from.
 * Add lands dialog can now also be used in the free deck edit mode to add lands to custom decks.
 
