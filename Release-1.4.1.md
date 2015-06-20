@@ -1,3 +1,58 @@
+### Release 1.4.1v3 (2015-06-20)
+**FIXES**
+* Fixed a bug that if a human player had to discard more cards than he had on hand, the game UI was blocked.
+* Splice on Arcane - Fixed that if a player used an alternate cost to cast the arcane spell (e.g. Nourishing Shoal) splice mana costs were also removed.
+* Fixed that abilities of copied permanents (e.g. Phyrexian Metamorph copying Harmonic Sliver) that gain abilities to other permanents were in some situations not correctly applied to that other permanents.
+* Kicker - Fixed that kicker did not work correctly if the kicker card did change zone again before kicker dependant ability resolved.
+* Fixed a bug that existing continuous effects were not applied before state based effects were checked.
+* Fixed that it was not possible to win by commander damage.
+
+**CARD SPECIFIC FIXES**
+* Bioshift - Fixed that always all counters were moved, the remove counter event was not fired and that the two targetes were handled as one target definition.
+* Descendants' Path - Fixed that it did not work with Chnagelling or Has all creature types abililities.
+* Dulcet Sirens - Added the missing tap cost.
+* Harbor Serpent - Fixed that the attack restriction did not work correctly.
+* Shifting Sky - Fixed not working color set effect.
+* Tectonic Edge - Fixed that the number of lands condition was checked as a sum of all opponents instead of a separate check for each opponent on its own.
+
+* Added cards (132):
+ * 10E: [Dreamborn Muse](http://magiccards.info/query?q=Dreamborn Muse); [Elvish Berserker](http://magiccards.info/query?q=Elvish Berserker)
+ * 2ED: [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
+ * 3ED: [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
+ * 4ED: [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces)
+ * 5ED: [Errantry](http://magiccards.info/query?q=Errantry); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Tarpan](http://magiccards.info/query?q=Tarpan)
+ * 9ED: [Elvish Berserker](http://magiccards.info/query?q=Elvish Berserker)
+ * ARC: [Fertilid](http://magiccards.info/query?q=Fertilid)
+ * ATQ: [Citanul Druid](http://magiccards.info/query?q=Citanul Druid); [Citanul Druid](http://magiccards.info/query?q=Citanul Druid); [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet); [Staff of Zegon](http://magiccards.info/query?q=Staff of Zegon); [Staff of Zegon](http://magiccards.info/query?q=Staff of Zegon)
+ * CMD: [Dreamborn Muse](http://magiccards.info/query?q=Dreamborn Muse); [Fertilid](http://magiccards.info/query?q=Fertilid); [Soul Snare](http://magiccards.info/query?q=Soul Snare)
+ * DIS: [Pain Magnification](http://magiccards.info/query?q=Pain Magnification)
+ * DST: [Greater Harvester](http://magiccards.info/query?q=Greater Harvester)
+ * EXO: [Elvish Berserker](http://magiccards.info/query?q=Elvish Berserker)
+ * FUT: [Llanowar Empath](http://magiccards.info/query?q=Llanowar Empath)
+ * HML: [Serra Aviary](http://magiccards.info/query?q=Serra Aviary); [Serra Aviary](http://magiccards.info/query?q=Serra Aviary)
+ * HOP: [Fertilid](http://magiccards.info/query?q=Fertilid); [Living Hive](http://magiccards.info/query?q=Living Hive)
+ * ICE: [Errantry](http://magiccards.info/query?q=Errantry); [Tarpan](http://magiccards.info/query?q=Tarpan)
+ * LEA: [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
+ * LEB: [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
+ * LEG: [Acid Rain](http://magiccards.info/query?q=Acid Rain); [Acid Rain](http://magiccards.info/query?q=Acid Rain); [Horn of Deafening](http://magiccards.info/query?q=Horn of Deafening); [Horn of Deafening](http://magiccards.info/query?q=Horn of Deafening)
+ * LGN: [Dreamborn Muse](http://magiccards.info/query?q=Dreamborn Muse)
+ * LRW: [Aquitect's Will](http://magiccards.info/query?q=Aquitect's Will)
+ * ME2: [Errantry](http://magiccards.info/query?q=Errantry)
+ * ME4: [Acid Rain](http://magiccards.info/query?q=Acid Rain); [Acid Rain](http://magiccards.info/query?q=Acid Rain); [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Citanul Druid](http://magiccards.info/query?q=Citanul Druid); [Citanul Druid](http://magiccards.info/query?q=Citanul Druid); [Cloud Dragon](http://magiccards.info/query?q=Cloud Dragon); [Cloud Dragon](http://magiccards.info/query?q=Cloud Dragon); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest); [Horn of Deafening](http://magiccards.info/query?q=Horn of Deafening); [Horn of Deafening](http://magiccards.info/query?q=Horn of Deafening); [Ironhoof Ox](http://magiccards.info/query?q=Ironhoof Ox); [Ironhoof Ox](http://magiccards.info/query?q=Ironhoof Ox); [Lava Flow](http://magiccards.info/query?q=Lava Flow); [Lava Flow](http://magiccards.info/query?q=Lava Flow); [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Serra Aviary](http://magiccards.info/query?q=Serra Aviary); [Serra Aviary](http://magiccards.info/query?q=Serra Aviary); [Staff of Zegon](http://magiccards.info/query?q=Staff of Zegon); [Staff of Zegon](http://magiccards.info/query?q=Staff of Zegon)
+ * MED: [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet)
+ * MIR: [Harbinger of Night](http://magiccards.info/query?q=Harbinger of Night); [Kaervek's Torch](http://magiccards.info/query?q=Kaervek's Torch)
+ * MOR: [Fertilid](http://magiccards.info/query?q=Fertilid)
+ * MRD: [Betrayal of Flesh](http://magiccards.info/query?q=Betrayal of Flesh); [Living Hive](http://magiccards.info/query?q=Living Hive)
+ * NMS: [Flowstone Overseer](http://magiccards.info/query?q=Flowstone Overseer); [Rootwater Thief](http://magiccards.info/query?q=Rootwater Thief)
+ * ORI: [Avaricious Dragon](http://magiccards.info/query?q=Avaricious Dragon); [Chandra's Ignition](http://magiccards.info/query?q=Chandra's Ignition); [Conclave Naturalists](http://magiccards.info/query?q=Conclave Naturalists); [Gideon, Battle-Forged](http://magiccards.info/query?q=Gideon, Battle-Forged); [Grasp of the Hieromancer](http://magiccards.info/query?q=Grasp of the Hieromancer); [Heavy Infantry](http://magiccards.info/query?q=Heavy Infantry); [Hixus, Prison Warden](http://magiccards.info/query?q=Hixus, Prison Warden); [Kytheon, Hero of Akros](http://magiccards.info/query?q=Kytheon, Hero of Akros); [Mantle of Webs](http://magiccards.info/query?q=Mantle of Webs); [Nissa, Sage Animist](http://magiccards.info/query?q=Nissa, Sage Animist); [Nissa, Vastwood Seer](http://magiccards.info/query?q=Nissa, Vastwood Seer); [Sentinel of the Eternal Watch](http://magiccards.info/query?q=Sentinel of the Eternal Watch); [Veteran's Sidearm](http://magiccards.info/query?q=Veteran's Sidearm)
+ * PLC: [Ana Battlemage](http://magiccards.info/query?q=Ana Battlemage); [Ovinize](http://magiccards.info/query?q=Ovinize)
+ * PO2: [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Ironhoof Ox](http://magiccards.info/query?q=Ironhoof Ox); [Ironhoof Ox](http://magiccards.info/query?q=Ironhoof Ox)
+ * POR: [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Bee Sting](http://magiccards.info/query?q=Bee Sting); [Cloud Dragon](http://magiccards.info/query?q=Cloud Dragon); [Cloud Dragon](http://magiccards.info/query?q=Cloud Dragon); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest); [Lava Flow](http://magiccards.info/query?q=Lava Flow); [Lava Flow](http://magiccards.info/query?q=Lava Flow)
+ * S99: [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Alluring Scent](http://magiccards.info/query?q=Alluring Scent); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest); [Fire Tempest](http://magiccards.info/query?q=Fire Tempest)
+ * TSP: [Sengir Nosferatu](http://magiccards.info/query?q=Sengir Nosferatu); [Sprite Noble](http://magiccards.info/query?q=Sprite Noble)
+ * USG: [Humble](http://magiccards.info/query?q=Humble)
+ * VMA: [Kaervek's Torch](http://magiccards.info/query?q=Kaervek's Torch)
+
 ### Release 1.4.1v2 (2015-06-15)
 **FIXES**
 * Fixed that by some effects that move permanents from battlefield to other zones, the object was not moved and was still on the battlefield but also shown in the target zone.
