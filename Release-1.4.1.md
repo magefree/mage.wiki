@@ -15,7 +15,7 @@
 * Shifting Sky - Fixed not working color set effect.
 * Tectonic Edge - Fixed that the number of lands condition was checked as a sum of all opponents instead of a separate check for each opponent on its own.
 
-* Added cards (132):
+**Added cards (132)**
  * 10E: [Dreamborn Muse](http://magiccards.info/query?q=Dreamborn Muse); [Elvish Berserker](http://magiccards.info/query?q=Elvish Berserker)
  * 2ED: [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
  * 3ED: [Onulet](http://magiccards.info/query?q=Onulet); [Onulet](http://magiccards.info/query?q=Onulet); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Phantasmal Forces](http://magiccards.info/query?q=Phantasmal Forces); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll); [Sedge Troll](http://magiccards.info/query?q=Sedge Troll)
