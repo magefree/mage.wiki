@@ -30,6 +30,7 @@
 * Aerie Mystics - Fixed wrong toughness value.
 * Ambush Commander - Fixed that it was animating each player's Forests instead of just your own.
 * Animate Dead - Fixed that the target card in graveyard was not handled correct, if the Animate Dead reentered the Battlefield(e.g. with Worldgorger Dragon combo).
+* Corpseweft - Fixed that the created token was not black.
 * Daxos of Meletis - Fixed that the mana as thought ability did not work. Fixed that a instant could also be cast from other players.
 * Delaying Shield - Fixed that always only 1 counter was removed but all had to be paid.
 * Dirty Wererat - Fixed the not working regenerate ability.
