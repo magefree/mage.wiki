@@ -9,6 +9,8 @@
 * Tournament player grid - Added player flag to the grid. Order and width of columns are saved and restored now.
 * Avatar in game shows now the player flag.
 * The dialog zone with the buttons shows now more often the source name that requests a target or decision. Also if the area is not wide enough to show the complete text of an ability to use a tooltip is created that shows the complete text.
+* A new draft tournament format called "Random" booster draft was added. You can add any number of sets and all boosters for the tournament are selected from the chosen sets by random. So all players can start with a boosters from a different expansions in each draft round.
+* The MTGO Holiday Cube 2015 was added.
 
 
 **FIXES**
