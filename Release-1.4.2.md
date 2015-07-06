@@ -1,3 +1,26 @@
+### Release 1.4.2v1 (2015-07-06)
+
+**FIXES**
+
+* Fixed a bug about must be blocked requirement forcing the blocker to block multiple attackers locking the game.
+* Renown - Fixed that it did not work correctly to renown a creature that changed zone after it was already renown.
+* Menace Fixed that it was a singleton class, what causes the crashs on the public server and it shouldn't be a singleton anyway.
+
+**CARD SPECIFIC FIXES**
+
+* Cruel Revival - Fixed wrong rarity.
+* Ensoul Artifact - Fixed not giving P/T to the target artifact.
+* Erebos's Titan - Fixed that the ability triggers from graveyard instead from battlefield.
+* Darksteel Mutation - Fixed that also the color of the enchanted creature was removed.
+* Lignify - Fixed that also the color of the enchanted creature was removed.
+* Nissa's Pilgrimage - Fixed a bug that the search library dialog was not shown.
+* Relic Seeker - Fixed wrong rarity.
+* Topan Freeblade - Added missing Vigilance.
+* Volcanic Rambler - Fixed wrong tap activation cost.
+* Wild Instincts - Fixed that it did not apply the boost before the fight.
+
+**ADDED CARDS (???)**
+
 ### Release 1.4.2v0 (2015-07-03)
 
 **ADDED FEATURES**
