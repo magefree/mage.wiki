@@ -32,7 +32,22 @@
 * Undead Servant - Fixed tooltip text.
 * Willbreaker - Fixed that it didn't trigger when targeted by abilities.
 
-**ADDED CARDS (?)**
+**ADDED CARDS (48)**
+ * APC: [Dragon Arch](http://magiccards.info/query?q=Dragon Arch); [Dwarven Patrol](http://magiccards.info/query?q=Dwarven Patrol); [Haunted Angel](http://magiccards.info/query?q=Haunted Angel); [Minotaur Illusionist](http://magiccards.info/query?q=Minotaur Illusionist); [Necravolver](http://magiccards.info/query?q=Necravolver); [Planar Despair](http://magiccards.info/query?q=Planar Despair); [Rakavolver](http://magiccards.info/query?q=Rakavolver); [Strength of Night](http://magiccards.info/query?q=Strength of Night); [Yavimaya's Embrace](http://magiccards.info/query?q=Yavimaya's Embrace)
+ * CNS: [Barbed Shocker](http://magiccards.info/query?q=Barbed Shocker); [Rout](http://magiccards.info/query?q=Rout)
+ * DDJ: [Twilight's Call](http://magiccards.info/query?q=Twilight's Call)
+ * INV: [Armored Guardian](http://magiccards.info/query?q=Armored Guardian); [Blind Seer](http://magiccards.info/query?q=Blind Seer); [Blinding Light](http://magiccards.info/query?q=Blinding Light); [Breaking Wave](http://magiccards.info/query?q=Breaking Wave); [Callous Giant](http://magiccards.info/query?q=Callous Giant); [Ghitu Fire](http://magiccards.info/query?q=Ghitu Fire); [Rout](http://magiccards.info/query?q=Rout); [Samite Archer](http://magiccards.info/query?q=Samite Archer); [Saproling Symbiosis](http://magiccards.info/query?q=Saproling Symbiosis); [Tek](http://magiccards.info/query?q=Tek); [Twilight's Call](http://magiccards.info/query?q=Twilight's Call); [Voracious Cobra](http://magiccards.info/query?q=Voracious Cobra); [Wallop](http://magiccards.info/query?q=Wallop)
+ * MIR: [Blinding Light](http://magiccards.info/query?q=Blinding Light)
+ * ONS: [Cabal Slaver](http://magiccards.info/query?q=Cabal Slaver)
+ * PLS: [Bog Down](http://magiccards.info/query?q=Bog Down); [Deadapult](http://magiccards.info/query?q=Deadapult); [Falling Timber](http://magiccards.info/query?q=Falling Timber); [Lashknife Barrier](http://magiccards.info/query?q=Lashknife Barrier); [Magma Burst](http://magiccards.info/query?q=Magma Burst); [Nightscape Battlemage](http://magiccards.info/query?q=Nightscape Battlemage); [Pollen Remedy](http://magiccards.info/query?q=Pollen Remedy); [Questing Phelddagrif](http://magiccards.info/query?q=Questing Phelddagrif)
+ * POR: [Blinding Light](http://magiccards.info/query?q=Blinding Light)
+ * PTC: [Questing Phelddagrif](http://magiccards.info/query?q=Questing Phelddagrif)
+ * RAV: [Dryad's Caress](http://magiccards.info/query?q=Dryad's Caress); [Golgari Germination](http://magiccards.info/query?q=Golgari Germination); [Hour of Reckoning](http://magiccards.info/query?q=Hour of Reckoning); [Seed Spark](http://magiccards.info/query?q=Seed Spark); [Stone-Seeder Hierophant](http://magiccards.info/query?q=Stone-Seeder Hierophant)
+ * S99: [Blinding Light](http://magiccards.info/query?q=Blinding Light)
+ * TMP: [Shocker](http://magiccards.info/query?q=Shocker)
+ * TSP: [Barbed Shocker](http://magiccards.info/query?q=Barbed Shocker); [Mwonvuli Acid-Moss](http://magiccards.info/query?q=Mwonvuli Acid-Moss); [Mwonvuli Acid-Moss](http://magiccards.info/query?q=Mwonvuli Acid-Moss)
+ * WTH: [Harvest Wurm](http://magiccards.info/query?q=Harvest Wurm)
+
 
 ### Release 1.4.2v1 (2015-07-06)
 
