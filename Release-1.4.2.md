@@ -1,3 +1,39 @@
+### Release 1.4.2v2 (2015-07-09)
+
+**FIXES**
+* Dash - Fixed that the creature was returned to hand from dash also if it left battlefield before.
+* Fixed wrong text (was monstrous) of becomes renown triggered ability.
+* Renown - Fixed name of active status to be renowned.
+* Fixed that end turn effects (e.g. Day's Undoing) did not remove triggered abilities waiting to go onto the stack.
+* Kicker - Fixed that kicked status was not correctly checked, if a spell with kicker was cast again.
+* Fixed that permanents that became creatures are not removed from combat if the creature making effect is removed during combat.
+* Fixed a bug that prevented that the width of connection column in user list was restored.
+* Fixed wrong card numbers of Origins cards that prevented that this cards were used in drafts/sealed Origins tornaments.
+* Fixed client handling of Phyrexian mana showing "pay 2 life" button to often.
+* Overhaul and fix of random deck generation (thanks to Simown).
+
+**CARD SPECIFIC FIXES**
+
+* Angel of Serenity - Fixed that the exiled cards did not return when the Angel left the battlefield.
+* Chandra's Ignition - Fix wrong source of damage for the spell.
+* Dark Dabbling - Fixed the missing card draw effect.
+* Dark Dabbling - Fixed wrong regenerate handling.
+* Enshrouding Mist - Fixed that the target creature was not untapped if renowned.
+* Erebos's Titan - Fix the indestructibility condition not working correctly.
+* Infectious Bloodlust - Fixed wrong boost value and that haste was given to the enchnated creature.
+* Liliana, Heretical Healer - Fixed that she was exiled and transformed even if no longer on the battlefield as the effect resolved.
+* Liliana, Heretical Healer - Fixed that the Zombie token was not created if Liliana was exiled by her effect.
+* Mistmeadow Witch - Fixed the unexpected tap source cost.
+* Moltensteel Dragon - Fixed missing flying ability.
+* Necromantic Summons - Fixed that it could only target the controller's graveyard.
+* Oona's Blackguard - Fixed subtype change not takinng changeling or is all creature types into account.
+* Talent of the Telepath - Fixed that the revealed cards did not always go to graveyard.
+* Tragic Arrogance - Fixed letting you choose permanents of the wrong player.
+* Undead Servant - Fixed tooltip text.
+* Willbreaker - Fixed that it didn't trigger when targeted by abilities.
+
+**ADDED CARDS (?)**
+
 ### Release 1.4.2v1 (2015-07-06)
 
 **FIXES**
