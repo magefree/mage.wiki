@@ -1,6 +1,53 @@
 ### Release 1.4.2v2 (2015-07-09)
 
 **FIXES**
+* Fixed possible null pointer exception during combat (caused server crash 2015-07-12).
+* Some fixes/improvements to generation of available mana.
+* Fixed a problem that triggered abilities of created tokens were not removed properly if the token left has left the battlefield.
+* Fixed for some cards that allow to play the top card of a players library that it also was possible to play the top card of other players libraries if the card was revealed (Magus of the Future, Future Sight, Melek, Izzet Paragon, Courser of Kruphix, Garruk's Horde, Oracle of Mul Daya).
+* Fixed that the transform planeswalkers did not return from exile under owner's control but under previous controller's control.
+* Fixed that name of face down cards were unintended shown while moving effect is on the stack (Necropotence).
+
+**CARD SPECIFIC FIXES**
+* Blood-Cursed Knight - Fixed tooltip text.
+* Descent of the Dragons: Fixed that not all affected creatures were destroy first and then the tokens created.
+* Embermaw Hellion - Fixed that its abilities did not affect token permanents.
+* Gideon's Phalanx - Fixed that the spell mastery condition is only checked once during resolution of the spell.
+* Gilt-Leaf Winnower - Fixed that the triggered ability was not optional.
+* Hixus, Prison Warden - Fixed that the triggered ability did not exile the creature.
+* Hobble - Fixed the not working last ability of Hobble.
+* Jace, Telepath Unbound - Fixed that the planeswalker was colorless instead of blue.
+* Kytheon's Tactics - Fixed that the spell mastery condition is only checked once during resolution of the spell.
+* Liliana, Defiant Necromancer - Fixed that the emblem did not trigger (fixes #1110).
+* March of Souls: Fixed that not all affected creatures were destroy first and then the tokens created.
+* Necromantic Summons - Fix the tooltip text.
+* Send to Sleep - Fixed that the spell mastery condition is only checked once during resolution of the spell.
+* Sigil of Valor - Fixed wrong trigger condition.
+* The Abyss - Fixed non conform target handling.
+* The Great Aurora - Fixed exception error when spell resolves.
+* Thundersong Trumpeter - Fix that its ability did not prevent attacking.
+* Tok-Tok, Volcano Born - Fixed that its abilities did not affect token permanents.
+* Whip of Erebos - Fixed that the exile effect also exiled the target if it meanwhile went to exile and returned.
+* Zurgo Helmsmasher - Fixed a bug that could happen if Zurgo is used as commander.
+
+**ADDED CARDS (40)**
+ * APC: [Desolation Giant](http://magiccards.info/query?q=Desolation Giant); [Fervent Charge](http://magiccards.info/query?q=Fervent Charge); [Shield of Duty and Reason](http://magiccards.info/query?q=Shield of Duty and Reason)
+ * DDJ: [Golgari Germination](http://magiccards.info/query?q=Golgari Germination)
+ * DIS: [Enemy of the Guildpact](http://magiccards.info/query?q=Enemy of the Guildpact); [Govern the Guildless](http://magiccards.info/query?q=Govern the Guildless); [Plumes of Peace](http://magiccards.info/query?q=Plumes of Peace); [Shielding Plax](http://magiccards.info/query?q=Shielding Plax); [Skullmead Cauldron](http://magiccards.info/query?q=Skullmead Cauldron); [Soulsworn Jury](http://magiccards.info/query?q=Soulsworn Jury); [Sprouting Phytohydra](http://magiccards.info/query?q=Sprouting Phytohydra); [Transguild Courier](http://magiccards.info/query?q=Transguild Courier); [Twinstrike](http://magiccards.info/query?q=Twinstrike)
+ * INV: [Bind](http://magiccards.info/query?q=Bind); [Crosis, the Purger](http://magiccards.info/query?q=Crosis, the Purger); [Phyrexian Infiltrator](http://magiccards.info/query?q=Phyrexian Infiltrator); [Pouncing Kavu](http://magiccards.info/query?q=Pouncing Kavu); [Vicious Kavu](http://magiccards.info/query?q=Vicious Kavu); [Vile Consumption](http://magiccards.info/query?q=Vile Consumption); [Vodalian Hypnotist](http://magiccards.info/query?q=Vodalian Hypnotist); [Vodalian Serpent](http://magiccards.info/query?q=Vodalian Serpent)
+ * MMQ: [Black Market](http://magiccards.info/query?q=Black Market); [Hoodwink](http://magiccards.info/query?q=Hoodwink); [Thwart](http://magiccards.info/query?q=Thwart)
+ * PD3: [Crosis, the Purger](http://magiccards.info/query?q=Crosis, the Purger)
+ * PLS: [Hobble](http://magiccards.info/query?q=Hobble); [Keldon Mantle](http://magiccards.info/query?q=Keldon Mantle); [Sisay's Ingenuity](http://magiccards.info/query?q=Sisay's Ingenuity)
+ * SCG: [Carbonize](http://magiccards.info/query?q=Carbonize); [Wipe Clean](http://magiccards.info/query?q=Wipe Clean)
+ * TOR: [Cabal Surgeon](http://magiccards.info/query?q=Cabal Surgeon)
+ * TSB: [Desolation Giant](http://magiccards.info/query?q=Desolation Giant)
+ * UDS: [Mask of Law and Grace](http://magiccards.info/query?q=Mask of Law and Grace)
+ * V15: [Akroma, Angel of Fury](http://magiccards.info/query?q=Akroma, Angel of Fury); [Akroma, Angel of Wrath](http://magiccards.info/query?q=Akroma, Angel of Wrath)
+ * WTH: [Haunting Misery](http://magiccards.info/query?q=Haunting Misery)
+
+### Release 1.4.2v2 (2015-07-09)
+
+**FIXES**
 * Dash - Fixed that the creature was returned to hand from dash also if it left battlefield before.
 * Fixed wrong text (was monstrous) of becomes renown triggered ability.
 * Renown - Fixed name of active status to be renowned.
