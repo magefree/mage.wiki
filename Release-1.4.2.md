@@ -1,4 +1,4 @@
-### Release 1.4.2v2 (2015-07-09)
+### Release 1.4.2v3 (2015-07-15)
 
 **FIXES**
 * Fixed possible null pointer exception during combat (caused server crash 2015-07-12).
