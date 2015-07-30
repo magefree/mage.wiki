@@ -75,7 +75,7 @@ The first command fetches the latest changes from origin. The second command rew
 In the `Utils` directory from the `projects` root directory you'll find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager or copy it manually to `..\Perl\lib\Text\` and rename it to Template.pm). Please make sure to read the readme.txt. This file isn't large but contains very useful information. ([template.pm](http://perl.plover.com/Template/Template.txt))
 
 The script you should definitely be using from here is **gen-card.pl**. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window in your `/[your_project_dir]/utils/ directory` and start `gen-card.pl`. You'll be prompted to enter a card name. If you do, the script creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you only have to implement the abilities of the card.
-Don't forget to create a file named `author.txt` in which you write your username. This will be used for @author in the generated file.
+Don't forget to create a file named `author.txt` in the "..\mage\Utils\" directory in which you only write your username. This will be used for @author in the generated file.
 ## H2 Database
 XMage uses an H2 database in the client, server, and test project; it includes card and extension/set data to provide a faster access to the needed card data.
 If don't you see a newly implemented card after building the needed projects, it's probably because the card is not added to the client H2 db. The deck editor works with the H2 client db to show the included cards.
