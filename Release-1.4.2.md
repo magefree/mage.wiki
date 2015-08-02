@@ -1,3 +1,73 @@
+### Release 1.4.2v5 (2015-08-02)
+
+**ADDED Features**
+* Added Historic Standard format (http://www.mtgsalvation.com/forums/the-game/casual-related-formats/homebrew-variant-formats/508941-format-historic-standard).
+* Added Super Standard format
+
+**FIXES**
+* Fixed that commander mana replacement effect did wrong mana replacements if additional mana was produced from abilities of opponents.
+* Fixed weird replacement effects showing from other games.
+* Fixed a bug of ConditionalTriggeredAbility if the ability triggered multiple times at the same time.
+* Rollback - Fixed that UI is locked after a accepted rollback request.
+
+**CARD SPECIFIC FIXES**
+* Artificer's Epiphany - Fixed tooltip text.
+* Celestial Mantle - Fixed that it incorrectly untapped all of its owners lands.
+* Dead Reckoning - Fixed that source of damage was not set correctly.
+* Deathforge Shaman - Fixed bug that rollbacks game if multikicker is used.
+* Dreadwing - Fixed wrong activation cost and tooltip text.
+* Kalitas, Bloodchief of Ghet - Added missing Legendary supertype.
+* Meddling Mage - Fixed that it incorrectly prevented copies of spells (e.g. Isochron Scepter) from being put on the stack.
+* Norin the Wary - Fixed that it also returned from commandzone if put there from commander replament effect.
+* Orbs of Warding - Fixed possible null pointer exception.
+* Primal Clay, Primal Plasma - Fixed enters the battlefield type choose handling.
+* Recurring Nightmare - Fixed that permanents instead of creatures could be sacrificed to activate the ability.
+* Sekki, Seasons' Guide - Fixed that it wrongly returned to hand instead to battlefield.
+* Stranglehold - Fixed the not working abilities.**CARD SPECIFIC FIXES**
+
+* Added cards (86):
+ * 2ED: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * 3ED: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * 4ED: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * 5ED: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * 8ED: [Brass Herald](http://magiccards.info/query?q=Brass Herald); [Warped Devotion](http://magiccards.info/query?q=Warped Devotion)
+ * APC: [Brass Herald](http://magiccards.info/query?q=Brass Herald); [Divine Light](http://magiccards.info/query?q=Divine Light); [Dodecapod](http://magiccards.info/query?q=Dodecapod); [Grave Defiler](http://magiccards.info/query?q=Grave Defiler); [Illuminate](http://magiccards.info/query?q=Illuminate); [Putrid Warrior](http://magiccards.info/query?q=Putrid Warrior); [Squee's Revenge](http://magiccards.info/query?q=Squee's Revenge); [Tidal Courier](http://magiccards.info/query?q=Tidal Courier); [Tundra Kavu](http://magiccards.info/query?q=Tundra Kavu); [Vodalian Mystic](http://magiccards.info/query?q=Vodalian Mystic)
+ * CMD: [Spurnmage Advocate](http://magiccards.info/query?q=Spurnmage Advocate); [Tariel, Reckoner of Souls](http://magiccards.info/query?q=Tariel, Reckoner of Souls); [Zedruu the Greathearted](http://magiccards.info/query?q=Zedruu the Greathearted)
+ * CNS: [Selvala, Explorer Returned](http://magiccards.info/query?q=Selvala, Explorer Returned)
+ * CSP: [Surging Dementia](http://magiccards.info/query?q=Surging Dementia); [Thrumming Stone](http://magiccards.info/query?q=Thrumming Stone); [Wall of Shards](http://magiccards.info/query?q=Wall of Shards)
+ * DDI: [AEther Membrane](http://magiccards.info/query?q=AEther Membrane)
+ * DDJ: [Gleancrawler](http://magiccards.info/query?q=Gleancrawler)
+ * DDO: [Gustcloak Savior](http://magiccards.info/query?q=Gustcloak Savior)
+ * DIS: [Haazda Shield Mate](http://magiccards.info/query?q=Haazda Shield Mate)
+ * DST: [Eater of Days](http://magiccards.info/query?q=Eater of Days); [Vulshok War Boar](http://magiccards.info/query?q=Vulshok War Boar)
+ * EXO: [Theft of Dreams](http://magiccards.info/query?q=Theft of Dreams)
+ * FEM: [Rainbow Vale](http://magiccards.info/query?q=Rainbow Vale)
+ * INV: [Alabaster Leech](http://magiccards.info/query?q=Alabaster Leech); [Andradite Leech](http://magiccards.info/query?q=Andradite Leech); [Jade Leech](http://magiccards.info/query?q=Jade Leech); [Juntu Stakes](http://magiccards.info/query?q=Juntu Stakes); [Overload](http://magiccards.info/query?q=Overload); [Ruby Leech](http://magiccards.info/query?q=Ruby Leech); [Sapphire Leech](http://magiccards.info/query?q=Sapphire Leech); [Scorching Lava](http://magiccards.info/query?q=Scorching Lava); [Seer's Vision](http://magiccards.info/query?q=Seer's Vision); [Urborg Phantom](http://magiccards.info/query?q=Urborg Phantom); [Winnow](http://magiccards.info/query?q=Winnow)
+ * JUD: [Spurnmage Advocate](http://magiccards.info/query?q=Spurnmage Advocate)
+ * LEA: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * LEB: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
+ * LEG: [Mold Demon](http://magiccards.info/query?q=Mold Demon); [Revelation](http://magiccards.info/query?q=Revelation)
+ * ME4: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary); [Theft of Dreams](http://magiccards.info/query?q=Theft of Dreams)
+ * MED: [Rainbow Vale](http://magiccards.info/query?q=Rainbow Vale)
+ * MMQ: [Cho-Arrim Alchemist](http://magiccards.info/query?q=Cho-Arrim Alchemist); [Righteous Aura](http://magiccards.info/query?q=Righteous Aura)
+ * MRD: [Nim Devourer](http://magiccards.info/query?q=Nim Devourer)
+ * NMS: [Wandering Eye](http://magiccards.info/query?q=Wandering Eye)
+ * ONS: [Cabal Executioner](http://magiccards.info/query?q=Cabal Executioner); [Gustcloak Savior](http://magiccards.info/query?q=Gustcloak Savior)
+ * PLC: [AEther Membrane](http://magiccards.info/query?q=AEther Membrane)
+ * PLS: [Destructive Flow](http://magiccards.info/query?q=Destructive Flow); [Radiant Kavu](http://magiccards.info/query?q=Radiant Kavu); [Warped Devotion](http://magiccards.info/query?q=Warped Devotion)
+ * PO2: [Theft of Dreams](http://magiccards.info/query?q=Theft of Dreams)
+ * POR: [Plant Elemental](http://magiccards.info/query?q=Plant Elemental); [Theft of Dreams](http://magiccards.info/query?q=Theft of Dreams)
+ * PTC: [Gleancrawler](http://magiccards.info/query?q=Gleancrawler)
+ * PTK: [Deception](http://magiccards.info/query?q=Deception)
+ * RAV: [Blockbuster](http://magiccards.info/query?q=Blockbuster); [Gleancrawler](http://magiccards.info/query?q=Gleancrawler); [Stoneshaker Shaman](http://magiccards.info/query?q=Stoneshaker Shaman)
+ * STH: [Awakening](http://magiccards.info/query?q=Awakening)
+ * TMP: [Invulnerability](http://magiccards.info/query?q=Invulnerability); [Servant of Volrath](http://magiccards.info/query?q=Servant of Volrath); [Worthy Cause](http://magiccards.info/query?q=Worthy Cause)
+ * TSB: [Dodecapod](http://magiccards.info/query?q=Dodecapod)
+ * TSP: [Foriysian Totem](http://magiccards.info/query?q=Foriysian Totem)
+ * VIS: [Righteous Aura](http://magiccards.info/query?q=Righteous Aura)
+ * VMA: [Selvala, Explorer Returned](http://magiccards.info/query?q=Selvala, Explorer Returned)
+ * WTH: [Rogue Elephant](http://magiccards.info/query?q=Rogue Elephant); [Tendrils of Despair](http://magiccards.info/query?q=Tendrils of Despair)
+
 ### Release 1.4.2v4 (2015-07-25)
 
 **ADDED Features**
