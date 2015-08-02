@@ -23,7 +23,7 @@
 * Primal Clay, Primal Plasma - Fixed enters the battlefield type choose handling.
 * Recurring Nightmare - Fixed that permanents instead of creatures could be sacrificed to activate the ability.
 * Sekki, Seasons' Guide - Fixed that it wrongly returned to hand instead to battlefield.
-* Stranglehold - Fixed the not working abilities.**CARD SPECIFIC FIXES**
+* Stranglehold - Fixed the not working abilities.
 
 * Added cards (86):
  * 2ED: [Island Sanctuary](http://magiccards.info/query?q=Island Sanctuary)
