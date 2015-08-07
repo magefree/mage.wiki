@@ -3,6 +3,7 @@
 **ADDED Features**
 * Cards for cube tournaments are prefered taken from regular core or expansion sets.
 * Flag and name shown on player avatar rearranged. Added tooltip text to player avatar.
+* Added hundreds of old standard decks as example decks (thanks to Cachexia).
 
 **FIXES**
 * Fixed a bug that prevented that cards from Classic Six Edition were shown in mage.
