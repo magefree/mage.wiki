@@ -6,7 +6,7 @@
 **CARD SPECIFIC FIXES**
 * Taniwha - Fixed wrong mana costs.
 
-* Added cards (139):
+** Added cards (139)**
  * WTH: [Arctic Wolves](http://magiccards.info/query?q=Arctic Wolves); [Duskrider Falcon](http://magiccards.info/query?q=Duskrider Falcon)
  * PCY: [Darba](http://magiccards.info/query?q=Darba); [Whipstitched Zombie](http://magiccards.info/query?q=Whipstitched Zombie)
  * PTK: [Barbarian General](http://magiccards.info/query?q=Barbarian General); [Lady Zhurong, Warrior Queen](http://magiccards.info/query?q=Lady Zhurong, Warrior Queen); [Lu Meng, Wu General](http://magiccards.info/query?q=Lu Meng, Wu General); [Shu Cavalry](http://magiccards.info/query?q=Shu Cavalry); [Shu Elite Companions](http://magiccards.info/query?q=Shu Elite Companions); [Shu General](http://magiccards.info/query?q=Shu General); [Wei Elite Companions](http://magiccards.info/query?q=Wei Elite Companions); [Wei Scout](http://magiccards.info/query?q=Wei Scout); [Wei Strike Force](http://magiccards.info/query?q=Wei Strike Force); [Wu Elite Cavalry](http://magiccards.info/query?q=Wu Elite Cavalry); [Wu Light Cavalry](http://magiccards.info/query?q=Wu Light Cavalry); [Yellow Scarves Cavalry](http://magiccards.info/query?q=Yellow Scarves Cavalry); [Yellow Scarves General](http://magiccards.info/query?q=Yellow Scarves General); [Zhang Fei, Fierce Warrior](http://magiccards.info/query?q=Zhang Fei, Fierce Warrior)
