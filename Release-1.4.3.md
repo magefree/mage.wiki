@@ -1,3 +1,44 @@
+### Release 1.4.3v3 (2015-08-21)
+
+**FIXES**
+* Fixed Urza's land mana calculation.
+
+**CARD SPECIFIC FIXES**
+* Taniwha - Fixed wrong mana costs.
+
+* Added cards (139):
+ * WTH: [Arctic Wolves](http://magiccards.info/query?q=Arctic Wolves); [Duskrider Falcon](http://magiccards.info/query?q=Duskrider Falcon)
+ * PCY: [Darba](http://magiccards.info/query?q=Darba); [Whipstitched Zombie](http://magiccards.info/query?q=Whipstitched Zombie)
+ * PTK: [Barbarian General](http://magiccards.info/query?q=Barbarian General); [Lady Zhurong, Warrior Queen](http://magiccards.info/query?q=Lady Zhurong, Warrior Queen); [Lu Meng, Wu General](http://magiccards.info/query?q=Lu Meng, Wu General); [Shu Cavalry](http://magiccards.info/query?q=Shu Cavalry); [Shu Elite Companions](http://magiccards.info/query?q=Shu Elite Companions); [Shu General](http://magiccards.info/query?q=Shu General); [Wei Elite Companions](http://magiccards.info/query?q=Wei Elite Companions); [Wei Scout](http://magiccards.info/query?q=Wei Scout); [Wei Strike Force](http://magiccards.info/query?q=Wei Strike Force); [Wu Elite Cavalry](http://magiccards.info/query?q=Wu Elite Cavalry); [Wu Light Cavalry](http://magiccards.info/query?q=Wu Light Cavalry); [Yellow Scarves Cavalry](http://magiccards.info/query?q=Yellow Scarves Cavalry); [Yellow Scarves General](http://magiccards.info/query?q=Yellow Scarves General); [Zhang Fei, Fierce Warrior](http://magiccards.info/query?q=Zhang Fei, Fierce Warrior)
+ * DRK: [Sisters of the Flame](http://magiccards.info/query?q=Sisters of the Flame)
+ * CSP: [Phobian Phantasm](http://magiccards.info/query?q=Phobian Phantasm); [Ronom Hulk](http://magiccards.info/query?q=Ronom Hulk)
+ * FUT: [Whip-Spine Drake](http://magiccards.info/query?q=Whip-Spine Drake)
+ * UDS: [Voice of Duty](http://magiccards.info/query?q=Voice of Duty); [Voice of Reason](http://magiccards.info/query?q=Voice of Reason)
+ * ICE: [Flow of Maggots](http://magiccards.info/query?q=Flow of Maggots); [Illusionary Forces](http://magiccards.info/query?q=Illusionary Forces); [Illusionary Wall](http://magiccards.info/query?q=Illusionary Wall)
+ * MIR: [Cerulean Wyvern](http://magiccards.info/query?q=Cerulean Wyvern); [Hazerider Drake](http://magiccards.info/query?q=Hazerider Drake); [Karoo Meerkat](http://magiccards.info/query?q=Karoo Meerkat); [Melesse Spirit](http://magiccards.info/query?q=Melesse Spirit); [Windreaper Falcon](http://magiccards.info/query?q=Windreaper Falcon)
+ * 10E: [Karplusan Strider](http://magiccards.info/query?q=Karplusan Strider)
+ * 5ED: [Death Speakers](http://magiccards.info/query?q=Death Speakers); [Hungry Mist](http://magiccards.info/query?q=Hungry Mist); [Sea Sprite](http://magiccards.info/query?q=Sea Sprite)
+ * NMS: [Oraxid](http://magiccards.info/query?q=Oraxid); [Voice of Truth](http://magiccards.info/query?q=Voice of Truth)
+ * TMP: [Extinction](http://magiccards.info/query?q=Extinction)
+ * ARC: [Battering Craghorn](http://magiccards.info/query?q=Battering Craghorn)
+ * ONS: [Battering Craghorn](http://magiccards.info/query?q=Battering Craghorn); [Crude Rampart](http://magiccards.info/query?q=Crude Rampart); [Daru Lancer](http://magiccards.info/query?q=Daru Lancer); [Fallen Cleric](http://magiccards.info/query?q=Fallen Cleric); [Foothill Guide](http://magiccards.info/query?q=Foothill Guide); [Riptide Biologist](http://magiccards.info/query?q=Riptide Biologist); [Spined Basher](http://magiccards.info/query?q=Spined Basher); [Spitting Gourna](http://magiccards.info/query?q=Spitting Gourna); [Towering Baloth](http://magiccards.info/query?q=Towering Baloth); [Treespring Lorian](http://magiccards.info/query?q=Treespring Lorian)
+ * 4ED: [Sisters of the Flame](http://magiccards.info/query?q=Sisters of the Flame)
+ * MED: [Death Speakers](http://magiccards.info/query?q=Death Speakers); [Hungry Mist](http://magiccards.info/query?q=Hungry Mist); [Illusionary Forces](http://magiccards.info/query?q=Illusionary Forces); [Illusionary Wall](http://magiccards.info/query?q=Illusionary Wall); [Sea Sprite](http://magiccards.info/query?q=Sea Sprite)
+ * ME3: [Lu Meng, Wu General](http://magiccards.info/query?q=Lu Meng, Wu General); [Palladia-Mors](http://magiccards.info/query?q=Palladia-Mors); [Princess Lucrezia](http://magiccards.info/query?q=Princess Lucrezia); [Riven Turnbull](http://magiccards.info/query?q=Riven Turnbull); [Shu Cavalry](http://magiccards.info/query?q=Shu Cavalry); [Shu Elite Companions](http://magiccards.info/query?q=Shu Elite Companions); [Shu General](http://magiccards.info/query?q=Shu General); [Sunastian Falconer](http://magiccards.info/query?q=Sunastian Falconer); [Vaevictis Asmadi](http://magiccards.info/query?q=Vaevictis Asmadi); [Wall of Light](http://magiccards.info/query?q=Wall of Light); [Wei Elite Companions](http://magiccards.info/query?q=Wei Elite Companions); [Wei Strike Force](http://magiccards.info/query?q=Wei Strike Force); [Wu Elite Cavalry](http://magiccards.info/query?q=Wu Elite Cavalry); [Zhang Fei, Fierce Warrior](http://magiccards.info/query?q=Zhang Fei, Fierce Warrior)
+ * ODY: [Aura Graft](http://magiccards.info/query?q=Aura Graft)
+ * LEG: [Palladia-Mors](http://magiccards.info/query?q=Palladia-Mors); [Princess Lucrezia](http://magiccards.info/query?q=Princess Lucrezia); [Riven Turnbull](http://magiccards.info/query?q=Riven Turnbull); [Sunastian Falconer](http://magiccards.info/query?q=Sunastian Falconer); [Vaevictis Asmadi](http://magiccards.info/query?q=Vaevictis Asmadi); [Wall of Light](http://magiccards.info/query?q=Wall of Light)
+ * INV: [Tsabo's Decree](http://magiccards.info/query?q=Tsabo's Decree)
+ * LGN: [Branchsnap Lorian](http://magiccards.info/query?q=Branchsnap Lorian); [Rockshard Elemental](http://magiccards.info/query?q=Rockshard Elemental); [Sootfeather Flock](http://magiccards.info/query?q=Sootfeather Flock)
+ * LRW: [Nath's Buffoon](http://magiccards.info/query?q=Nath's Buffoon)
+ * STH: [Skyshroud Troopers](http://magiccards.info/query?q=Skyshroud Troopers); [Spindrift Drake](http://magiccards.info/query?q=Spindrift Drake)
+ * EXO: [School of Piranha](http://magiccards.info/query?q=School of Piranha)
+ * HML: [Death Speakers](http://magiccards.info/query?q=Death Speakers); [Narwhal](http://magiccards.info/query?q=Narwhal); [Sea Sprite](http://magiccards.info/query?q=Sea Sprite)
+ * VIS: [Firestorm Hellkite](http://magiccards.info/query?q=Firestorm Hellkite); [Retribution of the Meek](http://magiccards.info/query?q=Retribution of the Meek)
+ * DIS: [Vesper Ghoul](http://magiccards.info/query?q=Vesper Ghoul)
+ * ME2: [Narwhal](http://magiccards.info/query?q=Narwhal)
+ * SCG: [Coast Watcher](http://magiccards.info/query?q=Coast Watcher); [Dragon Tyrant](http://magiccards.info/query?q=Dragon Tyrant); [Scornful Egotist](http://magiccards.info/query?q=Scornful Egotist); [Titanic Bulvox](http://magiccards.info/query?q=Titanic Bulvox); [Zombie Cutthroat](http://magiccards.info/query?q=Zombie Cutthroat)
+
+
 ### Release 1.4.3v2 (2015-08-19)
 
 **ADDED Features**
