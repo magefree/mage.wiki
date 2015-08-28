@@ -1,33 +1,35 @@
 ![XMage logo](https://github.com/magefree/mage/blob/master/Mage.Client/src/main/resources/label-xmage.png)
 # MAGE - Magic, Another Game Engine
 
-MAGE allows you to play Magic against one or more online players or computer opponents. It includes full rules enforcement for **>8700** unique cards (11418 in all). Starting with Zendikar, all regular sets have all the cards implemented ([status in detail](http://ct-magefree.rhcloud.com/stats)).
+XMage allows you to play Magic against one or more online players or computer opponents. It includes full rules enforcement for over **10,000** unique cards (nearly 20,000 counting all cards from different editions). Starting with Eventide, all regular sets have nearly all the cards implemented ([detailed overview](http://ct-magefree.rhcloud.com/stats)).
 
-There's at least one public server where you can play MAGE against other players. Apart from this, you can also host your own server to play against the AI and/or your friends.
+There are public servers where you can play XMage against other players. You can also host your own server to play against the AI and/or your friends.
 
-You can visit the official MAGE forum [here](http://www.slightlymagic.net/forum/viewforum.php?f=70).
+You can visit the XMage forum [here](http://www.slightlymagic.net/forum/viewforum.php?f=70).
 
 ## Features
-* Basic computer AI opponent available
-* Play either a two player duel or a multiplayer free-for-all game with up to 8 players
-* Two tournament types supported, which can be played with up to 16 players
- * Booster Draft (4-16)
- * Sealed (2-16)
+* Deck editor (load and save decks)
+* Simple computer AI opponent
+* Two player duel or a multiplayer free-for-all game with up to 10 players
+* Supports special formats like Commander (up to 10 players), Cube, Tiny Leaders, Super Standard, Historic Standard
+* There are two tournament types supported (elimination or swiss type handling), which can be played with up to 16 players:
+  * Booster (also Cube) draft tournaments (4-16)
+  * Sealed (also from Cube) tournaments (2-16)
+
 
 ## Installation
-Download the latest release from [here](http://xmage.de). You need this to be able to play on the official server.
-A more detailed installation description can be found [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632).
+Download and install the [latest XMage release](http://XMage.de).
+You will need to have Version 7 or later of the [Java Runtime Environment](http://java.com/en/).
 
-After you extract the contents of the archive, you will find batch files to start the client/server in the corresponding directories. See the included readme files for more instructions.
-
-You will need to have the [Java Runtime Environment](http://java.com/en/) Version 7 or later.
- 
-Here you can find a log of the latest changes: [[Release changes]]
+Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for more detailed instructions.
+[Here](http://github.com/magefree/mage/wiki/Release-changes) you can find a log of the latest changes.
 
 ## Developer
 
-If you are interesting in developing MAGE here are a couple of links that might interest you:
-* [[Developer Getting Started]]
-* [[Developer Notes]]
-* [[Developer Testing Tools]]
-* [[Double Faced Cards]]
+If you are interested in developing XMage, here are some useful resources:
+* [Developer Getting Started](http://github.com/magefree/mage/wiki/Developer-Getting-Started)
+* [Developer Notes](http://github.com/magefree/mage/wiki/Developer-Notes)
+* [Developer Testing Tools](http://github.com/magefree/mage/wiki/Developer-Testing-Tools)
+* [Double Faced Cards](http://github.com/magefree/mage/wiki/Double-Faced-Cards)
+* [Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=4554)
+* [Tournament Relevant Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=14062)
