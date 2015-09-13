@@ -69,7 +69,8 @@
  * WTH: [Bone Dancer](http://magiccards.info/query?q=Bone Dancer); [Goblin Grenadiers](http://magiccards.info/query?q=Goblin Grenadiers); [Ophidian](http://magiccards.info/query?q=Ophidian)
 
 ### Release 1.4.4v1 + 1.4.4v2 (2015-09-07)
-Only installed to public servers.
+Only installed to public servers - no client release.
+
 **FIXES**
 * Multiple bugs that caused exceptions and other server problems.
 * Metalworker - Fixed null pointer exception of the mana ability.
