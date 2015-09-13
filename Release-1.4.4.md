@@ -1,3 +1,79 @@
+### Release 1.4.4v3 (2015-09-13)
+
+**FIXES**
+* Suspend - Fixed that creatures coming into play with suspend didn't gain haste anymore.
+* Fixed that state triggered abilities were not checked at the correct times.
+* Fixed that for enchantments put into play (e.g. by Zur the Enchanter) that the selection of the enchanted permanent is not handled targeted.
+* Fixed that activation of gained abilities of face down permanents (e.g. by Singing Bell Strike) did uninteded reveal the face down creature.
+* Suspend, added the card name to the rule text of the ability triggering, so different suspended cards were not auto put on the stack by the activated same rule text option.
+* Fixed that spells with targets cast without paying mana could simply be canceled by canceling the target selection (e.g. player was able to cancel a spell cast by suspend what's not allowed by the rules).
+* Fixed put token into play thta's of copy of target effects to handle targets correctly that already copy something (e.g. Kiki-Jiki, Mirror Breaker copying a Body Double creature).
+* Fixed some possible exceptions. 
+
+**CARD SPECIFIC FIXES**
+* Geth's Grimoire - Fixed exception for triggered ability.
+* Gwyllion Hedge-Mage - Fixed that the second triggered ability did not work.
+* Infernal Scarring - Fixed that the "Dies" trigger did not work if the enchanted creature was sacrificed (e.g. using Nantuko Husk).
+* Isochron Scepter - Fixed that not always the correct spell ability was cat for the imprinted card (e.g. overload ability for cards with overload).
+* Llanowar Augur - Fixed that the target creature did not get Trample.
+* Nath of the Gilt-Leaf - Fixed exception for triggered ability.
+* Pestilence Demon - Fixed that some of the dealt damage was handled as comat damage.
+* Pyxis of Pandemonium - Fixed that the names of the face down cards were shown in the game log while moving to exile.
+* Shallow Grave - Fixed that the delayed triggered ability did also effect the target if it changed zone meanwhile.
+* Starfield of Nyx - Fixed that the continuous effect's dependancy to continuousEffects that add subtype aura was not checked.
+* Swiftfoot Boots - Fixed missing haste ability.
+
+**Added cards (163)**
+ * 10E: [Duct Crawler](http://magiccards.info/query?q=Duct Crawler)
+ * 2ED: [Granite Gargoyle](http://magiccards.info/query?q=Granite Gargoyle)
+ * 3ED: [Granite Gargoyle](http://magiccards.info/query?q=Granite Gargoyle)
+ * 4ED: [Brothers of Fire](http://magiccards.info/query?q=Brothers of Fire); [Murk Dwellers](http://magiccards.info/query?q=Murk Dwellers)
+ * 5ED: [Brothers of Fire](http://magiccards.info/query?q=Brothers of Fire); [Craw Giant](http://magiccards.info/query?q=Craw Giant); [Icatian Scout](http://magiccards.info/query?q=Icatian Scout); [Mindstab Thrull](http://magiccards.info/query?q=Mindstab Thrull); [Murk Dwellers](http://magiccards.info/query?q=Murk Dwellers); [Wolverine Pack](http://magiccards.info/query?q=Wolverine Pack)
+ * ALL: [Keeper of Tresserhorn](http://magiccards.info/query?q=Keeper of Tresserhorn); [Lim-Dul's Paladin](http://magiccards.info/query?q=Lim-Dul's Paladin); [Ritual of the Machine](http://magiccards.info/query?q=Ritual of the Machine)
+ * ARN: [Merchant Ship](http://magiccards.info/query?q=Merchant Ship)
+ * BFZ: [Akoum Firebird](http://magiccards.info/query?q=Akoum Firebird); [Akoum Hellkite](http://magiccards.info/query?q=Akoum Hellkite); [Catacomb Sifter](http://magiccards.info/query?q=Catacomb Sifter); [Deathless Behemoth](http://magiccards.info/query?q=Deathless Behemoth); [Desolation Twin](http://magiccards.info/query?q=Desolation Twin); [Drana's Emissary](http://magiccards.info/query?q=Drana's Emissary); [Fathom Feeder](http://magiccards.info/query?q=Fathom Feeder); [Felidar Sovereign](http://magiccards.info/query?q=Felidar Sovereign); [Greenwarden of Murasa](http://magiccards.info/query?q=Greenwarden of Murasa); [Grove Rumbler](http://magiccards.info/query?q=Grove Rumbler); [Grovetender Druids](http://magiccards.info/query?q=Grovetender Druids); [Herald of Kozilek](http://magiccards.info/query?q=Herald of Kozilek); [Kiora, Master of the Depths](http://magiccards.info/query?q=Kiora, Master of the Depths); [Lumbering Falls](http://magiccards.info/query?q=Lumbering Falls); [Ob Nixilis Reignited](http://magiccards.info/query?q=Ob Nixilis Reignited); [Planar Outburst](http://magiccards.info/query?q=Planar Outburst); [Resolute Blademaster](http://magiccards.info/query?q=Resolute Blademaster); [Roil Spout](http://magiccards.info/query?q=Roil Spout); [Scythe Leopard](http://magiccards.info/query?q=Scythe Leopard); [Shambling Vent](http://magiccards.info/query?q=Shambling Vent); [Smothering Abomination](http://magiccards.info/query?q=Smothering Abomination); [Stasis Snare](http://magiccards.info/query?q=Stasis Snare); [Tajuru Warcaller](http://magiccards.info/query?q=Tajuru Warcaller); [Tandem Tactics](http://magiccards.info/query?q=Tandem Tactics); [Ulamog's Nullifier](http://magiccards.info/query?q=Ulamog's Nullifier); [Undergrowth Champion](http://magiccards.info/query?q=Undergrowth Champion)
+ * CSP: [Frozen Solid](http://magiccards.info/query?q=Frozen Solid)
+ * DD2: [Ophidian](http://magiccards.info/query?q=Ophidian)
+ * DD3: [Ophidian](http://magiccards.info/query?q=Ophidian)
+ * DDI: [Coral Fighters](http://magiccards.info/query?q=Coral Fighters); [Cryptic Annelid](http://magiccards.info/query?q=Cryptic Annelid)
+ * DRK: [Brothers of Fire](http://magiccards.info/query?q=Brothers of Fire); [Murk Dwellers](http://magiccards.info/query?q=Murk Dwellers)
+ * FNMP: [Ophidian](http://magiccards.info/query?q=Ophidian)
+ * FUT: [Bogardan Lancer](http://magiccards.info/query?q=Bogardan Lancer); [Char-Rumbler](http://magiccards.info/query?q=Char-Rumbler); [Cloudseeder](http://magiccards.info/query?q=Cloudseeder); [Cryptic Annelid](http://magiccards.info/query?q=Cryptic Annelid); [Knight of Sursi](http://magiccards.info/query?q=Knight of Sursi); [Llanowar Mentor](http://magiccards.info/query?q=Llanowar Mentor); [Pooling Venom](http://magiccards.info/query?q=Pooling Venom); [Skirk Ridge Exhumer](http://magiccards.info/query?q=Skirk Ridge Exhumer); [Sparkspitter](http://magiccards.info/query?q=Sparkspitter)
+ * JR: [Rishadan Port](http://magiccards.info/query?q=Rishadan Port)
+ * JUD: [Guiltfeeder](http://magiccards.info/query?q=Guiltfeeder)
+ * LEA: [Granite Gargoyle](http://magiccards.info/query?q=Granite Gargoyle)
+ * LEB: [Granite Gargoyle](http://magiccards.info/query?q=Granite Gargoyle)
+ * LEG: [AErathi Berserker](http://magiccards.info/query?q=AErathi Berserker); [Chromium](http://magiccards.info/query?q=Chromium); [Craw Giant](http://magiccards.info/query?q=Craw Giant); [Frost Giant](http://magiccards.info/query?q=Frost Giant); [Hunding Gjornersen](http://magiccards.info/query?q=Hunding Gjornersen); [Marhault Elsdragon](http://magiccards.info/query?q=Marhault Elsdragon); [Wolverine Pack](http://magiccards.info/query?q=Wolverine Pack)
+ * LGN: [Gempalm Polluter](http://magiccards.info/query?q=Gempalm Polluter)
+ * MBP: [Ruinous Path](http://magiccards.info/query?q=Ruinous Path); [Scythe Leopard](http://magiccards.info/query?q=Scythe Leopard)
+ * ME2: [Farrel's Zealot](http://magiccards.info/query?q=Farrel's Zealot); [Icatian Scout](http://magiccards.info/query?q=Icatian Scout); [Lim-Dul's High Guard](http://magiccards.info/query?q=Lim-Dul's High Guard); [Ritual of the Machine](http://magiccards.info/query?q=Ritual of the Machine); [Viscerid Armor](http://magiccards.info/query?q=Viscerid Armor); [Yavimaya Ancients](http://magiccards.info/query?q=Yavimaya Ancients)
+ * ME3: [Chromium](http://magiccards.info/query?q=Chromium); [Frost Giant](http://magiccards.info/query?q=Frost Giant); [Hunding Gjornersen](http://magiccards.info/query?q=Hunding Gjornersen); [Marhault Elsdragon](http://magiccards.info/query?q=Marhault Elsdragon)
+ * ME4: [Last Chance](http://magiccards.info/query?q=Last Chance)
+ * MED: [Brothers of Fire](http://magiccards.info/query?q=Brothers of Fire); [Granite Gargoyle](http://magiccards.info/query?q=Granite Gargoyle); [Mindstab Thrull](http://magiccards.info/query?q=Mindstab Thrull)
+ * MGDC: [Radiant Flames](http://magiccards.info/query?q=Radiant Flames); [Stasis Snare](http://magiccards.info/query?q=Stasis Snare)
+ * MIR: [Brushwagg](http://magiccards.info/query?q=Brushwagg); [Chaos Charm](http://magiccards.info/query?q=Chaos Charm); [Coral Fighters](http://magiccards.info/query?q=Coral Fighters); [Crypt Cobra](http://magiccards.info/query?q=Crypt Cobra); [Horrible Hordes](http://magiccards.info/query?q=Horrible Hordes); [Ivory Charm](http://magiccards.info/query?q=Ivory Charm); [Merfolk Seer](http://magiccards.info/query?q=Merfolk Seer); [Seedling Charm](http://magiccards.info/query?q=Seedling Charm); [Serene Heart](http://magiccards.info/query?q=Serene Heart); [Teeka's Dragon](http://magiccards.info/query?q=Teeka's Dragon); [Tranquil Domain](http://magiccards.info/query?q=Tranquil Domain); [Unfulfilled Desires](http://magiccards.info/query?q=Unfulfilled Desires); [Unyaro Bee Sting](http://magiccards.info/query?q=Unyaro Bee Sting); [Vitalizing Cascade](http://magiccards.info/query?q=Vitalizing Cascade)
+ * MLP: [Blight Herder](http://magiccards.info/query?q=Blight Herder)
+ * NMS: [Parallax Dementia](http://magiccards.info/query?q=Parallax Dementia)
+ * ONS: [Fever Charm](http://magiccards.info/query?q=Fever Charm); [Misery Charm](http://magiccards.info/query?q=Misery Charm); [Piety Charm](http://magiccards.info/query?q=Piety Charm); [Trickery Charm](http://magiccards.info/query?q=Trickery Charm); [Vitality Charm](http://magiccards.info/query?q=Vitality Charm)
+ * PO2: [Abyssal Nightstalker](http://magiccards.info/query?q=Abyssal Nightstalker)
+ * POR: [Last Chance](http://magiccards.info/query?q=Last Chance)
+ * PTK: [Warrior's Oath](http://magiccards.info/query?q=Warrior's Oath)
+ * S99: [Last Chance](http://magiccards.info/query?q=Last Chance)
+ * SCG: [Aven Farseer](http://magiccards.info/query?q=Aven Farseer); [Fatal Mutation](http://magiccards.info/query?q=Fatal Mutation); [Frozen Solid](http://magiccards.info/query?q=Frozen Solid); [Root Elemental](http://magiccards.info/query?q=Root Elemental); [Uncontrolled Infestation](http://magiccards.info/query?q=Uncontrolled Infestation); [Woodcloaker](http://magiccards.info/query?q=Woodcloaker)
+ * STH: [Duct Crawler](http://magiccards.info/query?q=Duct Crawler); [Thalakos Deceiver](http://magiccards.info/query?q=Thalakos Deceiver)
+ * TMP: [Dauthi Mindripper](http://magiccards.info/query?q=Dauthi Mindripper)
+ * TSB: [Craw Giant](http://magiccards.info/query?q=Craw Giant); [Swamp Mosquito](http://magiccards.info/query?q=Swamp Mosquito)
+ * TSP: [Lim-Dul the Necromancer](http://magiccards.info/query?q=Lim-Dul the Necromancer); [Zealot il-Vec](http://magiccards.info/query?q=Zealot il-Vec)
+ * VIS: [Dwarven Vigilantes](http://magiccards.info/query?q=Dwarven Vigilantes); [Goblin Swine-Rider](http://magiccards.info/query?q=Goblin Swine-Rider); [Hearth Charm](http://magiccards.info/query?q=Hearth Charm); [Hope Charm](http://magiccards.info/query?q=Hope Charm); [Lightning Cloud](http://magiccards.info/query?q=Lightning Cloud); [Mortal Wound](http://magiccards.info/query?q=Mortal Wound); [Raging Gorilla](http://magiccards.info/query?q=Raging Gorilla); [Suq'Ata Assassin](http://magiccards.info/query?q=Suq'Ata Assassin)
+ * VMA: [Ophidian](http://magiccards.info/query?q=Ophidian)
+ * WTH: [Bone Dancer](http://magiccards.info/query?q=Bone Dancer); [Goblin Grenadiers](http://magiccards.info/query?q=Goblin Grenadiers); [Ophidian](http://magiccards.info/query?q=Ophidian)
+
+### Release 1.4.4v1 + 1.4.4v2 (2015-09-07)
+Only installed to public servers.
+**FIXES**
+* Multiple bugs that caused exceptions and other server problems.
+* Metalworker - Fixed null pointer exception of the mana ability.
+
 ### Release 1.4.4v0 (2015-09-05)
 
 **NEW FEATURES**
