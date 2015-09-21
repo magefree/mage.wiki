@@ -1,4 +1,4 @@
-### Release 1.4.4v4 (2015-09-21)
+### Release 1.4.4v5 (2015-09-21)
 
 **NEW FEATURES**
 * Deck editor - Sort by Color Identity (option Color Detailed removed).
