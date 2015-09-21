@@ -1,6 +1,31 @@
 ### Release 1.4.4v4 (2015-09-19)
 
 **NEW FEATURES**
+* Deck editor - Sort by Color Identity (option Color Detailed removed).
+
+**FIXES**
+* Monocolor hybrid mana - Fixed that the payment did not always try to pay the colored cost if possible.
+
+**CARD SPECIFIC FIXES**
+* Ally Encampment - Fixed wrong conditional filter for the any mana ability.
+* Brutal Expulsion - Fixed that also spell targets were handled correctly.
+* Emira Shepherd - Fixed that the returned card could be returned to battlefield if the played land was a Plains.
+* Elder Pine of Jukai - Fixed that it also triggered if other players cast Spirit or Arcane spells.
+* Evolutionary Leap - Fixed that also if no creature card was in the libraray a card was moved to the controller hand.
+* From Beyond - Fixed that the searched cards was not revealed.
+* Grip of Desolation - Fixed bugged card type definition.
+* Horribly Awry - Fixed that it also could target non creature spells.
+* Infuse with the Elements - Fixed that the target gained haste instead of trample.
+* Lavastep Rider - Fixed wrong value for toughness.
+* Ondu Rising - Fixed that the attacking creatures did not get lifelink.
+* Ruination Guide - Fixed that it buffed itself.
+* Tide Drifter - Fixed that it buffed itself.
+
+
+
+### Release 1.4.4v4 (2015-09-19)
+
+**NEW FEATURES**
 * New September Legacy Cube
 * Fully implemented Battle For Zendikar Set
 
