@@ -26,8 +26,21 @@
 * Triskelavus - Added missing {1} cost of activated ability.
 * Ulamog, the Infinite Gyre - Fixed that the shuffle graveyard to library was wrongly done for the controller of instead the owner.
 
-**Added cards (?)**
-
+**Added cards (28)**
+ * 4ED: [Flood](http://magiccards.info/query?q=Flood); [Sunken City](http://magiccards.info/query?q=Sunken City)
+ * 5ED: [Flood](http://magiccards.info/query?q=Flood)
+ * DRK: [Drowned](http://magiccards.info/query?q=Drowned); [Flood](http://magiccards.info/query?q=Flood); [Riptide](http://magiccards.info/query?q=Riptide); [Sunken City](http://magiccards.info/query?q=Sunken City)
+ * EXO: [Dauthi Cutthroat](http://magiccards.info/query?q=Dauthi Cutthroat)
+ * FUT: [Cutthroat il-Dal](http://magiccards.info/query?q=Cutthroat il-Dal); [Infiltrator il-Kor](http://magiccards.info/query?q=Infiltrator il-Kor)
+ * ME4: [Drowned](http://magiccards.info/query?q=Drowned)
+ * MED: [Sunken City](http://magiccards.info/query?q=Sunken City)
+ * MIR: [Barbed-Back Wurm](http://magiccards.info/query?q=Barbed-Back Wurm); [Jungle Wurm](http://magiccards.info/query?q=Jungle Wurm)
+ * MOR: [Notorious Throng](http://magiccards.info/query?q=Notorious Throng)
+ * TMP: [Dauthi Ghoul](http://magiccards.info/query?q=Dauthi Ghoul); [Pegasus Refuge](http://magiccards.info/query?q=Pegasus Refuge); [Thalakos Mistfolk](http://magiccards.info/query?q=Thalakos Mistfolk)
+ * TSP: [Faceless Devourer](http://magiccards.info/query?q=Faceless Devourer); [Stronghold Overseer](http://magiccards.info/query?q=Stronghold Overseer)
+ * USG: [Great Whale](http://magiccards.info/query?q=Great Whale); [Hermetic Study](http://magiccards.info/query?q=Hermetic Study); [Midsummer Revel](http://magiccards.info/query?q=Midsummer Revel); [Torch Song](http://magiccards.info/query?q=Torch Song)
+ * VIS: [Gossamer Chains](http://magiccards.info/query?q=Gossamer Chains); [Knight of Valor](http://magiccards.info/query?q=Knight of Valor)
+ * VMA: [Jungle Wurm](http://magiccards.info/query?q=Jungle Wurm)
 
 ### Release 1.4.4v5 (2015-09-21)
 
