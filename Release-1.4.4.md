@@ -1,3 +1,34 @@
+### Release 1.4.4v6 (2015-09-27)
+
+**FIXES**
+* Fixed some attack forcing cards to only force to attack once a turn instead of wrongly forcing to attack each combat.
+* Fixed a bug that automatically pass priority after putting an activated ability to stack passed to next phase if the ability was not put on the stack (e.g. Suspend).
+* Ninjutsu - Fixed that the selection of the unblocked attacker was not handled untargeted (so shroud on a creature did prevent to be able to select it).
+* Fixed a lot of cards with return permanent to hand costs, where the selection of the permanent was handled targeted.
+
+**CARD SPECIFIC FIXES**
+* Brutal Expulsion - Fixed that the spell could wrongly target itself on the stack.
+* Emrakul, the Aeons Torn - Fixed that the shuffle graveyard to library was wrongly done for the controller of instead the owner.
+* Enslave - Fixed that the set source of the damage was wrong.
+* Goryo's Vengeance - Fixed that the beginning of next end step ability also exiled the target if it meanwhile left and returned the battlefield as sa new object.
+* Greenwarden of Murasa - Fixed that it was possible to return Greenwarden of Murasa itself with its dies triggered ability.
+* Hull Breach - Fixed that the first target of the third mode was not destroyed.
+* Infuse with the Elements - Fixed that one +1/+1 counter too much was placed on target creature.
+* Kiora, Master of the Depths - Fixed second ability that handled card movement to graveyard not correctly.
+* Kozilek, Butcher of Truth - Fixed that the shuffle graveyard to library was wrongly done for the controller of instead the owner.
+* Krond the Dawn-Clad - Added the missing vigilance ability.
+* Munda, Ambush Leader - Fixed that all always all Ally cards had to be put on top of library.
+* Reaper of Sheoldred - Fixed that damage was sometimes dealt to Reaper of Sheoldred controller.
+* Rosheen Meanderer - Fixed that the created conditional mana could only be used for spells.
+* Slab Hammer - Removed unneccessary target.
+* Tempt with Discovery - Fixed that players had not to shuffle their library after card search.
+* Thraben Doomsayer - Fixed that the boosting ability was also appied to Thraben Doomsayer.
+* Triskelavus - Added missing {1} cost of activated ability.
+* Ulamog, the Infinite Gyre - Fixed that the shuffle graveyard to library was wrongly done for the controller of instead the owner.
+
+**Added cards (?)**
+
+
 ### Release 1.4.4v5 (2015-09-21)
 
 **NEW FEATURES**
