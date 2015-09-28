@@ -1,3 +1,17 @@
+### Release 1.4.4v7 (2015-09-27)
+
+**FIXES**
+
+* Updated the last announced changes to the ban lists.
+* Fixed that using a previous internal avatar ID did create an exception while playing/watching a game.
+* Fixed a bug that effects forcing creatures to block an attacker forced also creatures of players not attacked (multiplayer games) to block, locking the game UI.
+
+**CARD SPECIFIC FIXES**
+
+* Compost - Fixed that it triggered for all cards going to opponents graveyard (instead of only black cards).
+* Maelstrom Nexus - Fixed that the compared casting cost was always 5 instead of the casting cost of the spell that got Cascade.
+* Zada, Hedron Grinder - Fixed a bug with checking and copying modal spells.
+
 ### Release 1.4.4v6 (2015-09-27)
 
 **FIXES**
