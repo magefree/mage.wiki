@@ -1,3 +1,50 @@
+### Release 1.4.4v8 (2015-10-04)
+
+**FIXES**
+
+* Fixed a bug that if all targets (if targets were set) of a spell with an up to target definition (e.g. Adverse Conditions) became illegal the spell did not fizzle as it should.
+* Fixed that the token image of Kithkin Solder was not shown (token was only named Kithkin instead of Kithkin Soldier).
+* Cascade - Fixed that the remaining cards were not set to graveyard in a random order.
+* Fixed variable remove counter costs to work also correctly if X=0 (e.g.  Retribution of the Ancients and Willbreaker).
+* Fixed check of dies attched triggered abilities not always triggering if attachment and attached object went to graveyard at the same time.
+
+**CARD SPECIFIC FIXES**
+
+* Dromar, the Banisher - Fixed that it returned all types of permanents instead of only creatures.
+* Greenwarden of Murasa - Fixed that it could still return itself from graveyard.
+* Hoofprints of the Stag - Fixed that wrong token image was shown.
+* Into the Core - Fixed that only the first target was exiled.
+* Mayael's Aria - Fixed that the just added counters were taken into account to check the further conditions of the triggered ability.
+* Munda, Ambush Leader - Fixed that he was able to reveal non-Ally cards.
+* Spellskite - Fixed a bug that wrong log message was written if target was chnaged from a player to spellskite.
+* Witch-Maw Nephilim - Fixed possible null pointer exception.
+
+**ADDED CARDS (60)**
+
+ * 5ED: [Mole Worms](http://magiccards.info/query?q=Mole Worms)
+ * ALL: [Thought Lash](http://magiccards.info/query?q=Thought Lash);[Whip Vine](http://magiccards.info/query?q=Whip Vine)
+ * ARC: [Skirk Commando](http://magiccards.info/query?q=Skirk Commando)
+ * ATQ: [Phyrexian Gremlins](http://magiccards.info/query?q=Phyrexian Gremlins)
+ * DIS: [Aurora Eidolon](http://magiccards.info/query?q=Aurora Eidolon); [Enigma Eidolon](http://magiccards.info/query?q=Enigma Eidolon); [Entropic Eidolon](http://magiccards.info/query?q=Entropic Eidolon); [Evolution Vat](http://magiccards.info/query?q=Evolution Vat); [Kill-Suit Cultist](http://magiccards.info/query?q=Kill-Suit Cultist); [Ogre Gatecrasher](http://magiccards.info/query?q=Ogre Gatecrasher); [Rakdos Ickspitter](http://magiccards.info/query?q=Rakdos Ickspitter); [Sandstorm Eidolon](http://magiccards.info/query?q=Sandstorm Eidolon); [Simic Ragworm](http://magiccards.info/query?q=Simic Ragworm); [Stoic Ephemera](http://magiccards.info/query?q=Stoic Ephemera); [Utvara Scalper](http://magiccards.info/query?q=Utvara Scalper); [Utvara Scalper](http://magiccards.info/query?q=Utvara Scalper); [Verdant Eidolon](http://magiccards.info/query?q=Verdant Eidolon); [Whiptail Moloch](http://magiccards.info/query?q=Whiptail Moloch); [Bound // Determined](http://magiccards.info/query?q=Bound Determined); [Hit // Run](http://magiccards.info/query?q=Hit Run); [Trial // Error](http://magiccards.info/query?q=Trial Error)
+ * EXO: [Dominating Licid](http://magiccards.info/query?q=Dominating Licid); [Transmogrifying Licid](http://magiccards.info/query?q=Transmogrifying Licid)
+ * GPT: [Rabble-Rouser](http://magiccards.info/query?q=Rabble-Rouser)
+ * ICE: [Goblin Snowman](http://magiccards.info/query?q=Goblin Snowman); [Mole Worms](http://magiccards.info/query?q=Mole Worms)
+ * LRW: [Boggart Sprite-Chaser](http://magiccards.info/query?q=Boggart Sprite-Chaser); [Fodder Launch](http://magiccards.info/query?q=Fodder Launch); [Quill-Slinger Boggart](http://magiccards.info/query?q=Quill-Slinger Boggart)
+ * ME2: [Thought Lash](http://magiccards.info/query?q=Thought Lash)
+ * MMQ: [Sand Squid](http://magiccards.info/query?q=Sand Squid)
+ * MRD: [Spellweaver Helix](http://magiccards.info/query?q=Spellweaver Helix)
+ * PLC: [Firefright Mage](http://magiccards.info/query?q=Firefright Mage)
+ * PLS: [Mogg Jailer](http://magiccards.info/query?q=Mogg Jailer)
+ * RAV: [Concerted Effort](http://magiccards.info/query?q=Concerted Effort); [Goblin Fire Fiend](http://magiccards.info/query?q=Goblin Fire Fiend)
+ * SHM: [Wort, the Raidmother](http://magiccards.info/query?q=Wort, the Raidmother)
+ * STH: [Calming Licid](http://magiccards.info/query?q=Calming Licid); [Convulsing Licid](http://magiccards.info/query?q=Convulsing Licid); [Corrupting Licid](http://magiccards.info/query?q=Corrupting Licid); [Gliding Licid](http://magiccards.info/query?q=Gliding Licid); [Tempting Licid](http://magiccards.info/query?q=Tempting Licid)
+ * TMP: [Leeching Licid](http://magiccards.info/query?q=Leeching Licid); [Mogg Squad](http://magiccards.info/query?q=Mogg Squad); [Nurturing Licid](http://magiccards.info/query?q=Nurturing Licid); [Quickening Licid](http://magiccards.info/query?q=Quickening Licid); [Stinging Licid](http://magiccards.info/query?q=Stinging Licid); [Thalakos Dreamsower](http://magiccards.info/query?q=Thalakos Dreamsower)
+ * TOR: [Chainer, Dementia Master](http://magiccards.info/query?q=Chainer, Dementia Master)
+ * TSP: [Goblin Snowman](http://magiccards.info/query?q=Goblin Snowman)
+ * UDS: [Goblin Masons](http://magiccards.info/query?q=Goblin Masons)
+ * USG: [Mana Leech](http://magiccards.info/query?q=Mana Leech)
+ * VIS: [Tithe](http://magiccards.info/query?q=Tithe)
+
 ### Release 1.4.4v7 (2015-09-29)
 
 **FIXES**
