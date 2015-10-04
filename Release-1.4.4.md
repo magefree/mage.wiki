@@ -19,7 +19,7 @@
 * Spellskite - Fixed a bug that wrong log message was written if target was chnaged from a player to spellskite.
 * Witch-Maw Nephilim - Fixed possible null pointer exception.
 
-**ADDED CARDS (60)**
+**ADDED CARDS (55)**
 
  * 5ED: [Mole Worms](http://magiccards.info/query?q=Mole Worms)
  * ALL: [Thought Lash](http://magiccards.info/query?q=Thought Lash);[Whip Vine](http://magiccards.info/query?q=Whip Vine)
