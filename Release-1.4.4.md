@@ -65,9 +65,8 @@
 * Unearthly Blizzard - Fixed wrong card type (was Instant instead of Sorcery).
 * Urban Evolution - Removed subtype Wizard.
 
-**ADDED CARDS (55)**
+**ADDED CARDS (283)**
 
-* Added cards (283):
  * 10E: [Avatar of Might](http://magiccards.info/query?q=Avatar of Might); [Avatar of Might](http://magiccards.info/query?q=Avatar of Might)
  * 2ED: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
  * 3ED: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
