@@ -1,3 +1,9 @@
+### Release 1.4.4v11 (2015-10-21)
+
+**FIXES**
+
+* Fixed bug that prevented to use mana abilities manually.
+
 ### Release 1.4.4v10 (2015-10-21)
 
 **FIXES**
