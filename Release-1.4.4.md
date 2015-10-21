@@ -1,3 +1,22 @@
+### Release 1.4.4v10 (2015-10-21)
+
+**FIXES**
+
+* Fixed that permanents brought onto battlefield by search abilities were always tapped.
+* Fixed that damage redirection to planeswalker did cause an exception.
+* Fixed that spells without mana costs but suspend could be cast with no mana (e.g. Ancestral Vision).
+
+**CARD SPECIFIC FIXES**
+
+* Cursed Scroll - Fixed that the card name dialog was not opened.
+* Golgari Grave-Troll - Fixed that it always came to battlefield with zero +1/+1 counters.
+* Living Lore - Fixed that it did not get the +1/+1 counters as it entered the battlefield.
+* Path to Exile - Fixed that the land was put unter control of the controller of Path to Exile to the battlefield.
+* Tooth and Nail - Fixed that second mode did not put the selected creature cards to battlefield.
+* Ulasht, the Hate Seed - Fixed that it always came to battlefield with zero +1/+1 counters.
+* Unbreathing Horde - Fixed that it always came to battlefield with zero +1/+1 counters.
+* Utopia Sprawl - Fixed that the color choice was not working.
+
 ### Release 1.4.4v9 (2015-10-21)
 
 **FIXES**
