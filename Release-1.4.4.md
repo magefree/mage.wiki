@@ -1,3 +1,124 @@
+### Release 1.4.4v9 (2015-10-21)
+
+**FIXES**
+
+* Image download - Fixed a bug of mythicspoiler source, that preveneted download of EXP images.
+* Fixed a bug that caused creatures forced to attack could prevent to attack by deselecting the forced creature or be able to attack another defender by using the "Attack All" button.
+* Fixed a bug that a commander on the stack could not be returned to command zone if an end turn effect resolved (e.g. from Sundial of the Infinite).
+* Fixed some cards with "When a spell or ability an opponent controls causes you to discard" trigger (e.g. Guerrilla Tactics).
+* Fixed that dies triggered abilities from sacrificed permanents did also trigger if the permanent was face down before the sacrifice (e.g. manifested Smothering Abomination).
+* Fixed that land enchantments that caused the enchanted land to become a basic land type removed wrongly other card types than Land and non basic land subtypes (e.g. Spreading Seas enchanting animated Blinkmoth Nexus).
+* Fixed that enters the battlefield replacement effects of objects entering the battlefield were able to see permanents that entered the battlefield by the same effect (e.g. a Phyrexian Metamorph put onto the battlefield with Show and Tell was able to copy permanents that other players put onto the battlefield with the same Show and Tell).
+* Conspire - The player is now asked to use conspire only if he is able to pay the tap costs.
+* Fixed that players during elemination tournaments could get multiple byes in a row.
+* Fixed that continuous effects were not yet applied to lands entering the battlefield (preventing Prismatic Omen and Valakut, the Molten Pinnacle combo to work).
+* Fixed a bug that if copied spells should be shuffled into the library the original spell was removed from the stack.
+* Fixed that it was not possible to play spells without costs with alternative costs (e.g. Ancestral Visions with Omniscience).
+* Fixed that playing spells with alternate costs did also remove additional costs (e.g. card with entwine cast with Omniscience).
+* Fixed some spells that prevented and dealt the damage instead of only redirecting damage (e.g. Razia, Boros Archangel).
+
+**CARD SPECIFIC FIXES**
+
+* Ajani's Pridemate - Fixed incorrect casting costs.
+* Archdemon of Greed (Revenous Demon) - Fixed missing black card color.
+* Arrow Volley Trap - Added missing subtype Trap.
+* Avatar of Slaughter - Fixe dthat it gave double strike also to non creature permanents.
+* Balshan Griffin - Fixed incorrect casting costs.
+* Blizzard Specter - Fixed that the seond mode (discard) did not work.
+* Chorus of the Conclave - Fixed that the addional counters were sometimes also added to the cast creature if the costs were paid for another instance of the spell (e.g. Guile).
+* Crushing Pain - Added missing subtype Arcane.
+* Death Wish - Fixed that multiple cards could be selected instead of only one and added missing text to the tooltip.
+* Domineering Will - Fixed not correctly working effects.
+* Dust Stalker - Fixed missing card type Creature and subtype Eldrazi. Removed wrong supertypes.
+* Ethereal Haze - Added missing subtype Arcane.
+* Ethersworn Adjudicator - Added missing subtypes Vedalken and Knight.
+* Fate Transfer - Fixed that +1/+1 or -1/-1 counters on target permanent were not applied.
+* Fervent Denial - Fixed incorrect casting costs.
+* Fodder Launch - Fixed missing Tribal card type.
+* Genju of the Realm - Added missing supertype Legendary.
+* Goblin Snowman - Fixed set code and source file location.
+* Goblin Warchief - Added missing subtype Warrior.
+* Gorilla Warrior - Added missing subtype Warrior.
+* Highway Robber - Removed wrong subtype Rogue.
+* Knowledge Pool - Fixed exile zone handling.
+* Lightning Storm - Fixed that the always only the original controller was asked to change the target.
+* Matsu-Tribe Birdstalker - Added missing subtype Archer.
+* Mayael's Aria - Fixed that triggered ability did not work.
+* Minamo Sightbender - Fixed wrong toughness, was 1 changd to 2.
+* Oxidda Daredevil - Added missing subtypes Goblin and Artificer.
+* Pattern of Rebirth - Fixed that the player that may search was not always the controller of the enchanted creature.
+* Pensive Minotaur - Added missing subtype Warrior.
+* Phylactery Lich - Fixed that the replacement effect to select an artifact was handled targeted.
+* Rattleblaze Scarecrow - Fixed that the haze ability was gained from controlled black instead of red creature.
+* Riptide Shapeshifter - Fixed incorrect casting costs.
+* Serpentine Spike - Fixed that the three targets had not to be different.
+* Shanodin Dryads - Added missing subtype Nymph.
+* Skeleton Ship - Fixed wrong casting cost ({B} was missing).
+* Skirk Commando - Removed wrong subtype "Shaman".
+* Smelt-Ward Gatekeepers - Changed subtype from Soldier to Warrior.
+* Songs of the Dryad - Fixed that the target did not become colorless.
+* Sphinx of the Chimes - Replaced subtype Brd by Sphinx.
+* Strionic Resonator - Fixed that also not controlled abilities could be targeted, fixed a bug of the tooltip text.
+* Sunder - Fixed incorrect casting costs.
+* Sylvan Library - Fixed that a player that controlled a Sylvan Library from another player was not forced to play life for cards he kept from Sylvan Library's triggered ability (fixes #1307).
+* Tithe - Fixed wrong card number (causing wrong image).
+* Unearthly Blizzard - Fixed wrong card type (was Instant instead of Sorcery).
+* Urban Evolution - Removed subtype Wizard.
+
+**ADDED CARDS (55)**
+
+* Added cards (283):
+ * 10E: [Avatar of Might](http://magiccards.info/query?q=Avatar of Might); [Avatar of Might](http://magiccards.info/query?q=Avatar of Might)
+ * 2ED: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
+ * 3ED: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
+ * 4ED: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Osai Vultures](http://magiccards.info/query?q=Osai Vultures); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
+ * 5ED: [Caribou Range](http://magiccards.info/query?q=Caribou Range); [Homarid Warrior](http://magiccards.info/query?q=Homarid Warrior); [Homarid Warrior](http://magiccards.info/query?q=Homarid Warrior); [Lifeforce](http://magiccards.info/query?q=Lifeforce)
+ * 6ED: [Celestial Dawn](http://magiccards.info/query?q=Celestial Dawn)
+ * ALL: [Juniper Order Advocate](http://magiccards.info/query?q=Juniper Order Advocate)
+ * ARC: [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient); [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient)
+ * ARN: [Khabal Ghoul](http://magiccards.info/query?q=Khabal Ghoul)
+ * ATQ: [Drafna's Restoration](http://magiccards.info/query?q=Drafna's Restoration)
+ * C15: [Eternal Witness](http://magiccards.info/query?q=Eternal Witness); [Kalemne, Disciple of Iroas](http://magiccards.info/query?q=Kalemne, Disciple of Iroas)
+ * CSP: [Braid of Fire](http://magiccards.info/query?q=Braid of Fire); [Disciple of Tevesh Szat](http://magiccards.info/query?q=Disciple of Tevesh Szat); [Hibernation's End](http://magiccards.info/query?q=Hibernation's End)
+ * DD2: [Hostility](http://magiccards.info/query?q=Hostility); [Hostility](http://magiccards.info/query?q=Hostility)
+ * DD3: [Hostility](http://magiccards.info/query?q=Hostility); [Hostility](http://magiccards.info/query?q=Hostility)
+ * DDI: [Downhill Charge](http://magiccards.info/query?q=Downhill Charge)
+ * DRK: [Safe Haven](http://magiccards.info/query?q=Safe Haven)
+ * DST: [Surestrike Trident](http://magiccards.info/query?q=Surestrike Trident)
+ * EXO: [Wall of Nets](http://magiccards.info/query?q=Wall of Nets)
+ * FEM: [Deep Spawn](http://magiccards.info/query?q=Deep Spawn); [Deep Spawn](http://magiccards.info/query?q=Deep Spawn); [Dwarven Armorer](http://magiccards.info/query?q=Dwarven Armorer); [Dwarven Armorer](http://magiccards.info/query?q=Dwarven Armorer); [Dwarven Lieutenant](http://magiccards.info/query?q=Dwarven Lieutenant); [Dwarven Lieutenant](http://magiccards.info/query?q=Dwarven Lieutenant); [Elven Lyre](http://magiccards.info/query?q=Elven Lyre); [Elven Lyre](http://magiccards.info/query?q=Elven Lyre); [Homarid Shaman](http://magiccards.info/query?q=Homarid Shaman); [Homarid Shaman](http://magiccards.info/query?q=Homarid Shaman); [Ring of Renewal](http://magiccards.info/query?q=Ring of Renewal); [Ring of Renewal](http://magiccards.info/query?q=Ring of Renewal); [Tidal Influence](http://magiccards.info/query?q=Tidal Influence); [Tidal Influence](http://magiccards.info/query?q=Tidal Influence)
+ * FUT: [Vedalken AEthermage](http://magiccards.info/query?q=Vedalken AEthermage)
+ * HML: [Chandler](http://magiccards.info/query?q=Chandler); [Roterothopter](http://magiccards.info/query?q=Roterothopter)
+ * HOP: [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient); [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient)
+ * ICE: [Caribou Range](http://magiccards.info/query?q=Caribou Range); [Naked Singularity](http://magiccards.info/query?q=Naked Singularity); [Spoils of Evil](http://magiccards.info/query?q=Spoils of Evil); [Spoils of Evil](http://magiccards.info/query?q=Spoils of Evil)
+ * INV: [Teferi's Response](http://magiccards.info/query?q=Teferi's Response)
+ * JUD: [Ironshell Beetle](http://magiccards.info/query?q=Ironshell Beetle)
+ * LEA: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
+ * LEB: [Chaoslace](http://magiccards.info/query?q=Chaoslace); [Deathlace](http://magiccards.info/query?q=Deathlace); [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Lifelace](http://magiccards.info/query?q=Lifelace); [Purelace](http://magiccards.info/query?q=Purelace); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul); [Sunglasses of Urza](http://magiccards.info/query?q=Sunglasses of Urza); [Thoughtlace](http://magiccards.info/query?q=Thoughtlace)
+ * LEG: [Avoid Fate](http://magiccards.info/query?q=Avoid Fate); [Boris Devilboon](http://magiccards.info/query?q=Boris Devilboon); [Osai Vultures](http://magiccards.info/query?q=Osai Vultures); [Ring of Immortals](http://magiccards.info/query?q=Ring of Immortals)
+ * LRW: [Hostility](http://magiccards.info/query?q=Hostility); [Hostility](http://magiccards.info/query?q=Hostility)
+ * ME2: [Armor Thrull](http://magiccards.info/query?q=Armor Thrull); [Armor Thrull](http://magiccards.info/query?q=Armor Thrull); [Caribou Range](http://magiccards.info/query?q=Caribou Range); [Combat Medic](http://magiccards.info/query?q=Combat Medic); [Combat Medic](http://magiccards.info/query?q=Combat Medic); [Deep Spawn](http://magiccards.info/query?q=Deep Spawn); [Deep Spawn](http://magiccards.info/query?q=Deep Spawn); [Elven Lyre](http://magiccards.info/query?q=Elven Lyre); [Elven Lyre](http://magiccards.info/query?q=Elven Lyre); [Juniper Order Advocate](http://magiccards.info/query?q=Juniper Order Advocate); [Roterothopter](http://magiccards.info/query?q=Roterothopter)
+ * ME3: [Boris Devilboon](http://magiccards.info/query?q=Boris Devilboon)
+ * ME4: [Lifeforce](http://magiccards.info/query?q=Lifeforce); [Naked Singularity](http://magiccards.info/query?q=Naked Singularity); [Osai Vultures](http://magiccards.info/query?q=Osai Vultures); [Ring of Renewal](http://magiccards.info/query?q=Ring of Renewal); [Ring of Renewal](http://magiccards.info/query?q=Ring of Renewal); [Scavenging Ghoul](http://magiccards.info/query?q=Scavenging Ghoul)
+ * MED: [Basal Thrull](http://magiccards.info/query?q=Basal Thrull); [Basal Thrull](http://magiccards.info/query?q=Basal Thrull); [Khabal Ghoul](http://magiccards.info/query?q=Khabal Ghoul)
+ * MIR: [Celestial Dawn](http://magiccards.info/query?q=Celestial Dawn); [Vigilant Martyr](http://magiccards.info/query?q=Vigilant Martyr)
+ * MMQ: [Diplomatic Escort](http://magiccards.info/query?q=Diplomatic Escort); [Diplomatic Escort](http://magiccards.info/query?q=Diplomatic Escort)
+ * MOR: [Fencer Clique](http://magiccards.info/query?q=Fencer Clique); [Weed-Pruner Poplar](http://magiccards.info/query?q=Weed-Pruner Poplar)
+ * MRD: [Fatespinner](http://magiccards.info/query?q=Fatespinner)
+ * NMS: [Downhill Charge](http://magiccards.info/query?q=Downhill Charge); [Infiltrate](http://magiccards.info/query?q=Infiltrate)
+ * ONS: [Blatant Thievery](http://magiccards.info/query?q=Blatant Thievery)
+ * PCY: [Alexi's Cloak](http://magiccards.info/query?q=Alexi's Cloak); [Alexi's Cloak](http://magiccards.info/query?q=Alexi's Cloak); [Avatar of Might](http://magiccards.info/query?q=Avatar of Might); [Avatar of Might](http://magiccards.info/query?q=Avatar of Might); [Avatar of Will](http://magiccards.info/query?q=Avatar of Will); [Avatar of Will](http://magiccards.info/query?q=Avatar of Will); [Barbed Field](http://magiccards.info/query?q=Barbed Field); [Barbed Field](http://magiccards.info/query?q=Barbed Field); [Chilling Apparition](http://magiccards.info/query?q=Chilling Apparition); [Chilling Apparition](http://magiccards.info/query?q=Chilling Apparition); [Despoil](http://magiccards.info/query?q=Despoil); [Devastate](http://magiccards.info/query?q=Devastate); [Devastate](http://magiccards.info/query?q=Devastate); [Fen Stalker](http://magiccards.info/query?q=Fen Stalker); [Fen Stalker](http://magiccards.info/query?q=Fen Stalker); [Flowering Field](http://magiccards.info/query?q=Flowering Field); [Heightened Awareness](http://magiccards.info/query?q=Heightened Awareness); [Latulla, Keldon Overseer](http://magiccards.info/query?q=Latulla, Keldon Overseer); [Latulla, Keldon Overseer](http://magiccards.info/query?q=Latulla, Keldon Overseer); [Mageta's Boon](http://magiccards.info/query?q=Mageta's Boon); [Mine Bearer](http://magiccards.info/query?q=Mine Bearer); [Mine Bearer](http://magiccards.info/query?q=Mine Bearer); [Noxious Field](http://magiccards.info/query?q=Noxious Field); [Noxious Field](http://magiccards.info/query?q=Noxious Field); [Quicksilver Wall](http://magiccards.info/query?q=Quicksilver Wall); [Quicksilver Wall](http://magiccards.info/query?q=Quicksilver Wall); [Ribbon Snake](http://magiccards.info/query?q=Ribbon Snake); [Ribbon Snake](http://magiccards.info/query?q=Ribbon Snake); [Scoria Cat](http://magiccards.info/query?q=Scoria Cat); [Scoria Cat](http://magiccards.info/query?q=Scoria Cat); [Silt Crawler](http://magiccards.info/query?q=Silt Crawler); [Silt Crawler](http://magiccards.info/query?q=Silt Crawler); [Spiketail Drake](http://magiccards.info/query?q=Spiketail Drake); [Spur Grappler](http://magiccards.info/query?q=Spur Grappler); [Spur Grappler](http://magiccards.info/query?q=Spur Grappler); [Sunken Field](http://magiccards.info/query?q=Sunken Field); [Sunken Field](http://magiccards.info/query?q=Sunken Field); [Troublesome Spirit](http://magiccards.info/query?q=Troublesome Spirit); [Troublesome Spirit](http://magiccards.info/query?q=Troublesome Spirit); [Vintara Elephant](http://magiccards.info/query?q=Vintara Elephant); [Vintara Elephant](http://magiccards.info/query?q=Vintara Elephant); [Vintara Snapper](http://magiccards.info/query?q=Vintara Snapper); [Vintara Snapper](http://magiccards.info/query?q=Vintara Snapper); [Well of Discovery](http://magiccards.info/query?q=Well of Discovery); [Well of Discovery](http://magiccards.info/query?q=Well of Discovery); [Well of Life](http://magiccards.info/query?q=Well of Life); [Well of Life](http://magiccards.info/query?q=Well of Life); [Zerapa Minotaur](http://magiccards.info/query?q=Zerapa Minotaur); [Zerapa Minotaur](http://magiccards.info/query?q=Zerapa Minotaur)
+ * PLC: [Brain Gorgers](http://magiccards.info/query?q=Brain Gorgers); [Brain Gorgers](http://magiccards.info/query?q=Brain Gorgers); [Dash Hopes](http://magiccards.info/query?q=Dash Hopes); [Dash Hopes](http://magiccards.info/query?q=Dash Hopes); [Rebuff the Wicked](http://magiccards.info/query?q=Rebuff the Wicked); [Temporal Extortion](http://magiccards.info/query?q=Temporal Extortion); [Temporal Extortion](http://magiccards.info/query?q=Temporal Extortion)
+ * PLS: [Confound](http://magiccards.info/query?q=Confound)
+ * S99: [Hulking Ogre](http://magiccards.info/query?q=Hulking Ogre)
+ * SCG: [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient); [Forgotten Ancient](http://magiccards.info/query?q=Forgotten Ancient)
+ * TMP: [Bounty Hunter](http://magiccards.info/query?q=Bounty Hunter); [Fugitive Druid](http://magiccards.info/query?q=Fugitive Druid)
+ * TOR: [Cabal Torturer](http://magiccards.info/query?q=Cabal Torturer); [Centaur Chieftain](http://magiccards.info/query?q=Centaur Chieftain); [Enslaved Dwarf](http://magiccards.info/query?q=Enslaved Dwarf); [Hell-Bent Raider](http://magiccards.info/query?q=Hell-Bent Raider); [Hydromorph Gull](http://magiccards.info/query?q=Hydromorph Gull); [Hydromorph Gull](http://magiccards.info/query?q=Hydromorph Gull); [Pardic Arsonist](http://magiccards.info/query?q=Pardic Arsonist); [Pardic Lancer](http://magiccards.info/query?q=Pardic Lancer); [Possessed Aven](http://magiccards.info/query?q=Possessed Aven); [Possessed Barbarian](http://magiccards.info/query?q=Possessed Barbarian); [Possessed Centaur](http://magiccards.info/query?q=Possessed Centaur); [Possessed Nomad](http://magiccards.info/query?q=Possessed Nomad); [Seton's Scout](http://magiccards.info/query?q=Seton's Scout)
+ * TSB: [Avoid Fate](http://magiccards.info/query?q=Avoid Fate); [Celestial Dawn](http://magiccards.info/query?q=Celestial Dawn); [Goblin Snowman](http://magiccards.info/query?q=Goblin Snowman); [Safe Haven](http://magiccards.info/query?q=Safe Haven)
+ * TSP: [Castle Raptors](http://magiccards.info/query?q=Castle Raptors); [Moonlace](http://magiccards.info/query?q=Moonlace)
+ * UDS: [Capashen Standard](http://magiccards.info/query?q=Capashen Standard); [Disease Carriers](http://magiccards.info/query?q=Disease Carriers); [Dying Wail](http://magiccards.info/query?q=Dying Wail); [Encroach](http://magiccards.info/query?q=Encroach); [Field Surgeon](http://magiccards.info/query?q=Field Surgeon); [Flame Jet](http://magiccards.info/query?q=Flame Jet); [Hulking Ogre](http://magiccards.info/query?q=Hulking Ogre); [Illuminated Wings](http://magiccards.info/query?q=Illuminated Wings); [Kingfisher](http://magiccards.info/query?q=Kingfisher); [Magnify](http://magiccards.info/query?q=Magnify); [Mark of Fury](http://magiccards.info/query?q=Mark of Fury); [Marker Beetles](http://magiccards.info/query?q=Marker Beetles); [Mental Discipline](http://magiccards.info/query?q=Mental Discipline); [Metathran Soldier](http://magiccards.info/query?q=Metathran Soldier); [Phyrexian Monitor](http://magiccards.info/query?q=Phyrexian Monitor); [Plague Dogs](http://magiccards.info/query?q=Plague Dogs); [Reliquary Monk](http://magiccards.info/query?q=Reliquary Monk); [Rescue](http://magiccards.info/query?q=Rescue); [Slinking Skirge](http://magiccards.info/query?q=Slinking Skirge); [Urza's Incubator](http://magiccards.info/query?q=Urza's Incubator)
+ * USG: [Douse](http://magiccards.info/query?q=Douse); [Metrognome](http://magiccards.info/query?q=Metrognome)
+
 ### Release 1.4.4v8 (2015-10-04)
 
 **FIXES**
