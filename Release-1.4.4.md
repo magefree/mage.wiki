@@ -1,3 +1,42 @@
+### Release 1.4.4v12 (2015-10-31)
+
+**FIXES**
+
+* Fixed a bug with removing spells from stack (e.g. Split Second had some problems).
+* Fixed some dual lands from Scars of Mirrordin that did not come tapped into play with already 3 other controlled lands in play (Seachrome Coast, Blackleave Cliffs, Copperline Gorge and Razorverge Thicket).
+* Fixed Heedless One and Reckless One to include non-creature permanents of appropriate subtype to their p/t count.
+* Fixed some cards that care about subtypes to include non-creature cards of the subtype (e.g. Brightstone Ritual, Feeding Frenzy, Wirewood Lodge, ...).
+* Fixed a problem that ability controller of replacement effects for cards entering the battlefield were not changed early enough (e.g. causing problem if putting Canopy Vista of opponent with Oblivion Sower onto th ebattlefield).
+* Fixed a bug with DiscardTargetCost causing problems for cards with discard costs (e.g. Solitary Confinement).
+* Fixed that for spells cast with flashback values calculated from the paid mana (e.g. Converge) did not work correctly.
+* Fixed a problem that the AI was locked if a attack fee has to be paid but the AI was not able to pay the costs.
+* Fixed that for a manifested morph creature of the opponent the tooltip for a morph creature instead a manifested creature was shown.
+
+**CARD SPECIFIC FIXES**
+
+* Call to Serve - Fixed missing non-black check.
+* Howling Mine - Fixed that it did throw an exception if Howling Mine has left the battlefield before its triggered ability resolved.
+* Infinite Obliteration - Fixed that the cards from players library were not exiled (also realted to other cards that use that effect class).
+* Karn Liberated - Fixed that commanders were not returned to command zone after game reset.
+* Sapling of Colfenor - Fixed that the card did not stay on top of library if it was no creature card.
+* Scrap Mastery - Fixed a bug that card movement caused an exception.
+* Scroll Rack - Fixed that the cards were shown face down if setting the order they go to library.
+* Sharpened Pitchfork - Fixed wrong rarity.
+* Spreading Seas - Fixed that not all existing land types (e.g. Urza's Mine) were removed if a land was enchanted by Spreading Seas.
+* The Rack - Fixed that it did no damage to the chosen opponent.
+* Thirst - Fixed wrong collectors number (showing wrong image).
+* Void Winnower - Fixed that {X} costs of spells were not taken into account for the can't cast spells ability.
+
+**ADDED CARDS (40)**
+
+ * ARN: [Army of Allah](http://magiccards.info/query?q=Army of Allah)
+ * LRW: [Cenn's Heir](http://magiccards.info/query?q=Cenn's Heir); [Kithkin Harbinger](http://magiccards.info/query?q=Kithkin Harbinger); [Kithkin Mourncaller](http://magiccards.info/query?q=Kithkin Mourncaller); [Lys Alana Scarblade](http://magiccards.info/query?q=Lys Alana Scarblade); [Prowess of the Fair](http://magiccards.info/query?q=Prowess of the Fair)
+ * MIR: [Armor of Thorns](http://magiccards.info/query?q=Armor of Thorns); [Grave Servitude](http://magiccards.info/query?q=Grave Servitude); [Lightning Reflexes](http://magiccards.info/query?q=Lightning Reflexes); [Soar](http://magiccards.info/query?q=Soar); [Ward of Lights](http://magiccards.info/query?q=Ward of Lights)
+ * MOR: [Kinsbaile Borderguard](http://magiccards.info/query?q=Kinsbaile Borderguard)
+ * ONS: [Aphetto Grifter](http://magiccards.info/query?q=Aphetto Grifter); [Aven Brigadier](http://magiccards.info/query?q=Aven Brigadier); [Aven Fateshaper](http://magiccards.info/query?q=Aven Fateshaper); [Catapult Squad](http://magiccards.info/query?q=Catapult Squad); [Charging Slateback](http://magiccards.info/query?q=Charging Slateback); [Dive Bomber](http://magiccards.info/query?q=Dive Bomber); [Elvish Vanguard](http://magiccards.info/query?q=Elvish Vanguard); [Everglove Courier](http://magiccards.info/query?q=Everglove Courier); [Flamestick Courier](http://magiccards.info/query?q=Flamestick Courier); [Frightshroud Courier](http://magiccards.info/query?q=Frightshroud Courier); [Ghosthelm Courier](http://magiccards.info/query?q=Ghosthelm Courier); [Grassland Crusader](http://magiccards.info/query?q=Grassland Crusader); [Gravel Slinger](http://magiccards.info/query?q=Gravel Slinger); [Improvised Armor](http://magiccards.info/query?q=Improvised Armor); [Information Dealer](http://magiccards.info/query?q=Information Dealer); [Krosan Groundshaker](http://magiccards.info/query?q=Krosan Groundshaker); [Nameless One](http://magiccards.info/query?q=Nameless One); [Pearlspear Courier](http://magiccards.info/query?q=Pearlspear Courier); [Pinpoint Avalanche](http://magiccards.info/query?q=Pinpoint Avalanche); [Snarling Undorak](http://magiccards.info/query?q=Snarling Undorak); [Spurred Wolverine](http://magiccards.info/query?q=Spurred Wolverine); [Stag Beetle](http://magiccards.info/query?q=Stag Beetle); [Symbiotic Elf](http://magiccards.info/query?q=Symbiotic Elf)
+ * VIS: [Mystic Veil](http://magiccards.info/query?q=Mystic Veil); [Parapet](http://magiccards.info/query?q=Parapet); [Relic Ward](http://magiccards.info/query?q=Relic Ward); [Spider Climb](http://magiccards.info/query?q=Spider Climb)
+ * VMA: [Armor of Thorns](http://magiccards.info/query?q=Armor of Thorns)
+
 ### Release 1.4.4v11 (2015-10-21)
 
 **FIXES**
