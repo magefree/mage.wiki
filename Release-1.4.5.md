@@ -5,6 +5,7 @@
 * Commander 2015 set included.
 * Momir Basic format added.
 * Legendary Cube added.
+* New image source for token images.
 
 **FIXES**
 
