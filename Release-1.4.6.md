@@ -5,7 +5,7 @@
 * Chat window of the main lobby was split between user talk and system info messages.
 * Player tooltip in a match contains now more information (e.g. number of experience counters).
 * Vintage Cube 2016 added.
-* You can now adjust the delay for showing the tooltip window for cards.
+* You can now adjust the delay for showing the tooltip window for cards in the preferences.
 
 **CHANGES**
 
