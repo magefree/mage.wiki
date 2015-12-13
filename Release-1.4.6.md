@@ -1,4 +1,4 @@
-### Release 1.4.5v0 (2015-11-21)
+### Release 1.4.6v0 (2015-12-13)
 
 **NEW FEATURES**
 
@@ -6,7 +6,7 @@
 * Player tooltip in a match contains now more information (e.g. number of experience counters).
 * Vintage Cube 2016 added.
 
-** CHANGES **
+**CHANGES**
 
 * Holiday cubes are renamed to VINTAGE cubes.
 * Format "Historical Standard" was renamed to "Historical Type 2"
