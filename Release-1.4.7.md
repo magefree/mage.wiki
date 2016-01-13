@@ -1,3 +1,26 @@
+### Release 1.4.7v1 (2016-01-13)
+
+**FIXES**
+
+* Support - Fixed that the tooltip text was always created without "other" .
+* Fixed that colorless mana could be paid with colored mana.
+* Fixed that no BFZ basic lands were in OGW boosters.
+
+**CARD FIXES**
+
+* Captain's Claws - Fixed to use the BFZ Kor Ally token image.
+* Clutch of Currents - Fixed wrong target handling.
+* Chitinous Cloak - Fixe dthat it applied wrongly Infect instead of Menace.
+* Corpse Churn - Fixed that the selected card was not moved to hand.
+* Essence Depleter - Fixed that gain life effect was not applied.* Groundswell -Fixed typo in landfall description.
+* Joraga Auxiliary - Fixed missing target of support.
+* Nissa's Judgment - Fixed missing target of support.
+* Null Caller - Fixed its activated ability cost.
+* Press into Service - Fixed wrong target handling for the gain control ability.
+* Saddleback Lagac - Added missing target for support.
+* Tide Drifter - Fixed tooltip text.
+* Wandering Fumarole - Fixed that it did calling the wrong token on its activated ability.
+
 ### Release 1.4.7v0 (2016-01-12)
 
 **CHANGES**
