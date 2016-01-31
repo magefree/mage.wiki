@@ -25,8 +25,22 @@
 * Quicken - Fixed possible null pointer exception.
 * Victory's Herald - Added missing Flying ability.
 
-**Added cards ()**
-
+**Added cards (18)**
+ * 2ED: [Celestial Prism](http://magiccards.info/query?q=Celestial Prism)
+ * 3ED: [Celestial Prism](http://magiccards.info/query?q=Celestial Prism)
+ * 4ED: [Celestial Prism](http://magiccards.info/query?q=Celestial Prism); [Eternal Warrior](http://magiccards.info/query?q=Eternal Warrior)
+ * 5ED: [Eternal Warrior](http://magiccards.info/query?q=Eternal Warrior)
+ * CHK: [Moonring Mirror](http://magiccards.info/query?q=Moonring Mirror); [Uba Mask](http://magiccards.info/query?q=Uba Mask)
+ * FNMP: [Smash to Smithereens](http://magiccards.info/query?q=Smash to Smithereens)
+ * ICE: [Thunder Wall](http://magiccards.info/query?q=Thunder Wall)
+ * LEA: [Celestial Prism](http://magiccards.info/query?q=Celestial Prism)
+ * LEB: [Celestial Prism](http://magiccards.info/query?q=Celestial Prism)
+ * LEG: [Eternal Warrior](http://magiccards.info/query?q=Eternal Warrior)
+ * LRW: [Ceaseless Searblades](http://magiccards.info/query?q=Ceaseless Searblades)
+ * ME2: [Thunder Wall](http://magiccards.info/query?q=Thunder Wall)
+ * MOR: [Morsel Theft](http://magiccards.info/query?q=Morsel Theft)
+ * ODY: [Simplify](http://magiccards.info/query?q=Simplify)
+ * TMP: [Abandon Hope](http://magiccards.info/query?q=Abandon Hope); [Scorched Earth](http://magiccards.info/query?q=Scorched Earth)
 
 ### Release 1.4.8v0 (2016-01-23)
 
