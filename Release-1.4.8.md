@@ -1,3 +1,33 @@
+### Release 1.4.8v1 (2016-01-31)
+
+**FIXES**
+
+* Fixed that surge created exceptions for rule tooltip text generation.
+* Fixed a problem with the history chat command for user without matches.
+* Fixed a bug that put back auras always under owners control instead of abilities controller (e.g. triggered ability of It That Betrays).
+* Fixed that the Genju enchantments did not return to hand from graveyard.
+* Fixed a bug of OnOpponentsTurnCondition (used by Illusionist's Gambit, Wake the Dead, Siren's Call, Reset).
+* Fixed a bug were abilities could trigger when a permanent was moved to graveyard but the triggering ability from the moved permanent were removed at that time.
+* Fixed possible null pointer exception for commander cast count.
+
+**CARD FIXES**
+
+* Brutal Expulsion - Fix that it don't send damaged planeswalker to exile.
+* Centaur Vinecrasher - Fixed that the triggered ability to return it to hand did not work.
+* Do or Die - Fixed that the second pile did include all permanents and not only creatures that are not included in the first pile.
+* Eternity Vessel - Fixed that the charge counters were not added while entering the battlefield.
+* Flash of Insight - Fixed that its effect did not work from gaveyard.
+* Ghostway - Fixed that only one card was returned to the battlefield.
+* Hedonist's Trove - Fixed that all players could play the exiled cards.
+* Kabira Evangel - Fixed that if the triggered ability triggered multiple times during one turn, it did not work correctly for different colors.* Mask of Avacyn - Fixed tooltip text.
+* Lignify - Fixed that existing subtypes of the enchanted creature were not removed.
+* Oath of Lieges - Fixed that wrongly the controller was always able to choose to use the search effect instead of only the active player.
+* Quicken - Fixed possible null pointer exception.
+* Victory's Herald - Added missing Flying ability.
+
+**Added cards ()**
+
+
 ### Release 1.4.8v0 (2016-01-23)
 
 **NEW FUNCTIONS**
