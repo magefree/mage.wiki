@@ -1,3 +1,35 @@
+### Release 1.4.9v1 (2016-02-28)
+
+**FIXES**
+
+* Fixed a bug of the EntersBattlefieldAllTriggeredAbility class (this fixes the Eldrazi Mimic bug).
+* Fixed Secluded Steppe card number in the "Wade into Battle" commander 2015 deck sample-decks directory.
+* Fixed a bug that token permanents were not bounced to hand (related to Reduce to Dreams, Whelming Wave, Part the Veil, Retract, Inundate, AEtherize, Dromar, the Banisher, Thousand Winds, Crush of Tentacles, Upheaval, Waterspout Elemental, Kederekt Leviathan, Denizen of the Deep, Llawan, Cephalid Empress).
+* Fixed a bug with time stamp order and change of basic land type (e.g. Blood Moon and Spreading Seas).
+* Fixed that a planeswalker that left the battlefield was not correctly removed from combat.
+* Removed the commander rule 4 (mana generation restriction).
+* Fixed that the flag on avatar image could be too big.
+* GUI Size - Fixed that table header lines were not horizontally moved.
+* Fixed that watching games did not work correctly.
+* Fixed some alternate costs handling of Trap cards (e.g. wrong Mindbreak Trap cost calculation with Defense Grid on the battlefield).
+
+**CARD FIXES**
+
+* Reviving Vapors - Fixed that the chosen card did not go to hand.
+* Stonecloaker - Fixed that the return to hand ability was not mandatory.
+
+**Added cards (14)**
+
+ * GPT: [Beastmaster's Magemark](http://magiccards.info/query?q=Beastmaster's Magemark); [Fencer's Magemark](http://magiccards.info/query?q=Fencer's Magemark); [Guardian's Magemark](http://magiccards.info/query?q=Guardian's Magemark); [Necromancer's Magemark](http://magiccards.info/query?q=Necromancer's Magemark)
+ * INV: [Dueling Grounds](http://magiccards.info/query?q=Dueling Grounds); [Elfhame Sanctuary](http://magiccards.info/query?q=Elfhame Sanctuary); [Global Ruin](http://magiccards.info/query?q=Global Ruin)
+ * LRW: [Glen Elendra Pranksters](http://magiccards.info/query?q=Glen Elendra Pranksters)
+ * MIR: [Dread Specter](http://magiccards.info/query?q=Dread Specter)
+ * MMQ: [Blockade Runner](http://magiccards.info/query?q=Blockade Runner)
+ * ONS: [Aphetto Dredging](http://magiccards.info/query?q=Aphetto Dredging); [Dawning Purist](http://magiccards.info/query?q=Dawning Purist)
+ * PDS: [Aphetto Dredging](http://magiccards.info/query?q=Aphetto Dredging)
+ * WTH: [Abjure](http://magiccards.info/query?q=Abjure)
+
+
 ### Release 1.4.9v0 (2016-02-21)
 
 **NEW FUNCTIONS**
