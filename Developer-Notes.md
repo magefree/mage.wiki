@@ -18,7 +18,7 @@ There are also currently 7 server plug-in projects:
 
 ## Requirements & Documentation
 
-The primary source of requirements and rules is the [Comprehensive Rules guide](http://www.wizards.com/Magic/TCG/Resources.aspx?x=magic/rules).
+The primary source of requirements and rules is the [Comprehensive Rules guide](http://www.wizards.com/magic/comprules/MagicCompRules090201.pdf).
 
 Wherever possible, the exact meaning of the guide should be implemented. Class and property names should reflect the entities that the guide refers to. Avoid shortcuts, workarounds, and hacks because these will almost inevitably cause issues or bugs.
 
