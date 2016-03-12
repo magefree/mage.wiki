@@ -1,7 +1,8 @@
 ### Release 1.4.9v2 (2016-03-12)
 
 **FIXES**
-
+* Fixed some problems with the tooltip window.
+* Fix lands highlighting on the non-main phases.
 * Fixed some problems with can't cast effects and morph ability (related to Reflector Mage, Exclusion Ritual and Alhammarret High Arbiter).
 * Prevented execution of repeated conceding after the first one.
 * Disrupting Shoal - Fixed that the converted mana costs of split cards were not handled correctly.
@@ -13,6 +14,8 @@
 * Flashback - Fixed that exile effect was not removed after applied.
 * Fixed a bug were copied abilites (e.g. by Progenitor Mimic) did not use the correct controller after the control of the copying permanent changed (e.g. by Capitivating Vampire).
 * Fixed that dies trigger were not always handled correctly if the creature with the triggered ability was sacrificed for paying a cost.
+* Fix images download from magiccards.info.
+* Some refactoring of the audio manager, add line pool.
 
 
 **CARD FIXES**
