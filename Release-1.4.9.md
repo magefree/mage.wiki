@@ -1,3 +1,58 @@
+### Release 1.4.9v2 (2016-03-12)
+
+**FIXES**
+
+* Fixed some problems with can't cast effects and morph ability (related to Reflector Mage, Exclusion Ritual and Alhammarret High Arbiter).
+* Prevented execution of repeated conceding after the first one.
+* Disrupting Shoal - Fixed that the converted mana costs of split cards were not handled correctly.
+* Dragonstorm - Fixed wrong rarity.
+* Fixed that the storm counter was no shown on the game panel.
+* Fixed that the tooltip was not shown the first time it should be visible.
+* Fixed possible exception when planswalker were removed from battlefield.
+* Fixed a problem with tokens copied by the CopyEffect (e.g. with Essence of the Wild and Back from the Brink in play).
+* Flashback - Fixed that exile effect was not removed after applied.
+* Fixed a bug were copied abilites (e.g. by Progenitor Mimic) did not use the correct controller after the control of the copying permanent changed (e.g. by Capitivating Vampire).
+* Fixed that dies trigger were not always handled correctly if the creature with the triggered ability was sacrificed for paying a cost.
+
+
+**CARD FIXES**
+
+* Cease-Fire - Fixed possible cast exception.
+* Crib Swap - Fixed that the created token was ehite instead of colorless.
+* Instill Energy - Fixed that the untap enchanted creature ability did not work.
+* Manor Gargoyle - Fixed that the lose of defender ability did not stop it having indestructibility.
+* Molten Psyche - Fixed that the damage was wrongly also dealt to the spell controller.
+* Nantuko Mentor - Fixed not correctly working activated boost ability.
+* Sakura-Tribe Scout - Removed unused land target during declaration.
+* Scion of Vitu-Ghazi - Fixed that conditional trigger was not handled correctly.
+* Skyclaw Thrash - Added missing ability.
+* Undead Alchemist - Fixed that the second ability was handled optional.
+* Widespread Panic - Fixed that it also triggered if the library was shuffled by an ability controlled by another player (e.g. Knowledge Exploitation).
+
+**Added cards (72)**
+
+ * 10E: [Nomad Mythmaker](http://magiccards.info/query?q=Nomad Mythmaker)
+ * CMD: [Dread Cacodemon](http://magiccards.info/query?q=Dread Cacodemon)
+ * DDQ: [Eerie Interlude](http://magiccards.info/query?q=Eerie Interlude)
+ * DIS: [Ragamuffyn](http://magiccards.info/query?q=Ragamuffyn)
+ * DST: [Metal Fatigue](http://magiccards.info/query?q=Metal Fatigue); [Roaring Slagwurm](http://magiccards.info/query?q=Roaring Slagwurm)
+ * EXO: [Pit Spawn](http://magiccards.info/query?q=Pit Spawn)
+ * FNMP: [Blighted Fen](http://magiccards.info/query?q=Blighted Fen)
+ * INV: [Spreading Plague](http://magiccards.info/query?q=Spreading Plague)
+ * JUD: [Nomad Mythmaker](http://magiccards.info/query?q=Nomad Mythmaker)
+ * LEG: [Aisling Leprechaun](http://magiccards.info/query?q=Aisling Leprechaun); [Divine Intervention](http://magiccards.info/query?q=Divine Intervention)
+ * ME3: [Divine Intervention](http://magiccards.info/query?q=Divine Intervention)
+ * MIR: [Fetid Horror](http://magiccards.info/query?q=Fetid Horror)
+ * MOR: [Reins of the Vinesteed](http://magiccards.info/query?q=Reins of the Vinesteed)
+ * ONS: [Screeching Buzzard](http://magiccards.info/query?q=Screeching Buzzard); [Words of Worship](http://magiccards.info/query?q=Words of Worship)
+ * PDS: [Wild Pair](http://magiccards.info/query?q=Wild Pair); [Wild Pair](http://magiccards.info/query?q=Wild Pair)
+ * PLC: [Circle of Affliction](http://magiccards.info/query?q=Circle of Affliction); [Wild Pair](http://magiccards.info/query?q=Wild Pair); [Wild Pair](http://magiccards.info/query?q=Wild Pair)
+ * PTK: [Wu Spy](http://magiccards.info/query?q=Wu Spy)
+ * RAV: [Drake Familiar](http://magiccards.info/query?q=Drake Familiar)
+ * SOI: [Aberrant Researcher](http://magiccards.info/query?q=Aberrant Researcher); [Archangel Avacyn](http://magiccards.info/query?q=Archangel Avacyn); [Avacyn, the Purifier](http://magiccards.info/query?q=Avacyn, the Purifier); [Avacynian Missionaries](http://magiccards.info/query?q=Avacynian Missionaries); [Awoken Horror](http://magiccards.info/query?q=Awoken Horror); [Bygone Bishop](http://magiccards.info/query?q=Bygone Bishop); [Clip Wings](http://magiccards.info/query?q=Clip Wings); [Eerie Interlude](http://magiccards.info/query?q=Eerie Interlude); [Elusive Tormentor](http://magiccards.info/query?q=Elusive Tormentor); [Farbog Revenant](http://magiccards.info/query?q=Farbog Revenant); [Forsaken Sanctuary](http://magiccards.info/query?q=Forsaken Sanctuary); [Foul Orchard](http://magiccards.info/query?q=Foul Orchard); [Geralf's Masterpiece](http://magiccards.info/query?q=Geralf's Masterpiece); [Heir of Falkenrath](http://magiccards.info/query?q=Heir of Falkenrath); [Heir to the Night](http://magiccards.info/query?q=Heir to the Night); [Highland Lake](http://magiccards.info/query?q=Highland Lake); [Hinterland Logger](http://magiccards.info/query?q=Hinterland Logger); [Incorrigible Youths](http://magiccards.info/query?q=Incorrigible Youths); [Insidious Mist](http://magiccards.info/query?q=Insidious Mist); [Invasive Surgery](http://magiccards.info/query?q=Invasive Surgery); [Just the Wind](http://magiccards.info/query?q=Just the Wind); [Lunarch Inquisitors](http://magiccards.info/query?q=Lunarch Inquisitors); [Magnifying Glass](http://magiccards.info/query?q=Magnifying Glass); [Markov Dreadknight](http://magiccards.info/query?q=Markov Dreadknight); [Perfected Form](http://magiccards.info/query?q=Perfected Form); [Pious Evangel](http://magiccards.info/query?q=Pious Evangel); [Ravenous Bloodseeker](http://magiccards.info/query?q=Ravenous Bloodseeker); [Reaper of Flight Moonsilver](http://magiccards.info/query?q=Reaper of Flight Moonsilver); [Shard of Broken Glass](http://magiccards.info/query?q=Shard of Broken Glass); [Soul Swallower](http://magiccards.info/query?q=Soul Swallower); [Stone Quarry](http://magiccards.info/query?q=Stone Quarry); [Tamiyo's Journal](http://magiccards.info/query?q=Tamiyo's Journal); [Thing in the Ice](http://magiccards.info/query?q=Thing in the Ice); [Thraben Inspector](http://magiccards.info/query?q=Thraben Inspector); [Timber Shredder](http://magiccards.info/query?q=Timber Shredder); [Warped Landscape](http://magiccards.info/query?q=Warped Landscape); [Wayward Disciple](http://magiccards.info/query?q=Wayward Disciple); [Woodland Stream](http://magiccards.info/query?q=Woodland Stream)
+ * TSP: [Clockspinning](http://magiccards.info/query?q=Clockspinning); [Liege of the Pit](http://magiccards.info/query?q=Liege of the Pit); [Vesuvan Shapeshifter](http://magiccards.info/query?q=Vesuvan Shapeshifter)
+
+
 ### Release 1.4.9v1 (2016-02-28)
 
 **FIXES**
