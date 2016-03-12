@@ -16,7 +16,7 @@
 * Fixed that dies trigger were not always handled correctly if the creature with the triggered ability was sacrificed for paying a cost.
 * Fix images download from magiccards.info.
 * Some refactoring of the audio manager, add line pool.
-
+* Some more gui size handling (not finished yet) and fixing.
 
 **CARD FIXES**
 
