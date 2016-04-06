@@ -38,7 +38,7 @@
 * The Gitrog Monster - Fixes that lands going to graveyard did not always trigger as expected.
 * Tireless Tracker - Fixed sac clue triggers
 * Tireless Tracker - opponent landfall also triggering first ability
-* Ulvenwald - Fixed sac clue triggers
+* Ulvenwald Mysteries - Fixed sac clue triggers
 * Welcome to the Fold - Fixed not taking control of creatures
 * Wolf of Devil's Breach - Fixed that discard cost was not handled correctly.
 
