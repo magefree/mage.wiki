@@ -1,3 +1,41 @@
+### Release 1.4.10v1 (2016-04-08)
+
+**NEW FEATURES**
+* Shadows over Innistrad - Added the missing Corrupted Grafstone.
+
+**FIXES**
+* Lands with multiple abilities defaulting to first ability - Fixed so no longer defaults to it.
+* Fixed usable zone check for transformable permanents (e.g. Huntsmaster of the Fell).
+* Fixed handling of the use first mana ability menu item.
+
+**CARD FIXES**
+* Bloodlord of Vaasgoth - Fixed how bloodthirst was applied to creatures.
+* Briarbridge Patrol - Fixed that it doesn't trigger from noncombat damage.
+* Crawling Sensation - Fixed possible null pointer exception.
+* Jace, Unraveler of Secrets emblem - Fixed so it now counters spells correctly.
+* Neck Breaker - Fixed that it did not grant trample to attacking creatures.
+* Phyrexian Dreadnought - Fixed that it can't be sacrificed if it's phased out.
+* Sidisi, Brood Tyrant - Fixed possible null pointer exception.
+* The Gitrog Monster - Fixed possible null pointer exception.
+
+**Added cards (80)**
+
+ * 3ED: [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain)
+ * 4ED: [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Hurr Jackal](http://magiccards.info/query?q=Hurr Jackal); [Hurr Jackal](http://magiccards.info/query?q=Hurr Jackal); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain); [Piety](http://magiccards.info/query?q=Piety); [Piety](http://magiccards.info/query?q=Piety); [Sindbad](http://magiccards.info/query?q=Sindbad); [Uncle Istvan](http://magiccards.info/query?q=Uncle Istvan)
+ * 5ED: [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Ghazban Ogre](http://magiccards.info/query?q=Ghazban Ogre)
+ * ARN: [Abu Ja'far](http://magiccards.info/query?q=Abu Ja'far); [Abu Ja'far](http://magiccards.info/query?q=Abu Ja'far); [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Aladdin's Lamp](http://magiccards.info/query?q=Aladdin's Lamp); [Cyclone](http://magiccards.info/query?q=Cyclone); [Desert Nomads](http://magiccards.info/query?q=Desert Nomads); [Drop of Honey](http://magiccards.info/query?q=Drop of Honey); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Ghazban Ogre](http://magiccards.info/query?q=Ghazban Ogre); [Hurr Jackal](http://magiccards.info/query?q=Hurr Jackal); [Hurr Jackal](http://magiccards.info/query?q=Hurr Jackal); [Jihad](http://magiccards.info/query?q=Jihad); [Jihad](http://magiccards.info/query?q=Jihad); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain); [Magnetic Mountain](http://magiccards.info/query?q=Magnetic Mountain); [Metamorphosis](http://magiccards.info/query?q=Metamorphosis); [Oubliette](http://magiccards.info/query?q=Oubliette); [Piety](http://magiccards.info/query?q=Piety); [Piety](http://magiccards.info/query?q=Piety); [Pyramids](http://magiccards.info/query?q=Pyramids); [Pyramids](http://magiccards.info/query?q=Pyramids); [Sandals of Abdallah](http://magiccards.info/query?q=Sandals of Abdallah); [Sandals of Abdallah](http://magiccards.info/query?q=Sandals of Abdallah); [Serendib Djinn](http://magiccards.info/query?q=Serendib Djinn); [Sindbad](http://magiccards.info/query?q=Sindbad); [Singing Tree](http://magiccards.info/query?q=Singing Tree); [Ydwen Efreet](http://magiccards.info/query?q=Ydwen Efreet); [Ydwen Efreet](http://magiccards.info/query?q=Ydwen Efreet)
+ * CHR: [Abu Ja'far](http://magiccards.info/query?q=Abu Ja'far); [Abu Ja'far](http://magiccards.info/query?q=Abu Ja'far); [Cyclone](http://magiccards.info/query?q=Cyclone); [Ghazban Ogre](http://magiccards.info/query?q=Ghazban Ogre); [Metamorphosis](http://magiccards.info/query?q=Metamorphosis)
+ * CSP: [Gelid Shackles](http://magiccards.info/query?q=Gelid Shackles)
+ * DRK: [Uncle Istvan](http://magiccards.info/query?q=Uncle Istvan)
+ * LGN: [Skirk Outrider](http://magiccards.info/query?q=Skirk Outrider); [Totem Speaker](http://magiccards.info/query?q=Totem Speaker)
+ * LRW: [Rebellion of the Flamekin](http://magiccards.info/query?q=Rebellion of the Flamekin); [Veteran of the Depths](http://magiccards.info/query?q=Veteran of the Depths)
+ * ME4: [Cyclone](http://magiccards.info/query?q=Cyclone); [Drop of Honey](http://magiccards.info/query?q=Drop of Honey); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Eye for an Eye](http://magiccards.info/query?q=Eye for an Eye); [Serendib Djinn](http://magiccards.info/query?q=Serendib Djinn)
+ * MED: [Ghazban Ogre](http://magiccards.info/query?q=Ghazban Ogre); [Oubliette](http://magiccards.info/query?q=Oubliette); [Singing Tree](http://magiccards.info/query?q=Singing Tree); [Ydwen Efreet](http://magiccards.info/query?q=Ydwen Efreet); [Ydwen Efreet](http://magiccards.info/query?q=Ydwen Efreet)
+ * ONS: [Ancestor's Prophet](http://magiccards.info/query?q=Ancestor's Prophet); [Fade from Memory](http://magiccards.info/query?q=Fade from Memory); [Overwhelming Instinct](http://magiccards.info/query?q=Overwhelming Instinct); [Profane Prayers](http://magiccards.info/query?q=Profane Prayers); [Rummaging Wizard](http://magiccards.info/query?q=Rummaging Wizard); [Serpentine Basilisk](http://magiccards.info/query?q=Serpentine Basilisk)
+ * SOI: [Corrupted Grafstone](http://magiccards.info/query?q=Corrupted Grafstone)
+ * TSB: [Sindbad](http://magiccards.info/query?q=Sindbad); [Uncle Istvan](http://magiccards.info/query?q=Uncle Istvan)
+
+
 ### Release 1.4.10v0 (2016-04-06)
 
 **NEW FEATURES**
