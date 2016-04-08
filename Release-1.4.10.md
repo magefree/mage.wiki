@@ -2,6 +2,7 @@
 
 **NEW FEATURES**
 * Shadows over Innistrad - Added the missing Corrupted Grafstone.
+* Added MTGO Legendary Cube April 2016.
 
 **FIXES**
 * Lands with multiple abilities defaulting to first ability - Fixed so no longer defaults to it.
