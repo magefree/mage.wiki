@@ -7,7 +7,6 @@
 **FIXES**
 * Lands with multiple abilities defaulting to first ability - Fixed so no longer defaults to it.
 * Fixed usable zone check for transformable permanents (e.g. Huntsmaster of the Fell).
-* Fixed handling of the use first mana ability menu item.
 
 **CARD FIXES**
 * Bloodlord of Vaasgoth - Fixed how bloodthirst was applied to creatures.
