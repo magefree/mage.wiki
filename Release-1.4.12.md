@@ -4,6 +4,7 @@
 
 * Added match ratings (using the Glicko system) for limited and construced games. You can define as you create the table if the match is rated or unrated.
 * Added the Eternal Masters set.
+* Rich Man Draft can now be more than 1 set (up to 36 sets) and also can be 2 player!
 
 **FIXES**
 
