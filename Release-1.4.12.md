@@ -18,6 +18,7 @@
 * Fixed that it was not possible to play lands using hideaway.
 * Fixed casting spell with no cost.
 * Fixed handling of additional costs with Flashback.
+* Swapped main menu position of Feedback and Preferences (so item Preference is always available if you switch to a too big font size).
 
 **CARD FIXES**
 
