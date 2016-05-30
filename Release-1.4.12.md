@@ -32,6 +32,7 @@
 * Last Stand - Fixed loss of life and gain life to be 2x the amount instead of 1x.
 * Leave No Trace - Fixed that all permanents could be targeted instead of only enchantments.
 * Leeching Sliver - fixed trigger for defending player losing life whenever a sliver attacks.
+* Mental Misstep - Fixed that it fails to counter copies of Flusterstorm.
 * Morphling - Fixed the 4th ability to grant -1/+1
 * Necrite - Removed wrong AssignNoCombatDamageSourceEffect.
 * Orcish Bloodpainter - Fixed sacrifice ability to allow sacrificing other creatures.
