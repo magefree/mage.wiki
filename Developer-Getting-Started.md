@@ -32,7 +32,30 @@ This speeds up the application start and assigns the available memory for the JV
 ### Notes
 Even though Netbeans has native support for both Maven and Git, it’s still useful to have them installed external to the IDE too.
 
+## IntelliJ IDEA
+### Retrieving, building and running XMage with Jetbrain IntelliJ
+1. Download and install IntelliJ IDEA from the [official website](https://www.jetbrains.com/idea/). The Community Edition is free and contains everything that's needed to start.
+2. Run IntelliJ and navigate to `File -> New -> New from Version Control -> Git`, use `https://github.com/magefree/mage.git/` as the Git Repository URL then click "Clone". Alternatively, you can use the git command line to checkout the repository first and use `File -> New -> New from Existing Source` and find the `pom.xml` file at the root of the repository. On the next screens you can leave everything as-is and click "Next" a few times to create the project.
+3. If you see the following message: "Frameworks detected Protobuf Facet and Web frameworks", click "Configure" and OK to close the popup. Afterwards you should see another message regarding the output directory for Protobuf Facet. Click "Configure" once again. When asked to provide a path, select the root of the project.
+4. You will then need to create a couple of Run Configurations. Alternatively, everything else could be done from the Terminal window found in IntelliJ (should have a 'Terminal') link at the bottom of the screen.
 
+### IntelliJ Run Configurations
+Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
+
+#### Maven building and testing
+1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application. Set the Command line to `clean install -DskipTests` and click "Apply". 
+2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`.
+
+#### Running server and client
+1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown.
+2. Repeat the previous step by replacing instances of 'server' with client.
+
+#### JUnit tests
+1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
+2. Configurations for specific tests can also be created the same way by adding `-Dtest=<ClassName>` to the command line. You can use wildcard and regular expressions to match class names or modules. More info on the [Maven Surefire Plugin page](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html).
+
+#### Using configurations
+All the configurations created above should be available in the dropdown menu at the top right of the IntelliJ window. Each run configuration should also create a new tab in the "Run" window at the bottom. Any console output would be visible there.
 
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
