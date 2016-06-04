@@ -39,6 +39,8 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 3. If you see the following message: "Frameworks detected Protobuf Facet and Web frameworks", click "Configure" and OK to close the popup. Afterwards you should see another message regarding the output directory for Protobuf Facet. Click "Configure" once again. When asked to provide a path, select the root of the project.
 4. You will then need to create a couple of Run Configurations. Alternatively, everything else could be done from the Terminal window found in IntelliJ (should have a 'Terminal') link at the bottom of the screen.
 
+**Note**: The built-in GUI designer in IntelliJ IDEA will not edit the `.form` files used by XMage. Each form has a `.java` file associated with it that can be edited but developers wishing to use a GUI designer will need to use Netbeans'. There is a non-free plugin that provides a designer for Netbeans forms in IntelliJ but it has not been confirmed to work.
+
 ### IntelliJ Run Configurations
 Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
 
