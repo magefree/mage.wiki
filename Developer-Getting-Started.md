@@ -48,7 +48,7 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 
 #### Running server and client
 1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown.
-2. Repeat the previous step by replacing instances of 'server' with client.
+2. Repeat the previous step by replacing instances of 'server' with client. The Main class should also be `mage.client.MageFrame`.
 
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
