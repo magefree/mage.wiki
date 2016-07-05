@@ -31,5 +31,7 @@ If you are interested in developing XMage, here are some useful resources:
 * [Developer Notes](http://github.com/magefree/mage/wiki/Developer-Notes)
 * [Developer Testing Tools](http://github.com/magefree/mage/wiki/Developer-Testing-Tools)
 * [Double Faced Cards](http://github.com/magefree/mage/wiki/Double-Faced-Cards)
+* [Parse spoilers](http://github.com/magefree/mage/wiki/Parse mtgsalvation spoiler data)
+
 * [Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=4554)
 * [Tournament Relevant Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=14062)
