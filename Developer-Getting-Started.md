@@ -13,7 +13,7 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `https://github.com/magefree/mage.git/`
  * select the master branch
- * set the repository path to one that does NOT contain spaces (i.e. use c:\MyRepo instead of c:\My Repo)
+ * set the repository path to one that does NOT contain spaces (i.e. use c:\MyRepo instead of c:\My Repo). Maven has issues with spaces in your java installation and sometimes repository path.
 3. Now you can use _File -> Open Project_ and point to the location where you downloaded XMage to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the XMage projects should be opened and shown in the "Projects" view.
 4. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on Windows and Linux systems it's necessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
 Don't worry if the test project brings up some failures. That often happens if we've created some test cases for existing bugs and the bugs aren't fixed yet. If all builds before the Test project you're already fine to run the server and the client.
