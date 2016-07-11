@@ -1,10 +1,11 @@
 **NEW FEATURES**
 
 * Added complete Eldrich Moon set.
-* Custom Cube support
+* Custom Cube support loaded from a deck file.
 * Battlefield row order changed. Creature towards creature.
 * Minimum size for permanents on the battlefield is now adjustable in GUI preferences.
 * Added filter for password games
+* Rich man draft from cube.
 
 **FIXES**
 
