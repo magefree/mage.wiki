@@ -4,6 +4,7 @@
 * Custom Cube support
 * Battlefield row order changed. Creature towards creature.
 * Minimum size for permanents on the battlefield is now adjustable in GUI preferences.
+* Added filter for password games
 
 **FIXES**
 
