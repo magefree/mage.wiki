@@ -1,3 +1,23 @@
+### Release 1.4.13v1 (2016-07-12)
+
+**FIXES**
+
+- Meld cards with only 1 part in play crash when checking meld trigger
+- Card art for double-faced cards not downloading from MythicSpoiler.com
+
+**CARD FIXES**
+
+- Fortune's Favor only allowed the opponent to look at 1 card
+- Alchemist's Greeting wrongly targeted creature or player instead of creature only
+- Fixed Selfless Spirit card name
+- Fixed Sinuous Predator card name
+- Borrowed Hostility buffed all controlled creatures instead of target creature
+- Succumb to Temptation was missing the Instant card type
+- Spontaneous Mutation was wrongly counting only creature cards in the graveyard
+- Bloodbriar: fixed so sacrificed permanent triggered ability is detected properly
+
+### Release 1.4.13v0 (2016-07-11)
+
 **NEW FEATURES**
 
 * Added complete Eldrich Moon set.
