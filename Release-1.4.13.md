@@ -1,3 +1,23 @@
+### Release 1.4.13v2 (2016-07-15)
+
+**CARD FIXES**
+
+* Bloodbriar - fixed so sacrifice detection is only done when this card is on the battlefield.
+* Crop Sigil - Fixed that it can't be activated without both a creature and land in the graveyard.
+* Dark Salvation - fixed -X/-X ability not working.
+* Devils' Playground - Fixed name spelling bug.
+* Distemper of the Blood - fixed so no longer draws a card
+* Emrakul's Evangel - added missing Tap cost.
+* Gideon, Champion of Justice - Fixed a bug that Gideon dies if its ability to make it a creature was used.
+* Gisela, the Broken Blade - Fixed wrong tool tip text.
+* Grave Scrabbler - fixed madness ability.
+* Mirrorwing Dragon - Fixed wrong target handling.
+* Spreading Flames - fixed that it wrongly targeted creatures or players.
+* Stensia Banquet - fixed subtype filter.
+* Stromkirk Condemned - fixed wrong collector number.
+* Tamiyo, Field Researcher - Fixed that only one card was drawn from +1 ability if both target creatures did combat damage.
+
+
 ### Release 1.4.13v1 (2016-07-12)
 
 **FIXES**
