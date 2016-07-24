@@ -1,5 +1,9 @@
 ### Release 1.4.13v3 (2016-07-24)
 
+**NEW FEATURES**
+
+Added MTGO Vintage Cube June 2016 to build in cubes.
+
 **CARD FIXES**
 
 * Abu Ja'far - Fixed ability so it is not optional and regeneration is not allowed.
@@ -26,10 +30,6 @@
 * The Great Aurora - Fixed null pointer exception.
 
 ### Release 1.4.13v2 (2016-07-15)
-
-**NEW FEATURES**
-
-Added MTGO Vintage Cube June 2016 to build in cubes.
 
 **CARD FIXES**
 
