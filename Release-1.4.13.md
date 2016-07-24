@@ -34,7 +34,8 @@
 * Tamiyo, Field Researcher - Fixed so +1 effect only persists until next turn.
 * The Great Aurora - Fixed null pointer exception.
 
-** Added cards (4)**
+**Added cards (4)**
+
  * ARN: Support of multiple images (Army of Allah, Oubliette, Nafs Asp) 
  * CHR: [Beasts of Bogardan](http://magiccards.info/query?q=Beasts of Bogardan), Support of multiple images (Urza's Mine, Urza's Power Plant, Urza's Tower)
  * DST: [Spellbinder](http://magiccards.info/query?q=Spellbinder)
