@@ -1,4 +1,35 @@
+### Release 1.4.13v3 (2016-07-24)
+
+**CARD FIXES**
+
+* Abu Ja'far - Fixed ability so it is not optional and regeneration is not allowed.
+* Act Of Aggression - Fixed target to only be opponent's creatures
+* Agonizing Demise - Fixed so regeneration is prevented.
+* Alexi, Zephyr Mage - Fixed mana cost
+* Arashin War Beast - Fixed so ability is not optional
+* Awakening Zone - Fixed so triggered ability is optional
+* Borborygmos - Fixed so only applies to combat damage to player.
+* Cemetery Recruitment - Fixed that it was wrongly up to one target.
+* Crosis's Charm - Fixed so does not prevent regeneration.
+* Dwarven Blastminer, Uncontrolled Infestation, Encroaching Wastes - Fixed so can only applies to non-basic lands.
+* Foul Tongue Shriek - Fixed so only counts attacking creatures you control.
+* Infectious Curse - Fixed color identity
+* Inner Struggle, Clear Shot - Fixed so the creature is the damage source
+* Lost in the Woods - Fixed so effect is not optional.
+* Lovisa Coldeyes - Fixed so affects all players' creatures.
+* Lunge - Fixed so deals 2 damage to each target
+* Mad Auntie, Baron Sengir - Fixed that the regeneration ability targeted.
+* Selfless Spirit, Wharf Infiltrator, Turtleshell Changeling, Falkenrath Gorger, Inexorable Blob - Fixed subtype
+* Spreading Flames - Fixed targetting issues.
+* Stromkirk Condemned - Fixed so only buffs vampires you control.
+* Tamiyo, Field Researcher - Fixed so +1 effect only persists until next turn.
+* The Great Aurora - Fixed null pointer exception.
+
 ### Release 1.4.13v2 (2016-07-15)
+
+**NEW FEATURES**
+
+Added MTGO Vintage Cube June 2016 to build in cubes.
 
 **CARD FIXES**
 
