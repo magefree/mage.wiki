@@ -3,6 +3,11 @@
 **NEW FEATURES**
 
 Added MTGO Vintage Cube June 2016 to build in cubes.
+New option to set the number of threats used to download images (1-10).
+
+**FIXES**
+
+Updated Duel Commander banlist.
 
 **CARD FIXES**
 
@@ -28,6 +33,14 @@ Added MTGO Vintage Cube June 2016 to build in cubes.
 * Stromkirk Condemned - Fixed so only buffs vampires you control.
 * Tamiyo, Field Researcher - Fixed so +1 effect only persists until next turn.
 * The Great Aurora - Fixed null pointer exception.
+
+** Added cards (4)**
+ * ARN: Support of multiple images (Army of Allah, Oubliette, Nafs Asp) 
+ * CHR: [Beasts of Bogardan](http://magiccards.info/query?q=Beasts of Bogardan), Support of multiple images (Urza's Mine, Urza's Power Plant, Urza's Tower)
+ * DST: [Spellbinder](http://magiccards.info/query?q=Spellbinder)
+ * FEM: Support of multiple images (Dwarven Soldier, Initiates of the Ebon Hand, Necrite)
+ * LEG: [Beasts of Bogardan](http://magiccards.info/query?q=Beasts of Bogardan)
+ * LGN: [Infernal Caretaker](http://magiccards.info/query?q=Infernal Caretaker)
 
 ### Release 1.4.13v2 (2016-07-15)
 
