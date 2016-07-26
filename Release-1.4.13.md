@@ -2,8 +2,8 @@
 
 **NEW FEATURES**
 
-* Added MTGO Vintage Cube June 2016 to build in cubes.
-* New option to set the number of threats used to download images (1-10).
+* Added MTGO Vintage Cube June 2016 to built-in cubes.
+* New option to set the number of threads used to download images (1-10).
 
 **FIXES**
 
