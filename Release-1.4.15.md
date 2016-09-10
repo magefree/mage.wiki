@@ -1,3 +1,10 @@
+### Release 1.4.15v1 (2016-09-10)
+
+**FIXES**
+
+* Fixed that library shuffling produced the same hand for every match.
+
+
 ### Release 1.4.15v0 (2016-09-10)
 
 **NEW FEATURES**
