@@ -46,7 +46,7 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
 
 #### Maven building and testing
-1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application. Set the Command line to `clean install -DskipTests` and click "Apply". 
+1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
 2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`.
 
 #### Running server and client
