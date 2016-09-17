@@ -1,3 +1,10 @@
+### Release 1.4.15v3 (2016-09-17)
+
+**FIXES**
+
+* Gonti, Lord of Luxury - Fixed a endless loop error (that killed the server after a short time).
+* Glimmer of Genius - Fixed the missing Instant card type.
+
 ### Release 1.4.15v2 (2016-09-17)
 
 **NEW FEATURES**
