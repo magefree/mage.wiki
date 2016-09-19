@@ -7,7 +7,7 @@
 **CARD FIXES**
 
 * Aetherborn Marauder - Fixed counter moving ability.
-* Captured by the Consulate - FIxed that it wass not able to block.
+* Captured by the Consulate - FIxed that it was not able to block.
 * Eddytrail Hawk - Fixed that instead of flying wrongly indestructible was given.
 * Eddytrail Hawk - Fixed that the triggered ability was not optional.
 * Janjeet Sentry - Fixed the missing target of the activated ability.
