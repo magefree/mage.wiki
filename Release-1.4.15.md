@@ -2,7 +2,7 @@
 
 **FIXES**
 
-* Fixed wrong Kaladesh Forst card id, that caused wrong basic lands in created decks.
+* Fixed wrong Kaladesh Forest card id, that caused wrong basic lands in created decks.
 
 **CARD FIXES**
 
