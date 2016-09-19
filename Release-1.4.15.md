@@ -1,6 +1,29 @@
-### Release 1.4.15v3 (2016-09-18)
+### Release 1.4.15v4 (2016-09-19)
 
 **FIXES**
+
+* Fixed wrong Kaladesh Forst card id, that caused wrong basic lands in created decks.
+
+**CARD FIXES**
+
+* Aetherborn Marauder - Fixed counter moving ability.
+* Captured by the Consulate - FIxed that it wass not able to block.
+* Eddytrail Hawk - Fixed that instead of flying wrongly indestructible was given.
+* Eddytrail Hawk - Fixed that the triggered ability was not optional.
+* Janjeet Sentry - Fixed the missing target of the activated ability.
+* Nature's Way - Fixed that the damage was not dealt.
+* Ninth Bridge Patrol - Fixed a bug.
+* Paradoxical Outcome - Fixed wrong tool tip text.
+* Renegade Freighter - Fixed the missing crew ability and the rules text.
+* Revolutionary Rebuff - Fixed that the ommit of artifact spells did not work.
+* Select for Inspection - Fixed wrong casting costs.
+* Slayer’s Cleaver - Fixed that the block requirement did not work correctly (at least improved handling).
+* Start Your Engines - Fixed that the second effect did not work for vehicles animated by the first effect.
+* Take Down - Fixed that the first mode could also target creatures without flying.
+
+### Release 1.4.15v3 (2016-09-18)
+
+**CARD FIXES**
 
 * Gonti, Lord of Luxury - Fixed a endless loop error (that killed the server after a short time).
 * Glimmer of Genius - Fixed the missing Instant card type.
