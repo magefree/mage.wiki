@@ -1,5 +1,40 @@
 ### Release 1.4.15v4 (2016-09-19)
 
+**NEW FEATURES**
+
+* Some new icons in the game player panel.
+* New design of the buttons in the game panel.
+
+**FIXES**
+
+* Fixed a problem when total power of creatures on board is lower than crew cost (e.g. thanks to Lillina's +1), crew ability can not be activated despite having a creature with enough power.
+* Fixed a bug of the copy effect that could lead to null pointer exceptions e.g. for Permeating Mass trying to copy meanwhile removed target(fixes #2342).
+* Fixed a bug that let cards disappear after moving cards from hand to library (e.g. Teferi's puzzle).
+* Fixed a problem with card movement that prevented Tiny Leaders go to command zone at game start.
+* Fixed some code that could produce exceptions (seen in the server logs).
+
+**CARD FIXES**
+
+* Altar of the Brood - Fixed wrong rule tool tip text.
+* Demonic Pact - Fixed that the already chosen options were not correctly rollbacked.
+* Era of Innovation - Fixed wrong tool tip text and that creature instead of Artificer were selected.
+* Inventor's Goggle - Fixed that it was triggering for opponent's creatures. It shouldn't.
+* Lightmine Field - Fixed that the damge done was not preventable.
+* Multiform Wonder - Fixed the nor working boost effect.
+* Myojin of Life's Web - Fixed the put from hand to battlefield effect.
+* Panharmonicon - Fixed triggering for non-permanents and for for opponents abilities..
+* Reconnaissance - Fixed tool tip text.
+* Selvala, Heart of the Wilds - Fixed tool tip text.
+* Selvala, Heart of the Wilds - Added the missing {G} cost for the mana ability.
+* Sequestered Stash - Fixed that the return to library effect was wrongly targeted.
+* Shaman of the Great Hunt - Fixed that it triggerd also for other players.
+* Spark of Creativity - Fixed the missing target definition.
+* Subtle Strike - Fixed that it was not possible to choose two different targets.
+* Terastodon - Fixed that the tokens were not put to battlefield.
+**Added cards ()** 
+
+### Release 1.4.15v4 (2016-09-19)
+
 **FIXES**
 
 * Fixed wrong Kaladesh Forest card id, that caused wrong basic lands in created decks.
