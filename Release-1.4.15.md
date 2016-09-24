@@ -31,7 +31,15 @@
 * Spark of Creativity - Fixed the missing target definition.
 * Subtle Strike - Fixed that it was not possible to choose two different targets.
 * Terastodon - Fixed that the tokens were not put to battlefield.
-**Added cards ()** 
+
+**Added cards (7)** 
+
+ * TSP: [Psychotic Episode](http://magiccards.info/query?q=Psychotic Episode); [Quilled Sliver](http://magiccards.info/query?q=Quilled Sliver)
+ * PCY: [Blessed Wind](http://magiccards.info/query?q=Blessed Wind)
+ * SCG: [Krosan Drover](http://magiccards.info/query?q=Krosan Drover)
+ * CNS: [Aether Tradewinds](http://magiccards.info/query?q=Aether Tradewinds)
+ * LRW: [Silvergill Douser](http://magiccards.info/query?q=Silvergill Douser)
+ * USG: [Curfew](http://magiccards.info/query?q=Curfew)
 
 ### Release 1.4.15v4 (2016-09-19)
 
