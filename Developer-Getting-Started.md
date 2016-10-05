@@ -47,11 +47,12 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 
 #### Maven building and testing
 1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
-2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`.
+2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`. 
 
 #### Running server and client
 1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown.
 2. Repeat the previous step by replacing instances of 'server' with client. The Main class should also be `mage.client.MageFrame`.
+3. You may want to configure server in the test mode. To do so, repeat step 1 and set `-testMode=true` as the Program arguments. [More about testing](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
 
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
