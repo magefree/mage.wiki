@@ -4,6 +4,7 @@
 
 * Deck editor redesign (more drag & drop).
 * Added custom Star Wars set.
+* Added display of energy counter to the game player panel.
 
 **FIXES**
 
