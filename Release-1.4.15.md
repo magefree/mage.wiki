@@ -12,6 +12,7 @@
 * Fixed a bug that let cards disappear after moving cards from hand to library (e.g. Teferi's puzzle).
 * Fixed a problem with card movement that prevented Tiny Leaders go to command zone at game start.
 * Fixed some code that could produce exceptions (seen in the server logs).
+* Fixed some problems with the transform ability.
 
 **CARD FIXES**
 
