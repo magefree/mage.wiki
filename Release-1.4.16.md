@@ -1,5 +1,12 @@
 ### Release 1.4.16v0 (2016-10-08)
 
+**FIXES**
+
+* Creating a table fails because LAYOUT information is contained in the submitted deck.
+* Fixed a problem with showing basic land images.
+
+### Release 1.4.16v0 (2016-10-08)
+
 **NEW FEATURES**
 
 * Deck editor redesign (more drag & drop).
