@@ -2,14 +2,18 @@
 
 **FIXES**
 
-* Fixed a image cache problem that prevented to show cards with different art correctly.
+* Fixed a image cache problem that prevented to show cards with different art correctly (server has to be updated too).
 * Fixed a problem with images of transformed cards. 
 
 **NEW FEATURES**
 
 * Added collectors number to the deck card pool area table. 
 
-### Release 1.4.16v0 (2016-10-08)
+### Release 1.4.16v2 (2016-10-08)
+
+* Fixed a bug that prevented that players could join limited tournaments.
+
+### Release 1.4.16v1 (2016-10-08)
 
 **FIXES**
 
