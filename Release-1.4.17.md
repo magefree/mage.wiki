@@ -43,4 +43,5 @@
 * Battle Tactics: Fixed that it was implemented as Instant despite being a Sorcery.
 * Sith Marauder: Fixed the hate ability not always working.
 
-**Added cards ()** 
+**Added cards (???)** 
+* To be added.
