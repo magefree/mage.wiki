@@ -4,6 +4,7 @@
 
 * Deck editor - new sort types, selection by card type, first version of a mana analysis, possibility to duplicate selection.
 * Added variable key binding for game action buttons. 
+* Added 4 new cubes.
 
 **FIXES**
 
