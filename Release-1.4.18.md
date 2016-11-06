@@ -28,7 +28,7 @@ Fixed a problem that AI did not always select the needed mana color.
 * Siren's Call - Fixed that it was also applied to non creature premanents.
 * The Gitrog Monster - Fixed that it could only be sacrificed if it's still on the battlefield.
 
-**Added cards (69)** 
+**Added cards (67)** 
 Akiri, Line Slinger
 Ancient Excavation
 Armory Automaton
@@ -56,7 +56,6 @@ Frenzied Fugue
 Grave Upheaval
 Grip of Phyresis
 Ikra Shidiqi, the Usurper
-Insidious Bookworms
 Ishai, Ojutai Dragonspeaker
 Kraum, Ludevics Opus
 Kydele, Chosen of Kruphix
@@ -68,7 +67,6 @@ Ludevic, Necro Alchemist
 Magus of the Jar
 Magus of the Will
 Manifold Insights
-Mesa Falcon
 Migratory Route
 Orzhov Advokist
 Parting Thoughts
