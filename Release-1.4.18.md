@@ -28,4 +28,73 @@ Fixed a problem that AI did not always select the needed mana color.
 * Siren's Call - Fixed that it was also applied to non creature premanents.
 * The Gitrog Monster - Fixed that it could only be sacrificed if it's still on the battlefield.
 
-**Added cards (???)** 
+**Added cards (69)** 
+Akiri, Line Slinger
+Ancient Excavation
+Armory Automaton
+Ash Barrens
+Atraxa Praetors Voice
+Benefactor's Draught
+Boompile
+Breya Etherium Shaper
+Bruse Tarl, Boorish Herder
+Charging Cinderhorn
+Coastal Breach
+Conquerors Flail
+Cruel Entertainment
+Crystalline Crawler
+Curse of Vengeance
+Curtain's Call
+Deepglow Skate
+Divergent Transformations
+Duelist's Heritage
+Entrapment Maneuver
+Evolutionary Escalation
+Faerie Artisans
+Festival of the Guildpact
+Frenzied Fugue
+Grave Upheaval
+Grip of Phyresis
+Ikra Shidiqi, the Usurper
+Insidious Bookworms
+Ishai, Ojutai Dragonspeaker
+Kraum, Ludevics Opus
+Kydele, Chosen of Kruphix
+Kynaios and Tiro of Meletis
+Lairwatch Giant
+Lammastide Weave
+Lowland Oaf
+Ludevic, Necro Alchemist
+Magus of the Jar
+Magus of the Will
+Manifold Insights
+Mesa Falcon
+Migratory Route
+Orzhov Advokist
+Parting Thoughts
+Primeval Protector
+Prismatic Geoscope
+Ravos, Soultender
+Reyhan, Last of the Abzan
+Riddlekeeper
+Runehorn Hellkite
+Saskia the Unyielding
+Seeds of Renewal
+Selfless Squire
+Sentry Oak
+Shapeshifters Marrow
+Sidar Kondo of Jamuraa
+Silas Renn Seeker Adept
+Stonehoof Chieftain
+Sublime Exhalation
+Sylvan Reclamation
+Tana, the Bloodsower
+Thrasios, Triton Hero
+Treacherous Terrain
+Turn the Tables
+Tymna the Weaver
+Unstable Shapeshifter
+Vial Smasher the Fierce
+Wave of Reckoning
+Willow Faerie
+Yidris, Maelstrom Wielder
