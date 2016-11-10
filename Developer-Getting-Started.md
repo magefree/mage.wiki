@@ -9,7 +9,7 @@ We recommend using NetBeans or IntelliJ for developing. You can still use Eclips
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
-1. Install [NetBeans](http://netbeans.org/). We recommend installing at least version 7.2 because it has Git support by default. 
+1. Install [NetBeans](http://netbeans.org/). We recommend installing at least version 7.2 because it has Git support by default. Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
 2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
  * this is the URL for the repository: `https://github.com/magefree/mage.git/`
  * select the master branch
