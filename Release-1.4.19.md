@@ -15,6 +15,7 @@
 * Myriad - Fixed a bug that the token was also created to attack the definding player.
 * Fixed that the color of cards cast face dwon and later turned face up was not set.
 * Changed/fixed handling of controlling other player's turn to prevent unwanted turn/phase skipping (hope so).
+* Fixed edge case issue where removal of non-existent counters could trigger abilities.
 
 **CARD FIXES**
 
@@ -27,6 +28,7 @@
 * Gravespawn Sovereign - Fixed tool tip rule text.
 * Grip of Chaos - Fixed that the possible random new targets were not calculated correctly.
 * Karona, False God - Reworked gain control handling.
+* March of the Machines - Fixed application of dependent abilities related to adding the Artifact type after March of the Machines was in play.
 * Merieke Ri Berit - Fixed a bug that controlled creatures after lost of control of Merieke were not destroyed.
 * Nature's Way - Fixed that trample was not applied to target creature.
 * Obscuring Aether - Fixed a problem that face down creatures had P/T = 0/0.
