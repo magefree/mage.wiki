@@ -40,5 +40,52 @@
 * Tangle Wire - Fixed that it was not working if destroyed in response to the trigger.
 * Warp World - Fixed a bug caused by removing cards from library.
 
-**Added cards (??)** 
-Need to add the list of added cards.
+**Added cards (48)** 
+Aboroth
+Avizoa
+Benediction Of Moons
+Cairn Wanderer
+Canal Courier
+Ceta Sanctuary
+Chimeric Egg
+Council Guardian
+Creature Bond
+Crown Hunter Hireling
+Custodi Lich
+Dawn Elemental
+Emerald Dragonfly
+Entourage Of Trest
+Eye Of Singularity
+Gaeas Liege
+Garrulous Sycophant
+Great Defender
+Hum Of The Radix
+Infernal Tribute
+Jade Statue
+Jodahs Avenger
+Keeper Of Keys
+Knights Of The Black Rose
+Lifeline
+Luminesce
+Mangaras Tome
+Marchesas Decree
+Metamorphose
+Mortuary
+Palace Jailer
+Palace Sentinels
+Planar Overlay
+Protector Of The Crown
+Purity
+Queen Marchesa
+Regal Behemoth
+Riftmarked Knight
+Rock Hydra
+Sanguine Praetor
+Skyline Despot
+Spellshift
+Thorn Of The Black Rose
+Throne Of The High City
+Throne Warden
+Venarian Glimmer
+Veteran Bodyguard
+Web Of Inertia
