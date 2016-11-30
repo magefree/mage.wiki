@@ -41,51 +41,29 @@
 * Warp World - Fixed a bug caused by removing cards from library.
 
 **Added cards (48)** 
-Aboroth
-Avizoa
-Benediction Of Moons
-Cairn Wanderer
-Canal Courier
-Ceta Sanctuary
-Chimeric Egg
-Council Guardian
-Creature Bond
-Crown Hunter Hireling
-Custodi Lich
-Dawn Elemental
-Emerald Dragonfly
-Entourage Of Trest
-Eye Of Singularity
-Gaeas Liege
-Garrulous Sycophant
-Great Defender
-Hum Of The Radix
-Infernal Tribute
-Jade Statue
-Jodahs Avenger
-Keeper Of Keys
-Knights Of The Black Rose
-Lifeline
-Luminesce
-Mangaras Tome
-Marchesas Decree
-Metamorphose
-Mortuary
-Palace Jailer
-Palace Sentinels
-Planar Overlay
-Protector Of The Crown
-Purity
-Queen Marchesa
-Regal Behemoth
-Riftmarked Knight
-Rock Hydra
-Sanguine Praetor
-Skyline Despot
-Spellshift
-Thorn Of The Black Rose
-Throne Of The High City
-Throne Warden
-Venarian Glimmer
-Veteran Bodyguard
-Web Of Inertia
+* 10E: [Luminesce](https://mtg.wtf/card/10e/28)
+* 2ED: [Creature Bond](https://mtg.wtf/card/un/56); [Gaea's Liege](https://mtg.wtf/card/un/105); [Jade Statue](https://mtg.wtf/card/un/254); [Rock Hydra](https://mtg.wtf/card/un/172); [Veteran Bodyguard](https://mtg.wtf/card/un/226)
+* 3ED: [Creature Bond](https://mtg.wtf/card/rv/55); [Gaea's Liege](https://mtg.wtf/card/rv/105); [Rock Hydra](https://mtg.wtf/card/rv/172); [Veteran Bodyguard](https://mtg.wtf/card/rv/226)
+* 4ED: [Creature Bond](https://mtg.wtf/card/4e/4e/en/66); [Gaea's Liege](https://mtg.wtf/card/4e/4e/en/131)
+* 9ED: [Jade Statue](https://mtg.wtf/card/9e/300)
+* APC: [Ceta Sanctuary](https://mtg.wtf/card/ap/20)
+* CHR: [Emerald Dragonfly](https://mtg.wtf/card/ch/35)
+* CNS: [Council Guardian](https://mtg.wtf/card/cns/15)
+* CSP: [Luminesce](https://mtg.wtf/card/cs/14)
+* DST: [Chimeric Egg](https://mtg.wtf/card/ds/106)
+* GPT: [Benediction of Moons](https://mtg.wtf/card/gp/3); [Sanguine Praetor](https://mtg.wtf/card/gp/60)
+* JUD: [Web of Inertia](https://mtg.wtf/card/ju/53)
+* LEA: [Creature Bond](https://mtg.wtf/card/al/56); [Gaea's Liege](https://mtg.wtf/card/al/105); [Jade Statue](https://mtg.wtf/card/al/253); [Rock Hydra](https://mtg.wtf/card/al/172); [Veteran Bodyguard](https://mtg.wtf/card/al/225)
+* LEB: [Creature Bond](https://mtg.wtf/card/be/56); [Gaea's Liege](https://mtg.wtf/card/be/105); [Jade Statue](https://mtg.wtf/card/be/255); [Rock Hydra](https://mtg.wtf/card/be/173); [Veteran Bodyguard](https://mtg.wtf/card/be/227)
+* LEG: [Emerald Dragonfly](https://mtg.wtf/card/lg/98); [Great Defender](https://mtg.wtf/card/lg/185)
+* LRW: [Cairn Wanderer](https://mtg.wtf/card/lw/105); [Purity](https://mtg.wtf/card/lw/37)
+* ME4: [Rock Hydra](https://mtg.wtf/card/me4/133); [Veteran Bodyguard](https://mtg.wtf/card/me4/32)
+* MIR: [Mangara's Tome](https://mtg.wtf/card?q=%21Mangara's+Tome)
+* MRD: [Hum of the Radix](https://mtg.wtf/card/mi/122)
+* PLC: [Jodah's Avenger](https://mtg.wtf/card/pc/42); [Riftmarked Knight](https://mtg.wtf/card/pc/14); [Spellshift](https://mtg.wtf/card/pc/47); [Venarian Glimmer](https://mtg.wtf/card/pc/52)
+* PLS: [Planar Overlay](https://mtg.wtf/card/ps/28)
+* SCG: [Dawn Elemental](https://mtg.wtf/card/sc/7); [Metamorphose](https://mtg.wtf/card/sc/40)
+* STH: [Mortuary](https://mtg.wtf/card?q=%21Mortuary)
+* USG: [Lifeline](https://mtg.wtf/card/us/299)
+* VIS: [Eye of Singularity](https://mtg.wtf/card/vi/104)
+* WTH: [Aboroth](https://mtg.wtf/card/wl/59); [Avizoa](https://mtg.wtf/card/wl/35); [Infernal Tribute](https://mtg.wtf/card/wl/15)
