@@ -4,22 +4,27 @@
 
 * Rearranged the menu bar, added icons to the menu items.
 * Deck editor - new option to invert the selection.
+* Added MTGO Vintage Cube November 2016.
 
 **FIXES**
 
 * Some updates to the edh power level calculation.
 * Fixed start date of some constructed formats (e.g. Frontier missing M15) for deck editor.
 * Some fixes to the Monarch designation (added missing card draw effect at end of turn).
+* Fixed a typo in the Breed Lethality deck file.
+* Fix for must attack effects not forcing attacks in multiplayer  
 
 **CARD FIXES**
 
 * Clear Shot - Fixed damage calculation.
 * Dance of the Dead - Fixed possible error while retrieving controlling player of enchanted permanent.
 * Ephara, God of thePolis - Fixed that the draw effect was applied to the active player.
+* Endless Whispers - FIxed that it was putting creatures onto the battlefield tapped instead of untapped.
 * Evolutionary Escalation - Fixed that it was allowed to put all counters on own creatures.
 * Extractor Demon - Fixed triggered ability to trigger correctly for leaving battlefield instead of dying.
 * Eye of the Storm - removed the check that the spell has to be cast from the hand zone.
 * Jaddi Lifestrider - Fixed that it was not possible to tap 0 creatures.
+* Ob Nixilis Unshackled - Corrected opponent targeting.
 * Obzedat, Ghost Council & Séance - Fixed problems that the effects did nor work correctly if the move to exile was replaced (e.g. when a commander goes to command zone instead).
 * Orzhov Advokist - Fixed that the attack preventing effect did not work correctly.
 * Protector of the Crown - Added missing Soldier subtype.
