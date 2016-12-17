@@ -28,20 +28,20 @@
 
 **Added cards (60)** 
 
-[Alpha Status](http://magiccards.info/query?q=Alpha Status)
-[Ajani Unyielding](http://magiccards.info/query?q=Ajani Unyielding)
-[Ajani Valiant Protector](http://magiccards.info/query?q=Ajani Valiant Protector)
-[Angry Mob](http://magiccards.info/query?q=Angry Mob)
-[Animate Artifact](http://magiccards.info/query?q=Animate Artifact)
-[Armed Protocol Droid](http://magiccards.info/query?q=Armed Protocol Droid)
-[Avenging Druid](http://magiccards.info/query?q=Avenging Druid)
-[Bathe In Light](http://magiccards.info/query?q=Bathe In Light)
-[Borderland Explorer](http://magiccards.info/query?q=Borderland Explorer)
-[Candles Of Leng](http://magiccards.info/query?q=Candles Of Leng)
-[Capital Punishment](http://magiccards.info/query?q=Capital Punishment)
-[Colfenors Plans](http://magiccards.info/query?q=Colfenors Plans)
-[Colfenors Urn](http://magiccards.info/query?q=Colfenors Urn)
-[Consecrate Land](http://magiccards.info/query?q=Consecrate Land)
+[Alpha Status](http://magiccards.info/query?q=Alpha Status)<br>
+[Ajani Unyielding](http://magiccards.info/query?q=Ajani Unyielding)<br>
+[Ajani Valiant Protector](http://magiccards.info/query?q=Ajani Valiant Protector)<br>
+[Angry Mob](http://magiccards.info/query?q=Angry Mob)<br>
+[Animate Artifact](http://magiccards.info/query?q=Animate Artifact)<br>
+[Armed Protocol Droid](http://magiccards.info/query?q=Armed Protocol Droid)<br>
+[Avenging Druid](http://magiccards.info/query?q=Avenging Druid)<br>
+[Bathe In Light](http://magiccards.info/query?q=Bathe In Light)<br>
+[Borderland Explorer](http://magiccards.info/query?q=Borderland Explorer)<br>
+[Candles Of Leng](http://magiccards.info/query?q=Candles Of Leng)<br>
+[Capital Punishment](http://magiccards.info/query?q=Capital Punishment)<br>
+[Colfenors Plans](http://magiccards.info/query?q=Colfenors Plans)<br>
+[Colfenors Urn](http://magiccards.info/query?q=Colfenors Urn)<br>
+[Consecrate Land](http://magiccards.info/query?q=Consecrate Land)<br>
 [Consulate Crackdown](http://magiccards.info/query?q=Consulate Crackdown)<br>
 [Crown Of The Ages](http://magiccards.info/query?q=Crown Of The Ages)<br>
 [Crush Of Wurms](http://magiccards.info/query?q=Crush Of Wurms)<br>
