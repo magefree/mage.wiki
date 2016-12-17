@@ -28,7 +28,7 @@
 
 **Added cards (60)** 
 
-[Alpha Status](http://magiccards.info/query?q=Alpha Status)
+[Alpha Status](http://magiccards.info/query?q=Alpha Status)<br/>
 [Ajani Unyielding](http://magiccards.info/query?q=Ajani Unyielding)
 [Ajani Valiant Protector](http://magiccards.info/query?q=Ajani Valiant Protector)
 [Angry Mob](http://magiccards.info/query?q=Angry Mob)
