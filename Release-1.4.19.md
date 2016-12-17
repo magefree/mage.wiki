@@ -5,7 +5,7 @@
 * Rearranged the menu bar, added icons to the menu items.
 * Deck editor - new option to invert the selection.
 * Added MTGO Vintage Cube November 2016.
-* Starwars custom set - Implemented changes from the final edition release ([Download images](https://github.com/magefree/mage/files/656943/SWS_images.ZIP)).
+* Starwars custom set - Implemented changes from the final edition release ([download images](https://github.com/magefree/mage/files/656943/SWS_images.ZIP)).
 
 **FIXES**
 
