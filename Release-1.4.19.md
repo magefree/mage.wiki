@@ -3,6 +3,7 @@
 **NEW FEATURES**
 
 * Rearranged the menu bar, added icons to the menu items.
+* Deck editor - new option to invert the selection.
 
 **FIXES**
 
