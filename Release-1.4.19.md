@@ -1,3 +1,94 @@
+### Release 1.4.19v1 (2016-12-16)
+
+**NEW FEATURES**
+
+* Rearranged the menu bar, added icons to the menu items.
+
+**FIXES**
+
+* Fixed start date of some constructed formats (e.g. Frontier missing M15) for deck editor.
+* Some fixes to the Monarch designation (added missing card draw effect at end of turn).
+
+**CARD FIXES**
+
+* Clear Shot - Fixed damage calculation.
+* Dance of the Dead - Fixed possible error while retrieving controlling player of enchanted permanent.
+* Ephara, God of thePolis - Fixed that the draw effect was applied to the active player.
+* Evolutionary Escalation - Fixed that it was allowed to put all counters on own creatures.
+* Extractor Demon - Fixed triggered ability to trigger correctly for leaving battlefield instead of dying.
+* Eye of the Storm - removed the check that the spell has to be cast from the hand zone.
+* Jaddi Lifestrider - Fixed that it was not possible to tap 0 creatures.
+* Obzedat, Ghost Council & Séance - Fixed problems that the effects did nor work correctly if the move to exile was replaced (e.g. when a commander goes to command zone instead).
+* Orzhov Advokist - Fixed that the attack preventing effect did not work correctly.
+* Protector of the Crown - Added missing Soldier subtype.
+* Reflecting Pool - Fixed that mana from dynamic mana abilities were not taken into account (e.g. Gaea's Cradle or Serra's Sanctum).
+* Saskia the Unyielding - Fixed that the damage source of the triggered ability was not the combat damage causing creature.
+* Sword of War and Peace - Fixed possible target bug.
+* Voyager Staff - Fixed that the exiled creature did return under Voyager Staff's controller instead correctly under its owner control.
+
+**Added cards (60)** 
+
+[Alpha Status](http://magiccards.info/query?q=Alpha Status)
+[Ajani Unyielding](http://magiccards.info/query?q=Ajani Unyielding)
+[Ajani Valiant Protector](http://magiccards.info/query?q=Ajani Valiant Protector)
+[Angry Mob](http://magiccards.info/query?q=Angry Mob)
+[Animate Artifact](http://magiccards.info/query?q=Animate Artifact)
+[Armed Protocol Droid](http://magiccards.info/query?q=Armed Protocol Droid)
+[Avenging Druid](http://magiccards.info/query?q=Avenging Druid)
+[Bathe In Light](http://magiccards.info/query?q=Bathe In Light)
+[Borderland Explorer](http://magiccards.info/query?q=Borderland Explorer)
+[Candles Of Leng](http://magiccards.info/query?q=Candles Of Leng)
+[Capital Punishment](http://magiccards.info/query?q=Capital Punishment)
+[Colfenors Plans](http://magiccards.info/query?q=Colfenors Plans)
+[Colfenors Urn](http://magiccards.info/query?q=Colfenors Urn)
+[Consecrate Land](http://magiccards.info/query?q=Consecrate Land)
+[Consulate Crackdown](http://magiccards.info/query?q=Consulate Crackdown)
+[Crown Of The Ages](http://magiccards.info/query?q=Crown Of The Ages)
+[Crush Of Wurms](http://magiccards.info/query?q=Crush Of Wurms)
+[Dark Intimations](http://magiccards.info/query?q=Dark Intimations)
+[Disallow](http://magiccards.info/query?q=Disallow)
+[Droid Commando](http://magiccards.info/query?q=Droid Commando)
+[Dwarven Driller](http://magiccards.info/query?q=Dwarven Driller)
+[Expropriate](http://magiccards.info/query?q=Expropriate)
+[Firecat Blitz](http://magiccards.info/query?q=Firecat Blitz)
+[Force Reflex](http://magiccards.info/query?q=Force Reflex)
+[Greel Mind Raker](http://magiccards.info/query?q=Greel Mind Raker)
+[Guardian Angel](http://magiccards.info/query?q=Guardian Angel)
+[Hallowed Ground](http://magiccards.info/query?q=Hallowed Ground)
+[Impulsive Wager](http://magiccards.info/query?q=Impulsive Wager)
+[Incite Hysteria](http://magiccards.info/query?q=Incite Hysteria)
+[Jedi Sentinel](http://magiccards.info/query?q=Jedi Sentinel)
+[Lava Blister](http://magiccards.info/query?q=Lava Blister)
+[Lieutenants Of The Guard](http://magiccards.info/query?q=Lieutenants Of The Guard)
+[Lotus Blossom](http://magiccards.info/query?q=Lotus Blossom)
+[Massiff Swarm](http://magiccards.info/query?q=Massiff Swarm)
+[Messenger Jays](http://magiccards.info/query?q=Messenger Jays)
+[Nebulon BFrigate](http://magiccards.info/query?q=Nebulon BFrigate)
+[Nettling Imp](http://magiccards.info/query?q=Nettling Imp)
+[Open Season](http://magiccards.info/query?q=Open Season)
+[Orchard Elemental](http://magiccards.info/query?q=Orchard Elemental)
+[Personal Energy Shield](http://magiccards.info/query?q=Personal Energy Shield)
+[Personal Incarnation](http://magiccards.info/query?q=Personal Incarnation)
+[Pias Revolution](http://magiccards.info/query?q=Pias Revolution)
+[Power Surge](http://magiccards.info/query?q=Power Surge)
+[Primal Instinct](http://magiccards.info/query?q=Primal Instinct)
+[Sacred Guide](http://magiccards.info/query?q=Sacred Guide)
+[Seeds Of Innocence](http://magiccards.info/query?q=Seeds Of Innocence)
+[Selvalas Stampede](http://magiccards.info/query?q=Selvalas Stampede)
+[Simulacrum](http://magiccards.info/query?q=Simulacrum)
+[Specters Shroud](http://magiccards.info/query?q=Specters Shroud)
+[Surge Of Zeal](http://magiccards.info/query?q=Surge Of Zeal)
+[Syndicate Enforcer SW S](http://magiccards.info/query?q=Syndicate Enforcer SW S)
+[Terentatek Cub](http://magiccards.info/query?q=Terentatek Cub)
+[Tezzeret Master Of Metal](http://magiccards.info/query?q=Tezzeret Master Of Metal)
+[Trophy Mage](http://magiccards.info/query?q=Trophy Mage)
+[Twilek Seductress](http://magiccards.info/query?q=Twilek Seductress)
+[Wake Of Destruction](http://magiccards.info/query?q=Wake Of Destruction)
+[Wojek Apothecary](http://magiccards.info/query?q=Wojek Apothecary)
+[Wojek Siren](http://magiccards.info/query?q=Wojek Siren)
+[Yaheenis Expertise](http://magiccards.info/query?q=Yaheenis Expertise)
+[Zam Wesell](http://magiccards.info/query?q=Zam Wesell)
+
 ### Release 1.4.19v0 (2016-11-27)
 
 **NEW FEATURES**
