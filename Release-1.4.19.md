@@ -7,6 +7,7 @@
 
 **FIXES**
 
+* Some updates to the edh power level calculation.
 * Fixed start date of some constructed formats (e.g. Frontier missing M15) for deck editor.
 * Some fixes to the Monarch designation (added missing card draw effect at end of turn).
 
