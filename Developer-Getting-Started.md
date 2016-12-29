@@ -52,8 +52,8 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`. 
 
 #### Running server and client
-1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown.
-2. Repeat the previous step by replacing instances of 'server' with client. The Main class should also be `mage.client.MageFrame`.
+1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown. "Before launch" window may contain "Build" task by default, in such case delete it (by pressing red minus icon).
+2. Repeat the previous step by replacing instances of 'server' with 'client'. The Main class should also be `mage.client.MageFrame`.
 3. You may want to configure server in the test mode. To do so, repeat step 1 and set `-testMode=true` as the Program arguments. [More about testing](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
 
 #### JUnit tests
@@ -62,6 +62,8 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 
 #### Using configurations
 All the configurations created above should be available in the dropdown menu at the top right of the IntelliJ window. Each run configuration should also create a new tab in the "Run" window at the bottom. Any console output would be visible there.
+
+To run the program, first build it ("Clean Install" Run option), then run server and lastly run client ("Run Server", "Run Client" Run options).
 
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
