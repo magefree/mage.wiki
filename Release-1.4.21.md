@@ -28,7 +28,7 @@
 * Steel Golem - Fixed not correct working "dont cast" effect.
 * Toxin Sliver - Fixed not corretly working triggerd ability.
 
-**Added cards (9)** 
+**Added cards (8)** 
 
 [Blanket Of Night](http://magiccards.info/query?q=Blanket Of Night)<br>
 [Ghost Hounds](http://magiccards.info/query?q=Ghost Hounds)<br>
