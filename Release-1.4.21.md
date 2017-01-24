@@ -26,7 +26,7 @@
 * See Beyond - Fixed wrong card moving from hand to library.
 * Selvala, Explorer Returned - Fixed that it was showing top of library before using the ability.
 * Steel Golem - Fixed not correct working "dont cast" effect.
-* Toxin Sliver - Fixed not corretly working triggerd ability.
+* Toxin Sliver - Fixed not corretly working triggered ability.
 
 **Added cards (8)** 
 
