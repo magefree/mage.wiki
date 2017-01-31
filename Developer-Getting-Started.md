@@ -72,7 +72,6 @@ Read about the used tool on this page (take notice of the gen-card.pl script in 
 Read the [Developer Notes](Developer-Notes).  
 Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
 Read about using [Code Templates](Code-Templates) to help you code cards.  
-Check if card is requested or already implemented using [Card implementation tracker](http://ct-magefree.rhcloud.com/)
 
 # Tools
 ## Maven
