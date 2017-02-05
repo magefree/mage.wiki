@@ -1,3 +1,40 @@
+### Release 1.4.21v2 (2017-02-05)
+
+**FIXES**
+
+* Fixed PreventDamageByTargetEffect to handle delayed spell damge (e.g. prevent damage of Deflecting Palm using a Dromoka's Command).
+* Fixed a bug that card art of cards with multiple arts (e.g. FEM) were not displayed during game play.
+* Fixed a bug that prevented rollback request window to appear.
+* Entwine - Fixed that for spells cast without mana costs entwine could wrongly be used for free.
+* Fixed that the cascade converted mana costs comparison did not work correctly with split spells.
+* Fixed a problem that the TAPPED_FOR_MANA event was not always send.
+* Fixed a bug that damage was wrongly still assigned to players during combat that already left the game.
+
+**CARD FIXES**
+
+* Death Rattle - Fixed that wrongly also green creatures could be targeted and were destroyed.
+* Declaration in Stone - Fixed some problems with moving permanents to exile and etb trigger timing.
+* Earthcraft - Fixed that only wrongly only controlled land could be targeted to untapped.
+* Green Sun's Zenith - Fixed a bug of the used Search effect (also affecting the other colors).
+* Overwhelming Stampede - Fixed that given Trample ability did not only last until end of turn.
+* Scrapheap Scrounger - Fixed that the exile cost was not mandatory.
+* Tezzeret the Schemer - Fixed that the -2 ability boost value was wrongly continuously changed with the number of controlled artifacts.
+* Tymna the Weaver - Fixed that opponents that already left the game were not counted correctly.
+
+**Added cards (11)** 
+
+[Battlefield Scrounger](http://magiccards.info/query?q=Battlefield Scrounger)<br>
+[Buoyancy](http://magiccards.info/query?q=Buoyancy)<br>
+[Death Spark](http://magiccards.info/query?q=Death Spark)<br>
+[Fledgling Osprey](http://magiccards.info/query?q=Fledgling Osprey)<br>
+[Flowstone Thopter](http://magiccards.info/query?q=Flowstone Thopter)<br>
+[Furious Assault](http://magiccards.info/query?q=Furious Assault)<br>
+[Noble Stand](http://magiccards.info/query?q=Noble Stand)<br>
+[Overabundance](http://magiccards.info/query?q=Overabundance)<br>
+[Rasputin Dreamweaver](http://magiccards.info/query?q=Rasputin Dreamweaver)<br>
+[Stronghold Machinist](http://magiccards.info/query?q=Stronghold Machinist)<br>
+[Venomspout Brackus](http://magiccards.info/query?q=Venomspout Brackus)<br>
+
 ### Release 1.4.21v1 (2017-01-24)
 
 **FIXES**
