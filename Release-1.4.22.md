@@ -2,13 +2,13 @@
 
 **NEW FEATURES**
 
-Added complete MM3 spoiler.***
-Add Canadian Highlander Deck/Game implementation.  Also implements the double-mulligan-on-6,5,4,3,2,1 rule.
-Add client-side user ignore list
-Allow color restriction + updates to edh power in EDH Power Level
-Allow lands with AnyColorManaAbility to have automatic payments done
-Allow limiting a colour in edh
-Added MTGO modern cube 2017
+* Added complete MM3 spoiler.***
+* Add Canadian Highlander Deck/Game implementation.  Also implements the double-mulligan-on-6,5,4,3,2,1 rule.
+* Add client-side user ignore list
+* Allow color restriction + updates to edh power in EDH Power Level
+* Allow lands with AnyColorManaAbility to have automatic payments done
+* Allow limiting a colour in edh
+* Added MTGO modern cube 2017
 
 **FIXES**
 
@@ -23,37 +23,37 @@ Added MTGO modern cube 2017
 
 **CARD FIXES**
 
-- Fix Ashling's Prerogative effects were not correctly copied.
-- Fix Dack Fayden Emblem.
-- Fix Everflame Eidolon when it's an aura. 
-- Fix Ichorid to set notTarget flag.
-- Fix Omniscience effect for colorless mana.
-- Fix Unified Will text
-- Fix {Q} and Thousand year elixir. 
-- Fixed Bloodbond March
-- Fixed Canopy Cover - FIxed possible NPE
-- Fixed Chandra, Torch Of Defiance 
-- Fixed Declaration in Stone - Fixed that the target permanent was not exiled 
-- Fixed Ephara, God of the Polis.
-- Fixed Essence Flux
-- Fixed Goblin King
-- Fixed Gonti's Machinations 
-- Fixed Grasp of Fate.  It will now return exiled permanents if it leaves the battlefield.
-- Fixed Gratuitous Violence - FIxed that if the damage of a creature with lifelink was doubeled only the non doubled amount was added to life.
-- Fixed Island of Wak Wak.
-- Fixed Nacatl War-Pride
-- Fixed Phyrexian Tyranny
-- Fixed Possibility Storm.
-- Fixed Selvala, Heart of the Wilds.
-- Fixed Shining Shoal will now work with spells.  (More work on this needs to be done)
-- Fixed Silvergill Douser - Fixed counting of Merfolk and Faeries to wrongly not taking tribal non creature permanets into account.
-- Fixed Spellskite dealing with a targeted source spell/ability that has multiple targets.
-- Fixed Stone Haven Outfitter
-- Fixed Sunforger - Fixed activated unattach ability.
-- Fixed Uba Mask.
-- Fixed an issue with copy of a copy, i.e. Stunt Double copying Dimir Doppleganger and Lazav, Dimir Mastermind
-- Fixed crewing staying if the object changed zones.
-- Fixed type on Solemn Recruit
+* Fix Ashling's Prerogative effects were not correctly copied.
+* Fix Dack Fayden Emblem.
+* Fix Everflame Eidolon when it's an aura. 
+* Fix Ichorid to set notTarget flag.
+* Fix Omniscience effect for colorless mana.
+* Fix Unified Will text
+* Fix {Q} and Thousand year elixir. 
+* Fixed Bloodbond March
+* Fixed Canopy Cover - FIxed possible NPE
+* Fixed Chandra, Torch Of Defiance 
+* Fixed Declaration in Stone - Fixed that the target permanent was not exiled 
+* Fixed Ephara, God of the Polis.
+* Fixed Essence Flux
+* Fixed Goblin King
+* Fixed Gonti's Machinations 
+* Fixed Grasp of Fate.  It will now return exiled permanents if it leaves the battlefield.
+* Fixed Gratuitous Violence - FIxed that if the damage of a creature with lifelink was doubeled only the non doubled amount was added to life.
+* Fixed Island of Wak Wak.
+* Fixed Nacatl War-Pride
+* Fixed Phyrexian Tyranny
+* Fixed Possibility Storm.
+* Fixed Selvala, Heart of the Wilds.
+* Fixed Shining Shoal will now work with spells.  (More work on this needs to be done)
+* Fixed Silvergill Douser - Fixed counting of Merfolk and Faeries to wrongly not taking tribal non creature permanets into account.
+* Fixed Spellskite dealing with a targeted source spell/ability that has multiple targets.
+* Fixed Stone Haven Outfitter
+* Fixed Sunforger - Fixed activated unattach ability.
+* Fixed Uba Mask.
+* Fixed an issue with copy of a copy, i.e. Stunt Double copying Dimir Doppleganger and Lazav, Dimir Mastermind
+* Fixed crewing staying if the object changed zones.
+* Fixed type on Solemn Recruit
 
 **Added cards (37)** 
 
