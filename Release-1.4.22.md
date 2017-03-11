@@ -57,39 +57,39 @@
 
 **Added cards (37)** 
 
-Aura Extraction
-Auratouched Mage
-Battlefield Scrounger
-Blanket of Night
-Bloodbond March
-Buoyancy
-Clutch of Undeath
-Coalhauler Swine
-Death Spark
-Death Watch
-Fledgling Osprey
-Flowstone Thopter
-Furious Assault
-Ghost Hounds
-Hivestone
-Intimidation
-Land Equilibrium
-Menacing Ogre
-Mistform Ultimus
-Morale
-Muraganda Petroglyphs
-New Frontiers
-Noble Stand
-Overabundance
-Parallax Nexus
-Phyrexian Purge
-Planar Void
-Powerstone Minefield
-Rasputin Dreamweaver
-Scythe Specter
-Soul Barrier
-Spirit Shackle
-Stronghold Machinist
+* Aura Extraction
+* Auratouched Mage
+* Battlefield Scrounger
+* Blanket of Night
+* Bloodbond March
+* Buoyancy
+* Clutch of Undeath
+* Coalhauler Swine
+* Death Spark
+* Death Watch
+* Fledgling Osprey
+* Flowstone Thopter
+* Furious Assault
+* Ghost Hounds
+* Hivestone
+* Intimidation
+* Land Equilibrium
+* Menacing Ogre
+* Mistform Ultimus
+* Morale
+* Muraganda Petroglyphs
+* New Frontiers
+* Noble Stand
+* Overabundance
+* Parallax Nexus
+* Phyrexian Purge
+* Planar Void
+* Powerstone Minefield
+* Rasputin Dreamweaver
+* Scythe Specter
+* Soul Barrier
+* Spirit Shackle
+* Stronghold Machinist
 Trade Secrets
 Venomspout Brackus
 Wall of Lava
