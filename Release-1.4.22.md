@@ -90,7 +90,7 @@
 * Soul Barrier
 * Spirit Shackle
 * Stronghold Machinist
-Trade Secrets
-Venomspout Brackus
-Wall of Lava
-Wall of Opposition
+* Trade Secrets
+* Venomspout Brackus
+* Wall of Lava
+* Wall of Opposition
