@@ -10,16 +10,20 @@ Added Legacy Cube April 2017.
 * Correct type line rendering for split cards with different types on each half.
 * Fix - art rendering for Aftermath, Split, and Fuse cards on the stack
 * Fix - crew effect of vehicles
-* Fix - end turn logic and removing of stack objects (related to #2977).
-* Fix - flashback ability and variable non mana costs (related to #2436).
-* Fix - hybrid/Phyrexian/Snow mana symbols were not shown in deck editor 
-* Fix - mana pool was carried over to next game (e.g. using Savage Ventmaw).
+* Fix - end turn logic and removing of stack objects.
+* Fix - flashback ability and variable non mana costs.
 * Fix - not giving counter option to non-opponent players that are not the spell's controller
-* Fix - replacement effects that add counters were applied more than once to the same EntersTheBattlefield event (fixes #2872).
+* Fix - replacement effects that add counters were applied more than once to the same EntersTheBattlefield event.
 * Fix - wrong client preferences tab reference.
 * Fixed - scope issue when logging in
 * Fixed Mistform creature types 
 * LoseAbilityAllEffect() now works with rule 611.2c.
+* Offering - Fixed that offering could not be activated as instant, cancel during offering mana payment now restores also the sacrificed permanent.
+* Fixed a problem that hybrid mana symbols were not shown.
+* Fix Flagbearer to not require triggered abilities to target a flagbearer
+* Fixed AI handling of cost reduction of reductions defined with "up to" causing game locks.
+* Fixed a bug that mana pool was carried over to next game (e.g. using Savage Ventmaw).
+
 
 **CARD FIXES**
 
