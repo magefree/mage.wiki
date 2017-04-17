@@ -2,8 +2,8 @@
 
 **NEW FEATURES**
 
-Added Amonkhet (Entire Set)
-Added Legacy Cube April 2017.
+* Added Amonkhet (Entire Set)
+* Added Legacy Cube April 2017.
 
 **FIXES**
 
