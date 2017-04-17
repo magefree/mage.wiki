@@ -65,7 +65,7 @@
 * Fix Vision Charm second ability
 * Fix Zur's Weirdling.
 
-**Added cards (20 + 269)** 
+**Added cards (20 + 269 Amonkhet cards)** 
 
 * All Amonkhet cards 
 
