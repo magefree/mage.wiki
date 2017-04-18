@@ -19,7 +19,8 @@
 * Nissa, Steward of Elements - fixed activated costs
 * Plague Belcher - fixed triggered ability
 * Rhonas's Monument - Fixed wrong target definition.
-* Oracle's Vault - Fixed play for free ability* Soulstinger - Fixed a bug that a -1/-1 counter was put on target even if Soulstinger had no counters on it.
+* Oracle's Vault - Fixed play for free ability
+* Soulstinger - Fixed a bug that a -1/-1 counter was put on target even if Soulstinger had no counters on it.
 * Trespasser's Curse - fixed triggers
 * Vizier of Deferment - Fixed null pointer exception.
 
