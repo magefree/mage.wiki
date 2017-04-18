@@ -1,4 +1,29 @@
-### Release 1.4.22v0 (2017-04-17)
+### Release 1.4.23v1 (2017-04-18)
+
+**NEW FEATURES**
+
+* New Save/load option for tournament and match tables.
+
+**FIXES**
+
+* Fixed a bug that prevented the display of supertypes.
+* Fixed a bug that prevented the 'Right Mouse Click' menu itmes 'Always Yes'/No' to show.
+
+**CARD FIXES**
+
+* Bontu The Glorified - fixed mana cost
+* Bounty of the Luxa - Fixed handling of triggered ability if Bounty of the Luxa left the battlefield before resolving.
+* Grim Strider - Fixed so no longer has flying.
+* Harsh Mentor - Fixed wrong casting costs.
+* Magus of the Moon - fixed affecting basic lands
+* Nissa, Steward of Elements - fixed activated costs
+* Plague Belcher - fixed triggered ability
+* Rhonas's Monument - Fixed wrong target definition.
+* Oracle's Vault - Fixed play for free ability* Soulstinger - Fixed a bug that a -1/-1 counter was put on target even if Soulstinger had no counters on it.
+* Trespasser's Curse - fixed triggers
+* Vizier of Deferment - Fixed null pointer exception.
+
+### Release 1.4.23v0 (2017-04-17)
 
 **NEW FEATURES**
 
