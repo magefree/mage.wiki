@@ -1,3 +1,25 @@
+### Release 1.4.23v2 (2017-04-23)
+
+**FIXES**
+
+* Battle Screech, Cabal Therapy, Dread Return (et al) - Fixed various cards with "Flashback: Tap..." or "Flashback: Sacrifice..."
+* Fixed the handling of comparing characteristics concerning split cards (related to the recent rule changes).
+
+**FIXES**
+
+* Abeyance - Fixed possible null pointer exception.
+* Angel of Sanctions - Fixed that embalm token does not return exiled permanent on death.
+* Approach Of The Second Sun - Fixed incorrect inform players message.
+* Cruel Reality - Fixed that it gives player option when it shouldn't.
+* Decimator Beetle - Fixed a problem.
+* Hapatra, Vizier of Poisons - Fixed that 2nd ability should only trigger on you placing the counters.
+* Mimic Vat - Fixed possible null pointer exception.
+* Scarab Feast - Fixed that card type was Sorcery instead of Instant.
+* Time to Reflect - Fixed possible null pointer exception.
+* Wandering Fumarole - Fixed wrong color of the animated land.
+* Liliana, Death Majesty - Fixed -3 ability for adding Zombie type
+* Permeating Mass - Fixed when blocks creature with */* such as Dungrove Elder, the copy has the correct P/T
+
 ### Release 1.4.23v1 (2017-04-18)
 
 **NEW FEATURES**
