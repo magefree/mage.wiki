@@ -1,3 +1,17 @@
+### Release 1.4.23v3 (2017-04-25)
+
+**FIXES**
+
+* Aftermath - Fixed a bug that caused problems with zone check.
+* Fixed some possible null pointer exceptions.
+
+**CARD FIXES**
+
+* Sundial of the Infinite - Fixed a bug that stalled the game if the end the turn was activated.
+* The Mimeoplasm - * Fixed that it allows choosing same creature twice.
+* Vizier of Remedies - Fixed a possible null pointer exception.
+* Wirefly Hive - fixed tokens to have flying
+
 ### Release 1.4.23v2 (2017-04-23)
 
 **FIXES**
@@ -5,7 +19,7 @@
 * Battle Screech, Cabal Therapy, Dread Return (et al) - Fixed various cards with "Flashback: Tap..." or "Flashback: Sacrifice..."
 * Fixed the handling of comparing characteristics concerning split cards (related to the recent rule changes).
 
-**FIXES**
+**CARD FIXES**
 
 * Abeyance - Fixed possible null pointer exception.
 * Angel of Sanctions - Fixed that embalm token does not return exiled permanent on death.
