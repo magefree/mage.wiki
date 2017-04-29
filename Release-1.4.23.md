@@ -1,3 +1,17 @@
+### Release 1.4.23v4 (2017-04-30)
+
+**FIXES**
+
+* Fixed handling of standard set rotation.
+
+**CARD FIXES**
+
+* Approach Of The Second Sun - Fixed that it did not always correctly determined if a player has won.
+* Bontu the Glorified - Fixed that it was possible to sacrifice non creature permanents.
+* DreadshipReef - Fixed that the 3rd ability did not create mana.
+* Nest of Scarabs - Fixed that it does not produce tokens when -1/-1 counters are placed on creatures.
+* Squandered Resources - Fixed that the ability was no mana ability (fixes #3259).
+
 ### Release 1.4.23v3 (2017-04-25)
 
 **FIXES**
