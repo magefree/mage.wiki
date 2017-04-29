@@ -10,7 +10,7 @@
 * Bontu the Glorified - Fixed that it was possible to sacrifice non creature permanents.
 * DreadshipReef - Fixed that the 3rd ability did not create mana.
 * Nest of Scarabs - Fixed that it does not produce tokens when -1/-1 counters are placed on creatures.
-* Squandered Resources - Fixed that the ability was no mana ability (fixes #3259).
+* Squandered Resources - Fixed that the ability was no mana ability.
 
 ### Release 1.4.23v3 (2017-04-25)
 
