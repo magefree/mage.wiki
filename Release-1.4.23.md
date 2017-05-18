@@ -1,3 +1,74 @@
+### Release 1.4.23v5 (2017-05-18)
+
+**NEW FEATURES**
+
+* Addded the possibility to show emblem and token images in the Viewer
+* Added a new cube to the public servers: Sam Black's No Search Cube
+
+**FIXES**
+
+* Fixed cascading into a splitcard CMC evaluation.
+* Improved shuffling
+* Added sorting by EDH Power Level to Deck Editor
+* EDH Power Level list updates
+* Added a simple check for infinite loops so that if players confirm the game ends in a draw.
+* Fixed various "exile instead if it would die" cards.
+
+**CARD FIXES**
+
+* Brain in a Jar - Fixed that first ability fizzled when it was sacrificed before the ability resolved.
+* Colfenor's Urn - Fixed to make it creature put into own graveyard.
+* Gate to the Afterlife - fixed triggered on nontoken creatures entering rather than leaving the battlefield
+* Higure, the Still Wind - Fixed that the searched card was not revealed.
+* Kaseto, Orochi Archmage - fixed so changelings also get the +2/+2 buff
+* Lotus Vale - Fixed a bug that it did not working properly.
+* Martyr's Bond - Fixed so sacrifice effect does not target (hexproof / shroud / protection)
+* Nest of Scarabs - Fixed that it does not produce tokens when -1/-1 counters are placed on creatures.
+* Pithing Needle - Fixed a bug that it did not respect the players range.
+* Quicksilver Fountain - fixed let you target any land, instead of what you controlled
+* Roil Elemental - Fixed triggered ability that did not work correctly for copied Roi Elementals.
+* Rooftop Storm - Fixed wrong alternate cost handling.
+* Shadow of the Grave - Fixed watcher for all cards cycled or discarded on the turn played.
+* Shelldock Isle - fixed hideaway activation to check for any library meeting criteria
+* Simic Guildmage - Fixed that the aura moving ability was not working.
+* Steel Hellkite - fixed the watcher for damage received was falsely looking at lifeloss events.
+* Steam Augury - removed wrong target object.
+* The Gitrog Monster - Fixed that triggered ability was not handled correctly after a control change.
+* Triumph of the Hordes - fixed also gave non creatures infect and trample
+* Vizier of the Menagerie - Fixed that it was possible to casts all creatures at instant speed.
+* Witchbane Orb - fixed destroying curse attached to player on enter battlefield
+
+**Added cards (28)**
+
+* Bloodletter Quill
+* Burnt Offering
+* Chant Of Vitu Ghazi
+* Circu, Dimir Lobotomist
+* Copper Leaf Angel
+* Entangler
+* Excruciator
+* Flash Conscription
+* Gangrenous Zombies
+* Gatherer Of Graces
+* Gaze Of The Gorgon
+* Ghosts Of The Innocent
+* Grifters Blade
+* Heat Stroke
+* Indentured Oaf
+* Instill Furor
+* Kyren Negotiations
+* Lethal Vapors
+* Mark Of Eviction
+* Misfortunes Gain
+* Natural Balance
+* Nullstone Gargoyle
+* Path Of Peace
+* Quickchange
+* Reroute
+* Twisted Justice
+* Woodwraith Corrupter
+* Zephyr Spirit
+
 ### Release 1.4.23v4 (2017-04-30)
 
 **FIXES**
