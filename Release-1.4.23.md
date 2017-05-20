@@ -1,3 +1,25 @@
+### Release 1.4.23v6 (2017-05-21)
+
+**FIXES**
+
+* EDH Power level fix
+
+**CARD FIXES**
+
+* Bruna, Light of Alabaster - Fixed that the check what aura could be selected was not correct (e.g. Daybreak Coronet condition).
+* Compelling Deterrence - Fixed that static effects of the card that goes to hand did not end before the discard happens
+* Crescendo of War - fixed so only controlled creatures got the power boost
+* Curse of Vengeance - Fixed that the effects of the curse were not correctly applied after the target player dies.
+* Hapatra, Vizier of Poisons - Fixed that it was not triggering off of Infect.
+* Nest of Scarabs - fixed when -1/-1 counters are placed on opponent's creatures, triggers. (Currently only works on -1/-1 counters on own creatures)
+* Primeval Titan - fixed triggered ability as "may" ability
+* Spirit Mirror - Fixed that last abilit could wrongly only target Refelection tokens.
+* Urborg Justice - Fixed that tokens going to graveyard were not counted.
+
+**Added cards (1)**
+
+* Infernal Darkness
+
 ### Release 1.4.23v5 (2017-05-18)
 
 **NEW FEATURES**
