@@ -1,3 +1,6 @@
+## Release 1.4.24
+[[Release 1.4.24|Release 1.4.24]]
+
 ## Release 1.4.23
 [[Release 1.4.23|Release 1.4.23]]
 
