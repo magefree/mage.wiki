@@ -1,3 +1,25 @@
+### Release 1.4.24v1 (2017-07-09)
+
+**FIXES**
+
+* Fixed some problems with Historical Type 2 tornament type (#3417). Shards of Alara had an incorrect release date. Nemisis had the wrong set code in the hardcoded standards.
+
+**CARD FIXES**
+
+* Abandoned Sarcophagus - Fixed infinite loop when a creature with cycling dies during combat with Abandoned Sarcophagus on the battlefield (fixes #3619).
+* Grind // Dust - Fixed wrong tooltip text of Dust.
+* Feral Prowler - Fixed wrong casting cost.
+* Fraying Sanity - Fixed possible null pointer exception.
+* Imaginary Threats - Fixed that the creatures of the target player were not forced to attack.
+* Mana Vapor - Fixed a possible problem that not only the lands of target player were not untapped.
+* Nimble Obstructionist - Fixed that the Cycle ability blocked the game if no valid target to counter is on the stack (fixes +3615)
+* Pride Sovereign - Fixed that it also boosted for the Pride Sovereign itself. Fixed tooltip text.
+* Solemnity Fix for (tested with Dark Depths, Ichor Rats, Sunset Pyramid, Crystalline Crawler, Infect combat damage)
+* Sunset Pyramid - Fixed second activated ability not using correctly the Scry effect.
+* Tenacious Hunter - Fixed that -1/-1 counters on creatures of other players did not activate the ability.
+* Torment of Scarabs - Some fixes to try to solve a problem in games beyond the first in a match.
+* Vizier of the True - Fixed that the triggered ability wrongly also triggered for all players exerting a creature.
+
 ### Release 1.4.24v0 (2017-07-08)
 
 **NEW FEATURES**
