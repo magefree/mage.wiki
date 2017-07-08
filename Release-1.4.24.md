@@ -1,0 +1,88 @@
+### Release 1.4.23v0 (2017-06-08)
+
+**NEW FEATURES**
+
+* Add emblems into the Deck/Token viewer
+* Add scryfall.com as a source for card images (closes #3496).
+* Added Aetherworks Marvel to the Standard banned list.
+* Adding scroll to clipboard import in deck builder
+* Ban ignored users from watching
+* Macro Based Infinite Engine for Xmage (M-BIEX)
+* Adam Styborski's Pauper Cube through Amonkhet.
+* Commander Anthology (CMA)
+* Eighth Edition box set
+* Ninth Edition Box fixed Ninth Edition
+* Welcome Deck 2017 (W17)
+* Added names of upcoming sets (Ixalan, Explorers of Ixalan, Rivals of Ixalan, Dominaria, Core 2019, DD: Merfolk vs Goblins, FTV: Transform, Masters 25, Unstable)
+
+**FIXES**
+
+* Update Australian 7pt Highlander rules (to 24th April 2017) and with vintage banned list http://www.auseternal.com/7-point-highlander/
+* Update Canadian 7pt Highlander rules
+* Updated (MIR) to include card Natural Balance
+* Updated Masterpiece Series Amonkhet. (MPS-AKH)
+* Updated Media Inserts and Judge Promos
+* Updated odd apostrophes (could have multiple Lion's Eye Diamonds in a vintage deck).
+* Updated tokens for CMA and E01.
+* Added check if the deck was modified during sideboarding.
+* Fixed a problem that watcher added from cards are not reset between games of a match (fixes #3228).
+* Improved game is infinite loop check to ask players only if some kind of iteration is recognized.
+* Owner of controlled cards now shown again in the card tooltip.
+* Populate does not target anymore (#3501)
+* Popup window not being hidden if another frame is shown.
+* Some clean up to skip handling (related to #2924).
+* Transform - Fixed that a transform effect did only resolve, if the related permanent to transform was the same as the ability was put to stack (fixes #2912).
+
+**CARD FIXES**
+
+* Angelic Arbiter - Fixed that the dont't cast spell if you already attacked ability did not working properly (fixes #3339).
+* Bruna, Light of Alabester - Fixed that the auras could not be moved to Bruna if it had shroud. (fixes #3484).
+* Cankerous Thirst - Fixed not fully working target handling (fixes #3500).
+* Chandra, Pyromancer ultimate did not cast all 3 copies correctly
+* Cho Manno's Blessing - Fixed that it did remove itself sometimes (fixes #3382).
+* Dark Intimations : You are now able to draw a card at end of turn when in a multiplayer game (#3539)
+* Decimator Beetle - Fixed a problem of target handling (probably fixes #3423).
+* Desertion - Fixed that the countered spell was wrongly moved to battlefield under owner control instad of Desertion caster control (fixed #3467).
+* Doubling Season now copies mana with restrictions, such as Eldrazi Temple (#3443)
+* Eternal Thirst - Was handled as may option.   
+* Giedon of the Trials emblem - A problem was fixed.
+* Gonti's Machinations - Fixed a problem.
+* Kamahal grants creatures, not all permanents trample
+* Lambholt Pacifist vehicles interaction
+* Magewright's Stone can now untap a creature with mana abilities, like Rosheen Wanderer (fixes #3537)
+* Nomad Mythmaker.
+* Norn's Annex - Fixed a bug with the payment of phyrexian mana (fixes #3178).
+* Oblivion Sower - Fixed that it can grab face-down cards if they're lands (fixes #3410).
+* Planar Chaos - Fixed that the flip of the second ability was always done from the Planar Chaos controller instead of the spell caster.
+* Shattering Spree fix
+* Spirit Mirror subtype problem.
+* Storm Cauldron - Fixed that it wrongly also returned cards to hand that already left the battlefield (fixes #3487).
+* Swans of Bryn Argoll and damage from Chandra, Torch of Defiance's emblem
+* Swords to Plowshares - Fixed a problem that static effects of the exiled target were still applied as the gain life effect resolved (fixes #3290).
+* Ulvenwald Hydra should be a may ability
+* Vesuvan Shapeshifter - Fixed that copying creatures with morph and a turn face up trigger did not work correctly (fixes #2864).
+* Vesuvan Shapeshifter turn face up bug.
+* Viashivan Dragon subtype
+* Ward Sliver
+
+**ADDED CARDS**
+
+* Full Hour of Devastation implementation
+* Bull Elephant (VIS)
+* Chaosphere (MIR)
+* Goblin Shrine (DRK)
+* Heat of Battle (STH)
+* Invigorating Boon (ONS)
+* Kaervek's Spite (VIS)
+* Kudzu (LEB)
+* O-Kagachi, Vengeful Kami (C17)
+* Parallectric Feedback (GPT)
+* Planechase Anthology (PCA)
+* Ramos, Dragon Engine (C17)
+* Suq'Ata Firewalker (MIR)
+* Taigam, Ojutai Master (C17)
+* Viashivan Dragon (VIS)
+* Wasitora, Nekoru Queen (C17)
+* Well of Knowledge (WTH)
+* Wicked Reward (VIS)
+
