@@ -1,4 +1,27 @@
-### Release 1.4.24v1 (2017-07-09)
+### Release 1.4.24v2 (2017-07-09)
+
+**FIXES**
+
+* Ninth Edition Box - Fixed error in card spelling of Coral Eel (was Corel Eel).
+* Planechase Antology - Fixed wrong card name of card #151 Mountain instead of Forest.
+* Fixed wrong card number of Flux in the Weatherlight set (fixes #3628).
+* Fixed some problems that searching for split cards did not always work (e.g. Surgical Extraction).
+
+**CARD FIXES**
+* Instill Energy - Fixed that the enchanted creature could not attack (but should be able) the turn it came into play.
+* Port Town - Fixed that it did no longer work with basic Plains (fixes #3633).
+* Pride Sovereign - Fixed still wrong boost calculation.
+* Raving Dead - Fixed that the damage from the triggered ability was rounded up instead of rounded down.
+* Rhonas's Stalwart - Fixed that it is incorrectly able to be blocked after exerting it.
+* Sinuous Striker - Fixed its missing discard cost on eternalize ability,
+* Steward of Solidarity - Fixed its wrong activated ability cost.
+* Stinkdrinker Bandit - Fixed that it applies boost more than once in multiplayer games (fixes #3542).
+* The Scarab God - Fixed that the delayed zone change was triggering at upkeep instead of end step.
+* Tragic Arrogance - Fixed a problem with permanents selecting (fixes #3617).
+* Suq'Ata Firewalker - Fixed that it was incorrectly put into set VIS instead of MIR.
+* Unesh, Criosphinx Sovereign - Fixed that it did not trigger if a token of it came into play without the subtype Sphinx.
+
+### Release 1.4.24v2 (2017-07-09)
 
 **FIXES**
 
