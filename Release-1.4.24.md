@@ -1,3 +1,20 @@
+### Release 1.4.24v3 (2017-07-16)
+
+**FIXES**
+
+* Fixed that the information what mana was payed to pay the mana cost of a spell or ability were not correct if "spend mana as though" abilities were involved in the payment (fixes #3604).
+* Fixed a problem that you can see the second card from top of libraray while able to cancel the cast of the top card (fixes #3196).
+* Fixed that Persist did not working with Hapatra, Vizier of Poisons and Obelisk Spider (fixes #3679).
+
+**CARD FIXES**
+
+* Flameshadow Conjuring - Fixed that the {R} could not be paid during resolution (fixes #3559).
+* Fraying Sanity - Fixed wrong rarity (was set to uncommon and is chnaged to rare now).
+* Gate to the Afterlife - Fixed its activated ability wrong effect.
+* Sand Strangler - Fixed that the triggered ability was not optional.
+* Terastodon - Fixed that destroying Parallel Lives still doubled the tokens (fixes #3651).
+
+
 ### Release 1.4.24v2 (2017-07-09)
 
 **FIXES**
@@ -8,6 +25,7 @@
 * Fixed some problems that searching for split cards did not always work (e.g. Surgical Extraction).
 
 **CARD FIXES**
+
 * Instill Energy - Fixed that the enchanted creature could not attack (but should be able) the turn it came into play.
 * Port Town - Fixed that it did no longer work with basic Plains (fixes #3633).
 * Pride Sovereign - Fixed still wrong boost calculation.
