@@ -13,7 +13,7 @@
 * Gate to the Afterlife - Fixed its activated ability wrong effect.
 * Sand Strangler - Fixed that the triggered ability was not optional.
 * Terastodon - Fixed that destroying Parallel Lives still doubled the tokens (fixes #3651).
-Abandoned Sarcophagus now works correctly with New Perspectives.
+* Abandoned Sarcophagus now works correctly with New Perspectives.
 * Fixed "Play land/Put land on battlefield" issue that affected some cards.
 * Mogis, God of Slaughter - Fixed damage that could not be prevented.
 * Kalonian Twingrove - Fixed token P/T static ability.
