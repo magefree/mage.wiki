@@ -24,18 +24,18 @@ Abandoned Sarcophagus now works correctly with New Perspectives.
 * Abandoned Sarcophagus - Fixed issue when more than one player was using it.
 * Solemnity - Fixed various issues related to Undying/Persist.
 
-[b]ADDED CARDS[/b]
+**ADDED CARDS**
 
-    Lorwyn set is now 100%.
+* Lorwyn set is now 100%.
 
-    Nettlevine Blight
-    Twinning Glass
-    Hunt Down
-    Captivating Glance
-    Memory Crystal
-    Breathstealer's Crypt
-    Temporal Aperture
-    Reverent Mantra
+* Nettlevine Blight
+* Twinning Glass
+* Hunt Down
+* Captivating Glance
+* Memory Crystal
+* Breathstealer's Crypt
+* Temporal Aperture
+* Reverent Mantra
 
 
 ### Release 1.4.24v2 (2017-07-09)
