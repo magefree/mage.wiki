@@ -13,6 +13,29 @@
 * Gate to the Afterlife - Fixed its activated ability wrong effect.
 * Sand Strangler - Fixed that the triggered ability was not optional.
 * Terastodon - Fixed that destroying Parallel Lives still doubled the tokens (fixes #3651).
+Abandoned Sarcophagus now works correctly with New Perspectives.
+* Fixed "Play land/Put land on battlefield" issue that affected some cards.
+* Mogis, God of Slaughter - Fixed damage that could not be prevented.
+* Kalonian Twingrove - Fixed token P/T static ability.
+* Chronozoa - Fixed its trigger.
+* Doubling Season/Gemstone Mine - Now work correctly together.
+* Grinning Ingus - Now has sorcery speed.
+* Elvish Harbinger - Fixed subtype bug.
+* Abandoned Sarcophagus - Fixed issue when more than one player was using it.
+* Solemnity - Fixed various issues related to Undying/Persist.
+
+[b]ADDED CARDS[/b]
+
+    Lorwyn set is now 100%.
+
+    Nettlevine Blight
+    Twinning Glass
+    Hunt Down
+    Captivating Glance
+    Memory Crystal
+    Breathstealer's Crypt
+    Temporal Aperture
+    Reverent Mantra
 
 
 ### Release 1.4.24v2 (2017-07-09)
