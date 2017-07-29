@@ -26,42 +26,42 @@
 
 **ADDED CARDS (39) **
 
-Bifurcate in Mercadian Masques
-Brand of Ill Omen in Ice Age
-Curse of the Cabal in Time Spiral
-Dark Privilege in Visions
-Daru Spiritualist in Scourge
-Destructive Urge in Urza's Saga
-Dimensional Breach in Scourge
-Festering Wound in Urza's Destiny
-Flooded Woodlands in Ice Age
-Giant Trap Door Spider in Masters Edition II
-Hivis of the Scale in MIrage
-Hunting Kavu in Invasion
-Iceberg in Masters Edition II
-Jeweled Amulet in Masters Edition II
-Katabatic Winds in Visions
-Kindle the Carnage in Dissension
-Kirtar's Desire in Odyssey
-Mudslide in Masters Edition II
-Nix in Future Sight
-Noble Benefactor in Weatherlight
-Oath of Scholars in Exodus
-Pack Hunt in Nemesis
-Paradise Plume in Time Spiral
-Pentarch Paladin in Time Spiral
-Piper's Melody in Odyssey
-Planar Guide in Legions
-Planeswalker's Mischief in Planeshift
-Reclamation in Ice Age
-Reparations in Mirage
-Rimescale Dragon in Coldsnap
-Rites of Refusal in Odyssey
-Ritual of Subdual in Ice Age
-Seedtime in Judgment
-Song of Serenity in Exodus
-Volcano Hellion in Planar Chaos
-War Elemental in Mirrodin
-War's Toll in Dissension
-Words of Waste in Onslaught
-Words of Wilding in Onslaught
+* Bifurcate in Mercadian Masques
+* Brand of Ill Omen in Ice Age
+* Curse of the Cabal in Time Spiral
+* Dark Privilege in Visions
+* Daru Spiritualist in Scourge
+* Destructive Urge in Urza's Saga
+* Dimensional Breach in Scourge
+* Festering Wound in Urza's Destiny
+* Flooded Woodlands in Ice Age
+* Giant Trap Door Spider in Masters Edition II
+* Hivis of the Scale in MIrage
+* Hunting Kavu in Invasion
+* Iceberg in Masters Edition II
+* Jeweled Amulet in Masters Edition II
+* Katabatic Winds in Visions
+* Kindle the Carnage in Dissension
+* Kirtar's Desire in Odyssey
+* Mudslide in Masters Edition II
+* Nix in Future Sight
+* Noble Benefactor in Weatherlight
+* Oath of Scholars in Exodus
+* Pack Hunt in Nemesis
+* Paradise Plume in Time Spiral
+* Pentarch Paladin in Time Spiral
+* Piper's Melody in Odyssey
+* Planar Guide in Legions
+* Planeswalker's Mischief in Planeshift
+* Reclamation in Ice Age
+* Reparations in Mirage
+* Rimescale Dragon in Coldsnap
+* Rites of Refusal in Odyssey
+* Ritual of Subdual in Ice Age
+* Seedtime in Judgment
+* Song of Serenity in Exodus
+* Volcano Hellion in Planar Chaos
+* War Elemental in Mirrodin
+* War's Toll in Dissension
+* Words of Waste in Onslaught
+* Words of Wilding in Onslaught
