@@ -1,0 +1,122 @@
+### Release 1.4.26v0 (2017-08-14)
+
+**FIXES**
+
+* Fixed a problem of DiesTriggeredAbility that produced null pointer exception.
+* Fixed that morphed permanents (face down) had wrongly the cumulative mana costs of their face-up side instead of 0(fixes #3726).
+* Fixed for a lot of activated abilities that boosted (+ and -) targets (e.g. Kagemaro, First to Suffer, that the boost value was not fixed after activation.
+* Changed user disconnect handling. The user in the server is no longer deleted directly after connection problem, disconnect or quit. The user object remains now for 8 minutes so the rejoin not possible after disconnect problem should be solved (I hope so). We will see. Also fixed the problem, that the table panel was not shown, if a player disconected and reconected.
+
+**CARD FIXES**
+
+* Avatar of Will - Fixed a bug of the cost reduction effect.
+* Borderland Explorer - Fixed that it was possible to search a land also if the player did not discard a card.
+* Duplicant - Fixed that the target creatures attributes were not copied if the target was not exiled (e.g. Commander going to command zone).
+* Jeleva, Nephalia's Scourge - Fixed that the card exile did not work, if Jeleva already left battlefield as the ETB triggered ability resolved.
+* Jeleva, Nephalia's Scourge - Fixed that the ETB triggered ability also exiled card if Jeleva was e.g. copied by a Clone card.
+* Karn Liberated - fixed that after using its -14 ability the game does not properly set the starting player of the new game (fixes #3786).
+* Minds Aglow - Fixed that payed mana can be undone if X was set to a too high value.
+* Oath of Nissa - Fixed that the revealed and not selected cards were not always put on the bottom of the library.
+
+**ADDED CARDS (100) **
+
+Amulet Of Unmaking in
+Angelic Favor in Nemesis
+Aphetto Exterminator in Legions
+Arcbound Fiend in Darksteel
+Balan Wandering Knight in Commander 2017
+Balduvian Conjurer in Masters Edition II
+Balduvian Hydra in Masters Edition II
+Barrin's Unmaking in Invasion
+Black Mana Battery in Legends
+Blood Hound in Mercadian Masques
+Bloodsworn Steward in Commander 2017
+Blue Mana Battery in Legends
+Boa Constrictor in Mercadian Masques
+Bola Warrior in Nemesis
+Brass-Talon Chimera in Visions
+Break Open in Onslaught
+Briar Patch in Mercadian Masques
+Brine Shaman in Masters Edition II
+Brown Ouphe in Mirrodin
+Call to Arms in Ice Age
+Caller of the Hunt in Mercadian Masques
+Carrion in Mirage
+Carry Away in Darksteel
+Caverns of Despair
+Cephalid Inkshrouder in Judgment
+Cephalid Pathmage in Legions
+Ceremonial Guard in Mercadian Masques
+Chain Stasis in Homelands
+Chain of Acid in Onslaught
+Chain of Plasma in Onslaught
+Chain of Silence in Onslaught
+Chain of Smog in Onslaught
+Charmed Griffin in Mercadian Masques
+Chieftain En Dal in Nemesis
+Chill Haunting in Scourge
+Chime of Night in Urza's Destiny
+Cleansing in The Dark
+Coffin Puppets in Prophecy
+Coiling Woodworm in Nemesis
+Common Cause in Mercadian Masques
+Complex Automaton in Nemesis
+Consuming Ferocity in Mirage
+Crash Landing in Guildpact
+Crazed Firecat in Torment
+Credit Voucher in Mercadian Masques
+Crimson Honor Guard in Commander 2017
+Crookclaw Elder in Legions
+Crooked Scales in Mercadian Masques
+Curse of Bounty in Commander 2017
+Curse of Disturbance in Commander 2017
+Curse of Opulence in Commander 2017
+Curse of Verbosity in Commander 2017
+Curse of Vitality in Commander 2017
+Custody Battle in Onslaught
+Dark Triumph in Nemesis
+Deathmark Prelate in Legions
+Endless Wurm in Urza's Saga
+Epicenter in Odyssey
+Fatal Attraction in Future Sight
+Fighting Chance in Exodus
+Flame-Kin War Scout in Dissension
+Fractured Identity in Commander 2017
+Ghastly Remains in Legions
+Goham Djinn in Invasion
+Green Mana Battery in Legends
+Grimlock, Dinobot Leader in Hascon 2017 Promos
+Grimlock, Ferocious King in Hascon 2017 Promos
+Hakim Loreweaver in
+Halam Djinn in Invasion
+Herald's Horn in
+Heroic Defiance in Planeshift
+Hungry Lynx in Commander 2017
+Ignorant Bliss in Dissension
+Infested Roothold in Darksteel
+Kindred Dominance in Commander 2017
+Nazahn, Revered Bladesmith in
+Ouphe Vandals in Fifth Dawn
+Patron of the Vein in Commander 2017
+Qasali Slingers in Commander 2017
+Red Mana Battery in Legends
+Riptide Entrancer in Onslaught
+Ruham Djinn in Invasion
+Rust in Legends
+Scalelord Reckoner in Commander 2017
+Second Sight in Darksteel
+Shauku, Endbringer in
+Spectral Guardian in Mirage
+Squealing Devil in Dissension
+Storm World in Masters Edition III
+Sulam Djinn in Invasion
+Sword of Dungeons and Dragons in Unstable
+Taigam, Sidisi's Hand in
+Teferi's Protection in
+Traverse the Outlands in Commander 2017
+Tsabo's Assassin in
+Vexing Sphinx in Coldsnap
+Vibrating Sphere in Masters Edition IV
+Vitalizing Wind in Prophecy
+White Mana Battery in Legends
+Writ of Passage in Dissension
