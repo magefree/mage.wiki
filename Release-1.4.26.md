@@ -18,7 +18,7 @@
 * Minds Aglow - Fixed that payed mana can be undone if X was set to a too high value.
 * Oath of Nissa - Fixed that the revealed and not selected cards were not always put on the bottom of the library.
 
-**ADDED CARDS (100)**
+**ADDED CARDS (107)**
 
 *	Amulet Of Unmaking in
 *	Angelic Favor in Nemesis
