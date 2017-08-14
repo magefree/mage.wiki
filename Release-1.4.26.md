@@ -75,7 +75,14 @@
 *	Curse of Vitality in Commander 2017
 *	Custody Battle in Onslaught
 *	Dark Triumph in Nemesis
+* Daru Healer
+* Daughter of Autumn
 *	Deathmark Prelate in Legions
+* Daunting Defender
+* Delraich
+* Dermoplasm
+* Disempower
+* Divine Congregation
 *	Endless Wurm in Urza's Saga
 *	Epicenter in Odyssey
 *	Fatal Attraction in Future Sight
