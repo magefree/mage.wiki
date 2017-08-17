@@ -1,3 +1,50 @@
+### Release 1.4.26V1 (2017-08-18)
+
+**FIXES**
+
+* C17 Enchantment Curses - Fixed a bug that could create game errors (index out of bounds).
+* Fixed a problem that table waiting dialog was not closed if the table was closed by the table creator.
+* Some fixes to the user disconnect handling.
+
+**CARD FIXES**
+
+* Earthshaker Khenra - Fixed that the power comparison was until now not done during resolution.
+* Kindred Dominance - Fixed that it was connected to the wrong class (was using Wasitora class).
+* Ulvenwald Tracker - Fixed rule text.
+
+**ADDED CARDS (30)**
+
+*	Aether Storm in
+*	Afiya Grove in Mirage
+*	Air Bladder in Nemesis
+*	Arahbo, Roar of the World
+*	Besmirch in Conspiracy: Take the Crown
+*	Bloodforged War Axe in Commander 2017
+*	Bloodline Necromancer in Commander 2017
+*	Coveted Peacock in Conspiracy: Take the Crown
+*	Disrupt Decorum in Commander 2017
+*	Edgar Markov in Commander 2017
+*	Fortunate Few in Commander 2017
+*	Galecaster Colossus in Commander 2017
+*	Goblin Racketeer in Conspiracy: Take the Crown
+*	Inalla, Archmage Ritualist
+*	Izzet Chemister in Commander 2017
+*	Jeering Homunculus in Conspiracy: Take the Crown
+*	Kheru, Mind Eater
+*	Kindred Boon in Commander 2017
+*	Kindred Charge in Commander 2017
+*	Kindred Discovery in Commander 2017
+*	Kindred Summons in Commander 2017
+*	Licia, Sanguine Tribune
+*	Magus of the Mind in Commander 2017
+*	Mathas, Fiend Seeker
+*	Minion of Leshrac in Masters Edition II
+*	Mirri, Weatherlight Duelist
+*	Mirror of the Forebears in Commander 2017
+*	Territorial Hellkite in Commander 2017
+*	The Ur-Dragon
+*	Three Wishes in Visions
+
 ### Release 1.4.26v0 (2017-08-15)
 
 **FIXES**
