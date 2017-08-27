@@ -1,3 +1,68 @@
+### Release 1.4.26V2 (2017-08-27)
+
+**NEW FEATURES**
+
+* Added table info about range set in a multiplayer game (fixes #3878).
+
+**FIXES**
+
+* Reworked user and chat handling to prevent locks that blocked chat messages and client connecting/disconnecting.
+* Fixed a bug that tournaments ended after the first match.
+* Fixed that curses selected with Bitterheart Witch or Curse of Misfortunes could be retargeted (fixes #3858).
+* The Locust God, The Scarab God, The Scorpion God - Fixed that the triggered ability wrongly returned the God to hand even if he already left the graveyard again.
+* Fixed that life loss of a player was not counted after player left the game (e.g. Neheb, the Eternal - fixes #3834).
+* Exploit - Fixed that stolen creatures that exploit themselves did not trigger for the appropriate player (fixes #3835).
+* Fixed some cards that did not correctly used the last know information of permanents that left the battlefield, e.g. Inalla, Archmage Ritualist (fixes #3865)
+
+**CARD FIXES**
+
+* Assembled Alphas - Fixed that the triggered ability did not work.
+* Fractured Identity - Fixed that the created token had falsely haste.
+* Nim Deathmantle - Fixed double use request.
+* Quicksilver Fountain - Fixed target handling of triggered ability.
+* Scalelord Reckoner - Fixed wrong mana cost.
+* Sepulchral Primordial - Fixed that its ETB ability doesn't trigger if at least one opponent in range had no creature in the graveyard (fixes #3257).
+* Shirei, Shizo's Caretaker - Fixed that the return effect did even work when the card already was moved again (fixes #3768).
+* Starfield of Nyx - Fixed that owned enchantments instead of controlled enchantments were animated (fixes #3274).
+* Teferi's Protection - Fixed that the damage prevention and protection from did not work correctly (fixes #3879).
+* Territorial Hellkite - Fixed null pointer exception and fixed opponent to attack logic.
+* Thunderous Might - Fixed that the boost doesn't remain until end of turn if the aura left the battlefield before EOT (fixes #3777).
+* Vampire Hexmage - Fixed possible error during resolution.
+* War's Toll - Fixed that it wrongly taped all opponents lands (fixes #3873).
+
+**ADDED CARDS (30)**
+
+*	Aphetto Vulture in Onslaught
+*	Boneyard Scourge in Commander 2017
+*	Darksteel Garrison in Future Sight
+*	Defiant Vanguard in Time Spiral "Timeshifted"
+*	Diabolic Vision in Masters Edition II
+*	Freyalise's Radiance 
+*	Funeral Pyre in Judgment
+*	Grenzo, Havoc Raiser
+*	Hammer of Nazahn in Commander 2017
+*	Heirloom Blade in Commander 2017
+*	Kess, Dissident Mage
+*	Kjeldoran Frostbeast in Masters Edition III
+*	Licia, Sanguine Tribune
+*	Mairsil, the Pretender 
+*	Mathas, Fiend Seeker
+*	Mind Bomb in The Dark
+*	Oath of Ghouls in Exodus
+*	Oath of Mages in Exodus
+*	Path of Ancestry in Commander 2017
+*	Psychic Trance in Onslaught
+*	Remembrance in Urza's Saga
+*	Shifting Shadow in Commander 2017
+*	Toxic Stench in Judgment
+*	Varchild's War Riders 
+*	Ventifact Bottle in Mirage
+*	Verdant, Suns Avatar
+*	Vindictive Lich in Commander 2017
+*	Vraska's Contempt
+*	Waker of the Wilds in Ixalan
+*	Walk the Plank
+
 ### Release 1.4.26V1 (2017-08-18)
 
 **FIXES**
