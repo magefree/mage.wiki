@@ -1,5 +1,88 @@
 ### Release 1.4.26V2 (2017-08-27)
 
+**FIXES**
+
+* Updated Canadian Highlander points list.
+* Fixed that Goaded creatures were able to attack the goading player (in multiplayer) (fixes #3891).
+* Fixed a bug if casting split cards from other players e.g with Mindclaw Shaman (fixes #3867).
+
+**CARD FIXES**
+
+* Bloodforge Battle-Axe (C17) - Fixed wrong card name renamed Bloodforge War Axe to Bloodforge Battle-Axe.
+* Briar Patch - Fixed abug that an ability could have no controller.
+* Dawns Reflection - Fixed possible null pointer exception.
+* Djeru With Eyes Open - Fixed that it falsely prevents PW damage even from the command zone.
+* Duplicant - Fixed that it was getting boost from Commander in command zone (#3299).
+* Enduring Renewal - Fixed that it returned creature to hand even if it already returned to the battlefield.
+* Extraplanar Lens - Fixed target handling (fixes #3510).
+* Genesis Chamber - Fixed that it doesn't create a token if the trigger resolves after the nontoken creature left the battlefield.
+* Grenzo, Havoc Raiser - Fixed trigger handling and null pointer exception.
+* Island of Wak-Wak - Fixed that it killed tokens from Luminarch Ascension (fixes #3497).
+* Nazahn, Revered Bladesmith - Fixed that it not properly searching for his Hammer (fixes #3890).
+* Omen Machine - Fixed interaction with Fuse cards (fixes #2233).
+* Starke of Rath - Fixed cast exception.
+* Tawnos's Coffin - Fixed that it did not work correctly if abilities were copied by Mairsil, the Pretender and general rework.
+* Viridian Revel - Fixed that the card type of the permenent going to graveyard was not checked against the card types it had on the battlefield (fixes #3888).
+* Wanderwine Prophets - Fixed wrong subtype of Champion ability.
+* War's Toll - Fixed the land tapping effect to only tap the lands of the one opponent that tapped a land for mana.
+* Watchdog - Fixed abug that an ability could have no controller.
+
+**ADDED CARDS (51)**
+
+*	Alms Collector Commander 2017
+*	Angraths Marauders
+*	Aphetto, Vulture Onslaught
+*	Bloodcrazed Paladin in Ixalan
+*	Bloodforged Battle Axe
+*	Burning Suns Avatar
+*	Captain Lannery Storm in Ixalan
+*	Carnage Tyrant in Ixalan
+*	Daring Saboteur in Ixalan
+*	Deadeye Tormentor in Ixalan
+*	Deadeye Tracker in Ixalan
+*	Deeproot Champion in Ixalan
+*	Dreamcaller Siren in Ixalan
+*	Emperors Vanguard
+*	Entrancing Melody in Ixalan
+*	Gishath Suns Avatar
+*	Herald of Secret Streams in Ixalan
+*	Huatli, Dinosaur Knight
+*	Infernal Denizen in Ice Age
+*	Jace, Cunning Castaway
+*	Jace, Ingenious Mind Mage
+*	Kumenas Omenspeaker
+*	Marauding Looter in Ixalan
+*	Mist of Stagnation Judgment
+*	New Blood Commander 2017 (Text change not working but the card subtype change).
+*	Old Growth Dryads
+*	Portal Mage Commander 2017
+*	Prosperous Pirates in Ixalan
+*	Psychic Trance Onslaught
+*	Queens Bay Soldier
+*	Revel In Riches
+*	Ripjaw Raptor in Ixalan
+*	Rivers Rebuke
+*	Rowdy Crew in Ixalan
+*	Ruin Raider in Ixalan
+*	Sehts Tiger
+*	Shapers Sanctuary
+*	Shifty Doppelganger Odyssey
+*	Sleek Schooner in Ixalan
+*	Stalking Leonin Commander 2017
+*	Star of Extinction in Ixalan
+*	Sun Crowned Hunters
+*	Temporal Distortion Invasion
+*	Tishana, Voice of Thunder
+*	Tishanas Wayfinder
+*	Tocatli, Honor Guard in Ixalan
+*	Treasure Cove in Ixalan
+*	Treasure Map in Ixalan
+*	Unclaimed Territory in Ixalan
+*	Unfriendly Fire in Ixalan
+*	Vanquishers Banner
+
+### Release 1.4.26V2 (2017-08-27)
+
 **NEW FEATURES**
 
 * Added table info about range set in a multiplayer game (fixes #3878).
