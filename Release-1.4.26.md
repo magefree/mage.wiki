@@ -1,3 +1,66 @@
+### Release 1.4.26V4 (2017-09-16)
+
+New Features
+
+* Full Ixalan Implementation
+* Full Iconic Masters set
+* Added Modo Modern cube 2017 September
+* Added planeswalker deck card info
+
+**FIXES**
+
+* Image download was reworked (not completely finished yet).
+* Vintage restricted list.
+* Fixed a problem of image download.
+* Updated Vintage restricted list
+
+**CARD FIXES**
+
+* Anthroplasm - Fixed possible null pointer exception.
+* Atarka, World Render - Removed accidently added kicker ability (fixes #3935).
+* Conspiracy - Fixed that it doesn't revert creature types of non-permanent cards when it leaves the battlefield (fixes #3911).
+* Crimson Honor Guard (C17)
+* Kalastria Highborn
+* Problem of Kumena's Speaker caused by filter restrictions.
+* Fixed a problem that cost reduction of some cards did not work for Zoetic Cavern (e.g. Animar, Soul of Elements).
+* Fixed bug of Scarwood Bandits.
+* Fixed possible exception during draft player repplacement.
+* Fixed problem that prevented project generation.
+* Fixed that some user data was not cleared as a user was disconnected.
+* Fixed various rule texts
+* Grenzo, Havoc Raiser - Fixed that blocked the game.
+* Licia, Sanguine Tribune - Fixed that the activated ability did add 5 instead of correctly three +1/+1 counter on it.
+* Path of Ancestry - Fixed possible null pointer exception.
+* Powder Keg - Fixed that the destroy ability did not work.
+* Verdant Sun's Avatar - Fixed possible null pointer exception.
+* Vindictive Lich - Fixed that the 3rd option was set to lose 2 life instead of correctly 5 life.
+* Vision Charm - Fixed bug that caused exception.
+* Wave of Vitriol - Fixed that Stranglehold's effect still was applied even if it was already moved to graveyard (fixes #3966).
+* Fixed Arcane Adaptation test
+* Fixed Dovescape not using LKI for countered spells
+* Fixed Sword-Point Diplomacy
+* Fixed Thraben Sentry
+* Fixed Wasitora not forcing sacrifice of shroud creatures
+
+**ADDED CARDS (16 + comple Ixalan)**
+
+* An-Zerrin Ruins in Masters Edition II
+* Arctic Nishoba in Coldsnap
+* Axelrod Gunnarson in Masters Edition III
+* Celestial Gatekeeper in Legions
+* Energy Storm in Masters Edition II
+* Frenetic Raptor in Legions
+* Guided Passage in Apocalypse
+* Inner Sanctum in Weatherlight
+* Jotun Owl Keeper in Coldsnap
+* Kukemssa Pirates in Mirage
+* Mind Harness in Mirage
+* Scare Tactics in Exodus
+* Scarwood Bandits in The Dark
+* Scent of Jasmine in Urza's Destiny
+* Somnophore in Urza's Saga
+* Spiritual Asylum in Nemesis
+
 ### Release 1.4.26V3 (2017-09-03)
 
 **FIXES**
