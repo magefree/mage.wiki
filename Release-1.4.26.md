@@ -26,16 +26,17 @@
 * Sunbird's Invocation - Fixed a problem of the effect.
 * Sunrise Seeker - Fixed triggered ability.
 * Tunnel Vision - Reworked card movement.
+
 **ADDED CARDS (4)**
 
-Dual Nature in Prophecy
-Foresight in Alliances
-Iridescent Drake in Urza's Destiny
-Survivor of the Unseen in Coldsnap
+* Dual Nature in Prophecy
+* Foresight in Alliances
+* Iridescent Drake in Urza's Destiny
+* Survivor of the Unseen in Coldsnap
 
 ### Release 1.4.26V4 (2017-09-16)
 
-New Features
+**New Features**
 
 * Full Ixalan Implementation
 * Full Iconic Masters set
