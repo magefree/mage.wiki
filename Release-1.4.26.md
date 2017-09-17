@@ -1,3 +1,38 @@
+### Release 1.4.26V5 (2017-09-17)
+
+**FIXES**
+
+* Iconic Masters - Fixed some wrong rarities.
+
+**CARD FIXES**
+
+* Admiral Beckett Brass - Fixed trigger check.
+* Angrath's Marauders - Fixed not doubling damage.
+* Belligerent Brontodon - Fixed to only affect your creatures.
+* Deadeye Quartermaster - Fixed not searching for vehicles.
+* Deathgorge Scavenger - Fixed triggered ability that did not work correctly.
+* Dive Down - Fixed boost from 3/3 to 0/3.
+* Dowsing Dagger - Fixed token toughness from 1 to 2.
+* Duskborne Skymarcher - Fixed targeting non-attackers
+* Entrancing Melody - Fixed wrong x cost selection.
+* Deadeye Tracker - Fixed possible filter error.
+* Fell Flagship - Fixed that p/t was not set correctly (fixes #4002).
+* Gilded Sentinel - Fixed missing p/t.
+* Imperial Aerosaur - Fixed double pumping.
+* Marauding Looter - Fixed that the draw discard effect was not optional.
+* Primal Wellspring and Pyromancer's Goggles - Fixed not being optional triggers.
+* Search for Azcanta - Fixed that the effect was not optional.
+* Sun-Crowned Hunters - Fixed rule text.
+* Sunbird's Invocation - Fixed a problem of the effect.
+* Sunrise Seeker - Fixed triggered ability.
+* Tunnel Vision - Reworked card movement.
+**ADDED CARDS (4)**
+
+Dual Nature in Prophecy
+Foresight in Alliances
+Iridescent Drake in Urza's Destiny
+Survivor of the Unseen in Coldsnap
+
 ### Release 1.4.26V4 (2017-09-16)
 
 New Features
