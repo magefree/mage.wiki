@@ -1,3 +1,92 @@
+### Release 1.4.26V6 (2017-09-24)
+
+**FIXES**
+
+* Fixed some possible exceptions during game play.
+* Ixalan booster - Fixed booster common card count.
+* Fixed several damage triggers not being combat damage triggers (#4026)
+* Fixed some problems if abilities of cards are copied.
+
+**CARD FIXES**
+
+* Admiral Beckett Brass - Fixed not triggering correctly when cloned.
+* Dual Nature - Fixed giving tokens to the wrong player.
+* Hope of Ghirapur - Fixed a problem with check if current object has daone the damage.
+* Ixalan's Binding - Fixed preventing both players from casting spells.
+* Mavren Fein - Fixed triggering on opponent's attacks (#4023).
+* Mistbind Clique - Fixed not triggering on championing of Mutavault.
+* Nissa Genesis Mage - Fixed that the untapping of the targetted lands of the +2 ability did not work.
+* Old Growth Dryad - Fix effect choice text and filter to Basic Lands.
+* Search for Azcanta - fixed trigger options.
+* Shipwreck Looter - Fixed choosing a target for no reason.
+* Sleeper's Robe - Fixed damage trigger not being combat damage (#4027).
+* Sunbird's Invocation - fixed error with (#4022)
+
+**ADDED CARDS (61)**
+
+*	Ana Sanctuary in Apocalypse
+*	Aysen Crusader in Masters Edition II
+*	Backslide in Onslaught
+*	Baki's Curse
+*	Belbe's Armor
+*	Blood Oath in Mercadian Masques
+*	Bloodstoke Howler in Legions
+*	Cultural Exchange in Odyssey
+*	Dega Sanctuary in Apocalypse
+*	Elephant Resurgence in Prophecy
+*	Embolden in Odyssey
+*	Flaming Sword in Mercadian Masques
+*	Fleeting Aven in Onslaught
+*	Flesh Reaver in Urza's Saga
+*	Game Preserve in Mercadian Masques
+*	Gemini Engine in Darksteel
+*	Gift of Granite in Future Sight
+*	Glacial Plating in Coldsnap
+*	Hell Swarm in Legends
+*	Iron-Heart Chimera
+*	Kelsinko Ranger in Ice Age
+*	Lead-Belly Chimera
+*	Life Chisel in Masters Edition III
+*	Limestone Golem in Odyssey
+*	Master of the Veil in Legions
+*	Mindstorm Crown in Mirrodin
+*	Mine Layer in Odyssey
+*	Mire Shade in Mirage
+*	Multani's Presence
+*	Nature's Wrath
+*	Necra Sanctuary in Apocalypse
+*	Noble Steeds in Alliances
+*	Phantasmal Fiend in Masters Edition II
+*	Phyrexian Etchings in Coldsnap
+*	Prismatic Lace in Mirage
+*	Psionic Entity in Legends
+*	Raka Sanctuary in Apocalypse
+*	Reborn Hero in Torment
+*	Recantation in Urza's Saga
+*	Reveille Squad in Prophecy
+*	Rimefeather Owl in Coldsnap
+*	Rumbling Crescendo in Urza's Saga
+*	Scorching Missile in Odyssey
+*	Serra's Liturgy
+*	Shauku's Minion
+*	Skyshroud Sentinel in Nemesis
+*	Slaughterhouse Bouncer in Dissension
+*	Stalking Yeti in Coldsnap
+*	Stench of Decay in Alliances
+*	Strongarm Tactics in Onslaught
+*	Subterranean Spirit in Mirage
+*	Teferi's Veil
+*	Thrashing Mudspawn in Onslaught
+*	Tidal Control in Alliances
+*	Tin-Wing Chimera
+*	Unlikely Alliance in Alliances
+*	Vebulid in Urza's Saga
+*	Wall of Junk in Urza's Saga
+*	War Dance in Urza's Saga
+*	Weaver of Lies in Legions
+*	Wormfang Manta in Judgment
+
+
 ### Release 1.4.26V5 (2017-09-17)
 
 **FIXES**
