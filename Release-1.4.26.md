@@ -1,6 +1,42 @@
 ### Release 1.4.26V7 (2017-10-03)
 
+**NEW FEATURES**
+
+* Added a 'Your game can start' sound.
+* Add option to preferences to display full path to image of cards missing images.
+
 **FIXES**
+
+* Fixed SOI block being incorrectly included in Standard, removed unnecessary bans in Standard.
+* Fixed that emblems not being removed when a player leaves a multiplayer game.
+* Fixed Zendikar release date.
+* Fixed stolen spells being uncastable when returned to their owner's hand.
+* Updated Duel Commander banlist.
+* Fixed player becoming monarch incorrectly triggering things when they're already the monarch.
+* Fixed not being able to cast face-down creatures at instant speed with effects like Winding Canyons and Teferi, Mage of Zhalfir.
+
+**CARD FIXES**
+
+* Aethergeode Miner - Fixed that it was returning to the battlefield even if they die before their abilities resolve.
+* Admiral Beckett Brass - Fixed that bringing things it stole with it when stolen.
+* Approach of the Second Sun - Fixed that copies of it did not working correctly.
+* Blood Oath - Fixed not having targets.
+* Bomat Courier - Fixed getting back cards exiled before it left and re-entered the battlefield.
+* Charmbreaker Devils - Fixed rarity in Iconic Masters.
+* Djinn Illuminatus - Fixed a copy bug.
+* Dubious Challenge - Fixed to make cards enter the battlefield in correct order.
+* Flickering Spirit - Fixed that it was returning to the battlefield even if they die before their abilities resolve.
+* Hakim Loreweaver - Fix casting costs.
+* Hive Mind - Fixed creating copies in the wrong order.
+* Hour of Eternity - Fixed targeting problem.
+* Kydele, Chosen of Kruphix - Fixed not properly counting redrawn cards.
+* Mana Web - Fixed not taking colorless mana into account.
+* Mind Control and related cards - Fixed not properly changing control when stolen from another player's library.
+* Necromancy / Animated Dead / Dance of the Dead - Fixed that cards were forcing sacrifice of a blinked permanent.
+* Ongoing Investigation - Fixed trigger triggering too late.
+* Overbeing of Myth - Fixed power/toughness outside the battlefield.
+* Recantation - Fix casting costs.
+* Worry Beads - Fixed shown rule text.
 
 **ADDED CARDS (150)**
 
