@@ -2,7 +2,7 @@
 
 **FIXES**
 
-**ADDED CARDS (149)**
+**ADDED CARDS (150)**
 
 *	Aerial Caravan in Mercadian Masques
 *	Ageless Sentinels in Scourge
@@ -97,6 +97,7 @@
 *	Reign of Chaos in Mirage
 *	Resuscitate in Exodus
 *	Ring of Ma'rûf in Arabian Nights
+*       Riptide Mangler in Legions
 *	Rishadan Pawnshop in Mercadian Masques
 *	Rock Slide in Visions
 *	Rohgahh of Kher Keep in Masters Edition III
