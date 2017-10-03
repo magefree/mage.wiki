@@ -1,3 +1,160 @@
+### Release 1.4.26V7 (2017-10-03)
+
+**FIXES**
+
+**ADDED CARDS (149)**
+
+*	Aerial Caravan in Mercadian Masques
+*	Ageless Sentinels in Scourge
+*	Alabaster Potion in Masters Edition III
+*	Angelic Voices in Masters Edition IV
+*	Avalanche in Ice Age
+*	Bioplasm in Guildpact
+*	Brace for Impact in Dissension
+*	Brawl in Mercadian Masques
+*	Champion Lancer in Starter 1999
+*	Customs Depot in Mercadian Masques
+*	Detainment Spell in Time Spiral
+*	Drift of the Dead in Masters Edition II
+*	Droning Bureaucrats in Guildpact
+*	Earthen Goo in Coldsnap
+*	Elemental Resonance in Dissension
+*	Elven Palisade in Exodus
+*	Emberwilde Djinn in Mirage
+*	Energy Bolt in Mirage
+*	Extortion in Mercadian Masques
+*	Favorable Destiny in Mirage
+*	Flame Elemental in Mirage
+*	Floral Spuzzem in Legends
+*	Flowstone Channeler in Time Spiral
+*	Flowstone Strike in Nemesis
+*	Flowstone Surge in Nemesis
+*	Foxfire in Ice Age
+*	Fractured Loyalty in Mirrodin
+*	Freyalise's Charm in Ice Age
+*	Fyndhorn Pollen in Masters Edition II
+*	Gempalm Sorcerer in Legions
+*	Giant Turtle in Legends
+*	Gibbering Hyenas in Mirage
+*	Glowing Anemone in Mercadian Masques
+*	Goblin Game in Planeshift
+*	Goblin Rimerunner in Coldsnap
+*	Greater Realm of Preservation in Masters Edition
+*	Greener Pastures in Urza's Saga
+*	Grenzo's Ruffians in Conspiracy: Take the Crown
+*	Harbor Guardian in Mirage
+*	Headlong Rush in Urza's Saga
+*	Hidden Herd in Urza's Saga
+*	Imperial Mask in Future Sight
+*	Indestructible Aura in Legends
+*	Infinite Hourglass in Ice Age
+*	Invasion Plans in Stronghold
+*	Kaervek's Hex in Mirage
+*	Karn's Touch in Mercadian Masques
+*	Karplusan Giant in Masters Edition II
+*	Karplusan Minotaur in Coldsnap
+*	Keldon Berserker in Prophecy
+*	Killer Instinct in Guildpact
+*	Kookus in Visions
+*	Krovikan Whispers in Coldsnap
+*	Land's Edge in Legends
+*	Laquatus's Disdain in Judgment
+*	Lashknife in Nemesis
+*	Last Laugh in Torment
+*	Leviathan in Time Spiral "Timeshifted"
+*	Liability in Mercadian Masques
+*	Lichenthrope in Visions
+*	Magmatic Core in Coldsnap
+*	Mantle of Leadership in Planar Chaos
+*	Meteor Shower in Masters Edition II
+*	Mimeofacture in Guildpact
+*	Mind Swords in Nemesis
+*	Minion of Tevesh Szat in Masters Edition IV
+*	Miracle Worker in The Dark
+*	Mirozel in Exodus
+*	Mistform Dreamer in Onslaught
+*	Mistform Mask in Onslaught
+*	Mistform Seaswift in Legions
+*	Mistform Shrieker in Onslaught
+*	Mistform Skyreaver in Onslaught
+*	Mistform Stalker in Onslaught
+*	Mistform Wall in Onslaught
+*	Mistform Warchief in Scourge
+*	Moratorium Stone in Guildpact
+*	Muck Drubb in Planar Chaos
+*	Nesting Wurm in Nemesis
+*	Panacea in Mercadian Masques
+*	Phyrexian Boon in Masters Edition
+*	Predatory Hunger in Exodus
+*	Primeval Light in Guildpact
+*	Prismatic Circle in Mirage
+*	Psychic Theft in Prophecy
+*	Purraj of Urborg in Mirage
+*	Putrefaction in Mercadian Masques
+*	Rackling in Nemesis
+*	Raven Guild Initiate in Scourge
+*	Reclusive Wight in Urza's Saga
+*	Reign of Chaos in Mirage
+*	Resuscitate in Exodus
+*	Ring of Ma'rûf in Arabian Nights
+*	Rishadan Pawnshop in Mercadian Masques
+*	Rock Slide in Visions
+*	Rohgahh of Kher Keep in Masters Edition III
+*	Ronom Serpent in Coldsnap
+*	Rouse in Mercadian Masques
+*	Sandskin in Onslaught
+*	Sawback Manticore in Mirage
+*	Scalding Salamander in Exodus
+*	Scandalmonger in Mercadian Masques
+*	Security Detail in Mercadian Masques
+*	Seize the Soul in Guildpact
+*	Serra Paladin in Homelands
+*	Shattered Crypt in Weatherlight
+*	Shield Mate in Exodus
+*	Shoving Match in Mercadian Masques
+*	Sigil of the New Dawn in Onslaught
+*	Sinstriker's Will in Guildpact
+*	Skirk Alarmist in Legions
+*	Sliptide Serpent in Nemesis
+*	Snag in Prophecy
+*	Songstitcher in Urza's Saga
+*	Soul Nova in Mirrodin
+*	Sound the Call in Coldsnap
+*	Spectral Cloak in Legends
+*	Spiteful Bully in Nemesis
+*	Spitfire Handler in Onslaught
+*	Stamina in Mercadian Masques
+*	Steamclaw in Odyssey
+*	Stern Judge in Torment
+*	Stronghold Biologist in Nemesis
+*	Tahngarth's Rage in Tempest
+*	Telim'Tor
+*	Telim'Tors'Edict
+*	Thrull Wizard in Fallen Empires
+*	Thunderclap in Mercadian Masques
+*	Toymaker in Mercadian Masques
+*	Trailblazer in Ice Age
+*	Treacherous Vampire in Judgment
+*	Treacherous Werewolf in Judgment
+*	Trophy Hunter in Ravnica: City of Guilds
+*	Tropical Storm in Mirage
+*	Uktabi Faerie in Mirage
+*	Unliving Psychopath in Dissension
+*	Vexing Beetle in Legions
+*	Viscerid Drone in Masters Edition II
+*	Volrath's Gardens in Stronghold
+*	Wall of Distortion in Mercadian Masques
+*	Warped Researcher in Legions
+*	Wave Elemental in Mirage
+*	Weatherseed Totem in Time Spiral
+*	Windscouter in Prophecy
+*	Withering Hex in Onslaught
+*	Woolly Mammoths in Masters Edition II
+*	Worry Beads in Mercadian Masques
+*	Zealots en-Dal
+*	Zombie Musher in Coldsnap
+
+
 ### Release 1.4.26V6 (2017-09-24)
 
 **FIXES**
