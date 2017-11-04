@@ -1,3 +1,162 @@
+### Release 1.4.26V8 (2017-11-04)
+
+**FIXES**
+* Fixed that conditional mana colors were not tracked correctly for abilities like Converge.
+* Fixed a problem that if a player conceded during a multiplayer game sometimes the removement of game objects caused errors.
+
+**CARD FIXES**
+
+* Kopala, Warden of Waves - Fixed that the cost modification did not work correctly for multi modal spells.
+* Mist of Stagnation - Fixed untap effect.
+* Nettling Imp - Fixed that the conditional delayed destroy ability did not work corretly (fixes #4142).
+* A lot more fixes not listed here in detail.
+
+**ADDED CARDS (143)**
+
+*	Aku Djinn in Visions
+*	Alaborn Zealot in Portal Second Age
+*	Ashen Ghoul in Masters Edition II
+*	Assassin's Blade in Portal
+*	Bloodfire Infusion in Apocalypse
+*	Bonethorn Valesk in Scourge
+*	Breath of Dreams in Ice Age
+*	Burning Palm Efreet in Mirage
+*	Champion's Victory in Portal Three Kingdoms
+*	Chaos Harlequin in Alliances
+*	Chaos Moon in Ice Age
+*	Clockwork Swarm in Masters Edition IV
+*	Command of Unsummoning in Portal
+*	Custodi Soulcaller in Conspiracy: Take the Crown
+*	Dazzling Beauty in Mirage
+*	Dead-Iron Sledge in Mirrordin
+*	Deep Water in The Dark
+*	Defiant Stand in Portal
+*	Desperate Gambit in Weatherlight
+*	Disharmony in Masters Edition III
+*	Divine Retribution in Mirage
+*	Dream Tides in Visions
+*	Drinker of Sorrow in Legions
+*	Earthlink in Masters Edition II
+*	Earthlore in Ice Age
+*	Echo Chamber in Tempest
+*	Eightfold Maze in Portal Three Kingdoms
+*	Elder Land Wurm in Masters Edition
+*	Elkin Lair in Visions
+*	Endbringer's Revel in Prophecy
+*	Energy Arc in Masters Edition
+*	Essence Filter in Masters Edition II
+*	Essence Flare in Masters Edition II
+*	Eye of Yawgmoth in Nemesis
+*	Forcemage Advocate in Judgment
+*	Forgotten Harvest in Prophecy
+*	General's Regalia in Mercadian Masques
+*	Goblin Festival in Urza's Destiny
+*	Goblin Machinist in Onslaught
+*	Hail Storm in Time Spiral "Timeshifted"
+*	Hammerheim in Masters Edition III
+*	Hopping Automaton in Urza's Saga
+*	Hypnox in Torment
+*	Ice Floe in Masters Edition II
+*	Imperial Edict in Portal Three Kingdoms
+*	Impulsive Maneuvers in Odyssey
+*	Interdict in Tempest
+*	Jagged Poppet in Dissension
+*	Johan in Legends
+*	Junk Golem in Odyssey
+*	Kjeldoran Home Guard in Masters Edition II
+*	Kjeldoran Javelineer in Coldsnap
+*	Knight of the Mists in Visions
+*	Kor Dirge in Planar Chaos
+*	Krovikan Horror in Masters Edition II
+*	Krovikan Plague in Alliances
+*	Labyrinth Minotaur in Masters Edition III
+*	Laccolith Grunt in Nemesis
+*	Laccolith Rig in Nemesis
+*	Laccolith Titan in Nemesis
+*	Laccolith Warrior in Nemesis
+*	Laccolith Whelp in Nemesis
+*	Latulla's Orders in Prophecy
+*	Leering Gargoyle in Mirage
+*	Longhorn Firebeast in Torment
+*	Martyrdom in Alliances
+*	Martyr's Cry in The Dark
+*	Master Warcraft in Commander Anthology
+*	Melee in Ice Age
+*	Melting in Ice Age
+*	Mishra's Groundbreaker in Masters Edition II
+*	Misinformation in Masters Edition II
+*	Momentum in Urza's Destiny
+*	Nature's Chosen in Alliances
+*	Norritt in Ice Age
+*	Nova Pentacle in Masters Edition III
+*	Omen of Fire in Alliances
+*	Orcish Squatters in Masters Edition II
+*	Otarian Juggernaut in Odyssey
+*	Ovinomancer in Visions
+*	Pale Moon in Nemesis
+*	Petra Sphinx in Masters Edition
+*	Prismatic Ward in Ice Age
+*	Rally the Troops in Portal Three Kingdoms
+*	Reality Twist in Ice Age
+*	Remove in Portal Second Age
+*	Renewing Touch in Starter 1999
+*	Return of the Nightstalkers in Portal Second Age
+*	Rhystic Cave in Prophecy
+*	Righteous War in Visions
+*	Royal Decree in Masters Edition II
+*	Sailmonger in Mercadian Masques
+*	Samite Sanctuary in Prophecy
+*	Sands of Time in Visions
+*	Scorching Winds in Portal
+*	Season of the Witch in The Dark
+*	Shade's Breath in Onslaught
+*	Shieldmage Advocate in Judgment
+*	Shivan Sand-Mage in Future Sight
+*	Shyft in Masters Edition II
+*	Skullscorch in Torment
+*	Snow Fortress in Masters Edition II
+*	Soldevi Golem in Masters Edition IV
+*	Soldevi Heretic in Alliances
+*	Sphere of Duty in Odyssey
+*	Sphere of Grace in Odyssey
+*	Sphere of Law in Odyssey
+*	Sphere of Purity in Mirrodin
+*	Sphere of Reason in Odyssey
+*	Sphere of Truth in Odyssey
+*	Spike Tiller in Time Spiral
+*	Spore Cloud in Masters Edition II
+*	Suleiman's Legacy in Visions
+*	Surge of Strength in Alliances
+*	Talon of Pain in Darksteel
+*	Task Mage Assembly in Prophecy
+*	Teleport in Legends
+*	Temper in Stronghold
+*	Thran Forge in Weatherlight
+*	Time Elemental in Masters Edition
+*	Timebender in Planar Chaos
+*	Timid Drake in Weatherlight
+*	Total War in Ice Age
+*	Tourach's Gate in Fallen Empires
+*	Treacherous Urge in Planar Chaos
+*	Treetop Defense in Portal
+*	Tribal Golem in Onslaught
+*	Twigwalker in Odyssey
+*	Unified Strike in Onslaught
+*	Urborg Stalker in Weatherlight
+*	Varchild's Crusader in Masters Edition II
+*	Veiling Oddity in Planar Chaos
+*	Veteran's Voice in Alliances
+*	Vexing Arcanix in Ice Age
+*	Wave of Terror in Weatherlight
+*	Waylay in Urza's Saga
+*	Weathered Bodyguards in Time Spiral
+*	Wei Assassins in Portal Three Kingdoms
+*	Whirling Catapult in Masters Edition II
+*	Winter Blast in Masters Edition
+*	Winter's Night in Masters Edition II
+*	Wishmonger in Mercadian Masques
+*	Withering Wisps in Masters Edition II
+
 ### Release 1.4.26V7 (2017-10-03)
 
 **NEW FEATURES**
