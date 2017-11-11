@@ -49,6 +49,7 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 #### Maven building and testing
 1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
 2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`. 
+3. You can create fast built and install configuration for project parts, example, client: create Maven configuration with command line `clean install -DskipTests` and working directory set to `..mage_path\Mage.Client`.
 
 #### Running server and client
 1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown. "Before launch" window may contain "Build" task by default, in such case delete it (by pressing red minus icon).
