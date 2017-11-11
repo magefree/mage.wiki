@@ -55,6 +55,7 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 1. Pick 'Application' from the popup and name it 'Run Server'. Set `mage.server.Main` as the Main class. Click the '...' button next to Working directory and choose the root of the Mage.Server directory. Then, select `mage-server` from the Use classpath of module dropdown. "Before launch" window may contain "Build" task by default, in such case delete it (by pressing red minus icon).
 2. Repeat the previous step by replacing instances of 'server' with 'client'. The Main class should also be `mage.client.MageFrame`.
 3. You may want to configure server in the test mode. To do so, repeat step 1 and set `-testMode=true` as the Program arguments. [More about testing](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
+4. You can add `before launch` task for build and install new version of client or server before running: open `Run Client` configuration, press add button in `before launch` task's list, select `Run Maven Goal` and in dialogue window choose working directory as `..mage_path\Mage.Client` and command line as `install -DskipTests`. It will built and install all changed files before every run and work much faster when `Clean Install`.
 
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
