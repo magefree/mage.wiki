@@ -56,6 +56,9 @@ Navigate to `Run -> Edit Configurations...` and create the following by first cl
 2. Repeat the previous step by replacing instances of 'server' with 'client'. The Main class should also be `mage.client.MageFrame`.
 3. You may want to configure server in the test mode. To do so, repeat step 1 and set `-testMode=true` as the Program arguments. [More about testing](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).
 4. You can add `before launch` task for build and install new version of client or server before running: open `Run Client` configuration, press add button in `before launch` task's list, select `Run Maven Goal` and in dialogue window choose working directory as `..mage_path\Mage.Client` and command line as `install -DskipTests`. It will built and install all changed files before every run and work much faster when `Clean Install`.
+5. **out of memory exceptions** errors and extensive memory consumption can be catch on build and run. It can be useful to set some `VM Options` in the project configuration screen. This speeds up the application start and assigns the available memory for the JVM:
+ - for server: `-Xss16m -Xms512m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none`
+ - for client: `-Xverify:none -client -Xss2m -Xms512m -Xmx512m -XX:+PerfBypassFileSystemCheck`
 
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
