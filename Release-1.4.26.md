@@ -1,3 +1,94 @@
+### Release 1.4.26V9 (2017-12-03)
+
+**FIXES**
+
+* Some chnages to the game table using more columns.
+
+**CARD FIXES**
+
+* Izzet Chemister -Fixed that it could target any card in a graveyard.
+* Root Sliver - Fixed that the Sliver spells can't be countered did not work correctly.
+
+And a lot more fixes not listed in detail here.
+
+**ADDED CARDS (74)**
+
+*	Al-abara's Carpet in Legends
+*	Anurid Scavenger in Torment
+*	Balduvian Warlord in Coldsnap
+*	Banshee in The Dark
+*	Blood of the Martyr in The Dark
+*	Charm Peddler in Mercadian Masques
+*	Cryptwailing in Guildpact
+*	Dark Sphere in The Dark
+*	Deepwood Elder in Mercadian Masques
+*	Defensive Formation in Urza's Saga
+*	Dream Coat in Legends
+*	Elkin Bottle in Masters Edition II
+*	Eternal Flame in The Dark
+*	False Memories in Torment
+*	False Orders in Unlimited Edition
+*	Fickle Efreet in Prophecy
+*	Ghalta, Primal Hunger in Rivals of Ixalan
+*	Glyph of Destruction in Legends
+*	Goblin Lyre in Ice Age
+*	Goblin Psychopath in Scourge
+*	Goblin Rock Sled in The Dark
+*	Gurzigost in Torment
+*	Halls of Mist in Ice Age
+*	Heroism in Fallen Empires
+*	Hired Giant in Mercadian Masques
+*	Holistic Wisdom in Odyssey
+*	Honor the Fallen in Mercadian Masques
+*	Imprison in Legends
+*	Infernal Medusa in Legends
+*	Inviolability in Mercadian Masques
+*	Jovial Evil in Legends
+*	Liar's Pendulum in Mirrodin
+*	Living Inferno in Guildpact
+*	Lost Hours in Future Sight
+*	Loxodon Peacekeeper in Mirrodin
+*	Lumengrid Augur in Mirrodin
+*	Maddening Imp in Tempest
+*	Mogg Assassin in Exodus
+*	Myr Prototype in Mirrodin
+*	Pedantic Learning in Odyssey
+*	Phantom Whelp in Odyssey
+*	Pitchstone Wall in Torment
+*	Primordial Ooze in Legends
+*	Psychic Purge in Masters Edition
+*	Pulse of the Dross in Darksteel
+*	Raging River in Unlimited Edition
+*	Reap in Tempest
+*	Remove Enchantments in Legends
+*	Renounce in Mercadian Masques
+*	Risky Move in Onslaught
+*	Rootwater Shaman in Tempest
+*	Samite Censer-Bearer in Future Sight
+*	Saprazzan Bailiff in Mercadian Masques
+*	Saprazzan Breaker in Mercadian Masques
+*	Saprazzan Outrigger in Mercadian Masques
+*	Scarecrow in The Dark
+*	Scrounge in Darksteel
+*	Shriveling Rot in Darksteel
+*	Skyshroud War Beast in Exodus
+*	Soul Echo in Mirage
+*	Spawnbroker in Ravnica: City of Guilds
+*	Spellwild Ouphe in Future Sight
+*	Steam Vines in Odyssey
+*	Storm the Vault in Rivals of Ixalan
+*	Surprise Deployment in Planeshift
+*	Tangle Kelp in The Dark
+*	Telekinesis in Masters Edition
+*	Thelon's Curse in Fallen Empires
+*	Tombstone Stairwell in Mirage
+*	Tower of Coireall in The Dark
+*	Trap Runner in Mercadian Masques
+*	Typhoon in Legends
+*	Vault of Catlacan in Rivals of Ixalan
+*	Venser's Diffusion in Future Sight
+
+
 ### Release 1.4.26V8 (2017-11-04)
 
 **FIXES**
