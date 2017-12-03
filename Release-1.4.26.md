@@ -1,8 +1,16 @@
 ### Release 1.4.26V9 (2017-12-03)
 
+**NEW FEATURES**
+
+* New game mode: [Freeform Commander](https://github.com/magefree/mage/pull/4200)
+* New card and mana symbols render ([high quality icons](https://github.com/magefree/mage/pull/4203), [round corners](https://github.com/magefree/mage/pull/4203))
+* [Improved tables list](https://github.com/magefree/mage/pull/4206) (time ago, duration, sorting)
+* [Improved viewer](https://github.com/magefree/mage/pull/4191) and deck editor windows
+
 **FIXES**
 
-* Some chnages to the game table using more columns.
+* Many fixes on image downloading
+* Many fixes card and empty card viewer
 
 **CARD FIXES**
 
