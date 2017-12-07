@@ -12,7 +12,7 @@
 ## FIXES
 
 ### Images
-* Face images weren't working (https://redd.it/7e0rpg)
+* Fixed face images weren't working (https://redd.it/7e0rpg)
 
 ### Deck editor
 * Added loading cursors on import, load, generate deck process;
