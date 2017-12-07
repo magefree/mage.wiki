@@ -1,13 +1,26 @@
 # Features and fixes not released yet
 
-**NEW FEATURES**
+## NEW FEATURES
 
-* Add svg symbols download from scryfall.
+### Images
+* Added svg symbols download from scryfall (HQ mana icons)
 
-**FIXES**
+### Deck editor
+* Added new deck list import format: [deckstats.net](http://deckstats.net/)
+* Added message dialog with errors and problems on deck import/load plus;
 
+## FIXES
+
+### Images
 * Face images weren't working (https://redd.it/7e0rpg)
 
-**CARD FIXES**
+### Deck editor
+* Added loading cursors on import, load, generate deck process;
+* Fixed double window popup on cancel/close import from clipboard window;
+* Added new checks on text import format (too many empty lines, too big card's amount: more then 100);
 
-*
+### Other
+
+## CARD FIXES
+
+* TODO
