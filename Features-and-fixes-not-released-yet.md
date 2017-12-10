@@ -19,6 +19,9 @@
 * Fixed double window popup on cancel/close import from clipboard window;
 * Added new checks on text import format (too many empty lines, too big card's amount: more then 100);
 
+### Viewer
+* Fixed error on viewing sets with non standard card numbers like "103b";
+
 ### Other
 
 ## CARD FIXES
