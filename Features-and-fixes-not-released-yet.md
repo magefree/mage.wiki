@@ -9,6 +9,9 @@
 * Added new deck list import format: [deckstats.net](http://deckstats.net/) (support `//sideboard`, `SB:` and `#comment` tags in text format);
 * Added message dialog with errors and problems on deck import/load (show line number and problem);
 
+### Cards
+* Added cards from [unstable set](https://scryfall.com/sets/ust);
+
 ## FIXES
 
 ### Images
