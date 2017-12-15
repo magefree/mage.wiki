@@ -23,6 +23,7 @@
 * Fixed error on viewing sets with non standard card numbers like "103b";
 
 ### Other
+* Fixed card's errors when game or images installed to path with `$` (dollar) symbol;
 
 ## CARD FIXES
 
