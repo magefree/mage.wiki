@@ -30,6 +30,7 @@
 
 ## CARD FIXES
 
+* Fumigate - Fixed that the destroy effect was not handled separate from the life gaining effect (fixes #4250).
 * Mass Mutiny - Fixed a traget problem (only one target) (fixes #4265).
 
 TODO: ADD OTHER FIXES
