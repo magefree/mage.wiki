@@ -30,4 +30,4 @@
 
 ## CARD FIXES
 
-* TODO
+* Mass Mutiny - Fixed a traget problem (only one target) (fixes #4265).
