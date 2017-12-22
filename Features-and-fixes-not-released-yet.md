@@ -10,12 +10,15 @@
 * Added message dialog with errors and problems on deck import/load (show line number and problem);
 
 ### Cards
-* Added cards from [unstable set](https://scryfall.com/sets/ust);
+* Added new set: [Unstable](https://scryfall.com/sets/ust) (XX cards, XX tokens);
+* Added new set: [Explorers of Ixalan](https://scryfall.com/sets/e02) (47 cards, 1 token);
+* Added new set: [Pro Tour Promos](https://scryfall.com/sets/ppro) (9 cards);
 
 ## FIXES
 
 ### Images
 * Fixed face images weren't working (https://redd.it/7e0rpg)
+* Fixed wrong card numbers in sets: Tempest Remastered, Masters Edition IV, Urza's Legacy, Starter 2000, Star Wars, Limited Edition Beta, Fourth Edition
 
 ### Deck editor
 * Added loading cursors on import, load, generate deck process;
@@ -28,9 +31,17 @@
 ### Other
 * Fixed card's errors when game or images installed to path with `$` (dollar) symbol;
 
+## SET FIXES
+* Star Wars: fixed that cards can't added to deck (Darth Maul, Jedi Instructor);
+* Tempest Remastered: fixed that cards can't added to deck (Legerdemain);
+* Starter 2000: fixed that cards can't added to deck (Goblin Hero, Hero's Resolve, Mountain);
+* Fourth Edition: fixed that cards can't added to deck (Osai Vultures);
+* Limited Edition Beta: fixed that cards can't added to deck (Earth Elemental);
+* World Magic Cup Qualifier: fixed that cards can't added to deck (Inkmoth Nexus);
+
 ## CARD FIXES
 
 * Fumigate - Fixed that the destroy effect was not handled separate from the life gaining effect (fixes #4250).
-* Mass Mutiny - Fixed a traget problem (only one target) (fixes #4265).
+* Mass Mutiny - Fixed a target problem (only one target) (fixes #4265).
 
 TODO: ADD OTHER CARD FIX INFORMATION TO THE LIST
