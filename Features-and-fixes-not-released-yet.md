@@ -32,12 +32,22 @@
 * Fixed card's errors when game or images installed to path with `$` (dollar) symbol;
 
 ## SET FIXES
-* Star Wars: fixed that cards can't added to deck (Darth Maul, Jedi Instructor);
-* Tempest Remastered: fixed that cards can't added to deck (Legerdemain);
-* Starter 2000: fixed that cards can't added to deck (Goblin Hero, Hero's Resolve, Mountain);
-* Fourth Edition: fixed that cards can't added to deck (Osai Vultures);
-* Limited Edition Beta: fixed that cards can't added to deck (Earth Elemental);
-* World Magic Cup Qualifier: fixed that cards can't added to deck (Inkmoth Nexus);
+* Star Wars:
+  * fixed that cards can't be added to deck (Darth Maul, Jedi Instructor);
+* Tempest Remastered:
+  * fixed that cards can't be added to deck (Legerdemain);
+* Starter 2000: 
+  * fixed that cards can't be added to deck (Goblin Hero, Hero's Resolve, Mountain);
+  * added 2 missing cards (Rhox, Drudge Skeletons);
+* Fourth Edition: 
+  * fixed that cards can't be added to deck (Osai Vultures);
+* Limited Edition Beta: 
+  * fixed that cards can't be added to deck (Earth Elemental);
+* World Magic Cup Qualifier: 
+  * fixed that cards can't be added to deck (Inkmoth Nexus);
+* Masters Edition IV:
+  * added 12 alternative cards (4x Urza's Mine, 4x Urza's Power Plant, 4x Urza's Tower);
+  * removed 2 wrong cards and added they to Pro Tour Promos (Liliana of the Veil, Snapcaster Mage)
 
 ## CARD FIXES
 
