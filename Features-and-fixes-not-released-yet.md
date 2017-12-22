@@ -3,7 +3,7 @@
 ## NEW FEATURES
 
 ### Images
-* Added svg symbols download from scryfall (HQ mana icons)
+* Added svg symbols download from scryfall ([high quality icons](https://github.com/magefree/mage/pull/4203));
 
 ### Deck editor
 * Added new deck list import format: [deckstats.net](http://deckstats.net/) (support `//sideboard`, `SB:` and `#comment` tags in text format);
