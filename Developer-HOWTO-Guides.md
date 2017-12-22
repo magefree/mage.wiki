@@ -1,8 +1,19 @@
+# Introduction
+Before proceed read [getting started guide](https://github.com/magefree/mage/wiki/Developer-Getting-Started) about tools and project structure.
+
+Below you can found howto guides or developer's checklist.
+
+# Add new card
+TODO
+
+# Add new token
+TODO
+
 # Add new set
 1. Create new set's java file in `..\Mage.Sets\src\mage\sets\` folder by copy-paste template from any other set (example: `ExplorersOfIxalan.java`);
 2. Setup official set code and release date (use [scryfall for set's info](https://scryfall.com/sets));
-3. Add new cards to set (see below);
-4. Add new tokens to set (see below);
+3. Add new cards to set ([see above](#add-new-card));
+4. Add new tokens to set ([see above](#add-new-token));
 6. Setup **set symbols download** options:
     1. Go to `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\GathererSets.java`;
     2. Add set's code to one of the supported list (example: `symbolsBasic`);
