@@ -78,10 +78,12 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use our [card implemented tracking tool](http://ct-magefree.rhcloud.com/cards) to search and find such cards. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
 
-Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
-Read the [Developer Notes](Developer-Notes).  
-Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
-Read about using [Code Templates](Code-Templates) to help you code cards.  
+Further reading:
+  * Read [developer HOWTO guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides) for adding new sets, cards, tokens checklists.
+  * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
+  * Read the [Developer Notes](Developer-Notes).  
+  * Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
+  * Read about using [Code Templates](Code-Templates) to help you code cards.  
 
 # Tools
 ## Maven
