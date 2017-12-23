@@ -32,6 +32,7 @@
 
 ### Other
 * Fixed card's errors when game or images installed to path with `$` (dollar) symbol;
+* Added Christmas logo from December 15 to January 15;
 
 ## SET FIXES
 * Star Wars:
