@@ -18,7 +18,8 @@
 
 ### Images
 * Fixed face images weren't working (https://redd.it/7e0rpg)
-* Fixed wrong card numbers in sets: Tempest Remastered, Masters Edition IV, Urza's Legacy, Starter 2000, Star Wars, Limited Edition Beta, Fourth Edition
+* Fixed wrong card numbers in sets: Tempest Remastered, Masters Edition IV, Urza's Legacy, Starter 2000, Star Wars, Limited Edition Beta, Fourth Edition;
+* Fixed not working image downloading from [magidex.com](https://magidex.com/);
 
 ### Deck editor
 * Added loading cursors on import, load, generate deck process;
