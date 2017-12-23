@@ -13,6 +13,7 @@
 * Added new set: [Unstable](https://scryfall.com/sets/ust) (XX cards, XX tokens);
 * Added new set: [Explorers of Ixalan](https://scryfall.com/sets/e02) (47 cards, 1 token);
 * Added new set: [Pro Tour Promos](https://scryfall.com/sets/ppro) (9 cards);
+* Total new implemented cards: XX
 
 ## FIXES
 
