@@ -55,7 +55,7 @@
 
 ## CARD FIXES
 
-* Augur of Bolas - Fixed a problem with AI that can't choose the card from libraray.
+* Augur of Bolas - Fixed a problem with AI that can't choose the card from library.
 * Fumigate - Fixed that the destroy effect was not handled separate from the life gaining effect (fixes #4250).
 * Mass Mutiny - Fixed a target problem (only one target) (fixes #4265).
 * Mox Diamond - Fixed that the handling of token copys (e.g. by Mirrorworks) did not work correctly.
