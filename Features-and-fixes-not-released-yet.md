@@ -33,6 +33,7 @@
 ### Other
 * Fixed card's errors when game or images installed to path with `$` (dollar) symbol;
 * Added Christmas logo from December 15 to January 15;
+* Fixed a problem that subtypes were still present (e.g. for spell cost reduction) for cards cast face down (fixes #4277).
 
 ## SET FIXES
 * Star Wars:
