@@ -2,6 +2,16 @@
 
 ## NEW FEATURES
 
+### User interface (UI)
+* Added new choose dialog for mana color, creature types and etc:
+  * Incremental search;
+  * Keyboard hotkeys (up/down for select, enter for choose);
+  * Choose item by mouse double click;
+  * Source card name visible for some choice dialogs;
+  * Mana amount visible for selection color;
+  * Cancel button on required choices now disabled;
+* Updated connection dialog (icons, hints and size fixes);
+
 ### Images
 * Added svg symbols download from scryfall ([high quality icons](https://github.com/magefree/mage/pull/4203));
 
