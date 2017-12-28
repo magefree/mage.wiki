@@ -60,5 +60,6 @@
 * Fumigate - Fixed that the destroy effect was not handled separate from the life gaining effect (fixes #4250).
 * Mass Mutiny - Fixed a target problem (only one target) (fixes #4265).
 * Mox Diamond - Fixed that the handling of token copys (e.g. by Mirrorworks) did not work correctly.
+* Patron of the Nezumi - Fixed that the triggered ability did not work correctly for token permanents.
 
 :x:TODO: ADD OTHER CARD FIX INFORMATION TO THE LIST
