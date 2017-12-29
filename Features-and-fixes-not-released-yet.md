@@ -5,7 +5,7 @@
 ### User interface (UI)
 * Added new choose dialog for mana color, creature types and etc:
   * Incremental search;
-  * Keyboard hotkeys (up/down for select, enter for choose);
+  * Keyboard hotkeys (up/down for select, enter for choose, escape for cancel/close);
   * Choose item by mouse double click;
   * Source card name visible for some choice dialogs;
   * Mana amount visible for selection color;
