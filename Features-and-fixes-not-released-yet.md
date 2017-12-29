@@ -16,6 +16,7 @@
 * Added svg symbols download from scryfall ([high quality icons](https://github.com/magefree/mage/pull/4203));
 
 ### Deck editor
+* Added fast search set/expansion button;
 * Added new deck list import format: [deckstats.net](http://deckstats.net/) (support `//sideboard`, `SB:` and `#comment` tags in text format);
 * Added message dialog with errors and problems on deck import/load (show line number and problem);
 
