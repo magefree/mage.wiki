@@ -10,7 +10,9 @@
   * Source card name visible for some choice dialogs;
   * Mana amount visible for selection color;
   * Cancel button on required choices now disabled;
-* Updated connection dialog (icons, hints and size fixes);
+* Updated connection dialog:
+  * added icons, hints and button sizes was fixes;
+  * added fast search flag/country button;
 
 ### Images
 * Added svg symbols download from scryfall ([high quality icons](https://github.com/magefree/mage/pull/4203));
