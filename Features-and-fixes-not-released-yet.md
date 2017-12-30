@@ -22,6 +22,9 @@
 * Added new deck list import format: [deckstats.net](http://deckstats.net/) (support `//sideboard`, `SB:` and `#comment` tags in text format);
 * Added message dialog with errors and problems on deck import/load (show line number and problem);
 
+### Gameplay
+* added new tournament cube type: [MTGO Vintage Cube December 2017](https://magic.wizards.com/en/articles/archive/vintage-cube-cardlist);
+
 ### Cards
 * Added new set: [Unstable](https://scryfall.com/sets/ust) (:x: cards, :x: tokens);
 * Added new set: [Explorers of Ixalan](https://scryfall.com/sets/e02) (47 cards, 1 token);
