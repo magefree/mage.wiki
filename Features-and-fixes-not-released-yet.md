@@ -29,6 +29,8 @@
 * Added new set: [Unstable](https://scryfall.com/sets/ust) (:x: cards, :x: tokens);
 * Added new set: [Explorers of Ixalan](https://scryfall.com/sets/e02) (47 cards, 1 token);
 * Added new set: [Pro Tour Promos](https://scryfall.com/sets/ppro) (9 cards);
+* Added new set: [Duel Decks: Merfolk vs. Goblins](https://scryfall.com/sets/ddt) (63 cards);
+
 * Total new implemented cards: :x:
 
 ## FIXES
