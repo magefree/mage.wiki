@@ -26,12 +26,12 @@
 * added new tournament cube type: [MTGO Vintage Cube December 2017](https://magic.wizards.com/en/articles/archive/vintage-cube-cardlist);
 
 ### Cards
-* Added new set: [Unstable](https://scryfall.com/sets/ust) (:x: cards, :x: tokens)
+* Added new set: [Unstable](https://scryfall.com/sets/ust) (36 cards, :?: tokens)
 * Added new set: [Explorers of Ixalan](https://scryfall.com/sets/e02) (47 cards, 1 token)
 * Added new set: [Pro Tour Promos](https://scryfall.com/sets/ppro) (9 cards)
 * Added new set: [Duel Decks: Merfolk vs. Goblins](https://scryfall.com/sets/ddt) (63 cards)
 
-* Total new implemented cards: :x:
+* Total new implemented cards: 112
 
 ## FIXES
 
@@ -90,3 +90,118 @@
 
 
 :x:TODO: ADD OTHER CARD FIX INFORMATION TO THE LIST
+
+## ADDED CARDS
+
+*	Amateur Auteur in Unstable
+*	Angrath, Minotaur Pirate in Rivals of Ixalan 
+*	Angrath's Ambusher in Rivals of Ixalan
+*	Angrath's Fury in Rivals of Ixalan
+*	Arboria in Masters Edition III
+*	As Luck Would Have It in Unstable
+*	Ashnod's Cylix in Masters Edition II
+*	Balduvian Frostwaker in Coldsnap
+*	Baron Von Count in Unstable
+*	Box of Freerange Goblins in Unstable
+*	Branded Brawlers in Prophecy
+*	Brass's Bounty in Rivals of Ixalan
+*	Butcher Orgg in Onslaught
+*	Buzzing Whack-a-Doodle in Unstable
+*	Callous Oppressor in Onslaught
+*	capital offense in Unstable
+*	Captain's Hook in Rivals of Ixalan
+*	Chittering Doom in Unstable
+*	Corrosion in Visions
+*	Crag Saurian in Mercadian Masques
+*	Crow Storm in Unstable
+*	Curious Killbot in Unstable
+*	Death Charmer in Prophecy
+*	Desolation in Visions
+*	Doom Cannon in Onslaught
+*	Dr. Julius Jumblemorph in Unstable
+*	Earl of Squirrel in Unstable
+*	Entrails Feaster in Onslaught
+*	Excise in Prophecy
+*	Faces of the Past in Scourge
+*	Flay in Prophecy
+*	Flint Golem in Nemesis
+*	Fog Patch in Nemesis
+*	Force Bubble in Scourge
+*	Frontline Strategist in Scourge
+*	Frostweb Spider in Coldsnap
+*	GO TO JAIL in Unstable
+*	Garbage Elemental C in Unstable
+*	Garza's Assassin in Coldsnap
+*	General Jarkeld in Ice Age
+*	Glittering Lion in Prophecy
+*	Glittering Lynx in Prophecy
+*	Glyph of Life in Legends
+*	Goblin Furrier in Coldsnap
+*	Ground Pounder in Unstable
+*	Hammer Helper in Unstable
+*	Harvest Mage in Nemesis
+*	Hollow Warrior in Prophecy
+*	Hydradoodle in Unstable
+*	Inhumaniac in Unstable
+*	Kamahl's Summons in Onslaught
+*	Keldon Battlewagon in Prophecy
+*	Keldon Twilight in Planeshift
+*	Krark's Other Thumb in Unstable
+*	Landslide in Urza's Destiny
+*	Last Rites in Premium Deck Series: Graveborn
+*	Lingering Death in Scourge
+*	Lobe Lobber in Unstable
+*	Mad Science Fair Project in Unstable
+*	Mana Cache in Nemesis
+*	Mirror Strike in Prophecy
+*	Mogg Toady in Nemesis
+*	Mossdog in Nemesis
+*	Oddly Uneven in Unstable
+*	Orim's Cure in Mercadian Masques
+*	Painiac in Unstable
+*	Panglacial Wurm in Coldsnap
+*	Retether in Planar Chaos
+*	Revered Elder in Mercadian Masques
+*	Rhystic Deluge in Prophecy
+*	Rhystic Lightning in Prophecy
+*	Rhystic Scrying in Prophecy
+*	Rhystic Shield in Prophecy
+*	Rhystic Syphon in Prophecy
+*	Rimehorn Aurochs in Coldsnap
+*	Rupture in Nemesis
+*	Seeker in Legends
+*	Shieldmage Elder in Onslaught
+*	Shrouded Serpent in Prophecy
+*	Sivvi's Valor in Nemesis
+*	Snickering Squirrel in Unstable
+*	Soldevi Steam Beast in Alliances
+*	Sorrow's Path in The Dark
+*	Soul Charmer in Prophecy
+*	Spiritual Focus in Mercadian Masques
+*	Squirrel-Powered Scheme in Unstable
+*	Steel Squirrel in Unstable
+*	Stromgald Spy in Alliances
+*	Summon the Pack in Unstable
+*	Swab Goblin in Rivals of Ixalan
+*	Target Minotaur in Unstable
+*	Tetzimoc, Primal Death in Rivals of Ixalan
+*	The Big Idea in Unstable
+*	The Immortal Sun in Rivals of Ixalan
+*	Thresher Beast in Prophecy
+*	Time Out in Unstable
+*	Topple in Nemesis
+*	Treacherous Link in Urza's Legacy
+*	Tresserhorn Skyknight in Coldsnap
+*	Vampire Champion in Rivals of Ixalan
+*	Very Cryptic Command D in Unstable
+*	Veteran Brawlers in Prophecy
+*	Vona's Hunger in Rivals of Ixalan
+*	Vraska, Scheming Gorgon in Rivals of Ixalan
+*	Vraska's Conquistador in Rivals of Ixalan
+*	Vraska's Scorn in Rivals of Ixalan
+*	Walking Sponge in Urza's Legacy
+*	Wall of Vipers in Prophecy
+*	Warpath in Mercadian Masques
+*	Wild Mammoth in Nemesis
+*	Willing Test Subject in Unstable
+*	Wing Storm in Prophecy
