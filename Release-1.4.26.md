@@ -1,4 +1,4 @@
-### Release 1.4.26V10 (2017-12-30)
+# Release 1.4.26V10 (2017-12-30)
 
 ## NEW FEATURES
 
