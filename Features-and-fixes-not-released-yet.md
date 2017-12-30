@@ -72,6 +72,10 @@
   * added 12 alternative cards (4x Urza's Mine, 4x Urza's Power Plant, 4x Urza's Tower);
   * removed 2 wrong cards and added they to Pro Tour Promos (Liliana of the Veil, Snapcaster Mage)
 
+## ABILITY FIXES
+
+* Unearth - Fixed that a pahsed out creature were wrongly exiled by unearth.
+
 ## CARD FIXES
 
 * Augur of Bolas - Fixed a problem with AI that can't choose the card from library.
