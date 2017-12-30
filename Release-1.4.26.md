@@ -54,7 +54,7 @@
 * Added Christmas logo from December 15 to January 15;
 * Fixed a problem that subtypes were still present (e.g. for spell cost reduction) for cards cast face down (fixes #4277).
 
-## SET FIXES
+### SET FIXES
 * Star Wars:
   * fixed that cards can't be added to deck (Darth Maul, Jedi Instructor);
 * Tempest Remastered:
@@ -72,11 +72,11 @@
   * added 12 alternative cards (4x Urza's Mine, 4x Urza's Power Plant, 4x Urza's Tower);
   * removed 2 wrong cards and added they to Pro Tour Promos (Liliana of the Veil, Snapcaster Mage)
 
-## ABILITY FIXES
+### ABILITY FIXES
 
 * Unearth - Fixed that a phased out creature were wrongly exiled by unearth.
 
-## CARD FIXES
+### CARD FIXES
 
 * Augur of Bolas - Fixed a problem with AI that can't choose the card from library.
 * Cabal Ritual, Gemstone Caverns, River of Tears - Fixed a problem that the tap for mana event was sent twice for theses lands (fixes #4288).
