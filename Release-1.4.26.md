@@ -18,9 +18,13 @@
 * Added svg symbols download from scryfall ([high quality icons](https://github.com/magefree/mage/pull/4203));
 
 ### Deck editor
-* Added fast search set/expansion button;
+* Added fast search set/expansion button for filter by set;
+* Added fast search set/expansion button for "add basic lands" window;
 * Added new deck list import format: [deckstats.net](http://deckstats.net/) (support `//sideboard`, `SB:` and `#comment` tags in text format);
 * Added message dialog with errors and problems on deck import/load (show line number and problem);
+
+### Viewer
+* Added fast search set/expansion button;
 
 ### Gameplay
 * added new tournament cube type: [MTGO Vintage Cube December 2017](https://magic.wizards.com/en/articles/archive/vintage-cube-cardlist);
