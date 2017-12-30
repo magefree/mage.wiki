@@ -74,7 +74,7 @@
 
 ## ABILITY FIXES
 
-* Unearth - Fixed that a pahsed out creature were wrongly exiled by unearth.
+* Unearth - Fixed that a phased out creature were wrongly exiled by unearth.
 
 ## CARD FIXES
 
