@@ -87,9 +87,7 @@
 * Mox Diamond - Fixed that the handling of token copys (e.g. by Mirrorworks) did not work correctly.
 * Patron of the Nezumi - Fixed that the triggered ability did not work correctly for token permanents.
 * Toxin Sliver - Fixed that the damaged creature was not destroyed.
-
-
-:x:TODO: ADD OTHER CARD FIX INFORMATION TO THE LIST
+* And a lot more card fixes.
 
 ## ADDED CARDS
 
