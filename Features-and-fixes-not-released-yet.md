@@ -24,11 +24,11 @@
 
 ### Other
 
-## SET FIXES
+### SET FIXES
 
-## ABILITY FIXES
+### ABILITY FIXES
 
-## CARD FIXES
+### CARD FIXES
 
 ## ADDED CARDS
 
