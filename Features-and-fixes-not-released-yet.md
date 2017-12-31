@@ -4,6 +4,9 @@
 
 ### User interface (UI)
 
+* Added set search button in add land windows (deck editor).
+* Fixed too big card numbers in viewer for some sets (fixed #4305).
+
 ### Images
 
 ### Deck editor
@@ -28,7 +31,11 @@
 
 ### ABILITY FIXES
 
+* Fixed some problems with abilities that let permanents become artifact creatures but only added creature card type instead of artifact and creature card type (fixes #4290).
+
 ### CARD FIXES
+
+* Baron von Count - Fixed triggering on playing Morph creatures.
 
 ## ADDED CARDS
 
