@@ -28,3 +28,14 @@ TODO
     1. Some sources can support tokens download: if so then repeat cards images setup but search source code for tokens data (start with `getTokenImages()` method from java class, example: `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\TokensMtgImageSource.java`);
     2. Add tokens data to `..\Mage.Client\src\main\resources\card-pictures-tok.txt`;
     3. Find each new token class and add set's code to supported list `tokenImageSets.addAll` (example: `..\Mage\src\main\java\mage\game\permanent\token\SaprolingToken.java` -- it's will help xmage to select token image on battlefield by set's priority (see `image.url.properties` file);
+
+# Test pull request
+If you want to test other pull request before merge:
+1. Go to pull request page and save it's number like #4306;
+2. Open git and run command to fetch new pull request to new branch:
+`git fetch origin pull/4306/head:test-pull-request`
+where:
+ - `origin` -- name of the xmage repository (to find out it in IntellJ IDEA go to `VCS -> Git -> Remotes`);
+ - `4306` -- pull request number;
+ - `test-pull-request` -- temporary branch for test;
+3. Open new created branch by `checkout test-pull-request`;
