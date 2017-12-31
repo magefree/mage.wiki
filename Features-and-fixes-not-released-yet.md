@@ -36,6 +36,7 @@
 ### CARD FIXES
 
 * Baron von Count - Fixed triggering on playing Morph creatures.
+* Shining Shoal - Changed effect to redirect rather than prevent effect (fixed #4150).
 
 ## ADDED CARDS
 
