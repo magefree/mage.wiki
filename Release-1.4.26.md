@@ -37,6 +37,9 @@
 
 * Total new implemented cards: 112
 
+## Knowing issues for v10:
+ * Some sets were fixed for correct card numbers and your decklist may be affected (decks opened with wrong/swapped cards). To fix it -- go to deckstats.net, import your origin xmage decklist file and export it in text format. After that you can import corrected decklist to xmage by clipboard import.
+
 ## FIXES
 
 ### Images
