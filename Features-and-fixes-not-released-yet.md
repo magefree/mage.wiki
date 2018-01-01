@@ -35,7 +35,7 @@
 
 ### ABILITY FIXES
 
-* Fixed some problems with abilities that let permanents become artifact creatures but only added creature card type instead of artifact and creature card type (fixes #4290).
+* Fixed some problems with abilities that let permanents become artifact creatures but only added creature card type instead of artifact and creature card type ([#4290](https://github.com/magefree/mage/issues/4290));
 
 ### CARD FIXES
 
