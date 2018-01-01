@@ -26,7 +26,7 @@
 ### Deck editor
 
 ### Viewer
-* Fixed too big card numbers in viewer for some sets (#4305).
+* Fixed too big card numbers in viewer for some sets ([#4305](https://github.com/magefree/mage/issues/4305));
 
 ### Other
  * Fixed wrong overlapped windows for search, choose and other game dialogs -- than user can't see new popup window ([#4318](https://github.com/magefree/mage/issues/4318));
