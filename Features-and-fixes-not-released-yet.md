@@ -4,8 +4,10 @@
 
 ### User interface (UI)
 
-* Added set search button in add land windows (deck editor).
-* Fixed too big card numbers in viewer for some sets (fixed #4305).
+* Added set search button in add land window for deck editor ([#4298](https://github.com/magefree/mage/issues/4298));
+* Added pack search button in new tournament window for draft mode ([#4298](https://github.com/magefree/mage/issues/4298));
+* Added new memory statistics, warnings and optimization hints in main menu ([#4324](https://github.com/magefree/mage/issues/4324));
+* Added new buttons to filter cards list by rarity in deck editor ([#4306](https://github.com/magefree/mage/pull/4306));
 
 ### Images
 
@@ -24,8 +26,10 @@
 ### Deck editor
 
 ### Viewer
+* Fixed too big card numbers in viewer for some sets (#4305).
 
 ### Other
+ * Fixed wrong overlapped windows for search, choose and other game dialogs -- than user can't see new popup window ([#4318](https://github.com/magefree/mage/issues/4318));
 
 ### SET FIXES
 
