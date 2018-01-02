@@ -30,6 +30,7 @@
 
 ### Other
  * Fixed wrong overlapped windows for search, choose and other game dialogs -- than user can't see new popup window ([#4318](https://github.com/magefree/mage/issues/4318));
+ * Fixed errors and performance issue in deck builder while card selection change on linux machines like debian ([#4329](https://github.com/magefree/mage/issues/4329));
 
 ### SET FIXES
 
