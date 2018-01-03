@@ -25,6 +25,7 @@
 
 ### Deck editor
  * Fixed wrong cards loading from old deck list files ([#4332](https://github.com/magefree/mage/issues/4332));
+ * Fixed errors on deck file loading with cards from MPS-AKH - Masterpiece Series Amonkhet ([#4311](https://github.com/magefree/mage/issues/4311));
 
 ### Viewer
 * Fixed too big card numbers in viewer for some sets ([#4305](https://github.com/magefree/mage/issues/4305));
