@@ -24,6 +24,7 @@
 ### Images
 
 ### Deck editor
+ * Fixed wrong cards loading from old deck list files ([#4332](https://github.com/magefree/mage/issues/4332));
 
 ### Viewer
 * Fixed too big card numbers in viewer for some sets ([#4305](https://github.com/magefree/mage/issues/4305));
