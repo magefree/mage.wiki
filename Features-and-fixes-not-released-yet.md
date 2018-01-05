@@ -39,7 +39,7 @@
 ### ABILITY FIXES
 
 * Fixed some problems with abilities that let permanents become artifact creatures but only added creature card type instead of artifact and creature card type ([#4290](https://github.com/magefree/mage/issues/4290));
-* Fixed 90+ cards with duplicated card names in abilities like "it deals 1 damage"([#4335]((https://github.com/magefree/mage/issues/4335)));
+* Fixed 90+ cards with duplicated card names in abilities like "it deals 1 damage"([#4335](https://github.com/magefree/mage/issues/4335));
 
 ### CARD FIXES
 * Baron von Count - Fixed triggering on playing Morph creatures.
