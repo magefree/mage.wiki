@@ -43,8 +43,9 @@
 
 ### CARD FIXES
 * Baron von Count - Fixed triggering on playing Morph creatures.
-* Shining Shoal - Changed effect to redirect rather than prevent effect (fixed [#4150](https://github.com/magefree/mage/issues/4150)).
-* Victimize - Fixed that continuous effects of sacrificed permanent did not end before returning targets from graveyard (fixed [#4315](https://github.com/magefree/mage/issues/4315)).
+* Shining Shoal - Changed effect to redirect rather than prevent effect (fixed [#4150](https://github.com/magefree/mage/issues/4150));
+* Victimize - Fixed that continuous effects of sacrificed permanent did not end before returning targets from graveyard (fixed [#4315](https://github.com/magefree/mage/issues/4315));
+* Master Thief - Fixed wrong gain control trigger on battle start instead of enter to battlefield;
 
 ## ADDED CARDS
 
