@@ -22,7 +22,7 @@ Below you can found howto guides or developer's checklist.
     * Card's list by alphabetically order;
     * Copy paste line from any other card near and change it to your card;
     * Check out `card name`, `card number`, `card rarity` and `card class name`;
-8. All done, not time to test:
+8. All done, now time to test:
     * Restart test server and client from your source in test mode (see [testing strategy info](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
     * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database;
     * Make sure your card work fine and have same text as it have on paper (hint: if card's have wrong or missing text then ability settings was incorrect -- try to fix it first);
