@@ -12,6 +12,7 @@
 ### Cards
 
 * Rivals of Ixalan - Complete Set
+* Total new implemented cards: 194
 
 ## FIXES
 
