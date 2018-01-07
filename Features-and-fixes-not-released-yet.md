@@ -17,7 +17,7 @@
 
 ### Cards
 
-* Total new implemented cards: :X:
+* Rivals of Ixalan - Complete Set
 
 ## FIXES
 
