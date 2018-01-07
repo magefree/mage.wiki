@@ -32,10 +32,14 @@
 
 ### CARD FIXES
 
+(fixed with 11b)
 * Kumena, Tyrant of Orazca - fixed than it place counter to all cards instead only merfolk.
 * Oathsworn Vampire - Fixed a possible exception bug.
 * Reckless Rage - Fixed damge dealing to the creatures.
 * Warkite Marauder - Fixed wrong defender target handling (fixes #4354). 
+
+(fixed after 11b)
+* Raging Regisaur - Fixed wrong stats and text (see #4358) 
 
 ## ADDED CARDS
 
