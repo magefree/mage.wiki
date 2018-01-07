@@ -12,9 +12,11 @@
 
 ### Cards
 
-## FIXES
+## FIXES ----------------------------
 
 ### Images
+
+* Fixed wrong images download for two side cards (clean cards*.db and images needed).
 
 ### Deck editor
 
@@ -29,6 +31,8 @@
 ### ABILITY FIXES
 
 ### CARD FIXES
+
+* Kumena, Tyrant of Orazca - fixed than it place counter to all cards instead only merfolk.
 
 ## ADDED CARDS
 
