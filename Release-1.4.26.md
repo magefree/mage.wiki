@@ -1,3 +1,246 @@
+# Release 1.4.26V11 (2018-01-07)
+
+## NEW FEATURES
+
+### User interface (UI)
+
+* Added set search button in add land window for deck editor ([#4298](https://github.com/magefree/mage/issues/4298));
+* Added pack search button in new tournament window for draft mode ([#4298](https://github.com/magefree/mage/issues/4298));
+* Added new memory statistics, warnings and optimization hints in main menu ([#4324](https://github.com/magefree/mage/issues/4324));
+* Added new buttons to filter cards list by rarity in deck editor ([#4306](https://github.com/magefree/mage/pull/4306));
+
+### Cards
+
+* Rivals of Ixalan - Complete Set
+
+## FIXES
+
+### Deck editor
+ * Fixed wrong cards loading from old deck list files ([#4332](https://github.com/magefree/mage/issues/4332));
+ * Fixed errors on deck file loading with cards from MPS-AKH - Masterpiece Series Amonkhet ([#4311](https://github.com/magefree/mage/issues/4311));
+
+### Viewer
+* Fixed too big card numbers in viewer for some sets ([#4305](https://github.com/magefree/mage/issues/4305));
+
+### AI
+* Fixed not working choice for key-value dialogs;
+* Fixed not working choice for wrong suggested answers;
+
+### Other
+ * Fixed wrong overlapped windows for search, choose and other game dialogs -- than user can't see new popup window ([#4318](https://github.com/magefree/mage/issues/4318));
+ * Fixed errors and performance issue in deck builder while card selection change on linux machines like debian ([#4329](https://github.com/magefree/mage/issues/4329));
+
+### ABILITY FIXES
+
+* Fixed some problems with abilities that let permanents become artifact creatures but only added creature card type instead of artifact and creature card type ([#4290](https://github.com/magefree/mage/issues/4290));
+* Fixed 90+ cards with duplicated card names in abilities like "it deals 1 damage"([#4335](https://github.com/magefree/mage/issues/4335));
+
+### CARD FIXES
+* Baron von Count - Fixed triggering on playing Morph creatures.
+* Shining Shoal - Changed effect to redirect rather than prevent effect (fixed [#4150](https://github.com/magefree/mage/issues/4150));
+* Victimize - Fixed that continuous effects of sacrificed permanent did not end before returning targets from graveyard (fixed [#4315](https://github.com/magefree/mage/issues/4315));
+* Master Thief - Fixed wrong gain control trigger on battle start instead of enter to battlefield;
+
+## ADDED CARDS
+
+* Admiral's Order in Rivals of Ixalan
+* Angrath the Flame Chained in Rivals of Ixalan
+* Apocalypse Chime in Homelands
+* Aquatic Incursion in Rivals of Ixalan
+* Arch of Orazca in Rivals of Ixalan
+* Arterial Flow in Rivals of Ixalan
+* Atzal Cave of Eternity
+* Atzocan Seer in Rivals of Ixalan
+* Autumn Willow in Masters Edition
+* Awakened Amalgam in Rivals of Ixalan
+* Azor the Lawbringer
+* Azor's Gateway in Rivals of Ixalan
+* Baffling End in Rivals of Ixalan
+* Bishop of Binding in Rivals of Ixalan
+* Blazing Hope in Rivals of Ixalan
+* Blood Sun in Rivals of Ixalan
+* Bombard in Rivals of Ixalan
+* Brazen Freebooter in Rivals of Ixalan
+* Broken Visage in Masters Edition II
+* Buccaneer's Bravado in Rivals of Ixalan
+* Cacophodon in Rivals of Ixalan
+* Canal Monitor in Rivals of Ixalan
+* Champion of Dusk in Rivals of Ixalan
+* Charging Tuskodon in Rivals of Ixalan
+* Cherished Hatchling in Rivals of Ixalan
+* Cleansing Ray in Rivals of Ixalan
+* Crafty Cutpurse in Rivals of Ixalan
+* Crashing Tide in Rivals of Ixalan
+* Crested Herdcaller in Rivals of Ixalan
+* Curious Obsession in Rivals of Ixalan
+* Daring Buccaneer in Rivals of Ixalan
+* Dark Inquiry in Rivals of Ixalan
+* Dead Mans Chest
+* Deadeye Brawler in Rivals of Ixalan
+* Deadeye Rig Hauler
+* Deeproot Elite in Rivals of Ixalan
+* Dinosaur Hunter in Rivals of Ixalan
+* Dire Fleet Daredevil in Rivals of Ixalan
+* Dire Fleet Neckbreaker in Rivals of Ixalan
+* Dire Fleet Poisoner in Rivals of Ixalan
+* Dusk Charger in Rivals of Ixalan
+* Dusk Legion Zealot in Rivals of Ixalan
+* Elenda the Dusk Rose
+* Enter the Unknown in Rivals of Ixalan
+* Etali Primal Storm
+* Even the Odds in Future Sight
+* Everdawn Champion in Rivals of Ixalan
+* Expel From Orazca in Rivals of Ixalan
+* Exultant Skymarcher in Rivals of Ixalan
+* Famished Paladin in Rivals of Ixalan
+* Fanatical Firebrand in Rivals of Ixalan
+* Fathom Fleet Boarder in Rivals of Ixalan
+* Feast of Flesh in Coldsnap
+* Flood of Recollection in Rivals of Ixalan
+* Forerunner of the Coalition in Rivals of Ixalan
+* Forerunner of the Empire in Rivals of Ixalan
+* Forerunner of the Heralds in Rivals of Ixalan
+* Forerunner of the Legion in Rivals of Ixalan
+* Form of the Dinosaur in Rivals of Ixalan
+* Frilled Deathspitter in Rivals of Ixalan
+* Gabriel Angelfire in Masters Edition III
+* Giltgrove Stalker in Rivals of Ixalan
+* Gleaming Barrier in Rivals of Ixalan
+* Goblin Trailblazer in Rivals of Ixalan
+* Gold Forge Garrison
+* Golden Demise in Rivals of Ixalan
+* Golden Guardian in Rivals of Ixalan
+* Grasping Scoundrel in Rivals of Ixalan
+* Gruesome Fate in Rivals of Ixalan
+* Hadana's Climb in Rivals of Ixalan
+* Halfdane in Masters Edition III
+* Hardy Veteran in Rivals of Ixalan
+* Hazduhr the Abbot in Homelands
+* Heart of Bogardan in Weatherlight
+* Hornswoggle in Rivals of Ixalan
+* Huatli Radiant Champion
+* Impale in Rivals of Ixalan
+* Imperial Ceratops in Rivals of Ixalan
+* Indentured Djinn in Mercadian Masques
+* Induced Amnesia in Rivals of Ixalan
+* Jade Bearer in Rivals of Ixalan
+* Jadecraft Artisan in Rivals of Ixalan
+* Jadelight Ranger in Rivals of Ixalan
+* Journey to Eternity in Rivals of Ixalan
+* Joven's Tools in Homelands
+* Jungle Creeper in Rivals of Ixalan
+* Jungleborn Pioneer in Rivals of Ixalan
+* Kitesail Corsair in Rivals of Ixalan
+* Kjeldoran War Cry in Coldsnap
+* Knight of the Stampede in Rivals of Ixalan
+* Kumena Tyrant of Orazca
+* Kumena's Awakening in Rivals of Ixalan
+* Legion Lieutenant in Rivals of Ixalan
+* Luminous Bonds
+* Majestic Heliopterus in Rivals of Ixalan
+* Mammoth Harness in Homelands
+* Martyr of Dusk in Rivals of Ixalan
+* Mastermind's Acquisition in Rivals of Ixalan
+* Mausoleum Harpy in Rivals of Ixalan
+* Merfolk Mistbinder in Rivals of Ixalan
+* Merseine in Fallen Empires
+* Metzali Tower of Triumph
+* Mist Cloaked Herald
+* Moment of Craving in Rivals of Ixalan
+* Moment of Triumph in Rivals of Ixalan
+* Mutiny in Rivals of Ixalan
+* Needletooth Raptor in Rivals of Ixalan
+* Nezahal Primal Tide
+* Oathsworn Vampire in Rivals of Ixalan
+* Orazca Frillback in Rivals of Ixalan
+* Orazca Raptor in Rivals of Ixalan
+* Orazca Relic in Rivals of Ixalan
+* Overgrown Armasaur in Rivals of Ixalan
+* Paladin of Atonement in Rivals of Ixalan
+* Path of Discovery
+* Path of Mettle in Rivals of Ixalan
+* Pirate's Pillage in Rivals of Ixalan
+* Pitiless Plunderer in Rivals of Ixalan
+* Polyraptor in Rivals of Ixalan
+* Pride of Conquerors in Rivals of Ixalan
+* Profane Procession in Rivals of Ixalan
+* Protean Raider in Rivals of Ixalan
+* Radiant Destiny in Rivals of Ixalan
+* Raging Regisaur in Rivals of Ixalan
+* Raiding Party in Fallen Empires
+* Rashka the Slayer in Homelands
+* Ravenous Chupacabra in Rivals of Ixalan
+* Reaver Ambush in Rivals of Ixalan
+* Reckless Rage in Rivals of Ixalan
+* Rekindling Phoenix in Rivals of Ixalan
+* Relentless Raptor in Rivals of Ixalan
+* Resplendent Griffin in Rivals of Ixalan
+* Return to the Wind in Rivals of Ixalan
+* River Darter in Rivals of Ixalan
+* Riverwise Augur in Rivals of Ixalan
+* Sadistic Skymarcher in Rivals of Ixalan
+* Sanctum of the Sun in Rivals of Ixalan
+* Sanguine Glorifier in Rivals of Ixalan
+* Sea Legs in Rivals of Ixalan
+* Seafloor Oracle in Rivals of Ixalan
+* Secrets of the Golden City in Rivals of Ixalan
+* See Red in Rivals of Ixalan
+* Shake the Foundations in Rivals of Ixalan
+* Shimian Night Stalker in Legends
+* Siegehorn Ceratops in Rivals of Ixalan
+* Silent Gravestone in Rivals of Ixalan
+* Silverclad Ferocidons in Rivals of Ixalan
+* Siren Reaver in Rivals of Ixalan
+* Skymarcher Aspirant in Rivals of Ixalan
+* Slaughter the Strong in Rivals of Ixalan
+* Slippery Scoundrel in Rivals of Ixalan
+* Snubhorn Sentry in Rivals of Ixalan
+* Soul of the Rapids in Rivals of Ixalan
+* Spellweaver Volute in Future Sight
+* Sphinx's Decree in Rivals of Ixalan
+* Spire Winder in Rivals of Ixalan
+* Squire's Devotion in Rivals of Ixalan
+* Stampeding Horncrest in Rivals of Ixalan
+* Storm Fleet Sprinter in Rivals of Ixalan
+* Storm Fleet Swashbuckler in Rivals of Ixalan
+* Strength of the Pack in Rivals of Ixalan
+* Sun Collared Raptor
+* Sun Crested Pterodon
+* Sun Sentinel in Rivals of Ixalan
+* Swaggering Corsair in Rivals of Ixalan
+* Swift Warden in Rivals of Ixalan
+* Sworn Guardian
+* Temple Altisaur in Rivals of Ixalan
+* Tendershoot Dryad in Rivals of Ixalan
+* Thelon's Chant in Fallen Empires
+* Thermal Flux in Coldsnap
+* Thrashing Brontodon in Rivals of Ixalan
+* Thunderherd Migration in Rivals of Ixalan
+* Tidal Flats in Fallen Empires
+* Tilonali's Crown in Rivals of Ixalan
+* Tilonalli's Summoner in Rivals of Ixalan
+* Timestream Navigator in Rivals of Ixalan
+* Tomb of the Dusk Rose in Rivals of Ixalan
+* Tomb Robber in Rivals of Ixalan
+* Tourach's Chant in Fallen Empires
+* Trade Caravan in Homelands
+* Trapjaw Tyrant in Rivals of Ixalan
+* Truce in Homelands
+* Twilight Prophet in Rivals of Ixalan
+* Vampire Revenant in Rivals of Ixalan
+* Void Maw in Coldsnap
+* Voracious Vampire in Rivals of Ixalan
+* Warkite Marauder in Rivals of Ixalan
+* Waterknot in Rivals of Ixalan
+* Wayward Swordtooth in Rivals of Ixalan
+* Winged Temple of Orazca in Rivals of Ixalan
+* World Shaper in Rivals of Ixalan
+* Zacama Primal Calamity
+* Zetalpa Primal Dawn
+
+
+
+
 # Release 1.4.26V10 (2017-12-30)
 
 ## NEW FEATURES
