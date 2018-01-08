@@ -39,6 +39,7 @@
 * Warkite Marauder - Fixed wrong defender target handling (fixes #4354). 
 
 (fixed after 11b)
+* Dead Man's - Fixed that cards were exiled from controllers lib instead of enchanted objects owner library (fixes #4374).
 * Pirate's Pillage - Fixed wrong random discard (see #4365) 
 * Raging Regisaur - Fixed wrong stats and text (see #4358) 
 * Release to the Wind - Fixed wrong card name Return to the Wind
