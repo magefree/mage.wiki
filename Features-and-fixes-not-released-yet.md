@@ -39,7 +39,11 @@
 * Warkite Marauder - Fixed wrong defender target handling (fixes #4354). 
 
 (fixed after 11b)
+* Pirate's Pillage - Fixed wrong random discard (see #4365) 
 * Raging Regisaur - Fixed wrong stats and text (see #4358) 
+* Release to the Wind - Fixed wrong card name Return to the Wind
+* Tilonalli's Crown - Fixed typo in the card name
+* Voracious Vampire - Fixed missing ability text.
 
 ## ADDED CARDS
 
