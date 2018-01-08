@@ -38,7 +38,8 @@
 * Reckless Rage - Fixed damge dealing to the creatures.
 * Warkite Marauder - Fixed wrong defender target handling (fixes #4354). 
 
-(fixed after 11b)
+(fixed with 11c)
+* Angrath, the Flame-Chained - Fixed that it's -3 ability did sac with conv. mana cost of >= 3 instead of <= 3.
 * Dead Man's - Fixed that cards were exiled from controllers lib instead of enchanted objects owner library (fixes #4374).
 * Pirate's Pillage - Fixed wrong random discard (see #4365) 
 * Raging Regisaur - Fixed wrong stats and text (see #4358) 
@@ -46,6 +47,10 @@
 * Temple Altisaur - Fixed that the prevention effect was applied to all creatures, not just Dinosaurs (fixes #4364).
 * Tilonalli's Crown - Fixed typo in the card name
 * Voracious Vampire - Fixed missing ability text.
+* Fixed ClassCastException for Baron Von Count.
+* Made Changeling take effect in all zones.
+
+(fixed after 11c)
 
 ## ADDED CARDS
 
