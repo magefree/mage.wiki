@@ -50,8 +50,18 @@
 * Fixed ClassCastException for Baron Von Count.
 * Made Changeling take effect in all zones.
 
-(fixed after 11c)
+(fixed with 11d)
+* Champion of Dusk -Fixed that it did Not Count Itself as a Vampire on ETB Effect.
+* Fixed Rimefeather Owl.
+* Fixed Remembrance.
+* Fix RIX Land Rarity
+* Pride of Conquerors -Fix.
+* Prohibit fix 
+* Fixed undoing individual blocker declarations for multi-blockers
+*Fixed some possible null pointer exceptions (found in server log). Market Festival, Kindred Summons, Profane Processions, New Blood, Kindred Charge , Bishop of Binding, Metzal Tower of Triumph, Chrome Mox
 
+(fixed after 11d)
+* See Red - Fixed that it was wrongly sacrificed (fixes #4395).
 ## ADDED CARDS
 
 TODO: Added the list of added cards
