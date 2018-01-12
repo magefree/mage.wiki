@@ -58,10 +58,12 @@
 * Pride of Conquerors -Fix.
 * Prohibit fix 
 * Fixed undoing individual blocker declarations for multi-blockers
-*Fixed some possible null pointer exceptions (found in server log). Market Festival, Kindred Summons, Profane Processions, New Blood, Kindred Charge , Bishop of Binding, Metzal Tower of Triumph, Chrome Mox
+* Fixed some possible null pointer exceptions (found in server log). Market Festival, Kindred Summons, Profane Processions, New Blood, Kindred Charge , Bishop of Binding, Metzal Tower of Triumph, Chrome Mox
 
 (fixed after 11d)
-* See Red - Fixed that it was wrongly sacrificed (fixes #4395).
+* See Red - Fixed that it was wrongly sacrificed ([#4395](https://github.com/magefree/mage/issues/4395))
+* Fixed cards with annihilator ability that can't sacrifice other cards ([#4389](https://github.com/magefree/mage/issues/4389));
+
 ## ADDED CARDS
 
 TODO: Added the list of added cards
