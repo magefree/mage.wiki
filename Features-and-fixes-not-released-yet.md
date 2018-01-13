@@ -61,10 +61,12 @@
 * Fixed some possible null pointer exceptions (found in server log). Market Festival, Kindred Summons, Profane Processions, New Blood, Kindred Charge , Bishop of Binding, Metzal Tower of Triumph, Chrome Mox
 
 (fixed after 11d)
-* See Red - Fixed that it was wrongly sacrificed ([#4395](https://github.com/magefree/mage/issues/4395))
 * Fixed cards with annihilator ability that can't sacrifice other cards ([#4389](https://github.com/magefree/mage/issues/4389));
 * Fixed cards with creature permanent selection than can't select other cards ([#4402](https://github.com/magefree/mage/issues/4402));
+
 * Daretti, Ingenious Iconoclast - Fixed wrong third text (fixes #4405).
+* See Red - Fixed that it was wrongly sacrificed ([#4395](https://github.com/magefree/mage/issues/4395))
+* Slaughter the Strong - Fixed that all creatures were sacrificed.
 * World at War - Fixed that its extra Main Phase was not executed (fixes #4382).
 
 ## ADDED CARDS
