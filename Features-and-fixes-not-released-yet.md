@@ -64,6 +64,7 @@
 * See Red - Fixed that it was wrongly sacrificed ([#4395](https://github.com/magefree/mage/issues/4395))
 * Fixed cards with annihilator ability that can't sacrifice other cards ([#4389](https://github.com/magefree/mage/issues/4389));
 * Fixed cards with creature permanent selection than can't select other cards ([#4402](https://github.com/magefree/mage/issues/4402));
+* Daretti, Ingenious Iconoclast - Fixed wrong third text (fixes #4405).
 
 ## ADDED CARDS
 
