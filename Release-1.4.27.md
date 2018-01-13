@@ -42,9 +42,6 @@
 * Pride of Conquerors -Fix.
 * Prohibit fix 
 * Fixed some possible null pointer exceptions (found in server log). Market Festival, Kindred Summons, Profane Processions, New Blood, Kindred Charge , Bishop of Binding, Metzal Tower of Triumph, Chrome Mox
-
-(fixed after 11d)
-
 * Daretti, Ingenious Iconoclast - Fixed wrong third text (fixes #4405).
 * See Red - Fixed that it was wrongly sacrificed ([#4395](https://github.com/magefree/mage/issues/4395))
 * Slaughter the Strong - Fixed that all creatures were sacrificed.
