@@ -32,6 +32,7 @@
 
 ### CARD FIXES
 * Malakir Bloodwitch - Fixed that it gives life two times instead one.
+* Mass Polymorph - Fixed that it move cards to hand instead exile ([#4420](https://github.com/magefree/mage/issues/4420));
 
 ## ADDED CARDS
 
