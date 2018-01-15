@@ -31,6 +31,7 @@
 ### ABILITY FIXES
 
 ### CARD FIXES
+* Malakir Bloodwitch - Fixed that it gives life two times instead one.
 
 ## ADDED CARDS
 
