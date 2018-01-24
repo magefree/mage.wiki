@@ -1,9 +1,31 @@
 # Testing XMage
 ## Test Mode
-XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`.  
+XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`.
+
+### Start server by IDE
 For doing this in Netbeans you select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=true`.
 
-This option gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. 
+### Start server by script
+Create command file `run-server-testmode.cmd` in launcher folder and add text to it (for windows):
+```
+set SERVER_DIR=.\xmage\mage-server
+set JAVA_DIR=.\java\jre1.8.0_131\bin
+pushd %CD%
+
+cd /d %JAVA_DIR%
+set JAVA_DIR=%CD%
+
+popd
+cd /d %SERVER_DIR%
+set SERVER_DIR=%CD%
+
+cd /d %SERVER_DIR%
+
+%JAVA_DIR%\java.exe -jar %SERVER_DIR%\lib\mage-server-1.4.27.jar -testMode=true
+```
+
+### How to test
+Server test mode gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. 
 
 Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match, mage adds cards to the hand, library or battlefield, that are defined in the file `init.txt` that has to be located in the `Mage.Server/config` directory. This works also for matches not started with the "Quick Start" button. There already exists an init.txt.example file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in XMage and get the cards you need in the zone you want to test your changes in.
 
