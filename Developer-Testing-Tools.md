@@ -30,16 +30,50 @@ cd /d %SERVER_DIR%
 ```
 
 ### How to test
-Server test mode gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. 
+Server test mode gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. Use that simple `test.dck` file for any tests:
+```
+5 [XLN:268] Swamp
+5 [XLN:276] Forest
+5 [XLN:264] Island
+5 [XLN:272] Mountain
+5 [XLN:260] Plains
+```
 
 Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match, mage adds cards to the hand, library or battlefield, that are defined in the file `init.txt` that has to be located in the `Mage.Server/config` directory. This works also for matches not started with the "Quick Start" button. There already exists an init.txt.example file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in XMage and get the cards you need in the zone you want to test your changes in.
 
-Here is a sample `init.txt`:
+Init.txt contain commands to run at any time. You can combine commands in groups by `[command name]`. Game will ask you what group of commands you want to execute. Also you can comment some lines by `//`. It's useful to have one file for different tests. Look at server logs to see any typo errors in command names.
 
-    battlefield:Human:Forest:3
-    library:Computer:Plains:1
-    graveyard:Computer:Plains:1
-    hand:Human:Lightning Bolt:1
+`Init.txt` example:
+```
+[init]
+battlefield:Human:Forest:5
+battlefield:Human:Plains:5
+battlefield:Human:Mountain:5
+battlefield:Human:Swamp:5
+battlefield:Human:Island:5
+hand:Human:Lightning Bolt:2
+
+[current test]
+graveyard:Human:Bloodghast:1
+graveyard:Computer:Bloodghast:1
+hand:Human:Bloodghast:1
+hand:Computer:Bloodghast:1
+
+[2x bear to me]
+battlefield:Human:Kitesail Corsair:2
+
+[2x bear to comp]
+battlefield:Computer:Kitesail Corsair:2
+//battlefield:Computer:Grizzly Bears:1
+
+// create any useful commands
+[clone]
+hand:Human:Clone:3
+[force attack]
+hand:Human:Pit Fight:3
+[exile]
+hand:Human:Angelic Edict:3
+```
 
 To be able to use the "Quick Start" mode you also need 2 more deck files in the `Mage.Client` directory.
 * `test.dck` - a deck that will be loaded for both players (Human and Computer)
