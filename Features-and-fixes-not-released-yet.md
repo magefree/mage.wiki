@@ -32,6 +32,7 @@
 
 ### ABILITY FIXES
 
+* Ascend - Fixed that not all types of permanets were counted (e.g. Planeswalker).
 * Fixed that combat damage triggered abilities go to stack during the related combat step.
 
 ### CARD FIXES
