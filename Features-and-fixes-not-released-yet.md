@@ -23,6 +23,7 @@
 ### AI
 
 ### Other
+ * Fixed errors with server lost of player priority on lagged game aka "all wait each other" ([#4448](https://github.com/magefree/mage/issues/4448));
  * Fixed non working SVG icons on machines without java's JDK software ([#4410](https://github.com/magefree/mage/issues/4410));
  * Fixed visible empty sets in new tournament dialog ([#4415](https://github.com/magefree/mage/issues/4415));
 
