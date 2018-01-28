@@ -15,7 +15,7 @@
 
 ### SET FIXES
 
-RIX - Fixed number of cards in booster.
+* RIX - Fixed number of cards in booster.
 
 ### ABILITY FIXES
 
