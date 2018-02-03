@@ -18,11 +18,15 @@
 
 ### Deck editor
 
+* Removed land set restriction on limited add land dialog (fixes #4373). 
+
 ### Viewer
 
 ### AI
 
 ### Other
+
+* Some fixes/changes to priority skip handling.
 
 ### SET FIXES
 
@@ -30,6 +34,7 @@
 
 ### CARD FIXES
 
+* Lightning Storm - Fixed that abilities from stack abilities could be activated without cost paying (#4371).
 * Vermiculos - Fixed that its ability did only trigger for artifacts entering that are controlled by the controller of Vermiculos instead of all artifacts entering.
 
 ## ADDED CARDS
