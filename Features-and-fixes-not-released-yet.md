@@ -7,6 +7,7 @@
  * Added battlefield colorizing panel on player's priority for different phases ([#1201](https://github.com/magefree/mage/issues/1201));
  * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
  * Improved battlefield feedback buttons size ([#1201](https://github.com/magefree/mage/issues/1201));
+* Included range of influence display in message log at game startup;
 
 ### Images
 
@@ -33,7 +34,6 @@
 
 * Some fixes/changes to priority skip handling.
 * Fixed client filter not showing MTGO 1v1 Commander tables.
-* Included range of influence display in message log at game startup.
 
 ### SET FIXES
 
