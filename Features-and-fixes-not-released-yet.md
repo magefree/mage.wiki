@@ -34,8 +34,9 @@
 
 ### CARD FIXES
 
-* Lightning Storm - Fixed that abilities from stack abilities could be activated without cost paying (#4371).
 * Coveted Peacock - Fixed that the Goad ability did not trigger.
+* Expel from Orazca - Fixed that put to library was not optional.
+* Lightning Storm - Fixed that abilities from stack abilities could be activated without cost paying (#4371).
 * Sword of War and Peace - Fixed damage handling of triggered effect.
 * Vermiculos - Fixed that its ability did only trigger for artifacts entering that are controlled by the controller of Vermiculos instead of all artifacts entering.
 
