@@ -30,6 +30,7 @@
 ### Other
 
 * Some fixes/changes to priority skip handling.
+* Fixed client filter not showing MTGO 1v1 Commander tables.
 
 ### SET FIXES
 
