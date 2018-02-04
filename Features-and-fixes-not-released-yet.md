@@ -3,9 +3,9 @@
 ## NEW FEATURES
 
 ### User interface (UI)
- * Added battlefield colorizing panel on player's priority (#1201)
- * Added settings to change battlefield colorizing: disable, one color for all phases, multicolor (#1201)
- * Improved ask dialog buttons size (#1201)
+ * Added battlefield colorizing panel on player's priority for different phases ([#1201](https://github.com/magefree/mage/issues/1201));
+ * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
+ * Improved battlefield feedback buttons size ([#1201](https://github.com/magefree/mage/issues/1201));
 
 ### Images
 
