@@ -3,6 +3,7 @@
 ## NEW FEATURES
 
 ### User interface (UI)
+
  * Added battlefield colorizing panel on player's priority for different phases ([#1201](https://github.com/magefree/mage/issues/1201));
  * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
  * Improved battlefield feedback buttons size ([#1201](https://github.com/magefree/mage/issues/1201));
@@ -21,7 +22,8 @@
 
 ### Deck editor
 
-* Removed land set restriction on limited add land dialog (fixes #4373). 
+* Removed land set restriction on limited add land dialog ([#4373](https://github.com/magefree/mage/issues/4373));
+* Fixed "layout mismatch" error on open some decks ([#4311](https://github.com/magefree/mage/issues/4311));
 
 ### Viewer
 
