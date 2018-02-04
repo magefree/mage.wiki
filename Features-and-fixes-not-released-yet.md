@@ -33,6 +33,7 @@
 
 * Some fixes/changes to priority skip handling.
 * Fixed client filter not showing MTGO 1v1 Commander tables.
+* Included range of influence display in message log at game startup.
 
 ### SET FIXES
 
