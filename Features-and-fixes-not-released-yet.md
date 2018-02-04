@@ -39,6 +39,8 @@
 
 ### ABILITY FIXES
 
+* Bushido - Fixed that it triggerd wrongly for each blocker instead of only once if blocked.
+
 ### CARD FIXES
 
 * Coveted Peacock - Fixed that the Goad ability did not trigger.
