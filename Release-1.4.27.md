@@ -1,10 +1,6 @@
 # Release 1.4.27V3 (2018-02-06)
 
-## NEW FEATURES
-
-### User interface (UI)
-
- * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
+## FIXES
 
 ### User interface (UI)
 
@@ -24,6 +20,11 @@
 
 ## ADDED CARDS
 
+* Johnny Combo Player
+* Lodestone Bauble in Masters Edition II
+* Nebuchadnezzar in Masters Edition III
+* Spy Network in Onslaught
+* Stangg in Masters Edition III
 
 # Release 1.4.27V2 (2018-02-04)
 
@@ -32,6 +33,7 @@
 ### User interface (UI)
 
  * Added battlefield colorizing panel on player's priority for different phases ([#1201](https://github.com/magefree/mage/issues/1201));
+ * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
  * Improved battlefield feedback buttons size ([#1201](https://github.com/magefree/mage/issues/1201));
 * Included range of influence display in message log at game startup;
 
