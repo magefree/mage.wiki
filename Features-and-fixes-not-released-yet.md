@@ -30,6 +30,7 @@
 
 * Fixed that some look at cards effect did return the cards to the bottom instead of top of the library.
 * Fixed problem with possibility to undo some payed effects.
+* Fixed a bug when token permanents were put on top or buttom of library (e.g. using activated ability of a copied Timestream Navigator).
 
 ### SET FIXES
 
