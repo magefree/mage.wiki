@@ -1,3 +1,30 @@
+# Release 1.4.27V3 (2018-02-06)
+
+## NEW FEATURES
+
+### User interface (UI)
+
+ * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
+
+### User interface (UI)
+
+* Fixed position of the "Attack All" button.
+
+### Other
+
+* Fixed that some look at cards effect did return the cards to the bottom instead of top of the library (e.g. Ponder).
+* Fixed problem with possibility to undo some payed effects.
+* Fixed a bug when token permanents were put on top or buttom of library (e.g. using activated ability of a copied Timestream Navigator).
+
+### CARD FIXES
+
+* Scourge of the Throne - Fixed that not only attacking creatures were untapped.
+* Simic Manipulator- FIxed that it always failed to find a valid target for its tap ability.
+* Tilonalli's Summoner - Fixed exile handling of created tokens.
+
+## ADDED CARDS
+
+
 # Release 1.4.27V2 (2018-02-04)
 
 ## NEW FEATURES
@@ -5,7 +32,6 @@
 ### User interface (UI)
 
  * Added battlefield colorizing panel on player's priority for different phases ([#1201](https://github.com/magefree/mage/issues/1201));
- * Added settings to change battlefield colorizing: disable, one color, multicolor ([#1201](https://github.com/magefree/mage/issues/1201));
  * Improved battlefield feedback buttons size ([#1201](https://github.com/magefree/mage/issues/1201));
 * Included range of influence display in message log at game startup;
 
