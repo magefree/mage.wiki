@@ -26,6 +26,8 @@
 
 ### Other
 
+* Fixed a bug that could lock the game if you should pick more cards from shown cards from your library than cards left in your library (e.g. Dig Through Time).
+
 ### SET FIXES
 
 ### ABILITY FIXES
