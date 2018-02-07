@@ -35,6 +35,7 @@
 ### CARD FIXES
 
 * Mox Diamond - Fixed a bug that the card disappeard if no land was sacrificed.
+* Protean Raider - Fixed that its enter the battlefield ability was wrongly implemented as a triggered ability.
 
 ## ADDED CARDS
 
