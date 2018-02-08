@@ -35,6 +35,7 @@
 
 ### CARD FIXES
 
+* Armageddon Clock - Fixed that no doom counters were added (fixes #4480).
 * Mox Diamond - Fixed a bug that the card disappeard if no land was sacrificed.
 * Protean Raider - Fixed that its enter the battlefield ability was wrongly implemented as a triggered ability.
 * Sunbird's Invocation- Fixed (#4501).
