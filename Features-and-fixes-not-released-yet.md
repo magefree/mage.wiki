@@ -27,6 +27,7 @@
 ### Other
 
 * Fixed a bug that could lock the game if you should pick more cards from shown cards from your library than cards left in your library (e.g. Dig Through Time).
+* Fixed a problem that instead putting cards to library bottom the cards cease to exist (e.g. Ancient Stirrings).
 
 ### SET FIXES
 
