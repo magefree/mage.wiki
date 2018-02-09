@@ -4,6 +4,8 @@
 
 ### User interface (UI)
 
+* Changed the connect/disconnect button to include the text directly in the menu button.
+
 ### Images
 
 ### Deck editor
