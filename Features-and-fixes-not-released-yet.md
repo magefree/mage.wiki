@@ -12,6 +12,8 @@
 
 ### Gameplay
 
+Banned & Restricted update - Feb 12, 2018 
+
 ### Cards
 
 ## FIXES ----------------------------
