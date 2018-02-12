@@ -31,6 +31,7 @@
 * Fixed a bug that could lock the game if you should pick more cards from shown cards from your library than cards left in your library (e.g. Dig Through Time).
 * Fixed a problem that instead putting cards to library bottom the cards cease to exist (e.g. Ancient Stirrings).
 * Fixed a bug that turn rollback did not work correctly, if player was in a buy cost process that included possible rollback (fixes #4510).
+* Subtypes of tokens were not set back correctly after a subtype changing effect did end (e.g. Arcane Adaptation).
 
 ### SET FIXES
 
