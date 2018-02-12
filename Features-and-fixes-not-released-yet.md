@@ -12,7 +12,7 @@
 
 ### Gameplay
 
-Banned & Restricted update - Feb 12, 2018 
+* Banned & Restricted update - Feb 12, 2018 
 
 ### Cards
 
@@ -21,6 +21,8 @@ Banned & Restricted update - Feb 12, 2018
 ### User interface (UI)
 
 ### Images
+
+* Some improvements to the download of token images.
 
 ### Deck editor
 
@@ -39,7 +41,7 @@ Banned & Restricted update - Feb 12, 2018
 
 ### ABILITY FIXES
 
-* Bestow - Fixed a problem that if the target of a bestow enchantment aura got illegal, the bestow permanent did not chnage back to be a creature.
+* Bestow - Fixed a problem that if the target of a bestow enchantment aura got illegal, the bestow permanent did not change back to be a creature.
 
 ### CARD FIXES
 
