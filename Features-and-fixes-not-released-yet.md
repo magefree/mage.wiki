@@ -37,6 +37,8 @@
 
 ### ABILITY FIXES
 
+* Bestow - Fixed a problem that if the target of a bestow enchantment aura got illegal, the bestow permanent did not chnage back to be a creature.
+
 ### CARD FIXES
 
 * Armageddon Clock - Fixed that no doom counters were added (fixes #4480).
