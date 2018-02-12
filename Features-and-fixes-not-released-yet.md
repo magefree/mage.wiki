@@ -42,6 +42,7 @@
 ### CARD FIXES
 
 * Armageddon Clock - Fixed that no doom counters were added (fixes #4480).
+* Golden Guardian - Fixed that the death trigger did not work correctly.
 * Induced Amnesia - Fixed a bug that the exiled cards were not returned back to hand.
 * Mirror-Mad Phantasm - Fixed that you wrongly directly lost if there was no Mirror-Mad Phantasm at all in your library while revealing the cards from top of it.
 * Mox Diamond - Fixed a bug that the card disappeard if no land was sacrificed.
