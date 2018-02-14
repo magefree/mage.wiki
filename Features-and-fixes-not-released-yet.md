@@ -49,6 +49,7 @@
 * Armageddon Clock - Fixed that no doom counters were added (fixes #4480).
 * Drain Life - Fixed tool tip text.
 * Golden Guardian - Fixed that the death trigger did not work correctly.
+* Grave Scrabbler - Fixed that it was also possible to return a card from graveyard even if not cast by madness.
 * Induced Amnesia - Fixed a bug that the exiled cards were not returned back to hand.
 * Lunge - Fixed that damage was dealt twice to targets.
 * Mirror-Mad Phantasm - Fixed that you wrongly directly lost if there was no Mirror-Mad Phantasm at all in your library while revealing the cards from top of it.
