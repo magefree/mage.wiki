@@ -42,6 +42,7 @@
 ### ABILITY FIXES
 
 * Bestow - Fixed a problem that if the target of a bestow enchantment aura got illegal, the bestow permanent did not change back to be a creature.
+* Fixed that soulbond arrow to paired card was not shown and improved soulbond text on permanent.
 
 ### CARD FIXES
 
