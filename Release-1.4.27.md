@@ -1,3 +1,11 @@
+# Release 1.4.27V4b (2018-02-15)
+
+## FIXES
+
+### Gameplay
+
+* Fixed a bug that spells could be cast without paying their costs by canceling the spell cast process.
+
 # Release 1.4.27V4 (2018-02-14)
 
 ## NEW FEATURES
