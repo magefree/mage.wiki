@@ -2,6 +2,8 @@
 
 ## NEW FEATURES
 
+* Added Banding keyword.
+
 ### User interface (UI)
 
 ### Images
@@ -25,6 +27,8 @@
 ### AI
 
 ### Other
+
+* Fixed a problem with Animate Dead and bringing creatures with triggered abilities into play that had no targets. Maybe this could also fix some other problems related to rollbacks.
 
 ### SET FIXES
 
