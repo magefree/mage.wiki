@@ -34,6 +34,7 @@
 
 ### ABILITY FIXES
 
+* Reworked flashback ability to fix some handling problems (fixes #4482 #3324 #215 #3435 #3883 #3337 #2183 #2447). 
 
 ### CARD FIXES
 
