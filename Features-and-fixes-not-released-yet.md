@@ -29,6 +29,7 @@
 ### Other
 
 * Fixed a problem with Animate Dead and bringing creatures with triggered abilities into play that had no targets. Maybe this could also fix some other problems related to rollbacks.
+* Fixed a bug of SacrificeAllCost (fixing a problem with Soulblast looping forever).
 
 ### SET FIXES
 
