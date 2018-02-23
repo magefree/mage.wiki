@@ -17,6 +17,7 @@
 ## FIXES ----------------------------
 
 ### User interface (UI)
+ * Fixed wrong feedback panel color for non active turn;
 
 ### Images
 
