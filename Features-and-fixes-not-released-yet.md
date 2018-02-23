@@ -40,6 +40,8 @@
 
 ### CARD FIXES
 
+* Dinosaur Hunter - Fixed that its ability also triggered for non combat damage.
+
 ## ADDED CARDS
 
 TODO: Added the list of added cards
