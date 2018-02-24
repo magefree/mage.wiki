@@ -46,7 +46,7 @@
 * Stifle - Fixed rule text and some other minor things also for other cards related to TargetActivatedAbility.
 * Gaze of the Gorgon - Now correctly triggers at end of combat even if the original target is no longer on the battlefield.
 * Torment of Hailfire - Fixed bug where opponents with effects that prevent sacrifice (like Sigarda, Host of Herons) could choose "sacrifice" to skip instances of the spell's effect.
-* Hellcarver Demon - Allowed casting of previously exiled nonland cards if they weren't cast yet.
+* Hellcarver Demon - Fixed being able to cast previously exiled nonland cards if they weren't cast yet.
 * Eye for an Eye - Didn't work previously at all.
 
 ## ADDED CARDS
