@@ -5,7 +5,7 @@
 * Added Banding keyword.
 
 ### User interface (UI)
- * Added SVG icons support on x64 linux systems (startup error fixed, must cleanup `\xmage\mage-client\lib` folder and force update, see [#4421](https://github.com/magefree/mage/issues/4421));
+ * Added SVG icons support on x64 linux systems (startup error fix: cleanup `\xmage\mage-client\lib` folder and run update again, see [#4421](https://github.com/magefree/mage/issues/4421));
 
 ### Images
 
