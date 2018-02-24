@@ -37,12 +37,17 @@
 ### ABILITY FIXES
 
 * Reworked flashback ability to fix some handling problems (fixes #4482 #3324 #215 #3435 #3883 #3337 #2183 #2447). 
+* Fixed a bug with Menace, which accepted illegal blocks on some occasions
 
 ### CARD FIXES
 
 * Defiant Vanguard - Fixed bug of not destroying any creatures from blocking.
 * Dinosaur Hunter - Fixed that its ability also triggered for non combat damage.
 * Stifle - Fixed rule text and some other minor things also for other cards related to TargetActivatedAbility.
+* Gaze of the Gorgon - Now correctly triggers at end of combat even if the original target is no longer on the battlefield.
+* Torment of Hailfire - Fixed bug where opponents with effects that prevent sacrifice (like Sigarda, Host of Herons) could choose "sacrifice" to skip instances of the spell's effect.
+* Hellcarver Demon - Allowed casting of previously exiled nonland cards if they weren't cast yet.
+* Eye for an Eye - Didn't work previously at all.
 
 ## ADDED CARDS
 
