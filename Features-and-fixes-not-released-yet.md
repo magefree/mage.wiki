@@ -41,6 +41,7 @@
 ### CARD FIXES
 
 * Dinosaur Hunter - Fixed that its ability also triggered for non combat damage.
+* Stifle - Fixed rule text and some other minor things also for other cards related to TargetActivatedAbility.
 
 ## ADDED CARDS
 
