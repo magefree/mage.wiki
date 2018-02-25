@@ -32,7 +32,7 @@
 
 * Fixed a problem with Animate Dead and bringing creatures with triggered abilities into play that had no targets. Maybe this could also fix some other problems related to rollbacks.
 * Fixed a bug of SacrificeAllCost (fixing a problem with Soulblast looping forever).
-* Fixed a bug that mana in the mana pool could not be used to pay mana costs that could only be payed with "you may spend mana as thought" effects (fixes https://github.com/magefree/mage/issues/2581).
+* Fixed a bug that mana in the mana pool could not be used to pay mana costs that could only be payed with "you may spend mana as thought" effects (fixes [#2581](https://github.com/magefree/mage/issues/2581)).
 
 ### SET FIXES
 
