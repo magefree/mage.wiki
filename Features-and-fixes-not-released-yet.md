@@ -48,6 +48,7 @@
 * Dinosaur Hunter - Fixed that its ability also triggered for non combat damage.
 * Eye for an Eye - Didn't work previously at all.
 * Gaze of the Gorgon - Now correctly triggers at end of combat even if the original target is no longer on the battlefield.
+* Hushwing Gryff - Fixed that log message was sent out too often (fixes #4548).
 * Stifle - Fixed rule text and some other minor things also for other cards related to TargetActivatedAbility.
 * Torment of Hailfire - Fixed bug where opponents with effects that prevent sacrifice (like Sigarda, Host of Herons) could choose "sacrifice" to skip instances of the spell's effect.
 * Treetop Defense - Fixed that the attack condtion was not handled correctly.* Hellcarver Demon - Fixed being able to cast previously exiled nonland cards if they weren't cast yet.
