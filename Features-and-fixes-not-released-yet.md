@@ -2,7 +2,8 @@
 
 ## NEW FEATURES
 
-* Added Banding keyword.
+* Added Banding keyword;
+* Added new set "Master 25";
 
 ### User interface (UI)
  * Added SVG icons support on x64 linux systems (startup error fix: cleanup `\xmage\mage-client\lib` folder and run update again, see [#4421](https://github.com/magefree/mage/issues/4421));
