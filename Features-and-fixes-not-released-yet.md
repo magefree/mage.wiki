@@ -2,17 +2,26 @@
 
 ## NEW FEATURES
 
-* Added Banding keyword;
 * Added new set "Master 25";
+* Added a game log in JSON format to make external game analytics more easy.
+* Added a "spectators allowed' option for match tables.
 
 ### User interface (UI)
- * Added SVG icons support on x64 linux systems (startup error fix: cleanup `\xmage\mage-client\lib` folder and run update again, see [#4421](https://github.com/magefree/mage/issues/4421));
+
+ * Added SVG icons support on x64 linux systems (startup error fix: cleanup `\xmage\mage-client\lib` folder and run update 
+again, see [#4421](https://github.com/magefree/mage/issues/4421));
 
 ### Images
 
+* Added zendikar full art land drawings. 
+
 ### Deck editor
 
+* Added a singleton search option for deck editor search.
+
 ### Gameplay
+
+* Added Banding keyword;
 
 ### Cards
 
