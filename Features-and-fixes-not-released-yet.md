@@ -62,6 +62,7 @@ again, see [#4421](https://github.com/magefree/mage/issues/4421));
 * Dinosaur Hunter - Fixed that its ability also triggered for non combat damage.
 * Eye for an Eye - Didn't work previously at all.
 * Gaze of the Gorgon - Now correctly triggers at end of combat even if the original target is no longer on the battlefield.
+* Gilt-Leaf Archdruid - Fixed that control handling was wrong (fixes #4596).
 * Hellcarver Demon - Fixed being able to cast previously exiled nonland cards if they weren't cast yet.
 * Hushwing Gryff - Fixed that log message was sent out too often (fixes #4548).
 * No Mercy, Dread, Hot Soup - Fixed bug with the trigger killing creatures that reenter the battlefield while it's on the stack (fixes #4574).
