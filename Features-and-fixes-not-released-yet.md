@@ -3,7 +3,7 @@
 ## NEW FEATURES
 
 * Added new set "Master 25";
-* Added a game log in JSON format to make external game analytics possible.
+* Added a game log in JSON format to make external game analytics possible. You have to activate it in the preferences.
 * Added a "spectators allowed' option for match tables.
 
 ### User interface (UI)
