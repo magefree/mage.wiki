@@ -38,6 +38,9 @@ again, see [#4421](https://github.com/magefree/mage/issues/4421));
 
 ### AI
 
+* Fixed a bug of AI not handling pass action correctly so the AI got sometimes passive. 
+* Added AI possibility to act after blockers are declared (e.g. boost for blocking or blocked creatures).
+
 ### Other
 
 * Fixed a problem with Animate Dead and bringing creatures with triggered abilities into play that had no targets. Maybe this could also fix some other problems related to rollbacks.
