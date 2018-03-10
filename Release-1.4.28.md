@@ -60,7 +60,6 @@ again, see [#4421](https://github.com/magefree/mage/issues/4421));
 * Stifle - Fixed rule text and some other minor things also for other cards related to TargetActivatedAbility.
 * Torment of Hailfire - Fixed bug where opponents with effects that prevent sacrifice (like Sigarda, Host of Herons) could choose "sacrifice" to skip instances of the spell's effect.
 * Treetop Defense - Fixed that the attack condtion was not handled correctly.
-
 * A lot more card specific fixes not mentioned here.
 
 ## ADDED CARDS
