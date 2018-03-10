@@ -73,4 +73,96 @@ again, see [#4421](https://github.com/magefree/mage/issues/4421));
 
 ## ADDED CARDS
 
-TODO: Added the list of added cards
+*	Ayesha Tanaka in Legends
+*	Baton of Morale in Ice Age
+*	Battering Ram in Fourth Edition
+*	Beacon of Destiny in Legions
+*	Beast Walkers in Homelands
+*	Benalish Hero in Unlimited Edition
+*	Benalish Infantry in Weatherlight
+*	Blaze of Glory in Unlimited Edition
+*	Builder's Bane in Mirage
+*	Camel in Arabian Nights
+*	Cooperation in Ice Age
+*	Crevasse in Legends
+*	Cruel Fate in Portal
+*	Deadfall in Legends
+*	Deep Wood in Portal Second Age
+*	Dire Wolves in Ice Age
+*	Dread Charge in Portal
+*	Errand of Duty in Masters Edition II
+*	Eunuchs' Intrigues in Portal Three Kingdoms
+*	Foreshadow in Visions
+*	Formation in Ice Age
+*	Fortified Area in Legends
+*	Glyph of Doom in Legends
+*	Goblin War Cry in Portal Second Age
+*	Gosta Dirk in Legends
+*	Great Wall in Legends
+*	Harsh Justice in Portal
+*	Heavy Fog in Portal Three Kingdoms
+*	Helm of Chatzuk in Unlimited Edition
+*	Honorable Passage in Visions
+*	Icatian Infantry in Fallen Empires
+*	Icatian Phalanx in Masters Edition II
+*	Icatian Skirmishers in Fallen Empires
+*	Just Fate in Portal Second Age
+*	Karona's Zealot in Scourge
+*	Kjeldoran Escort in Alliances
+*	Kjeldoran Knight in Ice Age
+*	Kjeldoran Phalanx in Ice Age
+*	Kjeldoran Skycaptain in Masters Edition II
+*	Kjeldoran Skyknight in Ice Age
+*	Kjeldoran Warrior in Ice Age
+*	Knights of Thorn in The Dark
+*	Kongming's Contraptions in Portal Three Kingdoms
+*	Lord Magnus in Legends
+*	Mercadia's Downfall in Mercadian Masques
+*	Mesa Pegasus in Unlimited Edition
+*	Minion of the Wastes in Tempest
+*	Mishra's War Machine in Revised Edition
+*	Mistform Wakecaster in Legions
+*	Morality Shift in Judgment
+*	Mox Lotus in Unhinged
+*	Nalathni Dragon in Media Inserts
+*	Nameless Race in The Dark
+*	Nature's Blessing in Masters Edition II
+*	Noble Elephant in Mirage
+*	Orim's Prayer in Tempest
+*	Parallel Thoughts in Scourge
+*	Penance in Exodus
+*	Pikemen in The Dark
+*	Power Leak in Unlimited Edition
+*	Protective Sphere in Invasion
+*	Proteus Machine in Scourge
+*	Putrid Cyclops in Future Sight
+*	Quagmire in Legends
+*	Reverse Polarity in Revised Edition
+*	Runesword in The Dark
+*	Shah of Naar Isle in Future Sight
+*	Shield Bearer in Masters Edition II
+*	Soraya the Falconer in Homelands
+*	Staff of the Ages in Ice Age
+*	Steamflogger Boss in Unstable
+*	Telekinetic Bonds in Judgment
+*	Temporary Truce in Portal
+*	Teremko Griffin in Mirage
+*	The Fallen in The Dark
+*	Thunderblade Charge in Future Sight
+*	Timber Wolves in Unlimited Edition
+*	Undertow in Legends
+*	Uphill Battle in Mercadian Masques
+*	Ur-Drago in Legends
+*	Urza's Avenger in Fourth Edition
+*	Urza's Engine in Alliances
+*	Vodalian War Machine in Fallen Empires
+*	Volunteer Reserves in Weatherlight
+*	Wall of Caltrops in Legends
+*	Wall of Shields in Ice Age
+*	Wall of Vapor in Legends
+*	War Elephant in Chronicles
+*	Warrior's Stand in Portal Three Kingdoms
+*	Whipgrass Entangler in Legions
+*	Wind Shear in Visions
+*	Wood Elemental in Masters Edition IV
+
