@@ -38,5 +38,7 @@
 
 ### CARD FIXES
 
+* Skullmane Baku - Fixed not working unboost ability (fixes #4599).
+
 ## ADDED CARDS
 
