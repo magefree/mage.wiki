@@ -10,6 +10,7 @@
 
 ### Deck editor
 
+* Deck editor - Saved the search checkbox options to reset for next deck editor start.
 
 ### Gameplay
 
