@@ -34,6 +34,7 @@
 
 ### Other
 
+* Fixed that commander replacement effect was wrongly only applied once (rule 903.9 - fixes #4585).
 
 ### SET FIXES
 
