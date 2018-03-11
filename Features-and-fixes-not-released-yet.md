@@ -38,6 +38,7 @@
 
 ### CARD FIXES
 
+* Dinosaur Hunter - Fixed a bug caused by the triggered ability.
 * Skullmane Baku - Fixed not working unboost ability (fixes #4599).
 
 ## ADDED CARDS
