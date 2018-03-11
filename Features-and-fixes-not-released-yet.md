@@ -21,6 +21,8 @@
 
 ### User interface (UI)
 
+* Fixed a bug that the mana symbols for monocolored hybrid mana (e.g. {2/w}) were not shown.
+
 ### Images
 
 ### Deck editor
