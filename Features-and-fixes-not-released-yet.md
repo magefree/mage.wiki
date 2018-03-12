@@ -31,6 +31,7 @@
 
 ### AI
 
+* Fixed a problem that the AI did not care for maximum allowed mana payment for X mana costs.
 
 ### Other
 
