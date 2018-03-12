@@ -84,6 +84,6 @@ A good first test is also looking at newly implemented cards in the deck editor.
 Often it's helpful to start the client two times and create a match between two human players to test something. So you have the full control of playing something or attacking and blocking actions. As said before to add cards to the different zones of the palyers with the init.txt file works also in this kind of test matches.
 
 ## Unit tests from IDE
-Within the Mage Tests project can be created automatic tests, that run if you build the Mage Test project.
-So if you made changes to the Mage core, it is recommended to run these tests to see, if your changes have broken any other logic that is checked with the test cases implemented in the Mage Tests project.
-It's also recommended to create a new test for errors that are not yet covered by the existing tests. If you've created a new test that points out an error, to run this test is an easy way to check, if the error is fixed by a change you made to fix it. This test does also help other developers to get aware, if changes they made lead again to this kind of error.
+Tests can be created in the Mage Tests project, and can be run by building that project.
+If you make changes to the Mage core, we recommended you run these tests to see if your changes break any logic checked by the test cases in the Mage Tests project.
+It's also recommended that you create new tests for any errors not yet covered by existing tests. If you've created a new test that points out an error, running this test is an easy way to check if a change you made fixes it. This test also helps make other developers aware if changes they make cause this type of error again.
