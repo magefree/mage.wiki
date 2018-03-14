@@ -4,6 +4,7 @@
 
 ### User interface (UI)
 * UI: added hotkeys to pick number dialog (choose value by <ENTER> key);
+* UI: improved "add mana in any combination" dialog (more info, colorizing, card example: Manamorphose);
 
 
 ### Images
