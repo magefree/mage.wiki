@@ -3,6 +3,7 @@
 ## NEW FEATURES
 
 ### User interface (UI)
+* UI: added hotkeys to pick number dialog (choose value by <ENTER> key);
 
 
 ### Images
