@@ -3,6 +3,7 @@
 ## NEW FEATURES
 
 ### User interface (UI)
+
 * UI: added hotkeys to pick number dialog (choose value by <ENTER> key);
 * UI: improved "add mana in any combination" dialog (more info, colorizing, card example: Manamorphose);
 
@@ -12,7 +13,8 @@
 
 ### Deck editor
 
-* Deck editor - Saved the search checkbox options to reset for next deck editor start.
+* Saved the search checkbox options to reload the settings on next start of deck editor.
+* Land Dialog - Added deck size value and images of mana symbols.
 
 ### Gameplay
 
@@ -24,6 +26,7 @@
 ### User interface (UI)
 
 * Fixed a bug that the mana symbols for monocolored hybrid mana (e.g. {2/w}) were not shown.
+* Fixed a problem that a tooltip window was shown of cards from panels in the back.
 
 ### Images
 
