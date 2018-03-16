@@ -55,6 +55,7 @@
 * Pulmonic Sliver - Fixed that the put in the graveyard ability was not handled optional.
 * Skirk Commando - Fixed triggered ability.
 * Skullmane Baku - Fixed not working unboost ability (fixes #4599).
+* Skyshrout War Beast - Fixed wrong P/T calculation because of wrong land filter.
 
 ## ADDED CARDS
 
