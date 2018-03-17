@@ -37,6 +37,7 @@
 ### AI
 
 * Fixed a problem that the AI did not care for maximum allowed mana payment for X mana costs.
+* Fixed a problem of the AI that it could cast cards with flashback without paying the costs.
 
 ### Other
 
