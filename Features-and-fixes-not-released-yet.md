@@ -4,9 +4,10 @@
 
 ### User interface (UI)
 
-* UI: added hotkeys to pick number dialog (choose value by [ENTER] key);
-* UI: improved "add mana in any combination" dialog (more info, colorizing, card example: Manamorphose);
-
+* Added hotkeys to pick number dialog (choose value by [ENTER] key);
+* Improved "add mana in any combination" dialog (more info, colorizing, card example: Manamorphose);
+* Added the display of live over the player avatar image (set on/off in preferences). 
+* Untapping lands in response to a trigger is somewhat painful. Allow lands to be targeted automatically.
 
 ### Images
 
@@ -30,6 +31,8 @@
 
 ### Images
 
+* Fixed a problem with download of Unhinged card images with a card name.
+
 ### Deck editor
 
 ### Viewer
@@ -41,7 +44,9 @@
 
 ### Other
 
+* Saved table spectator setting to preferences.
 * Fixed that commander replacement effect was wrongly only applied once (rule 903.9 - fixes #4585).
+* Fixed a problem that triggered abilities that face down permanents got from other sourced did not trigger (fixes #4571).
 
 ### SET FIXES
 * Alliances (ALL):
@@ -50,14 +55,21 @@
 
 ### ABILITY FIXES
 
+* Miracle - Fixed a problem with miracle casting costs.
+
 ### CARD FIXES
 
+* Cultivate - Fixed possible null pointer exception.
+* Defiant Vanguard - Fixed that it works with Cloudshift type effects now also (fixes #4572).
 * Dinosaur Hunter - Fixed a bug caused by the triggered ability.
+* It That Betrays - Fixed that target handling of second triggered ability did not work correct (fixes #4568).
 * Kindred Summons - Fixed that no creatures were put onto the battlefield.
 * Pulmonic Sliver - Fixed that the put in the graveyard ability was not handled optional.
 * Skirk Commando - Fixed triggered ability.
 * Skullmane Baku - Fixed not working unboost ability (fixes #4599).
 * Skyshrout War Beast - Fixed wrong P/T calculation because of wrong land filter.
+* Sokenzan Renegade - Fixed a bug (#4614).
+
 
 ## ADDED CARDS
 
