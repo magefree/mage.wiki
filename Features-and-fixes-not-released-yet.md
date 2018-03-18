@@ -31,11 +31,13 @@
 
 ### Other
 
+* Added to all toUpperCase/toLowerCase calls the Locale.ENGLISH to prevent problems with some languages (e.g. Turkish).
 
 ### SET FIXES
 
 ### ABILITY FIXES
 
+* Morph - Fixed that turning creatures face up didn't restore their subtypes (fixes #4566).
 
 ### CARD FIXES
 
