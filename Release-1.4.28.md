@@ -24,6 +24,7 @@
 ### Images
 
 * Fixed a problem with download of Unhinged card images with a card name.
+* Improved rendering for Zendikar Expedition land cards. (See https://redd.it/84kyv for more details)
 
 ### AI
 
