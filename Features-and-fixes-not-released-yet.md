@@ -41,7 +41,7 @@
 
 ### CARD FIXES
 
-
+* Alhammarret, High Arbiter - Fixed not working ability that prevents spell casting (fixes #4561).
 
 ## ADDED CARDS
 
