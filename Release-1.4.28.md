@@ -7,7 +7,7 @@
 * Added hotkeys to pick number dialog (choose value by [ENTER] key);
 * Improved "add mana in any combination" dialog (more info, colorizing, card example: Manamorphose);
 * Added the display of live over the player avatar image (set on/off in preferences). 
-* Untapping lands in response to a trigger is somewhat painful. Allow lands to be targeted automatically.
+* Give the option to automatically target tapped lands when untapping lands in response to a trigger.
 
 ### Deck editor
 
