@@ -42,6 +42,7 @@
 ### CARD FIXES
 
 * Alhammarret, High Arbiter - Fixed not working ability that prevents spell casting (fixes #4561).
+* Unified spelling of Kongming, 'Sleeping Dragon' for all sets it is included.
 
 ## ADDED CARDS
 
