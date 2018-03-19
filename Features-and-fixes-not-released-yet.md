@@ -5,6 +5,7 @@
 ### User interface (UI)
 
 ### Images
+ * Added localized card images download for Russian, Korean and Portuguese from wizards.com;
 
 
 ### Deck editor
