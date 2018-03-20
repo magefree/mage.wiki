@@ -44,7 +44,8 @@
 ### CARD FIXES
 
 * Alhammarret, High Arbiter - Fixed not working ability that prevents spell casting (fixes #4561).
-* Unified spelling of Kongming, 'Sleeping Dragon' for all sets it is included.
+* Kongming, 'Sleeping Dragon' - Unified spelling for all sets it is included.
+* Mizzixs Mastery - Fixed a bug of that could lead to a endless loop if a player left the game.
 
 ## ADDED CARDS
 
