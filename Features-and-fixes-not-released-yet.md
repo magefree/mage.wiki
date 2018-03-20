@@ -33,6 +33,7 @@
 ### Other
 
 * Added to all toUpperCase/toLowerCase calls the Locale.ENGLISH to prevent problems with some languages (e.g. Turkish).
+* Fixed a problem that a gained "is all creature types" from continous effects were not propertly reset on permanents.
 
 ### SET FIXES
 
