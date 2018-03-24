@@ -7,13 +7,14 @@
 ### Images
  * Added localized card images download for Russian, Korean and Portuguese from wizards.com;
 
-
 ### Deck editor
 
 ### Gameplay
 
-
 ### Cards
+
+### Other
+ * Cheat engine: added optional set code in card's command (example: battlefield:Human:Island:HOU:1);
 
 ## FIXES ----------------------------
 
