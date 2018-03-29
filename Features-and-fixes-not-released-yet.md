@@ -3,6 +3,7 @@
 ## NEW FEATURES
 
 ### User interface (UI)
+ * Added clickable links in message of the day panel (#4681);
 
 ### Images
  * Added localized card images download for Russian, Korean and Portuguese from wizards.com;
