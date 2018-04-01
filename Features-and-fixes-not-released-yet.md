@@ -16,6 +16,7 @@
 
 ### Other
  * Cheat engine: added optional set code in card's command (example: battlefield:Human:Island:HOU:1);
+ * Added two new sample Planeswalker decks: "Huatli, Dinosaur Knight" and "Nissa, Genesis Mage";
 
 ## FIXES ----------------------------
 
