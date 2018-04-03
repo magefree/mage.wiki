@@ -21,7 +21,7 @@
 ## FIXES ----------------------------
 
 ### User interface (UI)
-
+ * Fixed card hint window hangs and does not hide when the mouse move out (#4692)
 
 ### Images
 
