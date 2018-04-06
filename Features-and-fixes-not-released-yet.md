@@ -22,6 +22,7 @@
 
 ### User interface (UI)
  * Fixed card hint window hangs and does not hide when the mouse move out (#4692)
+ * Fixed summoning sickness mark in card viewer (#4514)
 
 ### Images
 
