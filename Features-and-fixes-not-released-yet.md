@@ -51,6 +51,7 @@
 * Deep Analysis - Fixed that its flashback costs did not work with mana casting cost modification effects (fixes #4677).
 * Kongming, 'Sleeping Dragon' - Unified spelling for all sets it is included.
 * Mizzixs Mastery - Fixed a bug of that could lead to a endless loop if a player left the game.
+* Cowardice - Fixed not working target trigger (#4465)
 
 ## ADDED CARDS
 
