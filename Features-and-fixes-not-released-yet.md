@@ -21,8 +21,10 @@
 ## FIXES ----------------------------
 
 ### User interface (UI)
+
  * Fixed card hint window hangs and does not hide when the mouse move out (#4692)
  * Fixed summoning sickness mark in card viewer (#4514)
+ * Fixed a problem that entchantments enchanting entchantments were not shown on the battlefield.
 
 ### Images
 
@@ -48,10 +50,11 @@
 ### CARD FIXES
 
 * Alhammarret, High Arbiter - Fixed not working ability that prevents spell casting (fixes #4561).
+* Cowardice - Fixed not working target trigger (#4465)
 * Deep Analysis - Fixed that its flashback costs did not work with mana casting cost modification effects (fixes #4677).
 * Kongming, 'Sleeping Dragon' - Unified spelling for all sets it is included.
 * Mizzixs Mastery - Fixed a bug of that could lead to a endless loop if a player left the game.
-* Cowardice - Fixed not working target trigger (#4465)
+* Planar Guide - Fixed handling of exiling and returning the creatures in a not correct way (fixes #4740).
 
 ## ADDED CARDS
 
