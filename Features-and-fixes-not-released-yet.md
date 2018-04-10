@@ -55,6 +55,7 @@
 * Kongming, 'Sleeping Dragon' - Unified spelling for all sets it is included.
 * Mizzixs Mastery - Fixed a bug of that could lead to a endless loop if a player left the game.
 * Planar Guide - Fixed handling of exiling and returning the creatures in a not correct way (fixes #4740).
+* Vindictive Lich - Fixed that it did only execute the first effect (fixes #4742).
 
 ## ADDED CARDS
 
