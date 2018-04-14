@@ -54,7 +54,13 @@ TODO
     3. Find each new token class and add set's code to supported list `tokenImageSets.addAll` (example: `..\Mage\src\main\java\mage\game\permanent\token\SaprolingToken.java` -- it's will help xmage to select token image on battlefield by set's priority (see `image.url.properties` file);
 
 # Test pull request
-If you want to test other pull request before merge:
+If you want to test other pull request before merge.
+
+Simple way:
+1. Use github hints by click on "view command line instructions":
+![hints](http://i64.tinypic.com/qnwl5i.png)
+
+Difficult way:
 1. Go to pull request page and save it's number like #4306;
 2. Open git and run command to fetch new pull request to new branch:
 `git fetch origin pull/4306/head:test-pull-request`
