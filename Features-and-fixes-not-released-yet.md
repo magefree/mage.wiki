@@ -1,7 +1,7 @@
 # Features and fixes not released yet
 
 ## NEW FEATURES
- * Planechase is now available with approximately 20 planes (of around 60 or so) implemented.  Available as an option for new matches.
+ * Planechase is now available with approximately 20 planes (of around 60 or so) implemented.  Available as an option for new matches.  View available planes in the Card Viewer.
 
 ### User interface (UI)
  * Added clickable links in message of the day panel (#4681);
