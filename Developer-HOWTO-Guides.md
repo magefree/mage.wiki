@@ -9,26 +9,18 @@ Below you can found howto guides or developer's checklist.
  3. Make sure it's not implemented yet -- search source code for "card name";
  4. Find old card with the same or similar abilities (use [scryfall advanced oracle search](https://scryfall.com/search?as=&order=&q=%28o%3AFlying%2C+o%3Afirst+o%3Astrike%29) or source code search);
  5. Prepare empty card stub:
-    * Create new java class file and copy paste source code any other card to it:
-    * Rename java class to card name in [Camel Case Notation](https://en.wikipedia.org/wiki/Camel_case) without any special chars or spaces (example: `Angrath, the Flame-Chained` -> `AngrathTheFlameChained`);
-    * Check out card type, cost and subtype of new card;
-    * Remove not necessary abilities or code from old card;
+    * Use the perl script (explained in the [getting started guide](https://github.com/magefree/mage/wiki/Developer-Getting-Started#perl))
 6. Add card's abilities:
     * Use copy paste code from same card;
     * Change and setup that code to your cards, e.g. change filter or condition;
     * Use IDE code complete to hint correct class and method access (they all have same names as they describe on card. Example for flying ability: `this.addAbility(FlyingAbility.getInstance());`);
-7. Add new card to set's list:
-    * Find set's file in `..\Mage.Sets\src\mage\sets\YOUR_SET.java`;
-    * Card's list by alphabetically order;
-    * Copy paste line from any other card near and change it to your card;
-    * Check out `card name`, `card number`, `card rarity` and `card class name`;
-8. All done, now time to test:
+7. All done, now time to test:
     * Restart test server and client from your source in test mode (see [testing strategy info](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
     * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database;
     * Make sure your card work fine and have same text as it have on paper (hint: if card's have wrong or missing text then ability settings was incorrect -- try to fix it first);
     * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
     * Try to download card image (use xmage download images window for card's set);
-9. Commit changes (new card file and changes set file) and pull request it.
+8. Commit changes (new card file and changes set file) and pull request it.
 
 # Add new token
 TODO
