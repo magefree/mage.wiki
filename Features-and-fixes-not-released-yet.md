@@ -65,4 +65,19 @@
 * Wormfang Turtle in Judgment
 * Zombie Mob in Mirage
 
+### To find added cards since the last release:
+c:\xmage_release\mage\Utils>find_new_cards.pl
+Assuming the tag command is on: "C:\Program Files (x86)\Git\bin\git.exe" tag
+To generate from head to :
+   xmage_1.4.26V9, press 77:
+   xmage_1.4.26V10, press 78:
+   xmage_1.4.26V11c, press 79:
+   xmage_1.4.27V0, press 80:
+   xmage_1.4.27V1, press 81:
+   xmage_1.4.27V2b, press 82:
+   xmage_1.4.27V3, press 83:
+   xmage_1.4.27V4, press 84:
+   xmage_1.4.28V0, press 85:
+   xmage_1.4.28V1, press 86:
+Choose your preferred tag: 86
 
