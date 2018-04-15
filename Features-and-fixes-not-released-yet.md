@@ -59,6 +59,7 @@
 * Vindictive Lich - Fixed that it did only execute the first effect (fixes #4742).
 
 ## ADDED CARDS
+* Woolly Mammoth in Ice Age
 * Word of Undoing in Ice Age
 * Wormfang Newt in Judgment
 * Wormfang Turtle in Judgment
