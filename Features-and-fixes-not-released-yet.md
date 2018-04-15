@@ -25,6 +25,7 @@
 
  * Fixed card hint window hangs and does not hide when the mouse move out (#4692)
  * Fixed summoning sickness mark in card viewer (#4514)
+ * Fixed a problem in which card viewer would not retain selected tokens or cards option when switching between page sizes (#4514)
  * Fixed a problem that entchantments enchanting entchantments were not shown on the battlefield.
 
 ### Images
