@@ -54,6 +54,7 @@
 * Alhammarret, High Arbiter - Fixed not working ability that prevents spell casting (fixes #4561).
 * Cowardice - Fixed not working target trigger (#4465)
 * Deep Analysis - Fixed that its flashback costs did not work with mana casting cost modification effects (fixes #4677).
+* Gallows at Willow Hill - fixed incorrectly creating a token for the artifact's controller instead of the target creature's controller.
 * Kongming, 'Sleeping Dragon' - Unified spelling for all sets it is included.
 * Mizzixs Mastery - Fixed a bug of that could lead to a endless loop if a player left the game.
 * Planar Guide - Fixed handling of exiling and returning the creatures in a not correct way (fixes #4740).
