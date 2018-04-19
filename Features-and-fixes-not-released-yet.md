@@ -36,6 +36,7 @@
 ### ABILITY FIXES
 
 ### CARD FIXES
+ * Benalish Honor Guard - fixed +1/0 for all Legendary permanents instead creatures
 
 ## ADDED CARDS
 
