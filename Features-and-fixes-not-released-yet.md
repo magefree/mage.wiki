@@ -38,6 +38,7 @@
 ### CARD FIXES
 
 * On Serras Wings - Fixed that the boost was +4/+4 instead of correctly +1/+1.
+* Rona, Disciple of Gix - Fixed target text.
 * Vicious Offering - Fixed missing target definition.
 
 ## ADDED CARDS
