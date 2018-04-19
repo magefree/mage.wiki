@@ -52,9 +52,264 @@
 ## ADDED CARDS
 * All Dominaria cards
 
-* Volcanic Wind in Mercadian Masques
-* Woolly Mammoth in Ice Age
-* Word of Undoing in Ice Age
-* Wormfang Newt in Judgment
-* Wormfang Turtle in Judgment
-* Zombie Mob in Mirage
+*	Academy Drake in Dominaria
+*	Academy Journeymage in Dominaria
+*	Adamant Will in Dominaria
+*	Adeliz, the Cinder Wind
+*	Adventurous Impulse in Dominaria
+*	Amaranthine Wall in Dominaria
+*	Ancient Animus in Dominaria
+*	Arbor Armament in Dominaria
+*	Arcane Flight in Dominaria
+*	Artificer's Assistant in Dominaria
+*	Arvad the Cursed in Dominaria
+*	Aryel, Knight of Windgrace
+*	Aven Sentry in Dominaria
+*	Aven Shrine in Odyssey
+*	Baird Steward of Argive
+*	Bamboozle in Odyssey
+*	Befuddle in Dominaria
+*	Benalish Honor Guard in Dominaria
+*	Benalish Marshal in Dominaria
+*	Bestial Fury in Masters Edition
+*	Blackblade Reforged in Dominaria
+*	Blessed Light in Dominaria
+*	Blessing of Belzenlok in Dominaria
+*	Blink of An Eye
+*	Bloodstone Goblin in Dominaria
+*	Bloodtallow Candle in Dominaria
+*	Board the Weatherlight in Dominaria
+*	Broken Bond in Dominaria
+*	Brutal Suppression in Prophecy
+*	Cabal Evangel in Dominaria
+*	Cabal Paladin in Dominaria
+*	Cabal Shrine in Odyssey
+*	Cabal Stronghold in Dominaria
+*	Caligo Skin Witch
+*	Call the Cavalry in Dominaria
+*	Cast Down in Dominaria
+*	Cephalid Shrine in Odyssey
+*	Chainer's Torment in Dominaria
+*	Champion of the Flame in Dominaria
+*	Chandra Bold Pyromancer
+*	Chandra's Outburst in Dominaria
+*	Charge in Dominaria
+*	Charmed Pendant in Odyssey
+*	Cloudreader Sphinx in Dominaria
+*	Cold Water Snapper
+*	Corrosive Ooze in Dominaria
+*	Curator's Ward in Dominaria
+*	D Avenant Trapper
+*	Damping Sphere in Dominaria
+*	Danitha Capashen Paragon
+*	Darigaaz Reincarnated in Dominaria
+*	Daring Archaeologist in Dominaria
+*	Dark Bargain in Dominaria
+*	Dauntless Bodyguard in Dominaria
+*	Deathbloom Thallid in Dominaria
+*	Deep Freeze in Dominaria
+*	Demonic Vigor in Dominaria
+*	Demonlord Belzenlok in Dominaria
+*	Diligent Excavator in Dominaria
+*	Divest in Dominaria
+*	Dread Shade in Dominaria
+*	Drought in Ice Age
+*	Drudge Sentinel in Dominaria
+*	Dub in Dominaria
+*	Dwarven Shrine in Odyssey
+*	Elfhame Druid in Dominaria
+*	Elvish Impersonators in Unglued
+*	Eviscerate in Dominaria
+*	Evra Halcyon Witness
+*	Excavation Elephant in Dominaria
+*	Fall of the Thran in Dominaria
+*	Feral Abomination in Dominaria
+*	Fervent Strike in Dominaria
+*	Fiery Intervention in Dominaria
+*	Fight With Fire
+*	Final Parting in Dominaria
+*	Firefist Adept in Dominaria
+*	Firesong and Sunspeaker in Dominaria
+*	Forebear's Blade in Dominaria
+*	Frenzied Rage in Dominaria
+*	Fungal Infection in Dominaria
+*	Fungal Plots in Dominaria
+*	Gaea's Protector in Dominaria
+*	Garna the Bloodflame
+*	Ghitu Chronicler in Dominaria
+*	Ghitu Journeymage in Dominaria
+*	Ghitu Lavarunner in Dominaria
+*	Giftof Growth
+*	Goblin Barrage in Dominaria
+*	Goblin Chainwhirler in Dominaria
+*	Grand Warlord Radha in Dominaria
+*	Grow From the Ashes
+*	Grunn the Lonely King
+*	Guardians of Koilos in Dominaria
+*	Hallar the Firefletcher
+*	Haphazard Bombardment in Dominaria
+*	Healing Grace in Dominaria
+*	Helm of the Host in Dominaria
+*	Hint of Insanity in Odyssey
+*	History of Benalia in Dominaria
+*	Homarid Explorer in Dominaria
+*	Howling Golem in Dominaria
+*	In Bolass Clutches
+*	Invoke the Divine in Dominaria
+*	Jaya Ballard in Dominaria
+*	Jaya's Immolating Inferno in Dominaria
+*	Jhoira Weatherlight Captain
+*	Jhoira's Familiar in Dominaria
+*	Josu Vess Lich Knight
+*	Jousting Lance in Dominaria
+*	Kaervek's Purge in Mirage
+*	Kamahl's Druidic Vow in Dominaria
+*	Karn Scion of Urza
+*	Karn's Temporal Sundering in Dominaria
+*	Karplusan Hound in Dominaria
+*	Kazarov Sengir Pureblood
+*	Keldon Overseer in Dominaria
+*	Keldon Raider in Dominaria
+*	Keldon Warcaller in Dominaria
+*	Knight of Grace in Dominaria
+*	Knight of Malice in Dominaria
+*	Knight of New Benalia in Dominaria
+*	Krosan Druid in Dominaria
+*	Kwende Pride of Femeref
+*	Leshrac's Sigil in Ice Age
+*	Lich's Mastery in Dominaria
+*	Lim Duls Hex
+*	Lingering Phantom in Dominaria
+*	Llanowar Envoy in Dominaria
+*	Llanowar Scout in Dominaria
+*	Lyra Dawnbringer in Dominaria
+*	Mad Dog in Odyssey
+*	Mammoth Spider in Dominaria
+*	Marwyn the Nurturer
+*	Memorial to Folly in Dominaria
+*	Memorial to Genius in Dominaria
+*	Memorial to Glory in Dominaria
+*	Memorial to Unity in Dominaria
+*	Memorial to War in Dominaria
+*	Merfolk Trickster in Dominaria
+*	Mesa Unicorn in Dominaria
+*	Mind Burst in Odyssey
+*	Mine Mine Mine
+*	Mishras Self Replicator
+*	Monsoon in Ice Age
+*	Muldrotha the Gravetide
+*	Multani Yavimayas Avatar
+*	Naban Dean of Iteration
+*	Nantuko Shrine in Odyssey
+*	Naru Meha Master Wizard
+*	Navigator's Compass in Dominaria
+*	Niambi Faithful Healer
+*	Oath of Teferi in Dominaria
+*	On Serras Wings
+*	Once More With Feeling
+*	Orcish Vandal in Dominaria
+*	Painbringer in Odyssey
+*	Pardic Wanderer in Dominaria
+*	Pegasus Courser in Dominaria
+*	Phyrexian Scriptures in Dominaria
+*	Pierce the Sky in Dominaria
+*	Powerstone Shard in Dominaria
+*	Precognition Field in Dominaria
+*	Primevals Glorious Rebirth
+*	Primordial Wurm in Dominaria
+*	Pyromantic Pilgrim in Dominaria
+*	Radiating Lightning in Dominaria
+*	Raff Capashen Ships Mage
+*	Rampaging Cyclops in Dominaria
+*	Rat Colony in Dominaria
+*	Relic Runner in Dominaria
+*	Retribution in Masters Edition II
+*	Rite of Belzenlok in Dominaria
+*	Rites of Spring in Odyssey
+*	Rona Disciple of Gix
+*	Run Amok in Dominaria
+*	Sanctum Spirit in Dominaria
+*	Saproling Migration in Dominaria
+*	Seal Away in Dominaria
+*	Seismic Shift in Dominaria
+*	Sentinel of the Pearl Trident in Dominaria
+*	Sergeant At Arms
+*	Serra Disciple in Dominaria
+*	Settle the Score in Dominaria
+*	Shalai Voice of Plenty
+*	Shanna Sisays Legacy
+*	Shield of the Realm in Dominaria
+*	Shivan Fire in Dominaria
+*	Short Sword in Dominaria
+*	Skittering Surveyor in Dominaria
+*	Slimefoot the Stowaway
+*	Slinn Voda the Rising Deep
+*	Song of Blood in Visions
+*	Song of Freyalise in Dominaria
+*	Sorcerer's Wand in Dominaria
+*	Soul Salvage in Dominaria
+*	Sparring Construct in Dominaria
+*	Spore Swarm in Dominaria
+*	Sporecrown Thallid in Dominaria
+*	Squee the Immortal
+*	Steel Leaf Champion in Dominaria
+*	Stronghold Confessor in Dominaria
+*	Sylvan Awakening in Dominaria
+*	Tattoo Ward in Odyssey
+*	Tatyova Benthic Druid
+*	Teferi Hero of Dominaria
+*	Teferi Timebender
+*	Teferi's Sentinel in Dominaria
+*	Tempest Djinn in Dominaria
+*	Temporal Machinations in Dominaria
+*	Territorial Allosaurus in Dominaria
+*	Teshar Ancestors Apostle
+*	Tetsuko Umezawa Fugitive
+*	Thallid Omnivore in Dominaria
+*	Thallid Soothsayer in Dominaria
+*	The Antiquities War in Dominaria
+*	The Eldest Reborn in Dominaria
+*	The First Eruption in Dominaria
+*	The Flame of Keld in Dominaria
+*	The Mending of Dominaria in Dominaria
+*	The Mirari Conjecture in Dominaria
+*	Thran Temporal Gateway in Dominaria
+*	Tiana Ships Caretaker
+*	Time of Ice in Dominaria
+*	Tolarian Scholar in Dominaria
+*	Torgaar, Famine Incarnate in Dominaria
+*	Traveling Plague in Odyssey
+*	Traxos, Scourge of Kroog  in Dominaria
+*	Triumph of Gerrard in Dominaria
+*	Two-Headed Giant in Dominaria
+*	Untamed Kavu in Dominaria
+*	Unwind in Dominaria
+*	Urgoros, the Empty One in Dominaria
+*	Urza's Ruinous Blast in Dominaria
+*	Urza's Tome in Dominaria
+*	Valduk, Keeper of the Flame in Dominaria
+*	Verdant Succession in Odyssey
+*	Verix Bladewing in Dominaria
+*	Vicious Offering in Dominaria
+*	Vodalian Arcanist in Dominaria
+*	Volcanic Wind in Mercadian Masques
+*	Voltaic Servant in Dominaria
+*	Warcry Phoenix in Dominaria
+*	Warlord's Fury in Dominaria
+*	Weatherlight in Dominaria
+*	Weight of Memory in Dominaria
+*	Whisper, Blood Liturgist in Dominaria
+*	Wild Onslaught in Dominaria
+*	Windgrace Acolyte in Dominaria
+*	Wizard's Lightning in Dominaria
+*	Wizard's Retort in Dominaria
+*	Woolly Spider in Masters Edition II
+*	Word of Undoing in Masters Edition
+*	Wormfang Newt in Judgment
+*	Wormfang Turtle in Judgment
+*	Yargle, Glutton of Urborg in Dominaria
+*	Yavimaya Sapherd in Dominaria
+*	Yawgmoth's Vile Offering in Dominaria
+*	Zahid, Djinn of the Lamp in Dominaria
+*	Zhalfirin Void in Dominaria
+*	Zombie Mob in Mirage
