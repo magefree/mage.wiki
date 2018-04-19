@@ -37,6 +37,7 @@
 
 ### CARD FIXES
 
+* On Serras Wings - Fixed that the boost was +4/+4 instead of correctly +1/+1.
 * Vicious Offering - Fixed missing target definition.
 
 ## ADDED CARDS
