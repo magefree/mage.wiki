@@ -35,16 +35,18 @@
 
 ### ABILITY FIXES
 
-* Morph - Fixed that turning creatures face up didn't restore their subtypes (fixes #4566).
-
 ### CARD FIXES
 
+* Vicious Offering - Fixed missing target definition.
 
 ## ADDED CARDS
 
 
-### (Placeholder) To find added cards since the last release:
+### 
+
+
 <verbatim>
+(Placeholder) To find added cards since the last release:
 c:\xmage_release\mage\Utils>find_new_cards.pl
 
 Assuming the tag command is on: "C:\Program Files (x86)\Git\bin\git.exe" tag
