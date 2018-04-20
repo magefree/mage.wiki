@@ -36,7 +36,9 @@
 ### ABILITY FIXES
 
 ### CARD FIXES
- * Benalish Honor Guard - fixed +1/0 for all Legendary permanents instead creatures
+
+* Benalish Honor Guard - Fixed +1/0 for all Legendary permanents instead creatures.
+* Knight of Malice, Knight of Grace - Fixed that boost only worked if all players had a permanent with the needed color (fixes #4811).
 
 ## ADDED CARDS
 
