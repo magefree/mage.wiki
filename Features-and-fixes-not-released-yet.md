@@ -31,6 +31,7 @@
 ### Other
 
 * Fixed a problem with exiling copied spells from the stack (Time Stop and Hive Mind problem).
+* Fixed that casting Fervent Strike didn't give double strike to targeted creature with Kwende, Pride of Femeref onto battlefield (fixes #4813).
 
 ### SET FIXES
 
