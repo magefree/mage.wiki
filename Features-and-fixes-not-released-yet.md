@@ -30,6 +30,7 @@
 
 ### Other
 
+* Fixed a problem with exiling copied spells from the stack (Time Stop and Hive Mind problem).
 
 ### SET FIXES
 
