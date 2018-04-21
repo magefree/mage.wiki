@@ -42,6 +42,7 @@
 * Benalish Honor Guard - Fixed +1/0 for all Legendary permanents instead creatures.
 * Knight of Malice, Knight of Grace - Fixed that boost only worked if all players had a permanent with the needed color (fixes #4811).
 * Jaya Ballard - Fixed that the created emblem's ability did cause game breaking errors.
+* Muldrotha, the Gravetide - Fixed that you could wrongly cast from other graveyards and also not only during your turns.
 * Navigator's Compass - Fixed tooltip rule text.
 * Phyrexian Scriptures - Fixed that wrongly also the card sfrom the controlling player were exiled.
 * Rampaging Cyclops - Fixed that its power was not reduced if blocked by 2 or more blockers.
