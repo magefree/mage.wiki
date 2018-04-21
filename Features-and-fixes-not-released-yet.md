@@ -43,6 +43,7 @@
 * Knight of Malice, Knight of Grace - Fixed that boost only worked if all players had a permanent with the needed color (fixes #4811).
 * Jaya Ballard - Fixed that the created emblem's ability did cause game breaking errors.
 * Navigator's Compass - Fixed tooltip rule text.
+* Rampaging Cyclops - Fixed that its power was not reduced if blocked by 2 or more blockers.
 * The Antiquities War - Fixed that the third ability affects wrongly also artifacts played after it resolves (fixes #4819).
 
 ## ADDED CARDS
