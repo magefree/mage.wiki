@@ -41,6 +41,8 @@
 
 * Benalish Honor Guard - Fixed +1/0 for all Legendary permanents instead creatures.
 * Knight of Malice, Knight of Grace - Fixed that boost only worked if all players had a permanent with the needed color (fixes #4811).
+* Jaya Ballard - Fixed that the created emblem's ability did cause game breaking errors.
+* Navigator's Compass - Fixed tooltip rule text.
 * The Antiquities War - Fixed that the third ability affects wrongly also artifacts played after it resolves (fixes #4819).
 
 ## ADDED CARDS
