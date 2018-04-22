@@ -31,6 +31,7 @@
 ### Other
 
 ### SET FIXES
+ * Corrected incorrect card numbers in Visions
 
 ### ABILITY FIXES
 
@@ -38,5 +39,6 @@
 
 
 ## ADDED CARDS
-
+ * Trained Pronghorn in Judgment
+ * Vampirism in Visions
 
