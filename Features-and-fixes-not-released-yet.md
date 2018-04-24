@@ -37,6 +37,7 @@
 
 ### CARD FIXES
 
+* Fixed a problem of becomes ColorTargetEffect that causes objects to not always reset to original color.
 
 ## ADDED CARDS
  * Trained Pronghorn in Judgment
