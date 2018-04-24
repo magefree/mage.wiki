@@ -8,6 +8,8 @@
 
 ### Deck editor
 
+* Added the possibility to select any subset or combination of sets to show in the card pool.
+
 ### Gameplay
 
 ### Cards
@@ -27,6 +29,7 @@
 
 ### AI
 
+* Fixed that Fall of the Thran allowed AI to get back dragons (fixes #4848).
 
 ### Other
 
