@@ -14,23 +14,37 @@
 
 ### Other
 
+* Fixed broken "any target" spells (can't target to planeswalkers)
 * Fixed a problem of becomes ColorTargetEffect that causes objects to not always reset to original color.
+* Pennydreadful update.
+* Updated MTGO 1v1 Commander banlist
+* Fixed some card numbers.
+* Fixed a lot of tooltip rule texts.
 
 ### SET FIXES
 
+* Planechase - Fixed Tazeem Plane
 * Corrected incorrect card numbers in Visions
-
 
 ### CARD FIXES
 
 * Corrosive Ooze - Fixed that the equipments were not destroyed.
+* Deep Freeze - Fixed overwriting color (fixes #4843) 
+* Fight with Fire - Fixed that it was not being castable with no creatures in play (fixes #4849).
+* Goblin Barrage - Fixed that targeting did not work correctly.
 * Grasp of Fate - Fixed rule text. Fixed that exiled permanents did not return to battlefeild if the Grasp left the battlefield because its owner lost or left the game.
+* Healing Grace - Fixed that it did not preventing damage correctly (fixes #4840 and #4852).
+* Hostage Taker - Fixed exiling even when no longer on the battlefield (fixes #4844).
+* Phyrexian Scriptures - Fixed that it was exiling all graveyards rather than the opponents'.
+* Rona, Disciple of Gix - Fixed that it was not working after leaving and re-entering the battlefield.
+* Yawgmoth's Vile - Fixed offering (fixes #4839) 
 * Some more fixes.
 
 ## ADDED CARDS
 
- * Trained Pronghorn in Judgment
- * Vampirism in Visions
+* Lat-Nams Legacy
+* Trained Pronghorn in Judgment
+* Vampirism in Visions
 
 # Release 1.4.29V2 (2018-04-21)
 
