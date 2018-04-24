@@ -43,6 +43,7 @@
 
 ### CARD FIXES
 
+* Corrosive Ooze - Fixed that the equipments were not destroyed.
 * Grasp of Fate - Fixed rule text. Fixed that exiled permanents did not return to battlefeild if the Grasp left the battlefield because its owner lost or left the game.
 
 ## ADDED CARDS
