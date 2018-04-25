@@ -10,6 +10,8 @@
 
 ### Gameplay
 
+Brawl implemented (both Free For All and Duel variants)
+
 ### Cards
 
 ### Other
