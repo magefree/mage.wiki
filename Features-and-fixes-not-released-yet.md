@@ -38,6 +38,8 @@ Brawl implemented (both Free For All and Duel variants)
 
 ### CARD FIXES
 
+* Torgaar, Famine Incarnate - Fixed that if used as commander one cannot pay additional costs (fixes #4815).
+
 ## ADDED CARDS
 
 
