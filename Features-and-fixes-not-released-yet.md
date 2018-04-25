@@ -38,6 +38,7 @@ Brawl implemented (both Free For All and Duel variants)
 
 ### CARD FIXES
 
+* The Tabernacle at Pendrell Vale - Fixed forcing sacrifice of creatures which have left and re-entered the battlefield (fixes #4861).
 * Torgaar, Famine Incarnate - Fixed that if used as commander one cannot pay additional costs (fixes #4815).
 
 ## ADDED CARDS
