@@ -30,6 +30,7 @@ Brawl implemented (both Free For All and Duel variants)
 
 ### Other
 
+* Fixed Rat Colony deck valid check for all formats.
 
 ### SET FIXES
 
