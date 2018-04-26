@@ -31,6 +31,7 @@ Brawl implemented (both Free For All and Duel variants)
 ### Other
 
 * Fixed Rat Colony deck valid check for all formats.
+* Fixed a problem with stack abilities created by Designations eg. Monarch triggered ability (fixes #4457).
 
 ### SET FIXES
 
@@ -45,7 +46,6 @@ Brawl implemented (both Free For All and Duel variants)
 * Sergeant-at-Arms - Fixed missing kicker condition in tooltip rule text.
 * The Tabernacle at Pendrell Vale - Fixed forcing sacrifice of creatures which have left and re-entered the battlefield (fixes #4861).
 * Torgaar, Famine Incarnate - Fixed that if used as commander one cannot pay additional costs (fixes #4815).
-
 
 ## ADDED CARDS
 
