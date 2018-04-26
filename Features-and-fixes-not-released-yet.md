@@ -41,7 +41,7 @@ Brawl implemented (both Free For All and Duel variants)
 ### CARD FIXES
 
 * Ashes to Ashes - Fixed resolution handling e.g. related to Valakut (fixes #4456).
-* Hall of Gemstone - Fixed its ability making lands tapped for colorless adding colored mana (fixes #4872).
+* Hall of Gemstone - Fixed its ability making lands tapped for colorless add colored mana (fixes #4872).
 * Homarid Explorer - Fixed wrong rarity (was uncommon, is now common).
 * Oubliette - Fixed some problems, reworked the card.
 * Sergeant-at-Arms - Fixed missing kicker condition in tooltip rule text.
