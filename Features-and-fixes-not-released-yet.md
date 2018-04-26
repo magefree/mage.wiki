@@ -44,6 +44,7 @@ Brawl implemented (both Free For All and Duel variants)
 * Hall of Gemstone - Fixed its ability making lands tapped for colorless add colored mana (fixes #4872).
 * Homarid Explorer - Fixed wrong rarity (was uncommon, is now common).
 * Oubliette - Fixed some problems, reworked the card.
+* Path of Ancestry - Fixed that the triggered ability did not work when it was copied by Thespian's Stage (fixes #4464).
 * Sergeant-at-Arms - Fixed missing kicker condition in tooltip rule text.
 * The Tabernacle at Pendrell Vale - Fixed forcing sacrifice of creatures which have left and re-entered the battlefield (fixes #4861).
 * Torgaar, Famine Incarnate - Fixed that if used as commander one cannot pay additional costs (fixes #4815).
