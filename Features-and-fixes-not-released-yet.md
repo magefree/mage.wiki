@@ -32,6 +32,7 @@ Brawl implemented (both Free For All and Duel variants)
 
 * Fixed Rat Colony deck valid check for all formats.
 * Fixed a problem with stack abilities created by Designations eg. Monarch triggered ability (fixes #4457).
+* Fixed a problem of deck generator to use cards from sets not legal to the format (fixes #4642).
 
 ### SET FIXES
 
