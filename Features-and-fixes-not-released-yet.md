@@ -44,6 +44,7 @@ Brawl implemented (both Free For All and Duel variants)
 * Greenwarden of Murasa - Fixed "exile if you do" handling (fixes #4475).
 * Hall of Gemstone - Fixed its ability making lands tapped for colorless add colored mana (fixes #4872).
 * Homarid Explorer - Fixed wrong rarity (was uncommon, is now common).
+* Mana Vault - Fixed that it doesn't return mana if payment is cancelled (fixes #4473).
 * Oubliette - Fixed some problems, reworked the card.
 * Path of Ancestry - Fixed that the triggered ability did not work when it was copied by Thespian's Stage (fixes #4464).
 * Sergeant-at-Arms - Fixed missing kicker condition in tooltip rule text.
