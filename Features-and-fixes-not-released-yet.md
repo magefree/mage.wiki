@@ -21,6 +21,7 @@ Brawl implemented (both Free For All and Duel variants)
 ### User interface (UI)
 
 ### Images
+ * Fixed same images download bug for basic lands in Star Wars set.
 
 ### Deck editor
 
