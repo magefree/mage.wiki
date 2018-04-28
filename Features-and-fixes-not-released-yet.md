@@ -10,7 +10,7 @@
 
 ### Gameplay
 
-Brawl implemented (both Free For All and Duel variants)
+ * Added [Brawl](https://mtg.gamepedia.com/Brawl) gameplay mode (Free For All and Duel variants);
 
 ### Cards
 
@@ -21,7 +21,7 @@ Brawl implemented (both Free For All and Duel variants)
 ### User interface (UI)
 
 ### Images
- * Fixed same images download bug for basic lands in Star Wars set.
+ * Fixed same images download bug for basic lands in Star Wars set;
 
 ### Deck editor
 
