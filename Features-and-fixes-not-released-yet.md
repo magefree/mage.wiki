@@ -21,7 +21,8 @@
 ### User interface (UI)
 
 ### Images
- * Fixed same images download bug for basic lands in Star Wars set;
+ * [Start Wars] Fixed same images download bug for basic lands;
+ * [Start Wars] Fixed Obi-Wan Kenobi emblem (viewer, image download);
 
 ### Deck editor
 
