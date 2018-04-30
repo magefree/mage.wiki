@@ -47,6 +47,7 @@
 ### CARD FIXES
 
 * Ashes to Ashes - Fixed resolution handling e.g. related to Valakut (fixes #4456).
+* Caligo Skin-Witch - Fixed wrong ETB trigger ability.
 * Elderwood Scion - Fixed that second static ability causing game exceptions.
 * Greenwarden of Murasa - Fixed "exile if you do" handling (fixes #4475).
 * Hall of Gemstone - Fixed its ability making lands tapped for colorless add colored mana (fixes #4872).
