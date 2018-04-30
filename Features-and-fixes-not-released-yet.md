@@ -50,6 +50,7 @@
 * Elderwood Scion - Fixed that second static ability causing game exceptions.
 * Greenwarden of Murasa - Fixed "exile if you do" handling (fixes #4475).
 * Hall of Gemstone - Fixed its ability making lands tapped for colorless add colored mana (fixes #4872).
+* Herald's Horn - Fixed that cast cost reduction was also applied to other players.
 * Homarid Explorer - Fixed wrong rarity (was uncommon, is now common).
 * Mana Vault - Fixed that it doesn't return mana if payment is cancelled (fixes #4473).
 * Oubliette - Fixed some problems, reworked the card.
