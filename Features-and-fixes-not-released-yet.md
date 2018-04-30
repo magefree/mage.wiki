@@ -51,9 +51,11 @@
 * Mana Vault - Fixed that it doesn't return mana if payment is cancelled (fixes #4473).
 * Oubliette - Fixed some problems, reworked the card.
 * Path of Ancestry - Fixed that the triggered ability did not work when it was copied by Thespian's Stage (fixes #4464).
+* Scourge of Valkas - Fixed damage source handling.
 * Sergeant-at-Arms - Fixed missing kicker condition in tooltip rule text.
 * The Tabernacle at Pendrell Vale - Fixed forcing sacrifice of creatures which have left and re-entered the battlefield (fixes #4861).
 * Torgaar, Famine Incarnate - Fixed that if used as commander one cannot pay additional costs (fixes #4815).
+
 
 ## ADDED CARDS
 
