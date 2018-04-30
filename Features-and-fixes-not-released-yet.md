@@ -31,6 +31,8 @@
 
 ### AI
 
+* AI - Improved handling of target selection if AI doe smot control the ability itself.
+
 ### Other
 
 * Fixed Rat Colony deck valid check for all formats.
