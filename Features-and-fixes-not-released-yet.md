@@ -64,4 +64,7 @@
 
 ## ADDED CARDS
 
-
+* Drain Power in Unlimited Edition
+* Glarecaster in Onslaught
+* Ice Cauldron in Masters Edition IV
+* Psychic Battle in Invasion
