@@ -16,7 +16,7 @@
 
 ### AI
 
-* AI - Improved handling of target selection if AI doe smot control the ability itself.
+* AI - Improved handling of target selection if AI does not control the ability but the target selection.
 
 ### Other
 
