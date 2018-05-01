@@ -66,9 +66,9 @@ where:
 If you want to build your own release (nightly build) and distribute it your friends then follow that:
 1. Install IDE and setup it to build xmage projects (see [Developer Getting Started](https://github.com/magefree/mage/wiki/Developer-Getting-Started));
 2. Build full source code for client and server by `clean install -DskipTests` maven command:
-![build settings](http://i64.tinypic.com/2wdzl6u.png)
-3. Build release packs for client and server by `assembly:assembly` maven command:
 ![build settings](http://i63.tinypic.com/11azqr4.png)
+3. Build release packs for client and server by `assembly:assembly` maven command:
+![build settings](http://i64.tinypic.com/2wdzl6u.png)
 4. Download official release, run it, update all files, clean up it and prepare for re-release:
  * Delete folder `..xmage\java` (you can't distribute with client -- each OS used different java versions and must download it by launcher);
  * Open `installed.properties` file in launcher folder and remove line `java.version=...` (it's help launcher to download new java on startup);
