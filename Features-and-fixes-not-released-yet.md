@@ -28,6 +28,8 @@
 
 ### Other
 
+* Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
+
 ### SET FIXES
 
 ### ABILITY FIXES
