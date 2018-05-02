@@ -34,7 +34,7 @@
 
 ### CARD FIXES
 
-
+* Wall of Deceit - Fixed not working "Turn face down" ability.
 
 ## ADDED CARDS
 
