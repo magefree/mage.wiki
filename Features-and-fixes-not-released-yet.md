@@ -32,6 +32,7 @@
 ### Other
 
 * Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
+* Fixed NPE in Riptide Replicator and Volraths Laboratory tokens
 
 ### SET FIXES
 
