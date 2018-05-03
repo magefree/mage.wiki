@@ -20,6 +20,9 @@
 
 ### Images
 
+* Fixed viewer's error on tokens show up (Mirage and other)
+* Fixed some tokens.
+
 ### Deck editor
 
 ### Viewer
@@ -37,6 +40,10 @@
 ### CARD FIXES
 
 * Abundance - Fixed reaveal handling and log messages (fixes #4892).
+* Dauntless Bodyguard - Fixed not giving indestructible.
+* Karplusan Hound - Fixed that it did damage everything.
+* Lich's Mastery - Fixed pssible auto-win effects.
+* Teferi, Hero of Dominaria - fixed its untap trigger.
 * Wall of Deceit - Fixed not working "Turn face down" ability.
 
 ## ADDED CARDS
