@@ -36,6 +36,7 @@
 
 ### CARD FIXES
 
+* Abundance - Fixed reaveal handling and log messages (fixes #4892).
 * Wall of Deceit - Fixed not working "Turn face down" ability.
 
 ## ADDED CARDS
