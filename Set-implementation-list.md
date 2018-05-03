@@ -4,7 +4,6 @@
 
 ![Logo](http://magic.wizards.com/sites/mtg/files/EN_GAMEINFO_PRODUCTS_SetIcon_T_TOR_140512.png) [Torment](https://github.com/magefree/mage/issues/4860) 135/143
 
-![Logo](https://magic.wizards.com/sites/mtg/files/EN_GAMEINFO_PRODUCTS_SetIcon_T_JUD_140512_0.png) Judgment
- [Judgment](https://github.com/magefree/mage/issues/4897) 139/143
+![Logo](https://magic.wizards.com/sites/mtg/files/EN_GAMEINFO_PRODUCTS_SetIcon_T_JUD_140512_0.png) [Judgment](https://github.com/magefree/mage/issues/4897) 139/143
 
 ***
