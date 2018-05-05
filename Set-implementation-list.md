@@ -8,3 +8,6 @@ Set Name  |  # Cards | Not Implemented |
 [Onslaught](https://github.com/magefree/mage/issues/4900) | 350 | 16 |
 [Legions](https://github.com/magefree/mage/issues/4901) | 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) | 143 | 3 |
+|||
+**Post-block sets** |||
+[Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
