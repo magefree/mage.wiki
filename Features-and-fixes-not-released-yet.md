@@ -40,13 +40,13 @@
 
 ### CARD FIXES
 
-* Abundance - Fixed reaveal handling and log messages (fixes #4892).
-* Dauntless Bodyguard - Fixed not giving indestructible.
+* Abundance - fixed reaveal handling and log messages (fixes #4892).
+* Dauntless Bodyguard - fixed not giving indestructible.
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
-* Karplusan Hound - Fixed that it did damage everything.
-* Lich's Mastery - Fixed pssible auto-win effects.
+* Karplusan Hound - fixed that it did damage everything.
+* Lich's Mastery - fixed pssible auto-win effects.
 * Teferi, Hero of Dominaria - fixed its untap trigger.
-* Wall of Deceit - Fixed not working "Turn face down" ability.
+* Wall of Deceit - fixed not working "Turn face down" ability.
 * Woodwraith Corrupter - fixed that it doesn't change target colors.
 
 ## ADDED CARDS
