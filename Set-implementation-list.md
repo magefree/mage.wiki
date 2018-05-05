@@ -1,4 +1,4 @@
-Set Name  |  # Cards | Not Implemented |
+Set Name  |  # Cards | # Missing |
 --- | --- | --- |
 **Odyssey Block**|||
 [Odyssey](https://github.com/magefree/mage/issues/4629) | 350 | 0 |
