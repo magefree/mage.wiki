@@ -11,3 +11,7 @@ Set Name  |  # Cards | # Missing |
 |||
 **Post-block sets** |||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
+
+
+
+[List_of_Magic:_The_Gathering_sets](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets)
