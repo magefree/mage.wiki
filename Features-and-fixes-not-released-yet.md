@@ -46,7 +46,8 @@
 * Dauntless Bodyguard - fixed not giving indestructible.
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
 * Karplusan Hound - fixed that it did damage everything.
-* Lich's Mastery - fixed pssible auto-win effects.
+* Lich's Mastery - fixed possible auto-win effects.
+* Summon the Pack - fixed that it gives black color to cards.
 * Teferi, Hero of Dominaria - fixed its untap trigger.
 * Wall of Deceit - fixed not working "Turn face down" ability.
 * Woodwraith Corrupter - fixed that it doesn't change target colors.
