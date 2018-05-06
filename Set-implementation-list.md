@@ -5,7 +5,7 @@ Set Name  |  # Cards | # Missing |
 [Torment](https://github.com/magefree/mage/issues/4860) | 143 | 8 
 [Judgment](https://github.com/magefree/mage/issues/4897) | 143 | 4 |
 **Onslaught Block** |||
-[Onslaught](https://github.com/magefree/mage/issues/4900) | 350 | 16 |
+[Onslaught](https://github.com/magefree/mage/issues/4900) | 350 | 14 |
 [Legions](https://github.com/magefree/mage/issues/4901) | 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) | 143 | 3 |
 |||
