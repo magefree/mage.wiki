@@ -37,6 +37,8 @@
 ### SET FIXES
 
 ### ABILITY FIXES
+* Fixed 8 cards with "becomes creature attached" effect that it adds colors instead replace it:
+* Affected cards: Awaken the Ancient, Corrupted Zendikon, Crusher Zendikon, Deep Freeze, Guardian Zendikon, Living Terrain, Vastwood Zendikon, Wind Zendikon;
 
 ### CARD FIXES
 
