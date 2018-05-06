@@ -33,6 +33,7 @@
 
 * Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
 * Fixed NPE in Riptide Replicator and Volraths Laboratory tokens
+* Fixed token ability (id handling) and token cardType (reset was not correctly done) handling (this fixed problems with copying Planeswalker with Helm of the Host).
 
 ### SET FIXES
 
