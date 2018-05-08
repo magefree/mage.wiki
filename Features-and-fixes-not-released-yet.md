@@ -45,6 +45,7 @@
 
 * Abundance - fixed reaveal handling and log messages (fixes #4892).
 * Dauntless Bodyguard - fixed not giving indestructible.
+* Grab The Reins - Fixed Sacrifice bug (fixes #4912).
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
 * Karplusan Hound - fixed that it did damage everything.
 * Lich's Mastery - fixed possible auto-win effects.
