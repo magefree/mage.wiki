@@ -8,6 +8,10 @@ Set Name  |  # Cards | # Missing |
 [Onslaught](https://github.com/magefree/mage/issues/4900) | 350 | 14 |
 [Legions](https://github.com/magefree/mage/issues/4901) | 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) | 143 | 3 |
+**Mirrodin Block**|||
+[Mirrodin](https://github.com/magefree/mage/issues/4917) | 306 | 5 |
+[Darksteel](https://github.com/magefree/mage/issues/4918) | 165 | 3 | 
+[Fifth Dawn](https://github.com/magefree/mage/issues/4919) | 165 | 2 |
 |||
 **Post-block sets** |||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
