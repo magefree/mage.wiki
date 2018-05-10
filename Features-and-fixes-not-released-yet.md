@@ -27,6 +27,7 @@
 * Fixed some tokens.
 
 ### Deck editor
+* Fixed deck import that can't recognize some cards with umlauts in name;
 
 ### Viewer
 
@@ -47,6 +48,7 @@
 ### CARD FIXES
 
 * Abundance - fixed reaveal handling and log messages (fixes #4892).
+* City in a Bottle - fixed that ability doesn't apply for some cards with umlauts in name;
 * Dauntless Bodyguard - fixed not giving indestructible.
 * Grab The Reins - Fixed Sacrifice bug (fixes #4912).
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
