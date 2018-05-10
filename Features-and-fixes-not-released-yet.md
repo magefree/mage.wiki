@@ -5,8 +5,8 @@
 ### User interface (UI)
 
 ### Images
- * Fixed card numbers in 7 old sets (added support to download it from scryfall);
- * Affected sets: Limited Edition Alpha (LEA), Unlimited Edition (2ED), Arabian Nights (ARN), Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), Fifth Edition (5ED)
+ * Fixed card numbers in 16 old sets (added support to download correct images from scryfall);
+ * Affected sets: Limited Edition Alpha (LEA), Unlimited Edition (2ED), Arabian Nights (ARN), Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), The Dark (DRK), Fallen Empires (FEM), Ice Age (ICE), Homelands (HML), Mirage (MIR), Visions (VIS), Weatherlight (WTH), Fifth Edition (5ED), Tempest (TMP), Stronghold (STH); 
 
 ### Deck editor
 
