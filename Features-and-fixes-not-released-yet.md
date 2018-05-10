@@ -38,6 +38,7 @@
 * Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
 * Fixed NPE in Riptide Replicator and Volraths Laboratory tokens
 * Fixed token ability (id handling) and token cardType (reset was not correctly done) handling (this fixed problems with copying Planeswalker with Helm of the Host).
+* Fixed that cast conditions of legendary sorceries were checked correctly if you cast a card owned by another player e.g. from exile (fixes #4921).
 
 ### SET FIXES
 
