@@ -7,7 +7,7 @@
 ### Images
  * Fixed card numbers in 7 old sets (added support to download it from scryfall);
  * Affected sets: Limited Edition Alpha (LEA), Unlimited Edition (2ED), Arabian Nights (ARN),
- * Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), Fifth Edition (5ED)
+  * Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), Fifth Edition (5ED)
 
 ### Deck editor
 
