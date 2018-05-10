@@ -11,7 +11,7 @@ Below you can found howto guides or developer's checklist.
  5. Prepare empty card stub:
     * Use the perl script (explained in the [getting started guide](https://github.com/magefree/mage/wiki/Developer-Getting-Started#perl))
 6. Add card's abilities:
-    * Use copy paste code from same card;
+    * Use copy paste code from similar card;
     * Change and setup that code to your cards, e.g. change filter or condition;
     * Use IDE code complete to hint correct class and method access (they all have same names as they describe on card. Example for flying ability: `this.addAbility(FlyingAbility.getInstance());`);
 7. All done, now time to test:
