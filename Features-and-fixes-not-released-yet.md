@@ -45,9 +45,6 @@
 ### ABILITY FIXES
 * Fixed 8 cards with "attached permanent becomes creature" effect that it adds colors instead replace it:
   * Affected cards: Awaken the Ancient, Corrupted Zendikon, Crusher Zendikon, Deep Freeze, Guardian Zendikon, Living Terrain, Vastwood Zendikon, Wind Zendikon;
-* Fixed 10 cards with "all permanents becomes creature" effect that it revoke colors instead doesn't change that;
-  * Affected cards: Jolrael, Empress of Beasts, Life // Death, Living Lands, Living Plane, Natural Affinity, Natural Emergence, Nature's Revolt, Rude Awakening,
-Sylvan Awakening, Thelonite Druid
 
 ### CARD FIXES
 
