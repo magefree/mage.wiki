@@ -52,6 +52,7 @@
 * City in a Bottle - fixed that ability doesn't apply for some cards with umlauts in name;
 * Dauntless Bodyguard - fixed not giving indestructible.
 * Grab The Reins - Fixed Sacrifice bug (fixes #4912).
+* Herald's Horn - Correctly reduces chosen type of controlled spells again after wrong change in last release as mentioned multiple times in #4895.
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
 * Karplusan Hound - fixed that it did damage everything.
 * Lich's Mastery - fixed possible auto-win effects.
