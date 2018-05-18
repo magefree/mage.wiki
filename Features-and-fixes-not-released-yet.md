@@ -11,6 +11,7 @@
 ### Deck editor
 
 ### Gameplay
+ * Added new deck types for constructed mode: Old School 93/94 (4 new variations), Modern without banned cards;
 
 ### Cards
  * Added tokens from Commander 2017 (C17) and Dominaria (DOM);
