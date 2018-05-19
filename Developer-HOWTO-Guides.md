@@ -73,7 +73,7 @@ where:
 3. Open new created branch by `checkout test-pull-request`;
 
 # Build your own release:
-If you want to build your own release (nightly build) and distribute it your friends then follow that:
+If you want to build your own release (nightly build) and distribute it to your friends then follow that:
 1. Install IDE and setup it to build xmage projects (see [Developer Getting Started](https://github.com/magefree/mage/wiki/Developer-Getting-Started));
 2. Build full source code for client and server by `clean install -DskipTests` maven command:
 ![build settings](http://i63.tinypic.com/11azqr4.png)
@@ -82,10 +82,11 @@ If you want to build your own release (nightly build) and distribute it your fri
 4. Download official release, run it, update all files, clean up it and prepare for re-release:
  * Delete folder `..xmage\java` (you can't distribute with client -- each OS used different java versions and must download it by launcher);
  * Open `installed.properties` file in launcher folder and remove line `java.version=...` (it's help launcher to download new java on startup);
+ * You can also edit line `xmage.version=1.4.29V4 (2018-05-01)` to change it to current versions -- it's help disable update notification about "new version available" on startup;
  * Delete all files and folders in `..xmage\mage-client\plugins\images` (if you want distribute your client with card images and icons then do not clean it);
  * Delete all files in `..xmage\mage-client\db` and in `..\xmage\mage-server\db` (it's help to re-create update cards data);
 5. Copy zip-files and unpack it to that release folder with file replacement:
   * `..\Mage.Client\target\mage-client.zip`;
   * `..\Mage.Server\target\mage-server.zip`;
-6. Zip all xmage folder and release that pack -- Other users must download it, unzip, run launcher, update java and start to play (do not use "update" again after java download -- it's will rewrite your files with official release;
+6. Zip all xmage folder and release that pack -- other users must download it, unzip, run launcher, update java and start to play (do not use "update" again after java download -- it's will rewrite your files with official release;
 7. Some versions is not fully compatible with current official servers and potential can cause bugs and freezes -- try to use it with new server.
