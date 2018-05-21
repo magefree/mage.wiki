@@ -16,6 +16,10 @@ Set Name  |  # Cards | # Missing |
 [Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) | 306 | 1 |
 [Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) | 165 | 0 | 
 [Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) | 165 | 0 |
+**Kamigawa Block**|||
+[Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) | 306 | 0 |
+[Guildpacta](https://github.com/magefree/mage/issues/4955) | 165 | 4 | 
+[Dissension](https://github.com/magefree/mage/issues/4954) | 180 | 12 |
 |||
 **Post-block sets** |||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
