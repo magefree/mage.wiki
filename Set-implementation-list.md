@@ -27,6 +27,10 @@ Set Name  |  # Cards | # Missing |
 [Planar Chaos](https://github.com/magefree/mage/issues/4957) | 165 | 2 | 
 [Future Sight] | 180 | ? |
 |||
+**Kaladesh Block** |||
+[Kaladesh](https://github.com/magefree/mage/issues/2473) | 264 | 0 |
+Aether Revolt | 184 | 0 | 
+|||
 **Post-block sets** |||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
 |||
@@ -35,9 +39,15 @@ Set Name  |  # Cards | # Missing |
 
 Set Name  |  # Cards | # Missing |
 --- | --- | --- |
+**Planechase** |||
+[Planechase](https://github.com/magefree/mage/issues/4704) | ? | ? |
 **Other sets** |||
 [Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | ? |
 
-
+# Non-DCI-sanctioned-tournament-play-legal sets
+--- | --- | --- |
+**Un-sets** |||
+[Unglued](https://github.com/magefree/mage/issues/4383) | 88 | ? |
+[Unstable](https://github.com/magefree/mage/issues/4233) | 268 | ? |
 
 [List_of_Magic:_The_Gathering_sets](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets)
