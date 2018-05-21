@@ -31,7 +31,7 @@ Set Name  |  # Cards | # Missing |
 Set Name  |  # Cards | # Missing |
 --- | --- | --- |
 **Other sets** |||
-[Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | 0 |
+[Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | ? |
 
 
 
