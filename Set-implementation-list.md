@@ -23,8 +23,6 @@ Set Name  |  # Cards | # Missing |
 [Guildpacta](https://github.com/magefree/mage/issues/4955) | 165 | 4 | 
 [Dissension](https://github.com/magefree/mage/issues/4954) | 180 | 12 |
 **Post-block sets** |||
-Set Name  |  # Cards | # Missing |
---- | --- | --- |
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
 |||
 
