@@ -34,7 +34,7 @@
 
 ### AI
 
-* Some improvment for AI mana usage (conditional or multiple mana producing sources).
+* Some improvment of AI mana usage handling (conditional or multiple mana producing sources).
 
 ### Other
 
