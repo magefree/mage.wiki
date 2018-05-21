@@ -52,7 +52,8 @@
 ### CARD FIXES
 
 * Abundance - fixed reaveal handling and log messages (fixes #4892).
-* City in a Bottle - fixed that ability doesn't apply for some cards with umlauts in name;
+* City in a Bottle - fixed that ability doesn't apply for some cards with umlauts in name.
+* Corrosive Ooze - Fixed handling of destroying of equipments.
 * Dauntless Bodyguard - fixed not giving indestructible.
 * Grab The Reins - Fixed Sacrifice bug (fixes #4912).
 * Herald's Horn - Correctly reduces chosen type of controlled spells again after wrong change in last release as mentioned multiple times in #4895.
