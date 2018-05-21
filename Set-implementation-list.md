@@ -22,6 +22,11 @@ Set Name  |  # Cards | # Missing |
 [Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) | 306 | 0 |
 [Guildpacta](https://github.com/magefree/mage/issues/4955) | 165 | 4 | 
 [Dissension](https://github.com/magefree/mage/issues/4954) | 180 | 12 |
+**Time Spiral Block** |||
+[Time Spiral](https://github.com/magefree/mage/issues/4956) | 422 | 9 |
+[Planar Chaos](https://github.com/magefree/mage/issues/4957) | 165 | 2 | 
+[Future Sight] | 180 | ? |
+|||
 **Post-block sets** |||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
 |||
