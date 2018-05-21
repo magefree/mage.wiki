@@ -34,6 +34,8 @@
 
 ### AI
 
+* Some improvment for AI mana usage (conditional or multiple mana producing sources).
+
 ### Other
 
 * Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
@@ -57,6 +59,7 @@
 * Hunting Wilds - fixed that it doesn't remove colors from forest on kicked.
 * Karplusan Hound - fixed that it did damage everything.
 * Lich's Mastery - fixed possible auto-win effects.
+* Starlit Sanctum - Fixed not working activated lose life ability.
 * Summon the Pack - fixed that it gives black color to cards.
 * Teferi, Hero of Dominaria - fixed its untap trigger.
 * Wall of Deceit - fixed not working "Turn face down" ability.
