@@ -45,9 +45,11 @@ Set Name  |  # Cards | # Missing |
 [Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | ? |
 
 # Non-DCI-sanctioned-tournament-play-legal sets
+Set Name  |  # Cards | # Missing |
 --- | --- | --- |
 **Un-sets** |||
 [Unglued](https://github.com/magefree/mage/issues/4383) | 88 | ? |
 [Unstable](https://github.com/magefree/mage/issues/4233) | 268 | ? |
+
 
 [List_of_Magic:_The_Gathering_sets](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets)
