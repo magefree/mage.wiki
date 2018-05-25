@@ -28,7 +28,9 @@
 * Fixed some tokens.
 
 ### Deck editor
+
 * Fixed deck import that can't recognize some cards with umlauts in name;
+* Fixed a bug that the card list could not be sorted by color text.
 
 ### Viewer
 
