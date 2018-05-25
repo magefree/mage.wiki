@@ -5,13 +5,13 @@
 ### User interface (UI)
 
 ### Images
- * Fixed card numbers in 16 old sets (added support to download correct images from scryfall);
- * Affected sets: Limited Edition Alpha (LEA), Unlimited Edition (2ED), Arabian Nights (ARN), Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), The Dark (DRK), Fallen Empires (FEM), Ice Age (ICE), Homelands (HML), Mirage (MIR), Visions (VIS), Weatherlight (WTH), Fifth Edition (5ED), Tempest (TMP), Stronghold (STH); 
+ * Fixed card numbers in 16 old sets (added support to download correct images from scryfall)
+ * Affected sets: Limited Edition Alpha (LEA), Unlimited Edition (2ED), Arabian Nights (ARN), Antiquities (ATQ), Revised Edition (3ED), Legends (LEG), The Dark (DRK), Fallen Empires (FEM), Ice Age (ICE), Homelands (HML), Mirage (MIR), Visions (VIS), Weatherlight (WTH), Fifth Edition (5ED), Tempest (TMP), Stronghold (STH)
 
 ### Deck editor
 
 ### Gameplay
- * Added new deck types for constructed mode: Old School 93/94 (4 new variations), Modern without banned cards;
+ * Added new deck types for constructed mode: Old School 93/94 (4 new variations) and Modern without banned cards
 
 ### Cards
  * Added tokens from Commander 2017 (C17) and Dominaria (DOM);
@@ -24,24 +24,24 @@
 
 ### Images
 
-* Fixed viewer's error on tokens show up (Mirage and other)
+* Fixed viewer's error with tokens not displaying (Mirage and other)
 * Fixed some tokens.
 
 ### Deck editor
 
-* Fixed deck import that can't recognize some cards with umlauts in name;
-* Fixed a bug that the card list could not be sorted by color text.
+* Fixed deck import that can't recognize some cards with umlauts in name
+* Fixed a bug that the card list could not be sorted by color text
 
 ### Viewer
 
 ### AI
 
-* Some improvment of AI mana usage handling (conditional or multiple mana producing sources).
+* Some improvments to the AI's mana handling (conditional or multiple mana producing sources).
 
 ### Other
 
-* Fixed a problem with the Wish cards of Judgement set where spell copies are wrongly exiled with the original spell.
-* Fixed NPE in Riptide Replicator and Volraths Laboratory tokens
+* Fixed a problem with the Wish cards of Judgement set where spell copies are incorrectly exiled with the original spell.
+* Fixed NPE in Riptide Replicator and Volrath's Laboratory tokens
 * Fixed token ability (id handling) and token cardType (reset was not correctly done) handling (this fixed problems with copying Planeswalker with Helm of the Host).
 * Fixed that cast conditions of legendary sorceries were checked correctly if you cast a card owned by another player e.g. from exile (fixes #4921).
 
