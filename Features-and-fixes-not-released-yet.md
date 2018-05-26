@@ -22,6 +22,9 @@
 ## FIXES ----------------------------
 
 ### User interface (UI)
+* Fixed the pre-tournament game lobby window not restoring column widths and order
+* Fixed the pre-tournament game lobby window not restoring the chat divider bar location
+* Under The Hood: Refactored how window dividers, filters, and column widths are saved and restored in general  
 
 ### Images
 
