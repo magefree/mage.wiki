@@ -25,7 +25,7 @@ Set Name  |  # Cards | # Missing |
 **Time Spiral Block** |||
 [Time Spiral](https://github.com/magefree/mage/issues/4956) | 422 | 9 |
 [Planar Chaos](https://github.com/magefree/mage/issues/4957) | 165 | 2 | 
-[Future Sight] | 180 | ? |
+[Future Sight](https://github.com/magefree/mage/issues/4958) | 180 | 0 |
 |||
 **Kaladesh Block** |||
 [Kaladesh](https://github.com/magefree/mage/issues/2473) | 264 | 0 |
