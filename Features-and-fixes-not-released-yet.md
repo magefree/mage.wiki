@@ -12,6 +12,7 @@
 
 ### Gameplay
  * Added new deck types for constructed mode: Old School 93/94 (4 new variations) and Modern without banned cards
+ * Planechase should be now available for Tournaments (as well as matches)
 
 ### Cards
  * Added tokens from Commander 2017 (C17) and Dominaria (DOM);
