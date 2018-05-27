@@ -1,3 +1,28 @@
+# Release 1.4.30V1 (2018-05-28)
+
+## FIXES
+
+### Other
+
+* Fixed colorless commanders not being able to use a single type of basic land (fixes #4973).
+* Fixed implementation of team-controlled effects.
+* Updated Adam Styborski's Pauper Cube.
+
+### CARD FIXES
+
+* Corrosive Ooze - Fixed a bug game breaking bug if it is in the deck.
+* Muldrotha, the Gravetide - Fixed a problem that the cast usage was checked by player instead by source (fixes #4969).
+
+## ADDED CARDS
+
+* Grothama All Devouring
+* Khorvath's Fury in Battlebond
+* Purging Scythe in Urza's Saga
+* Regna's Sanction in Battlebond
+* Runed Arch in Ice Age
+* Stolen Strategy in Battlebond
+* Thrilling Encore in Battlebond
+
 # Release 1.4.30V0 (2018-05-27)
 
 ## NEW FEATURES
