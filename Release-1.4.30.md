@@ -72,9 +72,9 @@
 
 ## ADDED CARDS
 
-*	Anti Magic Aura
+*	Anti Magic Aura in Fifth Edition and Legends
 *	Archfiend of Despair in Battlebond
-*	Archon of Valors Reach
+*	Archon of Valors Reach in Battlebond
 *	Arena Rector in Battlebond
 *	Aurora Champion in Battlebond
 *	Aven Warcraft in Judgment
@@ -88,14 +88,14 @@
 *	Bramble Sovereign in Battlebond
 *	Brightling in Battlebond
 *	Bring Down in Battlebond
-*	Bull Rush Bruiser
+*	Bull Rush Bruiser in Battlebond
 *	Cephalid Snitch in Torment
 *	Chakram Retriever in Battlebond
 *	Chakram Slinger in Battlebond
 *	Charging Binox in Battlebond
 *	Cheering Fanatic in Battlebond
 *	Clockwork Steed in Masters Edition II
-*	Death Mask Duplicant
+*	Death Mask Duplicant in Darksteel
 *	Decorated Champion in Battlebond
 *	Defensive Maneuvers in Onslaught
 *	Dwarven Lightsmith in Battlebond
@@ -115,14 +115,14 @@
 *	Inner Demon in Battlebond
 *	Ironclaw Curse in Homelands
 *	Jaded Response in Apocalypse
-*	Jiang Yanggu
+*	Jiang Yanggu in Global Series 1
 *	Jubilant Mascot in Battlebond
 *	Jungle Wayfinder in Battlebond
 *	Khorvath Brightflame in Battlebond
-*	Krav the Unredeemed
+*	Krav the Unredeemed in Battlebond
 *	Kyren Archive in Mercadian Masques
 *	Last One Standing in Battlebond
-*	Lava Field Overlord
+*	Lava Field Overlord in Battlebond
 *	Ley Weaver in Battlebond
 *	Lore Weaver in Battlebond
 *	Luxury Suite in Battlebond
@@ -131,17 +131,17 @@
 *	Mercadian Atlas in Mercadian Masques
 *	Mindblade Render in Battlebond
 *	Morphic Pool in Battlebond
-*	Mu Yanling
-*	Najeela the Blade Blossom
+*	Mu Yanling in Global Series 1
+*	Najeela the Blade Blossom in Battlebond
 *	Nihilistic Glee in Dissension
 *	Nimbus Champion in Battlebond
-*	Okaun Eye of Chaos
+*	Okaun, Eye of Chaos in Battlebond
 *	Out of Bounds in Battlebond
-*	Pir Imaginative Rascal
+*	Pir, Imaginative Rascal in Battlebond
 *	Pir's Whim in Battlebond
 *	Play of the Game in Battlebond
 *	Proud Mentor in Battlebond
-*	Regna the Redeemer
+*	Regna the Redeemer in Battlebond
 *	Relic Bind in Legends
 *	Rowan Kenrith in Battlebond
 *	Rushblade Commander in Battlebond
@@ -152,7 +152,7 @@
 *	Sickle Dancer in Battlebond
 *	Skystreamer in Battlebond
 *	Snapping Thragg in Onslaught
-*	Soaring Show Off
+*	Soaring Show Off in Battlebond
 *	Soulblade Corrupter in Battlebond
 *	Soulblade Renewer in Battlebond
 *	Spellseeker in Battlebond
@@ -164,7 +164,7 @@
 *	The Crowd Goes Wild in Battlebond
 *	Thrasher Brute in Battlebond
 *	Together Forever in Battlebond
-*	Toothy Imaginary Friend
+*	Toothy, Imaginary Friend in Battlebond
 *	Vampire Charmseeker in Battlebond
 *	Venomous Breath in Mercadian Masques
 *	Virtus the Veiled in Battlebond
@@ -172,5 +172,5 @@
 *	Wall of Dust in Legends
 *	Weight of Spires in Dissension
 *	Will Kenrith in Battlebond
-*	Zndrsplt Eye of Wisdom
+*	Zndrsplt, Eye of Wisdom in Battlebond
 *	Zndrsplt's Judgment in Battlebond
