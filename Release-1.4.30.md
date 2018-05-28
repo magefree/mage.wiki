@@ -15,7 +15,7 @@
 
 ## ADDED CARDS
 
-* Grothama All Devouring
+* Grothama, All-Devouring in Battlebond
 * Khorvath's Fury in Battlebond
 * Purging Scythe in Urza's Saga
 * Regna's Sanction in Battlebond
