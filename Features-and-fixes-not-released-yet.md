@@ -34,6 +34,8 @@
 
 ### CARD FIXES
 
+ * Chrome Mox - Fixed wrong netMana handling, that produced too much mana.
+
 ## ADDED CARDS
 
 
