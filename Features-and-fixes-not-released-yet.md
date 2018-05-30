@@ -29,6 +29,7 @@
 ### Other
 
 * Fixed effects that use opponents' life loss, including Rakdos, Lord of Riots and Neheb the Eternal.
+* Fixed a problem with Dash not giving Haste to the creature beginning with the second use of Dash (fixes #4985).
 
 ### SET FIXES
 
