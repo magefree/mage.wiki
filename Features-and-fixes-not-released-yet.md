@@ -10,6 +10,8 @@
 
 ### Gameplay
 
+* Updated Duel Commander banlist.
+
 ### Cards
 
 ### Other
@@ -33,17 +35,23 @@
 
 ### SET FIXES
 
+* Fixed some Battlebond rarities.
+
 ### ABILITY FIXES
 
 ### CARD FIXES
 
 * Angel of Glory's Rise - Fixed it did not bringing back Humans.
 * Chrome Mox - Fixed wrong netMana handling, that produced too much mana.
+* Kederekt Parasite- Fixed dealing damage unconditionally.
 * Matter Reshaper - Fixed not working
 * Obzedat, Ghost Council - fixed not gaining haste when it comes back.
+* Pir, Imaginative Rascal - Fixed counter replacement effects with Doubling Season.
 * Sakura-Tribe Scout - Fixed it did only allowing basic lands.
 * The Ur-Dragon - fixed only allowing lands to be put into play.
+* Time of Ice - Fixed not keeping things tapped.
 * Will Kenrith - Fixed first ability duration and second ability not working.
+
 
 ## ADDED CARDS
 
