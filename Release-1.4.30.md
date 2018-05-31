@@ -1,3 +1,64 @@
+# Release 1.4.30V2 (2018-05-31)
+
+## NEW FEATURES
+
+### Gameplay
+
+* Updated Duel Commander banlist.
+
+## FIXES 
+
+### Other
+
+* Fixed effects that use opponents' life loss, including Rakdos, Lord of Riots and Neheb the Eternal.
+* Fixed a problem with Dash not giving Haste to the creature beginning with the second use of Dash (fixes #4985).
+
+### SET FIXES
+
+* Fixed some Battlebond rarities.
+
+### CARD FIXES
+
+* Angel of Glory's Rise - Fixed it did not bringing back Humans.
+* Chrome Mox - Fixed wrong netMana handling, that produced too much mana.
+* Kederekt Parasite- Fixed dealing damage unconditionally.
+* Kheru Mind Eater - Fixed that it did reveal the card it exiled (fixes #4974).
+* Matter Reshaper - Fixed not working
+* Obzedat, Ghost Council - fixed not gaining haste when it comes back.
+* Pir, Imaginative Rascal - Fixed counter replacement effects with Doubling Season.
+* Sakura-Tribe Scout - Fixed it did only allowing basic lands.
+* The Ur-Dragon - fixed only allowing lands to be put into play.
+* Time of Ice - Fixed not keeping things tapped.
+* Will Kenrith - Fixed first ability duration and second ability not working.
+
+
+## ADDED CARDS
+
+* Arcane Artisan in Battlebond
+* Catalyst Elemental in Core Set 2019
+* Combo Attack in Battlebond
+* Daybreak Chaplain in Core Set 2019
+* Dwarven Priest in Core Set 2019
+* Dwindle in Core Set 2019
+* Frilled Sea Serpent in Core Set 2019
+* Fumble in Battlebond
+* Gearsmith Prodigy in Core Set 2019
+* Goblin Instigator in Core Set 2019
+* Goblin Motivator in Core Set 2019
+* Hostile Minotaur in Core Set 2019
+* Knight of the Tusk in Core Set 2019
+* Knight's Pledge in Core Set 2019
+* Loxodon Line Breaker in Core Set 2019
+* Onakke Ogre in Core Set 2019
+* Revitalize in Core Set 2019
+* Rustwing Falcon in Core Set 2019
+* Scholar of Stars in Core Set 2019
+* Trusty Packbeast in Core Set 2019
+* Uncomfortable Chill in Core Set 2019
+* Victory Chimes in Battlebond
+* Virtus's Maneuver in Battlebond
+* Warping Wurm in Mirage
+
 # Release 1.4.30V1 (2018-05-28)
 
 ## FIXES
