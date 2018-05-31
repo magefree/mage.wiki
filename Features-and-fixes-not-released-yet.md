@@ -44,6 +44,7 @@
 * Angel of Glory's Rise - Fixed it did not bringing back Humans.
 * Chrome Mox - Fixed wrong netMana handling, that produced too much mana.
 * Kederekt Parasite- Fixed dealing damage unconditionally.
+* Kheru Mind Eater - Fixed that it did reveal the card it exiled (fixes #4974).
 * Matter Reshaper - Fixed not working
 * Obzedat, Ghost Council - fixed not gaining haste when it comes back.
 * Pir, Imaginative Rascal - Fixed counter replacement effects with Doubling Season.
