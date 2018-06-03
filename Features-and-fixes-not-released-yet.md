@@ -40,7 +40,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
-
+* Charmed Griffin - Fixed that the cards did not come under control of the choosing player instead always under control of the controller of Charmed Griffin.
 * Driven // Despair - Fixed giving abilities to all permanents and not just creatures.
 * Gideon Jura - Fixed a problem of Gideon Jura's +2 ability not forcing to attack the planeswalker.
 * Grafted Exoskeleton - Fixed that if it left the battlefield it doesn't sacrifice its creature (fixes #4997).
