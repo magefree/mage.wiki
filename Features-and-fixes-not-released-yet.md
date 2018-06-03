@@ -38,6 +38,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Gideon Jura - Fixed a problem of Gideon Jura's +2 ability not forcing to attack the planeswalker.
+
 ## ADDED CARDS
 
 
