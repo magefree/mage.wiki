@@ -31,6 +31,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Fixed some problems with mana effects (e.g. Gemstone Cavern, River of Tears).
+
 ### SET FIXES
 
 
