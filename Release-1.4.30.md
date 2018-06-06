@@ -1,3 +1,72 @@
+# Release 1.4.30V3 (2018-06-06)
+
+## FIXES 
+
+### Other
+
+* Fixed some problems with mana effects (e.g. Gemstone Cavern, River of Tears).
+* Added some logic to prevent targeting problems (maybe it helps).
+
+### ABILITY FIXES
+
+* Fixed a possible exception of ComboAttack.
+
+### CARD FIXES
+
+* Charmed Griffin - Fixed that the cards did not come under control of the choosing player instead always under control of the controller of Charmed Griffin.
+* Driven // Despair - Fixed giving abilities to all permanents and not just creatures.
+* Generous Patron - Fixed that it did not trigger.
+* Gideon Jura - Fixed a problem of Gideon Jura's +2 ability not forcing to attack the planeswalker.
+* Grafted Exoskeleton - Fixed that if it left the battlefield it doesn't sacrifice its creature (fixes #4997).
+* Llanowar Scout - Fixed that it did only allowing basic lands (fixes #5011) .
+* Undying Flames - Fixed that it did not exiling cards.
+
+## ADDED CARDS
+
+* Apex of Power in Core Set 2019
+* Assembly Hall in Mercadian Masques
+* Barbed Foliage in Mirage
+* Battle Cry in Ice Age
+* Bazaar of Wonders in Mirage
+* Blizzard in Ice Age
+* Brine Seer in Urza's Destiny
+* Chameleon Blur in Time Spiral
+* Chariot of the Sun in Mirage
+* Cinder Crawler in Exodus
+* Cinder Seer in Urza's Destiny
+* Desperate Research in Invasion
+* Dreams of the Dead in Masters Edition II
+* Durkwood Tracker in Time Spiral
+* Endemic Plague in Onslaught
+* Ferocity in Mercadian Masques
+* Floodgate in Mirage
+* Fungus Elemental in Weatherlight
+* Gorm the Great in Battlebond
+* Ivy Seer in Urza's Destiny
+* Jasmine Seer in Urza's Destiny
+* Juju Bubble in Visions
+* Krovikan Elementalist in Ice Age
+* Megatherium in Mercadian Masques
+* Metathran Aerostat in Invasion
+* Misers Cage
+* Mountain Titan in Ice Age
+* Nightshade Seer in Urza's Destiny
+* Petrified Wood Kin
+* Pyric Salamander in Mirage
+* Ravenous Vampire in Mirage
+* Salvager of Secrets in Core Set 2019
+* Scent of Brine in Urza's Destiny
+* Scent of Cinder in Media Inserts
+* Scent of Ivy in Urza's Destiny
+* Scent of Nightshade in Urza's Destiny
+* Shimmering Efreet in Visions
+* Skyscanner in Core Set 2019
+* Sovereign's Bite in Core Set 2019
+* Spiritual Sanctuary in Legends
+* Wall of Mist in Core Set 2019
+* Well Laid Plans
+* Whalebone Glider in Ice Age
+
 # Release 1.4.30V2 (2018-05-31)
 
 ## NEW FEATURES
