@@ -36,6 +36,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### SET FIXES
 
+* Elvish Visionary - Fixed rarity for Duel Decks: Nissa vs. Ob Nixilis.
 
 ### ABILITY FIXES
 
