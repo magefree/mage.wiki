@@ -31,6 +31,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Fixed that commanders of players were not removed if a player left a game. 
+* Fixed a problem that continuous effects of objects of players that left the game were not removed immediately.
 
 ### SET FIXES
 
