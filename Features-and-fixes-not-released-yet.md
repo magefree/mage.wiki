@@ -41,6 +41,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Pir's Whim - Fixed a bug that prevented it from working correctly.
+* Sasaya's Essence - Fixed not correctly working mana production. 
 * Virtuss Maneuver - Fixed a bug that prevented it from working correctly.
 
 
