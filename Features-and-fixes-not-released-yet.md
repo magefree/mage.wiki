@@ -32,6 +32,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Fixed a problem that tapped for mana event was sent twice (fixes problem of 2 created spirits for Forbidden Orchard).
+
 ### SET FIXES
 
 
