@@ -42,6 +42,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Reyhan, Last of the Abzan - Fixed that the triggered ability did not only work for controlled creatures.
 * Topple - Fixed filter handling that modified staticFilters.
 
 ## ADDED CARDS
