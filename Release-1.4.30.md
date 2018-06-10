@@ -1,3 +1,63 @@
+# Release 1.4.30V4 (2018-06-10)
+
+## FIXES
+
+### User interface (UI)
+
+* Updated the default US server link.
+
+### Other
+
+* Fixed that commanders of players were not removed if a player left a game. 
+* Fixed a problem that continuous effects of objects of players that left the game were not removed immediately.
+* Fixed implementation of triggered abilities that target based on a damaged player.
+
+### SET FIXES
+
+* Elvish Visionary - Fixed rarity for Duel Decks: Nissa vs. Ob Nixilis.
+
+### CARD FIXES
+
+* Board the Weatherlight - Fixed that the cards left were not returned in random order.
+* Frenetic Sliver -Fixed its ability causing coin flips when its source isn't on the battlefield.
+* Pir's Whim - Fixed a bug that prevented it from working correctly.
+* Sasaya's Essence - Fixed not correctly working mana production. 
+* Virtuss Maneuver - Fixed a bug that prevented it from working correctly.
+
+## ADDED CARDS
+
+* Aggressive Instinct in Global Series: Jiang Yanggu & Mu Yanling
+* Ancestor Dragon in Global Series: Jiang Yanggu & Mu Yanling
+* Armored Whirl Turtle in Global Series: Jiang Yanggu & Mu Yanling
+* Bogardan Phoenix in Visions
+* Breath of Fire in Global Series: Jiang Yanggu & Mu Yanling
+* Cleansing Screech in Global Series: Jiang Yanggu & Mu Yanling
+* Colorful Feiyi Sparrow in Global Series: Jiang Yanggu & Mu Yanling
+* Confidence From Strength
+* Dragon's Presence in Global Series: Jiang Yanggu & Mu Yanling
+* Drown In Shapelessness
+* Earth Origin Yak
+* Earthshaking Si in Global Series: Jiang Yanggu & Mu Yanling
+* Extravagant Spirit in Mercadian Masques
+* Feiyi Snake in Global Series: Jiang Yanggu & Mu Yanling
+* Ferocious Zheng in Global Series: Jiang Yanggu & Mu Yanling
+* Fire Omen Crane
+* Hardened Scale Armor
+* Heavenly Qilin in Global Series: Jiang Yanggu & Mu Yanling
+* Journey for the Elixir in Global Series: Jiang Yanggu & Mu Yanling
+* Leopard Spotted Jiao
+* Marble Priest in Legends
+* Moon Eating Dog
+* Nine Tail White Fox
+* Purple Crystal Crab
+* Qilin's Blessing in Global Series: Jiang Yanggu & Mu Yanling
+* Reckless Pangolin in Global Series: Jiang Yanggu & Mu Yanling
+* Rhythmic Water Vortex in Global Series: Jiang Yanggu & Mu Yanling
+* Sacred White Deer in Global Series: Jiang Yanggu & Mu Yanling
+* Screeching Phoenix in Global Series: Jiang Yanggu & Mu Yanling
+* Stormcloud Spirit in Global Series: Jiang Yanggu & Mu Yanling
+* Vivid Flying Fish in Global Series: Jiang Yanggu & Mu Yanling
+
 # Release 1.4.30V3 (2018-06-06)
 
 ## FIXES 
