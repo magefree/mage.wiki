@@ -42,6 +42,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Gorm the Great -  Fixed Gorm requiring a blocker from another player if both players are attacked at once and the first player can't fulfill the block requirement (#5025)
 * Reyhan, Last of the Abzan - Fixed that the triggered ability did not only work for controlled creatures.
 * Topple - Fixed filter handling that modified staticFilters.
 
