@@ -11,11 +11,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Deck editor
 
 ### Gameplay
- * Added new set "Core Set 2019";
- * Added new set "Commander Anthology Volume II";
  * Added new game cube "MTGO Vintage Cube June 2018";
 
 ### Cards
+ * Added new set "Core Set 2019";
+ * Added new set "Commander Anthology Volume II";
 
 ### Other
 
