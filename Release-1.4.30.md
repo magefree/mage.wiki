@@ -1,5 +1,179 @@
 # Release 1.4.30V5 (2018-06-21)
 
+## NEW FEATURES
+
+### Gameplay
+ * Added new game cube "MTGO Vintage Cube June 2018";
+
+### Cards
+ * Added new set "Core Set 2019";
+ * Added new set "Commander Anthology Volume II";
+
+## FIXES
+
+### Other
+
+* Fixed a problem that tapped for mana event was sent twice (fixes problem of 2 created spirits for Forbidden Orchard).
+* Fixed some problems with available mana calculation.
+
+### CARD FIXES
+
+* Gorm the Great -  Fixed Gorm requiring a blocker from another player if both players are attacked at once and the first player can't fulfill the block requirement (#5025)
+* Reyhan, Last of the Abzan - Fixed that the triggered ability did not only work for controlled creatures.
+* Topple - Fixed filter handling that modified staticFilters.
+* Some exceptions that could happen for various cards.
+
+## ADDED CARDS
+
+*	Abnormal Endurance in Core Set 2019
+*	Aerial Engineer in Core Set 2019
+*	Aggressive Mammoth in Core Set 2019
+*	Ajani Adversary of Tyrants
+*	Ajani Wise Counselor
+*	Ajani's Influence in Core Set 2019
+*	Ajani's Last Stand in Core Set 2019
+*	Ajani's Welcome in Core Set 2019
+*	Alpine Moon in Core Set 2019
+*	Amulet of Safekeeping in Core Set 2019
+*	Angel of the Dawn in Core Set 2019
+*	Arcades the Strategist
+*	Arisen Gorgon in Core Set 2019
+*	Aven Wind Mage in Core Set 2019
+*	Aviation Pioneer in Core Set 2019
+*	Barbarian Bully in Judgment
+*	Barishi in Weatherlight
+*	Blood Divination in Core Set 2019
+*	Bogstomper in Core Set 2019
+*	Bone Dragon in Core Set 2019
+*	Brawl Bash Ogre
+*	Bristling Boar in Core Set 2019
+*	Cavalry Drillmaster in Core Set 2019
+*	Chaos Wand in Core Set 2019
+*	Chromium the Mutable
+*	Cleansing Nova in Core Set 2019
+*	Colossal Majesty in Core Set 2019
+*	Commando Raid in Onslaught
+*	Court Cleric in Core Set 2019
+*	Dark Dweller Oracle
+*	Declare Dominance in Core Set 2019
+*	Demanding Dragon in Core Set 2019
+*	Demon of Catastrophes in Core Set 2019
+*	Departed Deckhand in Core Set 2019
+*	Desecrated Tomb in Core Set 2019
+*	Diamond Mare in Core Set 2019
+*	Dismissive Pyromancer in Core Set 2019
+*	Draconic Disciple in Core Set 2019
+*	Dragon's Hoard in Core Set 2019
+*	Dryad Greenseeker in Core Set 2019
+*	Elvish Clancaller in Core Set 2019
+*	Elvish Rejuvenator in Core Set 2019
+*	Epicure of Blood in Core Set 2019
+*	Essence Leak in Invasion
+*	Exclusion Mage in Core Set 2019
+*	Fell Specter in Core Set 2019
+*	Fiery Finish in Core Set 2019
+*	Fountain of Renewal in Core Set 2019
+*	Gearsmith Guardian in Core Set 2019
+*	Ghastbark Twins in Core Set 2019
+*	Gigantosaurus in Core Set 2019
+*	Goblin Trashmaster in Core Set 2019
+*	Goreclaw Terror of Qal Sisma
+*	Gravewaker in Core Set 2019
+*	Graveyard Marshal in Core Set 2019
+*	Havoc Devils in Core Set 2019
+*	Herald of Faith in Core Set 2019
+*	Heroic Reinforcements in Core Set 2019
+*	Hieromancer's Cage in Core Set 2019
+*	Hungering Hydra in Core Set 2019
+*	Infernal Reckoning in Core Set 2019
+*	Isareth the Awakener in Core Set 2019
+*	Isolate in Core Set 2019
+*	Kargan Dragonrider in Core Set 2019
+*	Lathliss Dragon Queen
+*	Lena Selfless Champion
+*	Leonin Vanguard in Core Set 2019
+*	Leonin Warleader in Core Set 2019
+*	Lich's Caress in Core Set 2019
+*	Lightning Mare in Core Set 2019
+*	Liliana the Necromancer
+*	Liliana Untouched By Death
+*	Liliana's Contract in Core Set 2019
+*	Liliana's Spoils in Core Set 2019
+*	Loafing Giant in Invasion
+*	Lure of Prey in Mirage
+*	Marauder's Axe in Core Set 2019
+*	Meteor Golem in Core Set 2019
+*	Militia Bugler in Core Set 2019
+*	Mirror Image in Core Set 2019
+*	Mistcaller in Core Set 2019
+*	Mystic Archaeologist in Core Set 2019
+*	Nexus of Fate in Core Set 2019
+*	Nicol Bolas the Arisen
+*	Nicol Bolas the Ravager
+*	Nightmare's Thirst in Core Set 2019
+*	Novice Knight in Core Set 2019
+*	One With the Machine
+*	Open the Graves in Core Set 2019
+*	Palladia Mors the Ruiner
+*	Patient Rebuilding in Core Set 2019
+*	Pillar Tombs of Aku in Visions
+*	Plague Mare in Core Set 2019
+*	Pledge of Loyalty in Invasion
+*	Poison Tip Archer
+*	Prodigious Growth in Core Set 2019
+*	Psychic Symbiont in Core Set 2019
+*	Regal Bloodlord in Core Set 2019
+*	Remorseful Cleric in Core Set 2019
+*	Resplendent Angel in Core Set 2019
+*	Riddlemaster Sphinx in Core Set 2019
+*	Root Snare in Core Set 2019
+*	Runic Armasaur in Core Set 2019
+*	Sai Master Thopterist
+*	Samite Alchemist in Homelands
+*	Saproling Infestation in Invasion
+*	Sarkhan Dragonsoul
+*	Sarkhan Fireblood
+*	Sarkhan's Dragonfire in Core Set 2019
+*	Sarkhan's Unsealing in Core Set 2019
+*	Sarkhan's Whelp in Core Set 2019
+*	Satyr Enchanter in Core Set 2019
+*	Searing Rays in Invasion
+*	Serra's Guardian in Core Set 2019
+*	Shield Mare in Core Set 2019
+*	Siegebreaker Giant in Core Set 2019
+*	Sigiled Sword of Valeron in Core Set 2019
+*	Silverbeak Griffin in Core Set 2019
+*	Skalla Wolf in Core Set 2019
+*	Skeleton Archer in Core Set 2019
+*	Skilled Animator in Core Set 2019
+*	Skyrider Patrol in Core Set 2019
+*	Sparktongue Dragon in Core Set 2019
+*	Spit Flame in Core Set 2019
+*	Star Crowned Stag
+*	Stitcher's Supplier in Core Set 2019
+*	Stormscale Anarch in Dissension
+*	Strangling Spores in Core Set 2019
+*	Supreme Phantom in Core Set 2019
+*	Surge Mare in Core Set 2019
+*	Suspicious Bookcase in Core Set 2019
+*	Take Vengeance in Core Set 2019
+*	Tezzeret Cruel Machinist
+*	Tezzeret's Gatebreaker in Core Set 2019
+*	Tezzeret's Strider in Core Set 2019
+*	Thud in Core Set 2019
+*	Two Headed Zombie
+*	Ursine Champion in Core Set 2019
+*	Vaevictis Asmadi the Dire
+*	Valiant Knight in Core Set 2019
+*	Vampire Sovereign in Core Set 2019
+*	Viashino Pyromancer in Core Set 2019
+*	Vigilant Baloth in Core Set 2019
+*	Vine Mare in Core Set 2019
+*	Vivien of the Arkbow in Core Set 2019
+*	Vivien Reid in Core Set 2019
+*	Vivien's Invocation in Core Set 2019
+*	Vivien's Jaguar in Core Set 2019
+*	Volley Veteran in Core Set 2019
 
 # Release 1.4.30V4 (2018-06-10)
 
