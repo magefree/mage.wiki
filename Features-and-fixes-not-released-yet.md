@@ -7,6 +7,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+ * Added localized card images download from [scryfall](https://scryfall.com/) source;
 
 ### Deck editor
 
