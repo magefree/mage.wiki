@@ -32,6 +32,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Some rework/fixes/optimizations of calculation of available mana.
+
 ### SET FIXES
 
 
@@ -39,6 +41,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### CARD FIXES
+
+* Sunbirds Invocation - use standard method card card moving (could cause exceptions).
+* The Ur-Dragon - Reworked triggered ability (could cause exceptions).
 
 ## ADDED CARDS
 
