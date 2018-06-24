@@ -1,5 +1,29 @@
 # Release 1.4.30V6 (2018-06-24)
 
+## NEW FEATURES
+
+### Images
+
+ * Added localized card images download from [scryfall](https://scryfall.com/) source;
+
+## FIXES
+
+### User interface (UI)
+
+ * Improved images download dialog with more info about sources and modes;
+
+### Other
+
+* Some rework/fixes/optimizations of calculation of available mana.
+
+### CARD FIXES
+
+* Sunbirds Invocation - use standard method card card moving (could cause exceptions).
+* The Ur-Dragon - Reworked triggered ability (could cause exceptions).
+
+## ADDED CARDS
+
+
 
 # Release 1.4.30V5 (2018-06-21)
 
