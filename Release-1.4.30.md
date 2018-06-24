@@ -26,7 +26,7 @@
 * Aegis of the Heavens in Core Set 2019
 * Aether Tunnel in Core Set 2019
 * Aethershield Artificer in Core Set 2019
-* * Arcane Encyclopedia in Core Set 2019
+* Arcane Encyclopedia in Core Set 2019
 * Delirium in Mirage
 * Detection Tower in Core Set 2019
 * Doublecast in Core Set 2019
