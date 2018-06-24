@@ -5,6 +5,7 @@
 ### Images
 
  * Added localized card images download from [scryfall](https://scryfall.com/) source;
+ * Added custom download mode for list of images (example: [#5029](https://github.com/magefree/mage/issues/5029));
 
 ## FIXES
 
