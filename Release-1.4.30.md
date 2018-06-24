@@ -23,7 +23,36 @@
 
 ## ADDED CARDS
 
-
+* Aegis of the Heavens in Core Set 2019
+* Aether Tunnel in Core Set 2019
+* Aethershield Artificer in Core Set 2019
+* * Arcane Encyclopedia in Core Set 2019
+* Delirium in Mirage
+* Detection Tower in Core Set 2019
+* Doublecast in Core Set 2019
+* Druid of Horns in Core Set 2019
+* Dwarven Sea Clan in Homelands
+* Fraying Omnipotence in Core Set 2019
+* Gallant Cavalry in Core Set 2019
+* Greenwood Sentinel in Core Set 2019
+* Grim Feast in Mirage
+* Heart Wolf in Homelands
+* Hired Blade in Core Set 2019
+* Inferno Hellion in Core Set 2019
+* Mirror Golem in Mirrodin
+* Mourner's Shield in Mirrodin
+* Neurok Transmuter in Darksteel
+* Prophecy in Homelands
+* Psychic Corrosion in Core Set 2019
+* Ravenous Harpy in Core Set 2019
+* Rhox Oracle in Core Set 2019
+* Rysorian Badger in Homelands
+* Suncleanser in Core Set 2019
+* Talons of Wildwood in Core Set 2019
+* Tezzeret Artifice Master
+* Thorn Lieutenant in Core Set 2019
+* Transmogrifying Wand in Core Set 2019
+* Vampire Neonate in Core Set 2019
 
 # Release 1.4.30V5 (2018-06-21)
 
