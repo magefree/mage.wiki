@@ -7,7 +7,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
- * Added localized card images download from [scryfall](https://scryfall.com/) source;
 
 ### Deck editor
 
@@ -20,7 +19,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## FIXES ----------------------------
 
 ### User interface (UI)
- * Improved images download dialog with more info about sources and modes;
 
 ### Images
 
@@ -32,7 +30,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
-* Some rework/fixes/optimizations of calculation of available mana.
 
 ### SET FIXES
 
@@ -42,8 +39,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
-* Sunbirds Invocation - use standard method card card moving (could cause exceptions).
-* The Ur-Dragon - Reworked triggered ability (could cause exceptions).
 
 ## ADDED CARDS
 
