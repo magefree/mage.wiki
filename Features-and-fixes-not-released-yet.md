@@ -21,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+ * Fixed svg symbols download from scryfall (#5135);
 
 ### Deck editor
 
