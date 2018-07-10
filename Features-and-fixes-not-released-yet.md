@@ -22,6 +22,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Images
  * Fixed svg symbols download from scryfall (#5135);
+ * Fixed card numbers (wrong images download from scryfall) in 2 old sets:
+  * POR - Portal;
+  * P02 - Portal Second Age.
 
 ### Deck editor
 
