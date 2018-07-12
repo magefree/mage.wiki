@@ -9,8 +9,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Images
 
 ### Deck editor
+  * New Mana Distribution graphic display in the 'M' Button (the 'Mana Analyser') in Deck Editor
 
 ### Gameplay
+  * Fixed the constant dialog boxes of 'Choose replacement effect to resolve first' which occurred when two of your replacement effects were identical (such as controlling two Mana Reflections)
 
 ### Cards
 
