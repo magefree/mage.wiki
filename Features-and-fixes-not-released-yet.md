@@ -17,7 +17,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Gameplay
   * Fixed the constant dialog boxes of 'Choose replacement effect to resolve first' which occurred when two of your replacement effects were identical (such as controlling two Mana Reflections)
   * Allow activating equip ability
-  * Checking for mutliple identical replacement effects and only ask players then if there are different ones
 
 ### Cards
 
@@ -33,7 +32,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fixed card numbers (wrong images download from scryfall) in 2 old sets:
    * POR - Portal;
    * P02 - Portal Second Age.
- * Images: added localized card images download from scryfall source;
+ * Added localized card images download from scryfall source
 
 ### Deck editor
 
@@ -45,31 +44,27 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### SET FIXES
- * Fix M19 - Basic lands now generated with the proper odds.
- * Fix M19 taplands appearance ratio
+ * Fix M19 - Basic lands vs Taplands now generated with the proper odds for packs
  * Fix 1 on 1 Brawl life total
 
-
 ### ABILITY FIXES
-
 
 ### CARD FIXES
 
  * Fix power/toughness for Dark-Dweller Oracle
  * Fix Ajani Adversary of Tyrants +1
- * Fix Ajani, Adversary of Tyrants emblem not triggereding (fixes #5115)
+ * Fix Ajani, Adversary of Tyrants emblem not triggering (fixes #5115)
  * Fix Alpine Moon causing a rollback
  * Fix Archon of Valor's Reach not working for Planeswalkers
  * Fix Area of Influence
  * Fix Brine Shaman
- * Fix Capitalization
  * Fix Chaos Wand
  * Fix Council's Judgment choice ambiguity
  * Fix Departed Deckand p/t
  * Fix Fell Specter not having power or toughness (fixes #5052)
  * Fix Heat Stroke
  * Fix Jace, the Living Guildpact not having a third ability
- * Fix Mindlade Render not triggering
+ * Fix Mindblade Render not triggering
  * Fix Nightmare's Thirst giving +X/+X instead of -X/-X (fixes #5050)
  * Fix Novice Knight not working correctly
  * Fix One with the Machine counting all permanents and not just artifacts
@@ -103,8 +98,6 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fix Herald of Faith (life gain from 1 to 2)
  * Fix Revitalize life gaining, 3 instead of 4.
  * Fix Sinbirds Invocation - use standard method card card moving.
- * Performance fix - ManaOptions #5023
- * Performance fix - Some rework/fixes/optimizations of calculation of available mana.
  * Fix The Ur-Dragon - Reworked triggered ability.
  * Fix to ungendered wording
  * Fix Dragon Egg's subtypes
@@ -112,6 +105,8 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fix Steamflogger Boss's text, Fix its filter
  * Fix how Standard and Brawl share legality
  * Fix isActivePlayer where possible, some minor text fixes
+ * Performance fix - ManaOptions #5023
+ * Performance fix - Some rework/fixes/optimizations of calculation of available mana.
 
 ## ADDED CARDS
 
