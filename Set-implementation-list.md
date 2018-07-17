@@ -3,7 +3,7 @@
 # Base/core set editions
 Set Name  |  # Cards | # Missing |
 --- | --- | --- |
-[Core Set 2019](https://github.com/magefree/mage/issues/4987) | 280 | ? |
+[Core Set 2019](https://github.com/magefree/mage/issues/4987) | 280 | 0 |
 
 # Expansion sets
 
