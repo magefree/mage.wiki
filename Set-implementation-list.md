@@ -19,7 +19,7 @@ Set Name  |  # Cards | # Missing |
 [Scourge](https://github.com/magefree/mage/issues/4902) | 143 | 3 |
 **Mirrodin Block**|||
 [Mirrodin](https://github.com/magefree/mage/issues/4917) | 306 | 5 |
-[Darksteel](https://github.com/magefree/mage/issues/4918) | 165 | 2 | 
+[Darksteel](https://github.com/magefree/mage/issues/4918) | 165 | 0 | 
 [Fifth Dawn](https://github.com/magefree/mage/issues/4919) | 165 | 2 |
 **Kamigawa Block**|||
 [Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) | 306 | 1 |
