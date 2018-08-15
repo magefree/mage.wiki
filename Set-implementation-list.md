@@ -11,8 +11,8 @@ Set Name  |  # Cards | # Missing |
 --- | --- | --- |
 **Invasion Block**|||
 [Invasion](https://github.com/magefree/mage/issues/5224) | 350 | 9 |
-[Planeshift](https://github.com/magefree/mage/issues/???) | 143 | ? | 
-[Apocalypse](https://github.com/magefree/mage/issues/???) | 143 | ? |
+[Planeshift](https://github.com/magefree/mage/issues/5227) | 143 | 5 | 
+[Apocalypse](https://github.com/magefree/mage/issues/5228) | 143 | 8 |
 **Odyssey Block**|||
 [Odyssey](https://github.com/magefree/mage/issues/4629) | 350 | 0 |
 [Torment](https://github.com/magefree/mage/issues/4860) | 143 | 8 
