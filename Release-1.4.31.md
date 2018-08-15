@@ -2,8 +2,14 @@
 
 ## NEW FEATURES
 
+### Supported Sets
+
 * Added new set Commander 2018 (307 cards)
 * Added new set Star Wars Expansion (68 cards)
+
+### User Interface
+
+* You can join and watch tables from the list of tables also by double clicking in the line instad of only using the action button.
 
 ## FIXES
 
