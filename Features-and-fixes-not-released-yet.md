@@ -38,8 +38,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
-* Unexpectedly Absent - Fixed that the target permanent was put to the wrong position in library.
-
 ## ADDED CARDS
 
 
