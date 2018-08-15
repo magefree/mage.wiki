@@ -7,8 +7,12 @@ Set Name  |  # Cards | # Missing |
 
 # Expansion sets
 
-Set Name  |  # Cards | # Missing |
+Set Name  |  Code | # Cards | # Missing |
 --- | --- | --- |
+**Masques Block**|||
+[Mercadian Masques](https://github.com/magefree/mage/issues/???) | MMQ | 350 | ? |
+[Nemesis](https://github.com/magefree/mage/issues/???) | NEM | 143 | ? | 
+[Prophecy](https://github.com/magefree/mage/issues/???) | PYC |143 | ? |
 **Invasion Block**|||
 [Invasion](https://github.com/magefree/mage/issues/5224) | 350 | 9 |
 [Planeshift](https://github.com/magefree/mage/issues/5227) | 143 | 5 | 
