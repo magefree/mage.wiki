@@ -22,6 +22,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Fixed broken download images window;
 
 ### Deck editor
 
