@@ -6,6 +6,10 @@
 
 ## FIXES
 
+### CARD FIXES
+
+* Unexpectedly Absent - Fixed that the target permanent was put to the wrong position in library.
+
 ## ADDED CARDS
 
 *	Afterburn in Star Wars
