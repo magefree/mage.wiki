@@ -9,45 +9,45 @@ Set Name  |  # Cards | # Missing |
 
 Set Name  |  Code | # Cards | # Missing |
 --- | --- | --- | --- |
-**Masques Block**|||
+**Masques Block**||||
 [Mercadian Masques](https://github.com/magefree/mage/issues/???) | MMQ | 350 | ? |
 [Nemesis](https://github.com/magefree/mage/issues/???) | NEM | 143 | ? | 
 [Prophecy](https://github.com/magefree/mage/issues/???) | PYC |143 | ? |
-**Invasion Block**|||
-[Invasion](https://github.com/magefree/mage/issues/5224) | 350 | 9 |
-[Planeshift](https://github.com/magefree/mage/issues/5227) | 143 | 5 | 
-[Apocalypse](https://github.com/magefree/mage/issues/5228) | 143 | 8 |
-**Odyssey Block**|||
-[Odyssey](https://github.com/magefree/mage/issues/4629) | 350 | 0 |
-[Torment](https://github.com/magefree/mage/issues/4860) | 143 | 8 
-[Judgment](https://github.com/magefree/mage/issues/4897) | 143 | 4 |
-**Onslaught Block** |||
-[Onslaught](https://github.com/magefree/mage/issues/4900) | 350 | 14 |
-[Legions](https://github.com/magefree/mage/issues/4901) | 145 | 0 |
-[Scourge](https://github.com/magefree/mage/issues/4902) | 143 | 3 |
-**Mirrodin Block**|||
-[Mirrodin](https://github.com/magefree/mage/issues/4917) | 306 | 5 |
-[Darksteel](https://github.com/magefree/mage/issues/4918) | 165 | 0 | 
-[Fifth Dawn](https://github.com/magefree/mage/issues/4919) | 165 | 2 |
-**Kamigawa Block**|||
-[Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) | 306 | 1 |
-[Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) | 165 | 0 | 
-[Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) | 165 | 0 |
-**Ravnica Block**|||
-[Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) | 306 | 0 |
-[Guildpact](https://github.com/magefree/mage/issues/4955) | 165 | 4 | 
-[Dissension](https://github.com/magefree/mage/issues/4954) | 180 | 12 |
-**Time Spiral Block** |||
-[Time Spiral](https://github.com/magefree/mage/issues/4956) | 422 | 9 |
-[Planar Chaos](https://github.com/magefree/mage/issues/4957) | 165 | 2 | 
-[Future Sight](https://github.com/magefree/mage/issues/4958) | 180 | 0 |
+**Invasion Block**||||
+[Invasion](https://github.com/magefree/mage/issues/5224) || 350 | 9 |
+[Planeshift](https://github.com/magefree/mage/issues/5227) || 143 | 5 | 
+[Apocalypse](https://github.com/magefree/mage/issues/5228) || 143 | 8 |
+**Odyssey Block**||||
+[Odyssey](https://github.com/magefree/mage/issues/4629) || 350 | 0 |
+[Torment](https://github.com/magefree/mage/issues/4860) || 143 | 8 
+[Judgment](https://github.com/magefree/mage/issues/4897) || 143 | 4 |
+**Onslaught Block** ||||
+[Onslaught](https://github.com/magefree/mage/issues/4900) || 350 | 14 |
+[Legions](https://github.com/magefree/mage/issues/4901) || 145 | 0 |
+[Scourge](https://github.com/magefree/mage/issues/4902) || 143 | 3 |
+**Mirrodin Block**||||
+[Mirrodin](https://github.com/magefree/mage/issues/4917) || 306 | 5 |
+[Darksteel](https://github.com/magefree/mage/issues/4918) || 165 | 0 | 
+[Fifth Dawn](https://github.com/magefree/mage/issues/4919) || 165 | 2 |
+**Kamigawa Block**||||
+[Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) || 306 | 1 |
+[Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) || 165 | 0 | 
+[Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) || 165 | 0 |
+**Ravnica Block**||||
+[Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) || 306 | 0 |
+[Guildpact](https://github.com/magefree/mage/issues/4955) || 165 | 4 | 
+[Dissension](https://github.com/magefree/mage/issues/4954) || 180 | 12 |
+**Time Spiral Block** ||||
+[Time Spiral](https://github.com/magefree/mage/issues/4956) || 422 | 9 |
+[Planar Chaos](https://github.com/magefree/mage/issues/4957) || 165 | 2 | 
+[Future Sight](https://github.com/magefree/mage/issues/4958) || 180 | 0 |
 |||
-**Kaladesh Block** |||
-[Kaladesh](https://github.com/magefree/mage/issues/2473) | 264 | 0 |
-Aether Revolt | 184 | 0 | 
+**Kaladesh Block** ||||
+[Kaladesh](https://github.com/magefree/mage/issues/2473) || 264 | 0 |
+Aether Revolt || 184 | 0 | 
 |||
-**Post-block sets** |||
-[Dominaria](https://github.com/magefree/mage/issues/4643) | 269 | 0 |
+**Post-block sets** ||||
+[Dominaria](https://github.com/magefree/mage/issues/4643) || 269 | 0 |
 |||
 
 # Multiplayer-focused sets
