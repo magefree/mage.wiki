@@ -55,6 +55,7 @@
 *	Finn in Star Wars
 *	First Order Dreadnought in Star Wars
 *	Flame Trooper in Star Wars
+*	Force Projection in Star Wars
 *	Force Protection in Star Wars
 *	Force Stasis in Star Wars
 *	Force Telepathy in Star Wars
