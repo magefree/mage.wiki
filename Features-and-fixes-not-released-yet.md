@@ -39,8 +39,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Yuriko, the Tiger's Shadow - Fixed that Ninjutsu was no Commander ninjutsu (fixes #5226).
+
 ## ADDED CARDS
-
-
 
 [Add on Release]
