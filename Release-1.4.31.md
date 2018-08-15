@@ -2,8 +2,8 @@
 
 ## NEW FEATURES
 
-* Added Set Commander 2018 
-* Added Star Wars Expansion Set Cards
+* Added Set Commander 2018 (307 cards)
+* Added Star Wars Expansion Set Cards (68 cards)
 
 ## FIXES
 
