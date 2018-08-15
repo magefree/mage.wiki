@@ -3,6 +3,7 @@
 ## NEW FEATURES
 
 * Added Set Commander 2018 
+* Added Star Wars Expansion Set Cards
 
 ## FIXES
 
