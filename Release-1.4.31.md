@@ -20,7 +20,7 @@
 ## ADDED CARDS
 
 *	Afterburn in Star Wars
-*	Aminatou the Fate Shifter
+*	Aminatou the Fateshifter in Commander 2018
 *	Aminatou's Augury in Commander 2018
 *	Ancient Stone Idol in Commander 2018
 *	Arixmethes Slumbering Isle
