@@ -39,6 +39,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Heavenly Blademaster - Fixed attachment movement logic. Fixed tooltip text.
 * Yuriko, the Tiger's Shadow - Fixed that Ninjutsu was no Commander ninjutsu (fixes #5226).
 
 ## ADDED CARDS
