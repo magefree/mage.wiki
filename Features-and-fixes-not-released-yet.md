@@ -23,6 +23,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Images
 * Fixed broken download images window;
+* Fixed too large temp files creation for svg icons on startup;
 
 ### Deck editor
 
