@@ -45,6 +45,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Boreas Charger - Fixed it's triggered ability (fixes #5240).
 * Clever Impersonator, Estrid's Invocation - fixed that on copy aura effect player can't choose target for that aura (#5234, #2135).
 * Coveted Jewel - Fixed triggered ability (fixes #5268).* Forge of Heroes - fixed that it can't activate with planeswalker commander (#5247).
+* Estrid, the Masked - fixed problems with with first and second ability (fixes #5223).
 * Heavenly Blademaster - fixed attachment movement logic. Fixed tooltip text.
 * Isolated Watchtower - fixed not correctly working condition (#5246).
 * Patron of the Nezumi - fixed that it damages the controller instead of the owner (#5241).
