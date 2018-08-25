@@ -42,6 +42,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Boreas Charger - Fixed it's triggered ability (fixes #5240).
 * Clever Impersonator, Estrid's Invocation - fixed that on copy aura effect player can't choose target for that aura (#5234, #2135).
 * Coveted Jewel - Fixed triggered ability (fixes #5268).* Forge of Heroes - fixed that it can't activate with planeswalker commander (#5247).
 * Heavenly Blademaster - fixed attachment movement logic. Fixed tooltip text.
