@@ -40,6 +40,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Clever Impersonator, Estrid's Invocation - fixed that on copy aura effect player can't choose target for that aura (#5234, #2135).
 * Forge of Heroes - fixed that it can't activate with planeswalker commander (#5247).
 * Heavenly Blademaster - fixed attachment movement logic. Fixed tooltip text.
 * Isolated Watchtower - fixed not correctly working condition (#5246).
@@ -47,7 +48,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Pestilence Rats - fixed that only controlled rats were counted (#5253).
 * Xantcha, Sleeper Agent - fixed that prevents all creature instead yourself (#5235).
 * Yuriko, the Tiger's Shadow - fixed that Ninjutsu was no Commander ninjutsu (#5226).
-* Varchild Betrayer of Kjeldor - fixed that it does not create Survivor's tokens (#5245)
+* Varchild Betrayer of Kjeldor - fixed that it does not create Survivor's tokens (#5245).
 
 ## ADDED CARDS
 
