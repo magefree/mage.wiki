@@ -36,6 +36,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### SET FIXES
 * Fixed battlebond boosters (sometime it's can gen wrong booster with missing partners/cards).
+* Fixed freeform commander that's it not allowed snow lands and cards duplication (#5242).
 
 ### ABILITY FIXES
 
