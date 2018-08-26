@@ -26,6 +26,8 @@
 
 ## ADDED CARDS
 
+* Gerrymandering in Unglued
+* Spark Fiend in Unglued
 
 # Release 1.4.31V0 (2018-08-15)
 
