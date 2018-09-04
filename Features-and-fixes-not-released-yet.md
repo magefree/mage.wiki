@@ -29,7 +29,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### Images
-* Fixed wrong card numbers (wrong images) in Masterpiece set (MPS)
+* Fixed wrong card numbers (wrong images) in Masterpiece set (MPS);
 
 ### Deck editor
 
@@ -50,6 +50,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### CARD FIXES
+ * Goblin Racketeer - Fixed missing ability;
+ * Marauding Maulhorn - Fixed missing ability;
+ * SadisticAugermage - Fixed missing ability;
 
 
 ## ADDED CARDS
