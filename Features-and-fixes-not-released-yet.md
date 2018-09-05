@@ -44,6 +44,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### SET FIXES
+* Fixed wrong rarity in set CM1 - Commander's Arsenal;
 
 
 ### ABILITY FIXES
