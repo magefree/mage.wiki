@@ -24,6 +24,10 @@ You will need to have Version 7 or later of the [Java Runtime Environment](http:
 Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for more detailed instructions.
 [Here](http://github.com/magefree/mage/wiki/Release-changes) you can find a log of the latest changes.
 
+## Running public server
+* Look [here](https://www.slightlymagic.net/forum/viewtopic.php?f=70&t=15898) for instructions to run own server;
+* Look [here](https://github.com/magefree/mage/issues/5305#issuecomment-419691369) for instructions to run cloud server (like DigitalOcean);
+
 ## Developer
 
 If you are interested in developing XMage, here are some useful resources:
@@ -34,3 +38,4 @@ If you are interested in developing XMage, here are some useful resources:
 * [Parse spoilers](http://github.com/magefree/mage/wiki/Parse-mtgsalvation-spoiler-data)
 * [Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=4554)
 * [Tournament Relevant Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=14062)
+
