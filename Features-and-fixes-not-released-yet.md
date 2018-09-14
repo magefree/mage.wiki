@@ -55,6 +55,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Goblin Racketeer - Fixed missing ability;
  * Marauding Maulhorn - Fixed missing ability;
  * Sadistic Augermage - Fixed missing ability;
+* Tawnos's Coffin - Fixed that it did not return the exiled targes if Tawnos's Coffin left the battlefield (fixes #5243).
 
 
 ## ADDED CARDS
