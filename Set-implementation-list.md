@@ -51,8 +51,8 @@ Amonkhet | AKH | 269 | 0 |
 Hour of Devastation | HOU | 199 | 0 | 
 |||
 **Ixalan** ||||
-Ixalan| XLN | 279 | 0 |
-Rivals of Ixalan | RIX | 196 | 0 | 
+[Ixalan](https://github.com/magefree/mage/issues/3872) | XLN | 279 | 0 |
+[Rivals of Ixalan](https://github.com/magefree/mage/issues/4328)  | RIX | 196 | 0 | 
 |||
 **Post-block sets** ||||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | DOM | 269 | 0 |
