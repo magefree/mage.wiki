@@ -48,6 +48,7 @@ Aether Revolt || 184 | 0 |
 |||
 **Post-block sets** ||||
 [Dominaria](https://github.com/magefree/mage/issues/4643) || 269 | 0 |
+[Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) || 259 | ? |
 |||
 
 # Multiplayer-focused sets
