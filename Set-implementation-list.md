@@ -66,7 +66,7 @@ Set Name  |  # Cards | # Missing |
 **Planechase** |||
 [Planechase](https://github.com/magefree/mage/issues/4704) | ? | ? |
 **Other sets** |||
-[Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | 1 |
+[Battlebond](https://github.com/magefree/mage/issues/4962) | 254 | 0 |
 
 # Non-DCI-sanctioned-tournament-play-legal sets
 Set Name  |  # Cards | # Missing |
