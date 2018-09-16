@@ -43,12 +43,20 @@ Set Name  |  Code | # Cards | # Missing |
 [Future Sight](https://github.com/magefree/mage/issues/4958) || 180 | 0 |
 |||
 **Kaladesh Block** ||||
-[Kaladesh](https://github.com/magefree/mage/issues/2473) || 264 | 0 |
-Aether Revolt || 184 | 0 | 
+[Kaladesh](https://github.com/magefree/mage/issues/2473) | KLD | 264 | 0 |
+Aether Revolt | AER | 184 | 0 | 
+|||
+**Amonkhet** ||||
+Amonkhet | AKH | 269 | 0 |
+Hour of Devastation | HOU | 199 | 0 | 
+|||
+**Ixalan** ||||
+Ixalan| XLN | 279 | 0 |
+Rivals of Ixalan | RIX | 196 | 0 | 
 |||
 **Post-block sets** ||||
-[Dominaria](https://github.com/magefree/mage/issues/4643) || 269 | 0 |
-[Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) || 259 | ? |
+[Dominaria](https://github.com/magefree/mage/issues/4643) | DOM | 269 | 0 |
+[Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) | GRN | 259 | ? |
 |||
 
 # Multiplayer-focused sets
