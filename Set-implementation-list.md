@@ -28,7 +28,7 @@ Set Name  |  Code | # Cards | # Missing |
 **Mirrodin Block**||||
 [Mirrodin](https://github.com/magefree/mage/issues/4917) || 306 | 5 |
 [Darksteel](https://github.com/magefree/mage/issues/4918) || 165 | 0 | 
-[Fifth Dawn](https://github.com/magefree/mage/issues/4919) || 165 | 2 |
+[Fifth Dawn](https://github.com/magefree/mage/issues/4919) || 165 | 1 |
 **Kamigawa Block**||||
 [Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) || 306 | 1 |
 [Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) || 165 | 0 | 
