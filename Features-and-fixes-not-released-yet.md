@@ -29,7 +29,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### Images
-* Fixed wrong card numbers (wrong images) in Masterpiece set (MPS);
 
 ### Deck editor
 
@@ -44,20 +43,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### SET FIXES
-* Fixed wrong rarity in set CM1 - Commander's Arsenal;
-
 
 ### ABILITY FIXES
 
 
 ### CARD FIXES
- * Brudiclad, Telchor Engineer - Fixed wrong card text (#5273);
- * Goblin Racketeer - Fixed missing ability;
- * Marauding Maulhorn - Fixed missing ability;
- * Sadistic Augermage - Fixed missing ability;
-* Tawnos's Coffin - Fixed that it did not return the exiled targes if Tawnos's Coffin left the battlefield (fixes #5243).
-
-
+ 
 ## ADDED CARDS
 
 [Add on Release]
