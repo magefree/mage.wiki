@@ -46,8 +46,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 
-
 ### CARD FIXES
+
+* Piston-Fist Cylops - Fixed that it was never able to attack.
+* Ral, Izzet Viceroy - Fixed second ability.
  
 ## ADDED CARDS
 
