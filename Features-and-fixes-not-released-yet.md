@@ -59,7 +59,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Dimir Spybug - Fixed that the triggered ability did not work.
 * Hatchery Spider - fixed that it did not working correctly.
 * Lazav, the Multifarious - Fied problems.
+* Ludevic, Necro-Alchemist - Fixed tooltip text.
 * Maximize Velocity - fixed text.
+* Never Happened - Fixed that the card to exile could not be selected.
 * Pelt Collector - fixed that creature die trigger was missing.
 * Piston-Fist Cylops - Fixed that it was never able to attack.
 * Runaway Steam-Kin - fixed triggering off of non-red spells.
