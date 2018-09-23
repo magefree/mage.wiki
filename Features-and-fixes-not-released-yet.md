@@ -54,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Arclight Pheonix - fixed ability not triggering (fixes #5333)
 * Artful Takedown - fixed confusing targeting.
 * Beacon Bolt - Added missing target definition.
+* Bounty of Might - Fixed wrong casting costs.
 * Camaraderie - fixes that it did not work correctly.
 * Darkblade Agent - fixed not registering surveil.
 * Dimir Spybug - Fixed that the triggered ability did not work.
