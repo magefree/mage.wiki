@@ -57,6 +57,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Blood Operative - Fixed that it did not trigger. 
 * Bounty of Might - Fixed wrong casting costs.
 * Camaraderie - fixes that it did not work correctly.
+* Cankerous Thirst - Fixed spell handling.
 * Darkblade Agent - fixed not registering surveil.
 * Dimir Spybug - Fixed that the triggered ability did not work.
 * Hatchery Spider - fixed that it did not working correctly.
