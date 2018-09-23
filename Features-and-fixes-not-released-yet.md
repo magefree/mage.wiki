@@ -54,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Arclight Pheonix - fixed ability not triggering (fixes #5333)
 * Artful Takedown - fixed confusing targeting.
 * Beacon Bolt - Added missing target definition.
+* Blood Operative - Fixed that it did not trigger. 
 * Bounty of Might - Fixed wrong casting costs.
 * Camaraderie - fixes that it did not work correctly.
 * Darkblade Agent - fixed not registering surveil.
