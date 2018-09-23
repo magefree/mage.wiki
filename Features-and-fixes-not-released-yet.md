@@ -51,6 +51,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Beacon Bolt - Added missing target definition.
 * Darkblade Agent - fixed not registering surveil.
 * Dimir Spybug - Fixed that the triggered ability did not work.
 * Lazav, the Multifarious - Fied problems.
