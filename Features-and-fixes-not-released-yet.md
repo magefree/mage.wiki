@@ -51,16 +51,22 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Arclight Pheonix - fixed ability not triggering (fixes #5333)
+* Artful Takedown - fixed confusing targeting.
 * Beacon Bolt - Added missing target definition.
+* Camaraderie - fixes that it did not work correctly.
 * Darkblade Agent - fixed not registering surveil.
 * Dimir Spybug - Fixed that the triggered ability did not work.
+* Hatchery Spider - fixed that it did not working correctly.
 * Lazav, the Multifarious - Fied problems.
+* Maximize Velocity - fixed text.
 * Pelt Collector - fixed that creature die trigger was missing.
 * Piston-Fist Cylops - Fixed that it was never able to attack.
 * Runaway Steam-Kin - fixed triggering off of non-red spells.
 * Ral, Izzet Viceroy - Fixed second ability.
 * Selesnya Locket producing red mana instead of white.
 * Varchild, Betrayer of Kjeldor - Fixe dthat the tokens were not created (fixes #5330).
+* Vraska, Golgari Queen - fixed emblem not working.
 
 
 ## ADDED CARDS
