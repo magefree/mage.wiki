@@ -46,7 +46,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 
+* JumpStart - fixed that the card was not always moved to exile after cast from graveyard.
+
 ### CARD FIXES
+
+* Mnemonic Betrayal - fixed it did not allow mana of any color.
+* Nullstone Gargoyle - fixed that it did counter creature spells.
+* Steel Hellkite - fixed that it was destroying permanents controlled by players to whom it only dealt noncombat damage.
 
 ## ADDED CARDS
 
