@@ -50,6 +50,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Experimental Frenzy - Fixed a problem that casting cards from hand was not prevented (#5338).
 * Mnemonic Betrayal - fixed it did not allow mana of any color.
 * Nullstone Gargoyle - fixed that it did counter creature spells.
 * Steel Hellkite - fixed that it was destroying permanents controlled by players to whom it only dealt noncombat damage.
