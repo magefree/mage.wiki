@@ -17,7 +17,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### Cards
- * Added new set "Duels of the Planeswalkers" (113 cards);
+ * Added new set "Duels of the Planeswalkers" (113 cards, use scryfall to download);
+ * Added new set "Duels of the Planeswalkers Promos" (14 cards from 2009 - 2014, use scryfall to download);
 
 
 ### Other
