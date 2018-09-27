@@ -8,6 +8,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### Images
+ * Added images for Grand Prix Promos (GPX) in scryfall source;
+ * Added images for European Land Program (EURO) in scryfall source;
 
 
 ### Deck editor
@@ -19,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Cards
  * Added new set "Duels of the Planeswalkers" (113 cards, use scryfall to download);
  * Added new set "Duels of the Planeswalkers Promos" (14 cards from 2009 - 2014, use scryfall to download);
+ * Added 7 missing cards in Grand Prix Promos (GPX);
 
 
 ### Other
