@@ -54,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Desecrated Tomb - fixed that it did not produce bat tokens if a Zombie cards was cast from graveyard (fixes #5318).
 * Experimental Frenzy - Fixed a problem that casting cards from hand was not prevented (#5338).
 * Mnemonic Betrayal - fixed it did not allow mana of any color.
 * Nullstone Gargoyle - fixed that it did counter creature spells.
