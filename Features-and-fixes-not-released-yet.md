@@ -4,7 +4,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 
-
 ### User interface (UI)
 
 
@@ -18,6 +17,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### Cards
+ * Added new set "Duels of the Planeswalkers" (113 cards);
 
 
 ### Other
