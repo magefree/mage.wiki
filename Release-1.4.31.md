@@ -27,7 +27,52 @@
 * Steel Hellkite - fixed that it was destroying permanents controlled by players to whom it only dealt noncombat damage.
 
 ## ADDED CARDS
-
+*	Ach Hans Run
+*	B IN GO
+*	Beast In Show
+*	Blast From the Past
+*	Bloodletter
+*	Booster Tutor in Arena League
+*	Burning Cinder Fury of Crimson Chaos Fire in Unglued
+*	Checks and Balances in Unglued
+*	Clam IAm
+*	Clambassadors in Unglued
+*	Delighted Killbot
+*	Denied
+*	Despondent Killbot
+*	Double Header
+*	Enraged Killbot
+*	First Come First Served
+*	Flock of Rabid Sheep in Unglued
+*	Form of the Squirrel
+*	Free for All
+*	Free Range Chicken
+*	Goblin Bowling Team in Unglued
+*	Goblin Secret Agent
+*	Hammer Jammer in Unstable
+*	Jalum Grifter in Unglued
+*	Mana Screw
+*	Mise in Arena League
+*	Monkey Monkey Monkey
+*	Novellamental
+*	Now IKnow My AB Cs
+*	Rare BGone
+*	Ricochet in Unglued
+*	Rofellos's Gift in Urza's Destiny
+*	Roots of Life in Mirage
+*	Sixy Beast
+*	Spatula of the Ages in Unglued
+*	Staff of the Letter Magus in Unstable
+*	Symbol Status
+*	Temp of the Damned in Unglued
+*	The Fallen Apart
+*	Togglodyte
+*	Uktabi Kong
+*	Urzas Hot Tub
+*	When Fluffy Bunnies Attack
+*	Wordmail
+*	World Bottling Kit
+*	Zzzyxass Abyss
 
 
 
