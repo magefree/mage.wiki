@@ -10,6 +10,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added missing images for WPN and Gateway Promos (GRC) set in scryfall source;
 
 ### Deck editor
+* Added card sorting by rarity column (#4414);
 
 ### Gameplay
 
