@@ -16,6 +16,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Cards
  * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards, use scryfall to download;
  * Added new set Anthologies (ATH) with 85 cards, use scryfall to download;
+ * Added 6 missing cards to Masters Edition II (ME2);
 
 ### Other
 
@@ -27,7 +28,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Images
 * Fixed that some sets uses same images for multi-images cards:
    * Guilds of Ravnica (GRN), Commander Anthology Volume II (CM2), Battlebond (BBD);
-   * From the Vault: Transform (V17), Media Inserts (MBP), WPN and Gateway Promos (GRC);
+   * From the Vault: Transform (V17), Media Inserts (MBP), WPN and Gateway Promos (GRC), Alliances (ALL);
+* Fixed that some sets missing lands in lands/decks generation;
 
 ### Deck editor
 
@@ -36,15 +38,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### AI
 
 ### Other
-
-* Fixed a problem with casting split cards from non hand zone.
+ * Fixed Coldsnap (CSP) booster that it missing of land card;
+ * Fixed Battlebond (BBD) booster that it missing of land card;
+ * Fixed a problem with casting split cards from non hand zone;
 
 ### SET FIXES
 
 ### ABILITY FIXES
 
 ### CARD FIXES
-
 * Etrata The Silencer - fixed that it did not cause a game loss when a player had three cards with Hit counters.
 
 ## ADDED CARDS
