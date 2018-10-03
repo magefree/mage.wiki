@@ -7,12 +7,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Added missing images for WPN and Gateway Promos (GRC) set in scryfall source;
 
 ### Deck editor
 
 ### Gameplay
 
 ### Cards
+ * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards, use scryfall to download;
+ * Added new set Anthologies (ATH) with 85 cards, use scryfall to download;
 
 ### Other
 
@@ -22,6 +25,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Fixed that some sets uses same images for multi-images cards:
+   * Guilds of Ravnica (GRN), Commander Anthology Volume II (CM2), Battlebond (BBD);
+   * From the Vault: Transform (V17), Media Inserts (MBP), WPN and Gateway Promos (GRC);
 
 ### Deck editor
 
