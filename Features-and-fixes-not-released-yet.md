@@ -15,6 +15,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Gameplay
 
 ### Cards
+ * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards (18 new), use scryfall to download;
  * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards, use scryfall to download;
  * Added new set Anthologies (ATH) with 85 cards, use scryfall to download;
  * Added 6 missing cards to Masters Edition II (ME2);
