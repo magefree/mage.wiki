@@ -50,6 +50,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 * Etrata The Silencer - fixed that it did not cause a game loss when a player had three cards with Hit counters.
+* Sins of the Past - fixed that it can cast cards from any library instead controller's
 
 ## ADDED CARDS
 
