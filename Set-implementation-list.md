@@ -27,7 +27,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Stronghold](https://github.com/magefree/mage/issues/???) | STH | 143 | ? | 
 [Exodus](https://github.com/magefree/mage/issues/???) | EXO |143 | ? |
 **Urza Block**||||
-[Urza's Saga](https://github.com/magefree/mage/issues/???) | USG | 350 | ?|
+[Urza's Saga](https://github.com/magefree/mage/issues/5376) | USG | 350 | 24 |
 [Urza's Legacy](https://github.com/magefree/mage/issues/???) | ULG | 143 | ? | 
 [Urza's Destiny](https://github.com/magefree/mage/issues/???) | UDS |143 | ? |
 **Masques Block**||||
