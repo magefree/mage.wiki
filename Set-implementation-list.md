@@ -47,7 +47,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Legions](https://github.com/magefree/mage/issues/4901) || 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) || 143 | 3 |
 **Mirrodin Block**||||
-[Mirrodin](https://github.com/magefree/mage/issues/4917) || 306 | 5 |
+[Mirrodin](https://github.com/magefree/mage/issues/4917) || 306 | 0 |
 [Darksteel](https://github.com/magefree/mage/issues/4918) || 165 | 0 | 
 [Fifth Dawn](https://github.com/magefree/mage/issues/4919) || 165 | 1 |
 **Kamigawa Block**||||
