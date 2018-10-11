@@ -9,6 +9,27 @@ Set Name  |  # Cards | # Missing |
 
 Set Name  |  Code | # Cards | # Missing |
 --- | --- | --- | --- |
+[Arabian Nights](https://github.com/magefree/mage/issues/???) | ARN | 92 | ?|
+[Antiquities](https://github.com/magefree/mage/issues/???) | ATQ | 100 | ? | 
+[Legends](https://github.com/magefree/mage/issues/???) | LEG | 310 | ?|
+[The Dark](https://github.com/magefree/mage/issues/???) | DRK | 119 | ? | 
+[Fallen Empires](https://github.com/magefree/mage/issues/???) | FEM | 187 | ?|
+[Homelands](https://github.com/magefree/mage/issues/???) | HML | 140 | ? | 
+**Ice Age Block**||||
+[Ice Age](https://github.com/magefree/mage/issues/???) | ICE | 383 | ?|
+[Alliances](https://github.com/magefree/mage/issues/???) | ALL | 199 | ? | 
+**Mirage Block**||||
+[Mirage](https://github.com/magefree/mage/issues/???) | MIR | 350 | ?|
+[Visions](https://github.com/magefree/mage/issues/???) | VIS | 167 | ? | 
+[Weatherlight](https://github.com/magefree/mage/issues/???) | WTH |167 | ? |
+**Tempest Block**||||
+[Tempest](https://github.com/magefree/mage/issues/???) | TMP | 350 | ?|
+[Stronghold](https://github.com/magefree/mage/issues/???) | STH | 143 | ? | 
+[Exodus](https://github.com/magefree/mage/issues/???) | EXO |143 | ? |
+**Urza Block**||||
+[Urza's Saga](https://github.com/magefree/mage/issues/???) | USG | 350 | ?|
+[Urza's Legacy](https://github.com/magefree/mage/issues/???) | ULG | 143 | ? | 
+[Urza's Destiny](https://github.com/magefree/mage/issues/???) | UDS |143 | ? |
 **Masques Block**||||
 [Mercadian Masques](https://github.com/magefree/mage/issues/5229) | MMQ | 350 | 17 |
 [Nemesis](https://github.com/magefree/mage/issues/5230) | NEM | 143 | 0 | 
@@ -56,7 +77,7 @@ Hour of Devastation | HOU | 199 | 0 |
 |||
 **Post-block sets** ||||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | DOM | 269 | 0 |
-[Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) | GRN | 259 | ? |
+[Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) | GRN | 259 | 0 |
 |||
 
 # Multiplayer-focused sets
