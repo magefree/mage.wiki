@@ -1,4 +1,4 @@
-**This Page is still under construction and does not yet show all implemneted sets.**
+**This Page is still under construction and does not yet show all implemented sets.**
 
 # Base/core set editions
 Set Name  |  # Cards | # Missing |
