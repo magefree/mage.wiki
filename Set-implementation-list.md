@@ -56,7 +56,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) || 165 | 0 |
 **Ravnica Block**||||
 [Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) || 306 | 0 |
-[Guildpact](https://github.com/magefree/mage/issues/4955) || 165 | 4 | 
+[Guildpact](https://github.com/magefree/mage/issues/4955) || 165 | 0 | 
 [Dissension](https://github.com/magefree/mage/issues/4954) || 180 | 12 |
 **Time Spiral Block** ||||
 [Time Spiral](https://github.com/magefree/mage/issues/4956) || 422 | 9 |
