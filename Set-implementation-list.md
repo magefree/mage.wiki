@@ -28,8 +28,8 @@ Set Name  |  Code | # Cards | # Missing |
 [Exodus](https://github.com/magefree/mage/issues/???) | EXO |143 | ? |
 **Urza Block**||||
 [Urza's Saga](https://github.com/magefree/mage/issues/5376) | USG | 350 | 24 |
-[Urza's Legacy](https://github.com/magefree/mage/issues/???) | ULG | 143 | ? | 
-[Urza's Destiny](https://github.com/magefree/mage/issues/???) | UDS |143 | ? |
+[Urza's Legacy](https://github.com/magefree/mage/issues/5337) | ULG | 143 | 3 | 
+[Urza's Destiny](https://github.com/magefree/mage/issues/5378) | UDS |143 | 9 |
 **Masques Block**||||
 [Mercadian Masques](https://github.com/magefree/mage/issues/5229) | MMQ | 350 | 17 |
 [Nemesis](https://github.com/magefree/mage/issues/5230) | NEM | 143 | 0 | 
