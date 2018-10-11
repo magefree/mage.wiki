@@ -23,9 +23,9 @@ Set Name  |  Code | # Cards | # Missing |
 [Visions](https://github.com/magefree/mage/issues/???) | VIS | 167 | ? | 
 [Weatherlight](https://github.com/magefree/mage/issues/???) | WTH |167 | ? |
 **Tempest Block**||||
-[Tempest](https://github.com/magefree/mage/issues/???) | TMP | 350 | ?|
-[Stronghold](https://github.com/magefree/mage/issues/???) | STH | 143 | ? | 
-[Exodus](https://github.com/magefree/mage/issues/???) | EXO |143 | ? |
+[Tempest](https://github.com/magefree/mage/issues/5379) | TMP | 350 | 7 |
+[Stronghold](https://github.com/magefree/mage/issues/5380) | STH | 143 | 8 | 
+[Exodus](https://github.com/magefree/mage/issues/5381) | EXO |143 | 10 |
 **Urza Block**||||
 [Urza's Saga](https://github.com/magefree/mage/issues/5376) | USG | 350 | 24 |
 [Urza's Legacy](https://github.com/magefree/mage/issues/5337) | ULG | 143 | 3 | 
