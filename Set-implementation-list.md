@@ -16,7 +16,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Fallen Empires](https://github.com/magefree/mage/issues/???) | FEM | 187 | ?|
 [Homelands](https://github.com/magefree/mage/issues/???) | HML | 140 | ? | 
 **Ice Age Block**||||
-[Ice Age](https://github.com/magefree/mage/issues/???) | ICE | 383 | ?|
+[Ice Age](https://github.com/magefree/mage/issues/5382) | ICE | 383 | 57 |
 [Alliances](https://github.com/magefree/mage/issues/???) | ALL | 199 | ? | 
 **Mirage Block**||||
 [Mirage](https://github.com/magefree/mage/issues/???) | MIR | 350 | ?|
