@@ -35,33 +35,33 @@ Set Name  |  Code | # Cards | # Missing |
 [Nemesis](https://github.com/magefree/mage/issues/5230) | NEM | 143 | 0 | 
 [Prophecy](https://github.com/magefree/mage/issues/5231) | PYC |143 | 3 |
 **Invasion Block**||||
-[Invasion](https://github.com/magefree/mage/issues/5224) || 350 | 9 |
-[Planeshift](https://github.com/magefree/mage/issues/5227) || 143 | 5 | 
-[Apocalypse](https://github.com/magefree/mage/issues/5228) || 143 | 8 |
+[Invasion](https://github.com/magefree/mage/issues/5224) | INV | 350 | 9 |
+[Planeshift](https://github.com/magefree/mage/issues/5227) | PLS | 143 | 5 | 
+[Apocalypse](https://github.com/magefree/mage/issues/5228) | APC | 143 | 8 |
 **Odyssey Block**||||
-[Odyssey](https://github.com/magefree/mage/issues/4629) || 350 | 0 |
-[Torment](https://github.com/magefree/mage/issues/4860) || 143 | 8 
-[Judgment](https://github.com/magefree/mage/issues/4897) || 143 | 4 |
+[Odyssey](https://github.com/magefree/mage/issues/4629) | ODY | 350 | 0 |
+[Torment](https://github.com/magefree/mage/issues/4860) | TOR | 143 | 8 
+[Judgment](https://github.com/magefree/mage/issues/4897) | JUD | 143 | 4 |
 **Onslaught Block** ||||
-[Onslaught](https://github.com/magefree/mage/issues/4900) || 350 | 12 |
-[Legions](https://github.com/magefree/mage/issues/4901) || 145 | 0 |
-[Scourge](https://github.com/magefree/mage/issues/4902) || 143 | 3 |
+[Onslaught](https://github.com/magefree/mage/issues/4900) | ONS | 350 | 12 |
+[Legions](https://github.com/magefree/mage/issues/4901) | LGN | 145 | 0 |
+[Scourge](https://github.com/magefree/mage/issues/4902) | SCG | 143 | 3 |
 **Mirrodin Block**||||
-[Mirrodin](https://github.com/magefree/mage/issues/4917) || 306 | 0 |
-[Darksteel](https://github.com/magefree/mage/issues/4918) || 165 | 0 | 
-[Fifth Dawn](https://github.com/magefree/mage/issues/4919) || 165 | 1 |
+[Mirrodin](https://github.com/magefree/mage/issues/4917) | MRD | 306 | 0 |
+[Darksteel](https://github.com/magefree/mage/issues/4918) | DST | 165 | 0 | 
+[Fifth Dawn](https://github.com/magefree/mage/issues/4919) | 5DN | 165 | 1 |
 **Kamigawa Block**||||
-[Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) || 306 | 1 |
-[Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) || 165 | 0 | 
-[Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) || 165 | 0 |
+[Champions of Kamigawa](https://github.com/magefree/mage/issues/4927) | CHK | 306 | 1 |
+[Betrayers of Kamigawa](https://github.com/magefree/mage/issues/4928) | BOK | 165 | 0 | 
+[Saviors of Kamigawa](https://github.com/magefree/mage/issues/4929) | SOK | 165 | 0 |
 **Ravnica Block**||||
 [Ravnica: City of Guilds](https://github.com/magefree/mage/issues/4963) | RAV | 306 | 0 |
 [Guildpact](https://github.com/magefree/mage/issues/4955) | GPT | 165 | 0 | 
 [Dissension](https://github.com/magefree/mage/issues/4954) | DIS | 180 | 0 |
 **Time Spiral Block** ||||
-[Time Spiral](https://github.com/magefree/mage/issues/4956) || 422 | 9 |
-[Planar Chaos](https://github.com/magefree/mage/issues/4957) || 165 | 2 | 
-[Future Sight](https://github.com/magefree/mage/issues/4958) || 180 | 0 |
+[Time Spiral](https://github.com/magefree/mage/issues/4956) | TSP/TSB | 422 | 9 |
+[Planar Chaos](https://github.com/magefree/mage/issues/4957) | PLC | 165 | 2 | 
+[Future Sight](https://github.com/magefree/mage/issues/4958) | FUT | 180 | 0 |
 |||
 **Kaladesh Block** ||||
 [Kaladesh](https://github.com/magefree/mage/issues/2473) | KLD | 264 | 0 |
