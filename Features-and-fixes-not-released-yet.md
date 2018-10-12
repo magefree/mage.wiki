@@ -43,6 +43,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fixed Coldsnap (CSP) booster that it missing of land card;
  * Fixed Battlebond (BBD) booster that it missing of land card;
  * Fixed a problem with casting split cards from non hand zone;
+ * Server: fixed error on missing xmage.properties file settings on feedback receive;
 
 ### SET FIXES
 
