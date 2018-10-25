@@ -52,6 +52,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Brilliant Ultimatum - Fixed that it was not checked if the player is still allowed to play a land.
 * Etrata The Silencer - fixed that it did not cause a game loss when a player had three cards with Hit counters;
 * Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (fixes #5368).
 * Mistveil Plains - Fixed that the card was not moved to library.
