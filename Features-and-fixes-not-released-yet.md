@@ -58,6 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (fixes #5367).
 * Sins of the Past - fixed that it can cast cards from any library instead controller's;
 * Sylvan Library - Fixed that the order of the cards put back to library was random.
+* Whispering Snitch - Fixed that it also triggered if other players surveilled.
 
 ## ADDED CARDS
 
