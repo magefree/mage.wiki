@@ -13,7 +13,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added card sorting by rarity column (#4414);
 
 ### Gameplay
- * AI: improved drafts and games with AI players (rare cards have a higher value for the computer to cast or select);
+ * AI: improved drafts and games with AI players (rare and compatible multicolor cards have a higher value for the computer to cast or select);
 
 ### Cards
  * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new), use scryfall to download;
