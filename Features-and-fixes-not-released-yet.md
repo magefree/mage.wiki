@@ -13,10 +13,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added card sorting by rarity column (#4414);
 
 ### Gameplay
- * AI: improved drafts and games with AI players (card casting and draft selection):
-   * rare and compatible multicolor cards have a higher value for the computer to cast or select);
-   * removers have a higher value for the computer;
-   * latest sets got ratings from http://www.draftaholicsanonymous.com/ (unrated cards uses score calculation -- see above).
+ * AI: improved and updated cards ratings/scores system for computer (ratings uses for card casting, drafting, battlefield analyse and decision making, see #5397 and #5399);
+ * AI: latest sets/cards got updated ratings from http://www.draftaholicsanonymous.com/
+ * AI: improved scores calculation:
+   * rare and compatible multicolor cards have a higher value for the computer;
+   * removers have a higher value for the computer.
 
 ### Cards
  * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new), use scryfall to download;
