@@ -16,7 +16,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * AI: improved drafts and games with AI players (card casting and draft selection):
    * rare and compatible multicolor cards have a higher value for the computer to cast or select);
    * removers have a higher value for the computer;
-   * latest sets got draft ratings from http://www.draftaholicsanonymous.com/
+   * latest sets got ratings from http://www.draftaholicsanonymous.com/
 
 ### Cards
  * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new), use scryfall to download;
