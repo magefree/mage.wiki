@@ -5,7 +5,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### User interface (UI)
-* Improved chat help about `\ignore` command (ignored users can't join your tables/tournaments too);
+* Added ignored list to tournaments (users from ignored list can't join to your tournaments and tables);
+* Improved chat help about `\ignore` command (ignored users can't join your tournaments and tables);
 
 ### Images
 * Added missing images for WPN and Gateway Promos (GRC) set in scryfall source;
