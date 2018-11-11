@@ -63,11 +63,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Brilliant Ultimatum - Fixed that it was not checked if the player is still allowed to play a land;
 * Earth Surge - Fixed that it applies to controller's lands instead all players;
 * Etrata The Silencer - Fixed that it did not cause a game loss when a player had three cards with Hit counters;
-* Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (fixes #5368);
+* Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (#5368);
+* Grip Of Chaos - Fixed that it's can target itself on the stack (#5409);
 * Mistveil Plains - Fixed that the card was not moved to library;
-* Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (fixes #5367);
+* Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (#5367);
 * Sins of the Past - Fixed that it can cast cards from any library instead controller's;
 * Sylvan Library - Fixed that the order of the cards put back to library was random;
+* Temur War Shaman - Fixed that fight was not optional (#5410);
 * Whispering Snitch - Fixed that it also triggered if other players surveilled;
 * Fixed wrong card text: Machinate, Spell Contortion, Warleader's Helix;
 
