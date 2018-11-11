@@ -2,6 +2,8 @@
 
 [Release notes](https://github.com/magefree/mage/wiki/Release-changes)
 
+[Next release notes](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet)
+
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
 
 [Developers getting started](https://github.com/magefree/mage/wiki/Developer-Getting-Started)
