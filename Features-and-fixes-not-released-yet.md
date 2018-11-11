@@ -22,9 +22,13 @@ Here we are maintaining a list of things that were already fixed by the develope
    * removers have a higher value for the computer.
 
 ### Cards
- * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new), use scryfall to download;
- * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards, use scryfall to download;
- * Added new set Anthologies (ATH) with 85 cards, use scryfall to download;
+ * Added many new sets, use scryfall to download images for it;
+ * Added new set Ultimate Masters (UMA) with 41+ cards (:x: TODO: change it to real cards count after full implement);
+ * Added new set Ultimate Box Topper Promos (PUMA) with 40 cards;
+ * Added new set Game Night (GNT) with 63 cards (5 not implemented yet);
+ * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards;
+ * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new);
+ * Added new set Anthologies (ATH) with 85 cards;
  * Added 6 missing cards to Masters Edition II (ME2);
 
 ### Other
