@@ -65,6 +65,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Brilliant Ultimatum - Fixed that it was not checked if the player is still allowed to play a land;
+* Chance for Glory - Fixed that it was set indestructible all permanents instead creatures (#5425);
 * Earth Surge - Fixed that it applies to controller's lands instead all players;
 * Etrata The Silencer - Fixed that it did not cause a game loss when a player had three cards with Hit counters;
 * Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (#5368);
