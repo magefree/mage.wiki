@@ -61,6 +61,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### ABILITY FIXES
+* Fixed exception error on copy of copy of aura for some enchantments like Estrid's masks, Animate Dead, etc;
+* Fixed wrong copy effects on rollbacks or errors;
 
 ### CARD FIXES
 
@@ -72,6 +74,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Grip Of Chaos - Fixed that it's can target itself on the stack (#5409);
 * Mistveil Plains - Fixed that the card was not moved to library;
 * Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (#5367);
+* Pemmin's Aura - Fixed exception error after enchanted creature died;
 * Sins of the Past - Fixed that it can cast cards from any library instead controller's;
 * Sylvan Library - Fixed that the order of the cards put back to library was random;
 * Temur War Shaman - Fixed that fight was not optional (#5410);
