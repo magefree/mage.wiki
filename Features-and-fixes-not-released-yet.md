@@ -32,6 +32,8 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Added new set from "MTG: Arena" - Arena New Player Experience (ANA) with 39 cards, 2 tokens (18 new);
  * Added new set Anthologies (ATH) with 85 cards;
  * Added 6 missing cards to Masters Edition II (ME2);
+ * Completed set Urza's Legacy (ULG) with 4 new cards;
+ * Completed set Urza's Saga (USG) with 17 new cards;
 
 ### Other
 
