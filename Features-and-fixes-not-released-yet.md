@@ -43,6 +43,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### User interface (UI)
 * Fixed wrong game selection by double click on tables list (#5239);
+* Fixed not working deck generation for some settings (#5413); 
 
 ### Images
 * Fixed that some sets uses same images for multi-images cards:
