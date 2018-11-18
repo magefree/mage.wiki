@@ -9,6 +9,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Improved chat help about `\ignore` command (ignored users can't join your new tournaments and tables);
 * Added new skill level column with star icons instead text (tables view);
 * Improved import from clipboard dialog (if clipboard contains text then it's auto-paste on open);
+* Changed default USA server from vaporservermtg.com to mtg.powersofwar.com;
 
 ### Images
 * Added missing images for WPN and Gateway Promos (GRC) set in scryfall source;
