@@ -78,6 +78,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Etrata The Silencer - Fixed that it did not cause a game loss when a player had three cards with Hit counters;
 * Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (#5368);
 * Grip Of Chaos - Fixed that it's can target itself on the stack (#5409);
+* Mind Bomb - Fixed that it can't do damage to players with 0 selected cards;
 * Mistveil Plains - Fixed that the card was not moved to library;
 * Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (#5367);
 * Pemmin's Aura - Fixed exception error after enchanted creature died;
