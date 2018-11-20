@@ -37,6 +37,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Completed set Urza's Saga (USG) with 17 new cards;
 
 ### Other
+ * Updated Canadian Highlander format to November 19th, 2018 version (#5436);
 
 
 ## FIXES ----------------------------
