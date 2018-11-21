@@ -18,9 +18,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added card sorting by rarity column (#4414);
 
 ### Gameplay
- * AI: improved and updated cards ratings/scores system for computer (ratings uses for card casting, drafting, battlefield analyse and decision making, see #5397 and #5399);
+ * AI: improved and updated cards ratings/scores system for computer in drafting (see #5397 and #5399);
  * AI: latest sets/cards got updated ratings from http://www.draftaholicsanonymous.com/
- * AI: improved scores calculation:
+ * AI: improved scores calculation for drafting:
    * rare and compatible multicolor cards have a higher value for the computer;
    * removers have a higher value for the computer.
 
