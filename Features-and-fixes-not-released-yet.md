@@ -73,6 +73,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Adroit Hateflayer - Fixed triggered ability only doing damage to opponents instead of all players (#5416).
 * Brilliant Ultimatum - Fixed that it was not checked if the player is still allowed to play a land;
 * Chance for Glory - Fixed that it was set indestructible all permanents instead creatures (#5425);
 * Earth Surge - Fixed that it applies to controller's lands instead all players;
@@ -88,6 +89,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Temur War Shaman - Fixed that fight was not optional (#5410);
 * Whispering Snitch - Fixed that it also triggered if other players surveilled;
 * Fixed wrong card text: Machinate, Spell Contortion, Warleader's Helix;
+
 
 ## ADDED CARDS
 
