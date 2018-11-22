@@ -26,7 +26,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Cards
  * Added many new sets, use scryfall to download images for it;
- * Added new set Ultimate Masters (UMA) with 41+ cards (:x: TODO: change it to real cards count after full implement);
+ * Added new set Ultimate Masters (UMA) with 254 cards;
  * Added new set Ultimate Box Topper Promos (PUMA) with 40 cards;
  * Added new set Game Night (GNT) with 68 cards (5 new);
  * Added new set Guilds of Ravnica Guild Kits (GK1) with 127 cards;
