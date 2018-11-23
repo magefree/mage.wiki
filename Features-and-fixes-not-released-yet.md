@@ -83,6 +83,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Mind Bomb - Fixed that it can't do damage to players with 0 selected cards;
 * Mistveil Plains - Fixed that the card was not moved to library;
 * Ob Nixilis, Unshacked - Fixed that it doesn't triggered on failing to find a card (#5367);
+* Outer Rim Slaver - Fixed rule text. Improved target description text (#5416).
 * Pemmin's Aura - Fixed exception error after enchanted creature died;
 * Sins of the Past - Fixed that it can cast cards from any library instead controller's;
 * Sylvan Library - Fixed that the order of the cards put back to library was random;
