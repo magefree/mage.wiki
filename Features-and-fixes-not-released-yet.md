@@ -23,6 +23,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * AI: improved scores calculation for drafting:
    * rare and compatible multicolor cards have a higher value for the computer;
    * removers have a higher value for the computer.
+ * Added Bands With Other keyword.
 
 ### Cards
  * Added many new sets, use scryfall to download images for it;
