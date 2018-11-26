@@ -90,4 +90,95 @@
 
 ## ADDED CARDS
 
-[Add on Release]
+*	Adventurers Guildhouse
+*	Amphibious Kavu in Planeshift
+*	Angelic Reward
+*	Antagonism in Urza's Saga
+*	Archery Training in Urza's Destiny
+*	Avatar of Growth
+*	Bend Or Break
+*	Betrothed of Fire in Weatherlight
+*	Blinding Radiance
+*	Bronze Horse in Masters Edition IV
+*	Canal Dredger in Magic: The Gathering-Conspiracy
+*	Cathedral of Serra in Legends
+*	Clear the Land in Mercadian Masques
+*	Confront the Assault
+*	Cruel Cut
+*	Deal Broker in Magic: The Gathering-Conspiracy
+*	Death Or Glory
+*	Disappear in Urza's Destiny
+*	Discordant Dirge in Urza's Saga
+*	Dominaria's Judgment in Planeshift
+*	Duplicity in Tempest
+*	Elder Spawn in Legends
+*	Enchanted Being in Legends
+*	Enchantment Alteration in Urza's Saga
+*	Fatigue in Urza's Destiny
+*	Fend Off in Urza's Destiny
+*	Feral Roar
+*	Fight Or Flight
+*	Forethought Amulet in Legends
+*	Goblin Bruiser
+*	Goblin Gang Leader
+*	Goblin Goliath
+*	Guard Dogs in Planeshift
+*	Hidden Predators in Urza's Saga
+*	Hidden Stag in Urza's Saga
+*	Incendiary in Urza's Destiny
+*	Inspired Sphinx
+*	Inspiring Commander
+*	Isamaru Hound of Konda
+*	Kry Shield in Legends
+*	Lurking Jackals in Urza's Destiny
+*	Lurking Skirge in Urza's Legacy
+*	Master of the Hunt in Legends
+*	Metathran Elite in Urza's Destiny
+*	Militant Angel
+*	Mirrorwood Treefolk in Planeshift
+*	Mistfolk in Ice Age
+*	Mob Mentality in Visions
+*	Mountain Stronghold in Legends
+*	Nimble Pilferer
+*	Noxious Vapors in Planeshift
+*	Ogre Painbringer
+*	Old Fogey
+*	Opal Acrolith in Urza's Saga
+*	Opal Avenger in Urza's Legacy
+*	Opal Titan in Urza's Saga
+*	Outmaneuver in Urza's Saga
+*	Power Taint in Urza's Saga
+*	Private Research in Urza's Destiny
+*	Pulse of Llanowar in Invasion
+*	Reverberation in Legends
+*	Rivers Favor
+*	Rot Hulk
+*	Samite Ministration in Invasion
+*	Scrying Glass in Urza's Destiny
+*	Seafarer's Quay in Legends
+*	Serra's Hymn in Urza's Saga
+*	Shelkin Brownie in Legends
+*	Shorecomber Crab
+*	Shrine Keeper
+*	Soul Sculptor in Urza's Saga
+*	Soul Strings in Prophecy
+*	Soulhunter Rakshasa
+*	Stand Or Fall
+*	Subdue in Legends
+*	Tactical Advantage
+*	Thousand Legged Kami
+*	Titanic Pelagosaur
+*	Tolaria in Legends
+*	Treetop Warden
+*	Unholy Citadel in Legends
+*	Veil of Birds in Urza's Saga
+*	Veiled Apparition in Urza's Saga
+*	Veiled Crocodile in Urza's Saga
+*	Veiled Sentry in Urza's Saga
+*	Veiled Serpent in Urza's Saga
+*	Venomous Fangs in Urza's Saga
+*	Viashino Bey in Urza's Legacy
+*	Vigorous Charge in Invasion
+*	Wall of Tombstones in Legends
+*	Zephyr Gull
+
