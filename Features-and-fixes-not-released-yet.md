@@ -35,6 +35,8 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Added 6 missing cards to Masters Edition II (ME2);
  * Completed set Urza's Legacy (ULG) with 4 new cards;
  * Completed set Urza's Saga (USG) with 17 new cards;
+ * Completed set Planeshift (PLS) with 5 new cards;
+ * Almost completed set Invasion (INV) with 8 new cards (missing Crystal Spray);
 
 ### Other
  * Updated Canadian Highlander format to November 19th, 2018 version (#5436);
@@ -80,6 +82,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Earth Surge - Fixed that it applies to controller's lands instead all players.
 * Etrata The Silencer - Fixed that it did not cause a game loss when a player had three cards with Hit counters.
 * Glarecaster - Fixed that its redirect ability allows for multiple redirects not only if damage is dealt at the same time (#5368).
+* Goblin Machinist - Fixed that its ability didn't reveal the nonland card and put it on the bottom of your library.
 * Grip Of Chaos - Fixed that it's can target itself on the stack (#5409).
 * Mind Bomb - Fixed that it can't do damage to players with 0 selected cards.
 * Mistveil Plains - Fixed that the card was not moved to library.
