@@ -45,7 +45,8 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 **Note**: The built-in GUI designer in IntelliJ IDEA will not edit the `.form` files used by XMage. Each form has a `.java` file associated with it that can be edited but developers wishing to use a GUI designer will need to use Netbeans'. There is a non-free plugin that provides a designer for Netbeans forms in IntelliJ but it has not been confirmed to work.
 
 ### IntelliJ Run Configurations
-Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
+1. Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
+2. If you got error about missing `import mage.game.result.ResultProtos` then that's OK -- you must build full project first by maven command `clean install -DskipTests`. After that auto-generated classes will be added to project and you can IDE build utils without maven.
 
 #### Maven building and testing
 1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
