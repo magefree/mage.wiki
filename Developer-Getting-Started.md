@@ -47,6 +47,7 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 ### IntelliJ Run Configurations
 1. Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
 2. If you got error about missing `import mage.game.result.ResultProtos` then that's OK -- you must build full project first by maven command `clean install -DskipTests`. After that auto-generated classes will be added to project and you can IDE build utils without maven.
+3. Open `Project structure` menu and select Project SDK to 1.8 (don't use 9.0 -- you will got compilation errors);
 
 #### Maven building and testing
 1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
