@@ -112,3 +112,15 @@ It looks like this:
   }
 }
 ```
+## 5. Upload a new version to the xmage.de server as alternate download source.
+
+The complete release zip file should also be uploaded to /var/www/html/files to be availabel for users that can't use the github download.
+
+## 6. Restart the server
+
+It can be done  manually by "xmage stop" followed by "xmage start" or by using only "xmage restart". Or sometimes it's also ok, to wait for the scheduled restart of the server. All the running games at that time are canceled.
+Now the new release is available and can be used.
+
+## 7. Update the forum threads 
+
+The release thread and bug thread have to be updated.
