@@ -20,5 +20,11 @@ ONLY NEEDED FOR MAJOR RELEASE
 
 For this change one can use the pearl script [version-bump](https://github.com/magefree/mage/blob/master/Utils/version-bump.pl). If executed it shows the current version number (e.g. "1.4.32") and you are requested to enter the new major version number (e.g. "1.4.33"). The script than automatically updated all the pom.xml files of all projects with the new number.
 
-## 4. Create a release tag
+## 4. Build an package
+First take care, that the client card.db file is created/updated with the current release. The current version will be used in the created zip release file for the client and should be therefore up-to-date.
+Use the pearl script [build-and-package]( https://github.com/magefree/mage/blob/master/Utils/build-and-package.pl) to create a new release zip file. If the script was executed without errors, the new release zip file is created to your local drive.
+
+## 5. Create a release tag for github
 Create a new release tag with the new release number with a name in the form "xmage_1.4.32V0". The "1.4.32" means the major release number and the "0" behind the "V" indicates the minor release number. This tag is late needed to upload the new release file to github and allow users to download the new release from github.
+
+
