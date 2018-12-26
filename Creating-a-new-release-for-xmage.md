@@ -87,3 +87,28 @@ It includes the server specific IP and configuration. For a major release all th
 **log4j.properties**
 
 It defines what and how java logs problems. It's also located in the config sub directory.
+
+## 4. Update the config.json file
+
+To inform the client that there is a new release and define the name and the download URLs there is a config.json file on the xmage.de server. In the client teh URL to that file is configured and pointing to /var/www/html/xmage/config.json file on the xmage.de server. You need to update the content of this file to point to the URLs of the new release and chnage the "version" tag to be unique and correct for the new release.
+
+It looks like this:
+```
+{
+  "java" : {
+    "version": "1.8.0_191",
+    "location": "http://download.oracle.com/otn-pub/java/jdk/8u191-b12/2787e4a523244c269598db4e85c51e0c/jre-8u191-"  
+  },
+  "XMage" : {
+    "version": "1.4.32V0 (2018-11-26)",    
+    "location": "https://github.com/magefree/mage/releases/download/xmage_1.4.32V0/xmage_1.4.32V0.zip",
+    "locations": ["http://xmage.de/files/xmage_1.4.32V0.zip"],
+    "torrent": "",
+    "images": "",
+    "Launcher" : {
+      "version": "0.3.8",
+      "location": "http://bit.ly/xmageLauncher038"
+    } 
+  }
+}
+```
