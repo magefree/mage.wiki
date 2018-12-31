@@ -90,7 +90,8 @@ It defines what and how java logs problems. It's also located in the config sub 
 
 ## 4. Update the config.json file
 
-To inform the client that there is a new release and define the name and the download URLs there is a config.json file on the xmage.de server. In the client teh URL to that file is configured and pointing to /var/www/html/xmage/config.json file on the xmage.de server. You need to update the content of this file to point to the URLs of the new release and chnage the "version" tag to be unique and correct for the new release.
+To inform the client that there is a new release and define the name and the download URLs there is a config.json file on the xmage.de server. In the client the URL to that file is configured in the settings and is normally pointing to the /var/www/html/xmage/config.json file on the xmage.de server. You need to update the content of this file to point to the URLs of the new release and change the "version" tag to be unique and correct for the new release.
+Also normally there is a directory added for each release (name like the release number) to be able to update to a specific release by changing the URL in the client settings to the sub directory URL of the specific release.
 
 It looks like this:
 ```
