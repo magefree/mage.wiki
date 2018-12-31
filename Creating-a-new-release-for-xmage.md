@@ -25,7 +25,7 @@ For this change one can use the pearl script [version-bump](https://github.com/m
 
 ## 4. Build an package
 First take care, that the client card.db file is created/updated with the current release. The current version will be used in the created zip release file for the client and should be therefore up-to-date.
-Use the pearl script [build-and-package]( https://github.com/magefree/mage/blob/master/Utils/build-and-package.pl) to create a new release zip file. If the script was executed without errors, the new release zip file is created to your local drive.
+Use the pearl script [build-and-package]( https://github.com/magefree/mage/blob/master/Utils/build-and-package.pl) to create a new release zip file. If the script was executed without errors, the new release zip file is saved to your local project directory with the name "xmage.zip".
 
 ## 5. Create a release tag for github
 
