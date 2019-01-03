@@ -36,6 +36,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
+* Thief of Sanity - Fixed handling of authorized player for the triggered ability.
+
 ## ADDED CARDS
 
 [Add on Release]
