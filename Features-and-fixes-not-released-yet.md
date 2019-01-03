@@ -34,8 +34,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 
+* Fixed a problem with variable life costs (e.g. Toxic Deluge) and prevent pay life effects (e.g. Angel of Jubilation) that did not work for those spells.
+
 ### CARD FIXES
 
+* Angel of Jubilation - Fixed that the effects of the Angel did not handle the range of affected players correctly.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
 
