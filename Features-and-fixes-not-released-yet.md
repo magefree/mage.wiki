@@ -37,6 +37,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
+* Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
 
 ## ADDED CARDS
 
