@@ -39,6 +39,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Angel of Jubilation - Fixed that the effects of the Angel did not handle the range of affected players correctly.
+* Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
 * Jace, Architect of Thought's - Fixed that the content of the second pile always showed all three cards.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
