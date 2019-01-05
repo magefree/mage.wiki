@@ -23,9 +23,9 @@ Set Name  |  Code | # Cards | # Missing |
 [Visions](https://github.com/magefree/mage/issues/???) | VIS | 167 | ? | 
 [Weatherlight](https://github.com/magefree/mage/issues/???) | WTH |167 | ? |
 **Tempest Block**||||
-[Tempest](https://github.com/magefree/mage/issues/5379) | TMP | 350 | 7 |
-[Stronghold](https://github.com/magefree/mage/issues/5380) | STH | 143 | 8 | 
-[Exodus](https://github.com/magefree/mage/issues/5381) | EXO |143 | 10 |
+[Tempest](https://github.com/magefree/mage/issues/5379) | TMP | 350 | 6 |
+[Stronghold](https://github.com/magefree/mage/issues/5380) | STH | 143 | 0 | 
+[Exodus](https://github.com/magefree/mage/issues/5381) | EXO |143 | 0 |
 **Urza Block**||||
 [Urza's Saga](https://github.com/magefree/mage/issues/5376) | USG | 350 | 0 |
 [Urza's Legacy](https://github.com/magefree/mage/issues/5377) | ULG | 143 | 0 | 
@@ -33,7 +33,7 @@ Set Name  |  Code | # Cards | # Missing |
 **Masques Block**||||
 [Mercadian Masques](https://github.com/magefree/mage/issues/5229) | MMQ | 350 | 17 |
 [Nemesis](https://github.com/magefree/mage/issues/5230) | NEM | 143 | 0 | 
-[Prophecy](https://github.com/magefree/mage/issues/5231) | PYC |143 | 3 |
+[Prophecy](https://github.com/magefree/mage/issues/5231) | PYC |143 | 0 |
 **Invasion Block**||||
 [Invasion](https://github.com/magefree/mage/issues/5224) | INV | 350 | 9 |
 [Planeshift](https://github.com/magefree/mage/issues/5227) | PLS | 143 | 5 | 
