@@ -17,7 +17,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Homelands](https://github.com/magefree/mage/issues/???) | HML | 140 | ? | 
 **Ice Age Block**||||
 [Ice Age](https://github.com/magefree/mage/issues/5382) | ICE | 383 | 57 |
-[Alliances](https://github.com/magefree/mage/issues/???) | ALL | 199 | ? | 
+[Alliances](https://github.com/magefree/mage/issues/5492) | ALL | 199 | 15 | 
 **Mirage Block**||||
 [Mirage](https://github.com/magefree/mage/issues/5491) | MIR | 350 | 47 |
 [Visions](https://github.com/magefree/mage/issues/5490) | VIS | 167 | 11 | 
