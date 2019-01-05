@@ -41,9 +41,9 @@ Set Name  |  Code | # Cards | # Missing |
 **Odyssey Block**||||
 [Odyssey](https://github.com/magefree/mage/issues/4629) | ODY | 350 | 0 |
 [Torment](https://github.com/magefree/mage/issues/4860) | TOR | 143 | 8 
-[Judgment](https://github.com/magefree/mage/issues/4897) | JUD | 143 | 4 |
+[Judgment](https://github.com/magefree/mage/issues/4897) | JUD | 143 | 13 |
 **Onslaught Block** ||||
-[Onslaught](https://github.com/magefree/mage/issues/4900) | ONS | 350 | 12 |
+[Onslaught](https://github.com/magefree/mage/issues/4900) | ONS | 350 | 11 |
 [Legions](https://github.com/magefree/mage/issues/4901) | LGN | 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) | SCG | 143 | 3 |
 **Mirrodin Block**||||
@@ -59,8 +59,8 @@ Set Name  |  Code | # Cards | # Missing |
 [Guildpact](https://github.com/magefree/mage/issues/4955) | GPT | 165 | 0 | 
 [Dissension](https://github.com/magefree/mage/issues/4954) | DIS | 180 | 0 |
 **Time Spiral Block** ||||
-[Time Spiral](https://github.com/magefree/mage/issues/4956) | TSP/TSB | 422 | 9 |
-[Planar Chaos](https://github.com/magefree/mage/issues/4957) | PLC | 165 | 2 | 
+[Time Spiral](https://github.com/magefree/mage/issues/4956) | TSP/TSB | 422 | 0 |
+[Planar Chaos](https://github.com/magefree/mage/issues/4957) | PLC | 165 | 0 | 
 [Future Sight](https://github.com/magefree/mage/issues/4958) | FUT | 180 | 0 |
 |||
 **Kaladesh Block** ||||
