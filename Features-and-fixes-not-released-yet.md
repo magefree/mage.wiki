@@ -30,6 +30,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Fixed player target handling of TargetPermanentOrPlayer.java (fixes Shalai + Burning Sun's Avatar #5252 problem).
+
 ### SET FIXES
 
 ### ABILITY FIXES
