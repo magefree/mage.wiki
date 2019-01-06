@@ -37,6 +37,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### ABILITY FIXES
 
 * Fixed a problem with variable life costs (e.g. Toxic Deluge) and prevent pay life effects (e.g. Angel of Jubilation) that did not work for those spells.
+* Fixed that the becomes land effects of Gaea's Liege and Graceful Antelope did not end when the effect creating source left the battlefield.
 
 ### CARD FIXES
 
