@@ -45,6 +45,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
 * Jace, Architect of Thought's - Fixed that the content of the second pile always showed all three cards.
 * Kess, Dissident Mage - Fixed that it did not allow split cards from graveyard. Fixed some other problems with the card.
+* Myth Unbound - Fixed the two working abilities(fixe #5347).
 * Old Fogey - Shortened the generated rule text, so that nothing was cut at the end of the text.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
