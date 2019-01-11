@@ -9,8 +9,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Images
 
 ### Deck editor
- * Added new import format: o8d from [OCTGN platform](http://octgngames.com/mtg/) (#5503);
- * Added new import format: cod from [Cockatrice](https://github.com/Cockatrice/Cockatrice) (#5493);
+ * Added new import format: o8d from [OCTGN platform](http://octgngames.com/mtg/);
+ * Added new import format: cod from [Cockatrice](https://github.com/Cockatrice/Cockatrice);
 
 ### Gameplay
 
