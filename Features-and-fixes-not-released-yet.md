@@ -50,6 +50,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Kess, Dissident Mage - Fixed that it did not allow split cards from graveyard. Fixed some other problems with the card.
 * Myth Unbound - Fixed the two working abilities(fixe #5347).
 * Old Fogey - Shortened the generated rule text, so that nothing was cut at the end of the text.
+* Scholar of Athreos - Fixed that damage was dealt instead of life loss.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
 
