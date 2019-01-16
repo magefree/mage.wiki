@@ -9,7 +9,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * 
 
 ### Images
- * Added tokens download from scryfall source (RNA and RIX, other sets will be later);
+ * Added tokens download from scryfall source (RNA and RIX, other sets will be later, see #4174);
 
 
 ### Deck editor
@@ -51,7 +51,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Angel of Jubilation - Fixed that the effects of the Angel did not handle the range of affected players correctly.
+* Burning-Tree Shaman - Fixed that damage was unpreventable;
 * Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
+* Harsh Mentor - Fixed that damage was unpreventable;
+* Immolation Shaman - Fixed that damage was unpreventable;
 * Jace, Architect of Thought's - Fixed that the content of the second pile always showed all three cards.
 * Kess, Dissident Mage - Fixed that it did not allow split cards from graveyard. Fixed some other problems with the card.
 * Myth Unbound - Fixed the two working abilities(fixe #5347).
