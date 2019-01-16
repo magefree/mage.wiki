@@ -15,6 +15,7 @@ Here we are maintaining a list of things that were already fixed by the develope
   * new language support: Chinese Traditional;
  * Added working popup hints for buttons and cards while user in choose mode (useful for games);
  * Draft logs now compatible with MTGO format and can be viewer by third part like https://magic.flooey.org/ (#5450)
+ * Added damage info on re-targeting targets (on copy);
 
 ### Images
  * Added tokens download from scryfall source (RNA and RIX, other sets will be later, see #4174);
@@ -61,6 +62,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed a problem with variable life costs (e.g. Toxic Deluge) and prevent pay life effects (e.g. Angel of Jubilation) that did not work for those spells.
 * Fixed that the becomes land effects of Gaea's Liege and Graceful Antelope did not end when the effect creating source left the battlefield.
 * Fixed wrong texts for draw card abilities;
+* Fixed wrong re-targeting on copy complex cards;
 
 ### CARD FIXES
 
@@ -87,6 +89,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Rakshasa Vizier - Fixed that it doesn't trigger at all on when using delve cards (#5479)
 * Rowan Kenrith - Fixed that emblem doesn't work (#5474)
 * Simic Manipulator - Fixed that no legal targets for the activated ability (#5460)
+* Herald's Horn - Fixed that it doesn't check for correct type on upkeep (#5457)
+* Pattern Of Rebirth - Fixed that it can shuffle lib without search;
+* Oath Of Lieges - Fixed that copy of opponent's card don't work, fixed that it can shuffle lib without search;
 
 ## ADDED CARDS
 
