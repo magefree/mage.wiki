@@ -4,6 +4,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 
+### Major changes  
+ * Added full playable Ravnica Allegiance (RNA) set;
+ * New images download dialog;
+ * Many new features from unreleased 1.4.32V0 version like UMA set, improved draft AI and etc ([read more](https://github.com/magefree/mage/wiki/Release-1.4.32));
+
 ### User interface (UI)
  * Improved connection dialog, added new buttons to load BETA server and checks servers online status;
  * Added new images download dialog:
@@ -19,7 +24,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Images
  * Added tokens download from scryfall source (RNA and RIX, other sets will be later, see #4174);
-
 
 ### Deck editor
  * Added new import format: o8d from [OCTGN platform](http://octgngames.com/mtg/);
@@ -72,7 +76,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
 * Drastic Revelation - Fixed that it discard not full hand;
 * Glissa the Traitor - Fixed that trigger wasn't optional;
+* Grave Betrayal - Fixed that it doesn't work (#5488)
 * Harsh Mentor - Fixed that damage was unpreventable;
+* Herald's Horn - Fixed that it doesn't check for correct type on upkeep (#5457)
 * Immolation Shaman - Fixed that damage was unpreventable;
 * Jace, Architect of Thought's - Fixed that the content of the second pile always showed all three cards.
 * Kess, Dissident Mage - Fixed that it did not allow split cards from graveyard. Fixed some other problems with the card.
@@ -80,18 +86,17 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Loreseeker's Stone - Fixed that copies of the card don't increase the cost (#5499);
 * Mishra's Self-Replicator - Fixed that ability asked twice for payment;
 * Myth Unbound - Fixed the two working abilities(#5347).
+* Oath Of Lieges - Fixed that copy of opponent's card don't work, fixed that it can shuffle lib without search;
 * Old Fogey - Shortened the generated rule text, so that nothing was cut at the end of the text.
-* Samurai of the Pale Curtain - Fixed that it's not replaces graveyard with exile;
-* Scholar of Athreos - Fixed that damage was dealt instead of life loss.
-* Thief of Sanity - Fixed handling of authorized player for the triggered ability.
-* Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
-* Grave Betrayal - Fixed that it doesn't work (#5488)
+* Pattern Of Rebirth - Fixed that it can shuffle lib without search;
 * Rakshasa Vizier - Fixed that it doesn't trigger at all on when using delve cards (#5479)
 * Rowan Kenrith - Fixed that emblem doesn't work (#5474)
+* Samurai of the Pale Curtain - Fixed that it's not replaces graveyard with exile;
+* Scholar of Athreos - Fixed that damage was dealt instead of life loss.
 * Simic Manipulator - Fixed that no legal targets for the activated ability (#5460)
-* Herald's Horn - Fixed that it doesn't check for correct type on upkeep (#5457)
-* Pattern Of Rebirth - Fixed that it can shuffle lib without search;
-* Oath Of Lieges - Fixed that copy of opponent's card don't work, fixed that it can shuffle lib without search;
+* Thief of Sanity - Fixed handling of authorized player for the triggered ability.
+* Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
+* Much more fixes for new and old cards;
 
 ## ADDED CARDS
 
