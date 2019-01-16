@@ -5,8 +5,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### User interface (UI)
+ * Improved connection dialog, added new buttons to load BETA server and checks servers online status;
+ * 
 
 ### Images
+ * Added tokens download from scryfall source (RNA and RIX, other sets will be later);
+
 
 ### Deck editor
  * Added new import format: o8d from [OCTGN platform](http://octgngames.com/mtg/);
@@ -21,6 +25,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## FIXES ----------------------------
 
 ### User interface (UI)
+ * Fixed that users can't watch tournament games;
+ * Fixed that card viewer doesn't show emblems/planes on right page;
 
 ### Images
 
