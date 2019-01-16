@@ -83,300 +83,299 @@
 
 ## ADDED CARDS
 
-Aeromunculus in Ravnica Allegiance
-Aether Tide in Exodus
-Amplifire in Ravnica Allegiance
-Angel of Grace in Ravnica Allegiance
-Angelic Exaltation in Ravnica Allegiance
-Applied Biomancy in Ravnica Allegiance
-Archway Angel in Ravnica Allegiance
-Arrester's Admonition in Ravnica Allegiance
-Arrester's Zeal in Ravnica Allegiance
-Awaken the Erstwhile in Ravnica Allegiance
-Axebane Beast in Ravnica Allegiance
-Azorius Knight-Arbiter in Ravnica Allegiance
-Azorius Locket in Ravnica Allegiance
-Azorius Skyguard in Ravnica Allegiance
-Bankrupt in Blood in Ravnica Allegiance
-Basilica Bell-Haunt in Ravnica Allegiance
-*** Set not found - probably card name is not exactly correct
-Bedeck // Bedazzle
-Bedevil in Ravnica Allegiance
-Benthic Biomancer in Ravnica Allegiance
-Biogenic Ooze in Ravnica Allegiance
-Biogenic Upgrade in Ravnica Allegiance
-Biomancer's Familiar in Ravnica Allegiance
-Blade Juggler in Ravnica Allegiance
-Bladebrand in Ravnica Allegiance
-Bloodmist Infiltrator in Ravnica Allegiance
-Bolrac-Clan Crusher in Ravnica Allegiance
-Bring to Trial in Ravnica Allegiance
-Burn Bright in Ravnica Allegiance
-Burning-Tree Vandal in Ravnica Allegiance
-Captive Audience in Ravnica Allegiance
-Carnival // Carnage
-Carrion Imp in Ravnica Allegiance
-Catacomb Crocodile in Ravnica Allegiance
-Cavalcade of Calamity in Ravnica Allegiance
-Charging War Boar in Ravnica Allegiance
-Chillbringer in Ravnica Allegiance
-Cindervines in Ravnica Allegiance
-Civic Stalwart in Ravnica Allegiance
-Clamor Shaman in Ravnica Allegiance
-Clan Guildmage in Ravnica Allegiance
-Clear the Mind in Ravnica Allegiance
-Clear the Stage in Ravnica Allegiance
-Cloak of Confusion in Masters Edition II
-Cocoon in Legends
-Code of Constraint in Ravnica Allegiance
-Collision // Colossus
-Combine Guildmage in Ravnica Allegiance
-Consecrate // Consume
-Consign to the Pit in Ravnica Allegiance
-Contempt in Stronghold
-Coral Commando in Ravnica Allegiance
-Cry of the Carnarium in Ravnica Allegiance
-Cult Guildmage in Ravnica Allegiance
-Cunning in Exodus
-Dagger Caster in Ravnica Allegiance
-Dead Revels in Ravnica Allegiance
-Debtors' Transport in Ravnica Allegiance
-Deface in Ravnica Allegiance
-Depose // Deploy
-Deputy of Detention in Ravnica Allegiance
-Dizzying Gaze in Exodus
-Domri's Nodorog in Ravnica Allegiance
-Domri, Chaos Bringer in Ravnica Allegiance
-Domri, City Smasher in Ravnica Allegiance
-Dovin's Acuity in Ravnica Allegiance
-Dovin's Automaton in Ravnica Allegiance
-Dovin's Dismissal in Ravnica Allegiance
-Dovin, Architect of Law in Ravnica Allegiance
-Dovin, Grand Arbiter in Ravnica Allegiance
-Dread Wight in Masters Edition IV
-Drill Bit in Ravnica Allegiance
-Electrodominance in Ravnica Allegiance
-Elite Arrester in Ravnica Allegiance
-Emergency Powers in Ravnica Allegiance
-End-Raze Forerunners in Ravnica Allegiance
-Enraged Ceratok in Ravnica Allegiance
-Errant Minion in Ice Age
-Essence Capture in Ravnica Allegiance
-Ethereal Absolution in Ravnica Allegiance
-Expose to Daylight in Ravnica Allegiance
-Eyes Everywhere in Ravnica Allegiance
-Faerie Duelist in Ravnica Allegiance
-Feint in Legends
-Feral Maaka in Ravnica Allegiance
-Final Payment in Ravnica Allegiance
-Fireblade Artist in Ravnica Allegiance
-Flames of the Raze-Boar in Ravnica Allegiance
-Font of Agonies in Ravnica Allegiance
-Footlight Fiend in Ravnica Allegiance
-Forbidding Spirit in Ravnica Allegiance
-Frenzied Arynx in Ravnica Allegiance
-Freyalise Supplicant in Ice Age
-Freyalise's Winds in Masters Edition III
-Frilled Mystic in Ravnica Allegiance
-Fyndhorn Druid in Alliances
-Galloping Lizrog in Ravnica Allegiance
-Gargantuan Gorilla in Masters Edition
-Gate Colossus in Ravnica Allegiance
-Gatebreaker Ram in Ravnica Allegiance
-Gates Ablaze in Ravnica Allegiance
-Gateway Sneak in Ravnica Allegiance
-Gaze of Pain in Ice Age
-Get the Point in Ravnica Allegiance
-Ghor-Clan Wrecker in Ravnica Allegiance
-Giant Slug in Legends
-Glaciers in Ice Age
-Glass of the Guildpact in Ravnica Allegiance
-Glyph of Reincarnation in Legends
-Goblin Gathering in Ravnica Allegiance
-Grasping Thrull in Ravnica Allegiance
-Gravel-Hide Goblin in Ravnica Allegiance
-Grollub in Exodus
-Grotesque Demise in Ravnica Allegiance
-Growth Spiral in Ravnica Allegiance
-Growth-Chamber Guardian in Ravnica Allegiance
-Gruul Beastmaster in Ravnica Allegiance
-Gruul Locket in Ravnica Allegiance
-Gruul Spellbreaker in Ravnica Allegiance
-Guardian Project in Ravnica Allegiance
-Gustha's Scepter in Masters Edition II
-Gutterbones in Ravnica Allegiance
-Gyre Engineer in Ravnica Allegiance
-Haazda Officer in Ravnica Allegiance
-Hackrobat in Ravnica Allegiance
-Hero of Precinct One in Ravnica Allegiance
-Hidden Retreat in Stronghold
-High Alert in Ravnica Allegiance
-Homicidal Brute Watcher
-Humongulus in Ravnica Allegiance
-Hydroid Krasis in Ravnica Allegiance
-Ill-Gotten Inheritance in Ravnica Allegiance
-Illusionary Presence in Ice Age
-Illusionary Terrain in Ice Age
-Immolation Shaman in Ravnica Allegiance
-Impassioned Orator in Ravnica Allegiance
-Imperious Oligarch in Ravnica Allegiance
-Incubation // Incongruity
-Incubation Druid in Ravnica Allegiance
-Judith, the Scourge Diva in Ravnica Allegiance
-Justiciar's Portal in Ravnica Allegiance
-Kaya's Wrath in Ravnica Allegiance
-Kaya, Orzhov Usurper in Ravnica Allegiance
-Keeper of the Flame in Exodus
-Knight of Sorrows in Ravnica Allegiance
-Knight of the Last Breath in Ravnica Allegiance
-Krovikan Vampire in Masters Edition II
-Lavinia, Azorius Renegade in Ravnica Allegiance
-Lawmage's Binding in Ravnica Allegiance
-Lesser Werewolf in Masters Edition III
-Light Up the Stage in Ravnica Allegiance
-Lim-Dul's Cohort in Masters Edition IV
-Limited Resources in Exodus
-Lumbering Battlement in Ravnica Allegiance
-Macabre Mockery in Ravnica Allegiance
-Mass Manipulation in Ravnica Allegiance
-Mesmerizing Benthid in Ravnica Allegiance
-Mind Maggots in Exodus
-Mind Whip in Ice Age
-Ministrant of Obligation in Ravnica Allegiance
-Mirror March in Ravnica Allegiance
-Mogg Bombers in Stronghold
-Monstrous Hound in Exodus
-Musician in Masters Edition II
-Nikya of the Old Ways in Ravnica Allegiance
-Noxious Groodion in Ravnica Allegiance
-Oath of Lim-Dul in Ice Age
-Open the Gates in Ravnica Allegiance
-Orzhov Enforcer in Ravnica Allegiance
-Orzhov Locket in Ravnica Allegiance
-Orzhov Racketeers in Ravnica Allegiance
-Paroxysm in Exodus
-Persistent Petitioners in Ravnica Allegiance
-Pestilent Spirit in Ravnica Allegiance
-Phantasmal Mount in Masters Edition II
-Phyrexian Portal in Masters Edition II
-Pitiless Pontiff in Ravnica Allegiance
-Plague Wight in Ravnica Allegiance
-Plaza of Harmony in Ravnica Allegiance
-Precognitive Perception in Ravnica Allegiance
-Priest of Forgotten Gods in Ravnica Allegiance
-Prime Speaker Vannifar in Ravnica Allegiance
-Prowling Caracal in Ravnica Allegiance
-Prying Eyes in Ravnica Allegiance
-Pteramander in Ravnica Allegiance
-Puppet Master in Legends
-Quench in Ravnica Allegiance
-Rafter Demon in Ravnica Allegiance
-Ragefire in Ravnica Allegiance
-Rakdos Firewheeler in Ravnica Allegiance
-Rakdos Locket in Ravnica Allegiance
-Rakdos Roustabout in Ravnica Allegiance
-Rakdos Trumpeter in Ravnica Allegiance
-Rakdos, the Showstopper in Ravnica Allegiance
-Rally to Battle in Ravnica Allegiance
-Rampage of the Clans in Ravnica Allegiance
-Rampaging Rendhorn in Ravnica Allegiance
-Ransack in Stronghold
-Rapid Fire in Legends
-Ravager Wurm in Ravnica Allegiance
-Rebound in Stronghold
-Regenesis in Ravnica Allegiance
-Repudiate // Replicate
-Resolute Watchdog in Ravnica Allegiance
-Revival // Revenge
-Rhythm of the Wild in Ravnica Allegiance
-Rix Maadi Reveler in Ravnica Allegiance
-Rubble Reading in Ravnica Allegiance
-Rubble Slinger in Ravnica Allegiance
-Rubblebelt Recluse in Ravnica Allegiance
-Rubblebelt Runner in Ravnica Allegiance
-Rumbling Ruin in Ravnica Allegiance
-Sage's Row Savant in Ravnica Allegiance
-Sagittars' Volley in Ravnica Allegiance
-Samite Blessing in Stronghold
-Saruli Caretaker in Ravnica Allegiance
-Sauroform Hybrid in Ravnica Allegiance
-Savage Smash in Ravnica Allegiance
-Scarab of the Unseen in Alliances
-Scorchmark in Ravnica Allegiance
-Screaming Shield in Ravnica Allegiance
-Scuttlegator in Ravnica Allegiance
-Search for Survivors in Prophecy
-Senate Courier in Ravnica Allegiance
-Senate Griffin in Ravnica Allegiance
-Senate Guildmage in Ravnica Allegiance
-Sentinel's Mark in Ravnica Allegiance
-Seraph of the Scales in Ravnica Allegiance
-Sharktocrab in Ravnica Allegiance
-Sheltering Prayers in Prophecy
-Shimmer of Possibility in Ravnica Allegiance
-Silhana Wayfinder in Ravnica Allegiance
-Simic Ascendancy in Ravnica Allegiance
-Simic Locket in Ravnica Allegiance
-Skarrgan Hellkite in Ravnica Allegiance
-Skatewing Spy in Ravnica Allegiance
-Skeleton Scavengers in Stronghold
-Skewer the Critics in Ravnica Allegiance
-Skitter Eel in Ravnica Allegiance
-Sky Tether in Ravnica Allegiance
-Slimebind in Ravnica Allegiance
-Smelt-Ward Ignus in Ravnica Allegiance
-Smothering Tithe in Ravnica Allegiance
-Snow Devil in Ice Age
-Spawn of Mayhem in Ravnica Allegiance
-Spear Spewer in Ravnica Allegiance
-Sphinx of Foresight in Ravnica Allegiance
-Sphinx of New Prahv in Ravnica Allegiance
-Sphinx of the Guildpact in Ravnica Allegiance
-Sphinx's Insight in Ravnica Allegiance
-Spikewheel Acrobat in Ravnica Allegiance
-Spiny Starfish in Masters Edition III
-Spire Mangler in Ravnica Allegiance
-Spirit of the Spires in Ravnica Allegiance
-Splintering Wind in Alliances
-Steeple Creeper in Ravnica Allegiance
-Stench of Evil in Ice Age
-Stony Strength in Ravnica Allegiance
-Storm Elemental in Masters Edition II
-Storm Strike in Ravnica Allegiance
-Summary Judgment in Ravnica Allegiance
-Sunder Shaman in Ravnica Allegiance
-Swirling Torrent in Ravnica Allegiance
-Sworn Defender in Alliances
-Sylvan Brushstrider in Ravnica Allegiance
-Syndicate Guildmage in Ravnica Allegiance
-Syndicate Messenger in Ravnica Allegiance
-Tenth District Veteran in Ravnica Allegiance
-Territorial Boar in Ravnica Allegiance
-Teysa Karlov in Ravnica Allegiance
-The Haunt of Hightower in Ravnica Allegiance
-Theater of Horrors in Ravnica Allegiance
-Thirsting Shade in Ravnica Allegiance
-Thought Collapse in Ravnica Allegiance
-Thrash // Threat
-Tin Street Dodger in Ravnica Allegiance
-Titanic Brawl in Ravnica Allegiance
-Tithe Taker in Ravnica Allegiance
-Tome of the Guildpact in Ravnica Allegiance
-Trollbred Guardian in Ravnica Allegiance
-Twilight Panther in Ravnica Allegiance
-Unbreakable Formation in Ravnica Allegiance
-Undercity Scavenger in Ravnica Allegiance
-Undercity's Embrace in Ravnica Allegiance
-Verity Circle in Ravnica Allegiance
-Vindictive Vampire in Ravnica Allegiance
-Vizkopa Vampire in Ravnica Allegiance
-Volrath's Dungeon in Exodus
-Walking Dream in Stronghold
-Wall of Lost Thoughts in Ravnica Allegiance
-Warrant // Warden
-Watchful Giant in Ravnica Allegiance
-Wilderness Reclamation in Ravnica Allegiance
-Windstorm Drake in Ravnica Allegiance
-Wrecking Beast in Ravnica Allegiance
-Zegana, Utopian Speaker in Ravnica Allegiance
-Zhur-Taa Goblin in Ravnica Allegiance
+* Aeromunculus in Ravnica Allegiance
+* Aether Tide in Exodus
+* Amplifire in Ravnica Allegiance
+* Angel of Grace in Ravnica Allegiance
+* Angelic Exaltation in Ravnica Allegiance
+* Applied Biomancy in Ravnica Allegiance
+* Archway Angel in Ravnica Allegiance
+* Arrester's Admonition in Ravnica Allegiance
+* Arrester's Zeal in Ravnica Allegiance
+* Awaken the Erstwhile in Ravnica Allegiance
+* Axebane Beast in Ravnica Allegiance
+* Azorius Knight-Arbiter in Ravnica Allegiance
+* Azorius Locket in Ravnica Allegiance
+* Azorius Skyguard in Ravnica Allegiance
+* Bankrupt in Blood in Ravnica Allegiance
+* Basilica Bell-Haunt in Ravnica Allegiance
+* Bedeck // Bedazzle
+* Bedevil in Ravnica Allegiance
+* Benthic Biomancer in Ravnica Allegiance
+* Biogenic Ooze in Ravnica Allegiance
+* Biogenic Upgrade in Ravnica Allegiance
+* Biomancer's Familiar in Ravnica Allegiance
+* Blade Juggler in Ravnica Allegiance
+* Bladebrand in Ravnica Allegiance
+* Bloodmist Infiltrator in Ravnica Allegiance
+* Bolrac-Clan Crusher in Ravnica Allegiance
+* Bring to Trial in Ravnica Allegiance
+* Burn Bright in Ravnica Allegiance
+* Burning-Tree Vandal in Ravnica Allegiance
+* Captive Audience in Ravnica Allegiance
+* Carnival // Carnage
+* Carrion Imp in Ravnica Allegiance
+* Catacomb Crocodile in Ravnica Allegiance
+* Cavalcade of Calamity in Ravnica Allegiance
+* Charging War Boar in Ravnica Allegiance
+* Chillbringer in Ravnica Allegiance
+* Cindervines in Ravnica Allegiance
+* Civic Stalwart in Ravnica Allegiance
+* Clamor Shaman in Ravnica Allegiance
+* Clan Guildmage in Ravnica Allegiance
+* Clear the Mind in Ravnica Allegiance
+* Clear the Stage in Ravnica Allegiance
+* Cloak of Confusion in Masters Edition II
+* Cocoon in Legends
+* Code of Constraint in Ravnica Allegiance
+* Collision // Colossus
+* Combine Guildmage in Ravnica Allegiance
+* Consecrate // Consume
+* Consign to the Pit in Ravnica Allegiance
+* Contempt in Stronghold
+* Coral Commando in Ravnica Allegiance
+* Cry of the Carnarium in Ravnica Allegiance
+* Cult Guildmage in Ravnica Allegiance
+* Cunning in Exodus
+* Dagger Caster in Ravnica Allegiance
+* Dead Revels in Ravnica Allegiance
+* Debtors' Transport in Ravnica Allegiance
+* Deface in Ravnica Allegiance
+* Depose // Deploy
+* Deputy of Detention in Ravnica Allegiance
+* Dizzying Gaze in Exodus
+* Domri's Nodorog in Ravnica Allegiance
+* Domri, Chaos Bringer in Ravnica Allegiance
+* Domri, City Smasher in Ravnica Allegiance
+* Dovin's Acuity in Ravnica Allegiance
+* Dovin's Automaton in Ravnica Allegiance
+* Dovin's Dismissal in Ravnica Allegiance
+* Dovin, Architect of Law in Ravnica Allegiance
+* Dovin, Grand Arbiter in Ravnica Allegiance
+* Dread Wight in Masters Edition IV
+* Drill Bit in Ravnica Allegiance
+* Electrodominance in Ravnica Allegiance
+* Elite Arrester in Ravnica Allegiance
+* Emergency Powers in Ravnica Allegiance
+* End-Raze Forerunners in Ravnica Allegiance
+* Enraged Ceratok in Ravnica Allegiance
+* Errant Minion in Ice Age
+* Essence Capture in Ravnica Allegiance
+* Ethereal Absolution in Ravnica Allegiance
+* Expose to Daylight in Ravnica Allegiance
+* Eyes Everywhere in Ravnica Allegiance
+* Faerie Duelist in Ravnica Allegiance
+* Feint in Legends
+* Feral Maaka in Ravnica Allegiance
+* Final Payment in Ravnica Allegiance
+* Fireblade Artist in Ravnica Allegiance
+* Flames of the Raze-Boar in Ravnica Allegiance
+* Font of Agonies in Ravnica Allegiance
+* Footlight Fiend in Ravnica Allegiance
+* Forbidding Spirit in Ravnica Allegiance
+* Frenzied Arynx in Ravnica Allegiance
+* Freyalise Supplicant in Ice Age
+* Freyalise's Winds in Masters Edition III
+* Frilled Mystic in Ravnica Allegiance
+* Fyndhorn Druid in Alliances
+* Galloping Lizrog in Ravnica Allegiance
+* Gargantuan Gorilla in Masters Edition
+* Gate Colossus in Ravnica Allegiance
+* Gatebreaker Ram in Ravnica Allegiance
+* Gates Ablaze in Ravnica Allegiance
+* Gateway Sneak in Ravnica Allegiance
+* Gaze of Pain in Ice Age
+* Get the Point in Ravnica Allegiance
+* Ghor-Clan Wrecker in Ravnica Allegiance
+* Giant Slug in Legends
+* Glaciers in Ice Age
+* Glass of the Guildpact in Ravnica Allegiance
+* Glyph of Reincarnation in Legends
+* Goblin Gathering in Ravnica Allegiance
+* Grasping Thrull in Ravnica Allegiance
+* Gravel-Hide Goblin in Ravnica Allegiance
+* Grollub in Exodus
+* Grotesque Demise in Ravnica Allegiance
+* Growth Spiral in Ravnica Allegiance
+* Growth-Chamber Guardian in Ravnica Allegiance
+* Gruul Beastmaster in Ravnica Allegiance
+* Gruul Locket in Ravnica Allegiance
+* Gruul Spellbreaker in Ravnica Allegiance
+* Guardian Project in Ravnica Allegiance
+* Gustha's Scepter in Masters Edition II
+* Gutterbones in Ravnica Allegiance
+* Gyre Engineer in Ravnica Allegiance
+* Haazda Officer in Ravnica Allegiance
+* Hackrobat in Ravnica Allegiance
+* Hero of Precinct One in Ravnica Allegiance
+* Hidden Retreat in Stronghold
+* High Alert in Ravnica Allegiance
+* Homicidal Brute Watcher
+* Humongulus in Ravnica Allegiance
+* Hydroid Krasis in Ravnica Allegiance
+* Ill-Gotten Inheritance in Ravnica Allegiance
+* Illusionary Presence in Ice Age
+* Illusionary Terrain in Ice Age
+* Immolation Shaman in Ravnica Allegiance
+* Impassioned Orator in Ravnica Allegiance
+* Imperious Oligarch in Ravnica Allegiance
+* Incubation // Incongruity
+* Incubation Druid in Ravnica Allegiance
+* Judith, the Scourge Diva in Ravnica Allegiance
+* Justiciar's Portal in Ravnica Allegiance
+* Kaya's Wrath in Ravnica Allegiance
+* Kaya, Orzhov Usurper in Ravnica Allegiance
+* Keeper of the Flame in Exodus
+* Knight of Sorrows in Ravnica Allegiance
+* Knight of the Last Breath in Ravnica Allegiance
+* Krovikan Vampire in Masters Edition II
+* Lavinia, Azorius Renegade in Ravnica Allegiance
+* Lawmage's Binding in Ravnica Allegiance
+* Lesser Werewolf in Masters Edition III
+* Light Up the Stage in Ravnica Allegiance
+* Lim-Dul's Cohort in Masters Edition IV
+* Limited Resources in Exodus
+* Lumbering Battlement in Ravnica Allegiance
+* Macabre Mockery in Ravnica Allegiance
+* Mass Manipulation in Ravnica Allegiance
+* Mesmerizing Benthid in Ravnica Allegiance
+* Mind Maggots in Exodus
+* Mind Whip in Ice Age
+* Ministrant of Obligation in Ravnica Allegiance
+* Mirror March in Ravnica Allegiance
+* Mogg Bombers in Stronghold
+* Monstrous Hound in Exodus
+* Musician in Masters Edition II
+* Nikya of the Old Ways in Ravnica Allegiance
+* Noxious Groodion in Ravnica Allegiance
+* Oath of Lim-Dul in Ice Age
+* Open the Gates in Ravnica Allegiance
+* Orzhov Enforcer in Ravnica Allegiance
+* Orzhov Locket in Ravnica Allegiance
+* Orzhov Racketeers in Ravnica Allegiance
+* Paroxysm in Exodus
+* Persistent Petitioners in Ravnica Allegiance
+* Pestilent Spirit in Ravnica Allegiance
+* Phantasmal Mount in Masters Edition II
+* Phyrexian Portal in Masters Edition II
+* Pitiless Pontiff in Ravnica Allegiance
+* Plague Wight in Ravnica Allegiance
+* Plaza of Harmony in Ravnica Allegiance
+* Precognitive Perception in Ravnica Allegiance
+* Priest of Forgotten Gods in Ravnica Allegiance
+* Prime Speaker Vannifar in Ravnica Allegiance
+* Prowling Caracal in Ravnica Allegiance
+* Prying Eyes in Ravnica Allegiance
+* Pteramander in Ravnica Allegiance
+* Puppet Master in Legends
+* Quench in Ravnica Allegiance
+* Rafter Demon in Ravnica Allegiance
+* Ragefire in Ravnica Allegiance
+* Rakdos Firewheeler in Ravnica Allegiance
+* Rakdos Locket in Ravnica Allegiance
+* Rakdos Roustabout in Ravnica Allegiance
+* Rakdos Trumpeter in Ravnica Allegiance
+* Rakdos, the Showstopper in Ravnica Allegiance
+* Rally to Battle in Ravnica Allegiance
+* Rampage of the Clans in Ravnica Allegiance
+* Rampaging Rendhorn in Ravnica Allegiance
+* Ransack in Stronghold
+* Rapid Fire in Legends
+* Ravager Wurm in Ravnica Allegiance
+* Rebound in Stronghold
+* Regenesis in Ravnica Allegiance
+* Repudiate // Replicate
+* Resolute Watchdog in Ravnica Allegiance
+* Revival // Revenge
+* Rhythm of the Wild in Ravnica Allegiance
+* Rix Maadi Reveler in Ravnica Allegiance
+* Rubble Reading in Ravnica Allegiance
+* Rubble Slinger in Ravnica Allegiance
+* Rubblebelt Recluse in Ravnica Allegiance
+* Rubblebelt Runner in Ravnica Allegiance
+* Rumbling Ruin in Ravnica Allegiance
+* Sage's Row Savant in Ravnica Allegiance
+* Sagittars' Volley in Ravnica Allegiance
+* Samite Blessing in Stronghold
+* Saruli Caretaker in Ravnica Allegiance
+* Sauroform Hybrid in Ravnica Allegiance
+* Savage Smash in Ravnica Allegiance
+* Scarab of the Unseen in Alliances
+* Scorchmark in Ravnica Allegiance
+* Screaming Shield in Ravnica Allegiance
+* Scuttlegator in Ravnica Allegiance
+* Search for Survivors in Prophecy
+* Senate Courier in Ravnica Allegiance
+* Senate Griffin in Ravnica Allegiance
+* Senate Guildmage in Ravnica Allegiance
+* Sentinel's Mark in Ravnica Allegiance
+* Seraph of the Scales in Ravnica Allegiance
+* Sharktocrab in Ravnica Allegiance
+* Sheltering Prayers in Prophecy
+* Shimmer of Possibility in Ravnica Allegiance
+* Silhana Wayfinder in Ravnica Allegiance
+* Simic Ascendancy in Ravnica Allegiance
+* Simic Locket in Ravnica Allegiance
+* Skarrgan Hellkite in Ravnica Allegiance
+* Skatewing Spy in Ravnica Allegiance
+* Skeleton Scavengers in Stronghold
+* Skewer the Critics in Ravnica Allegiance
+* Skitter Eel in Ravnica Allegiance
+* Sky Tether in Ravnica Allegiance
+* Slimebind in Ravnica Allegiance
+* Smelt-Ward Ignus in Ravnica Allegiance
+* Smothering Tithe in Ravnica Allegiance
+* Snow Devil in Ice Age
+* Spawn of Mayhem in Ravnica Allegiance
+* Spear Spewer in Ravnica Allegiance
+* Sphinx of Foresight in Ravnica Allegiance
+* Sphinx of New Prahv in Ravnica Allegiance
+* Sphinx of the Guildpact in Ravnica Allegiance
+* Sphinx's Insight in Ravnica Allegiance
+* Spikewheel Acrobat in Ravnica Allegiance
+* Spiny Starfish in Masters Edition III
+* Spire Mangler in Ravnica Allegiance
+* Spirit of the Spires in Ravnica Allegiance
+* Splintering Wind in Alliances
+* Steeple Creeper in Ravnica Allegiance
+* Stench of Evil in Ice Age
+* Stony Strength in Ravnica Allegiance
+* Storm Elemental in Masters Edition II
+* Storm Strike in Ravnica Allegiance
+* Summary Judgment in Ravnica Allegiance
+* Sunder Shaman in Ravnica Allegiance
+* Swirling Torrent in Ravnica Allegiance
+* Sworn Defender in Alliances
+* Sylvan Brushstrider in Ravnica Allegiance
+* Syndicate Guildmage in Ravnica Allegiance
+* Syndicate Messenger in Ravnica Allegiance
+* Tenth District Veteran in Ravnica Allegiance
+* Territorial Boar in Ravnica Allegiance
+* Teysa Karlov in Ravnica Allegiance
+* The Haunt of Hightower in Ravnica Allegiance
+* Theater of Horrors in Ravnica Allegiance
+* Thirsting Shade in Ravnica Allegiance
+* Thought Collapse in Ravnica Allegiance
+* Thrash // Threat
+* Tin Street Dodger in Ravnica Allegiance
+* Titanic Brawl in Ravnica Allegiance
+* Tithe Taker in Ravnica Allegiance
+* Tome of the Guildpact in Ravnica Allegiance
+* Trollbred Guardian in Ravnica Allegiance
+* Twilight Panther in Ravnica Allegiance
+* Unbreakable Formation in Ravnica Allegiance
+* Undercity Scavenger in Ravnica Allegiance
+* Undercity's Embrace in Ravnica Allegiance
+* Verity Circle in Ravnica Allegiance
+* Vindictive Vampire in Ravnica Allegiance
+* Vizkopa Vampire in Ravnica Allegiance
+* Volrath's Dungeon in Exodus
+* Walking Dream in Stronghold
+* Wall of Lost Thoughts in Ravnica Allegiance
+* Warrant // Warden
+* Watchful Giant in Ravnica Allegiance
+* Wilderness Reclamation in Ravnica Allegiance
+* Windstorm Drake in Ravnica Allegiance
+* Wrecking Beast in Ravnica Allegiance
+* Zegana, Utopian Speaker in Ravnica Allegiance
+* Zhur-Taa Goblin in Ravnica Allegiance
