@@ -4,6 +4,7 @@
 
 ### Major changes
  * Added full playable Ravnica Allegiance (RNA) set;
+ * ~1000 new cards (v31 + v32);
  * New images download dialog;
  * Many new features from unreleased 1.4.32V0 version like UMA set, improved draft AI and etc ([read more](https://github.com/magefree/mage/wiki/Release-1.4.32));
 
