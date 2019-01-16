@@ -17,6 +17,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Added new import format: cod from [Cockatrice](https://github.com/Cockatrice/Cockatrice);
 
 ### Gameplay
+ * Added "SCG Con Cube 2018 December"
 
 ### Cards
 
@@ -37,9 +38,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### AI
 
 ### Other
-
 * Fixed player target handling of TargetPermanentOrPlayer.java (fixes Shalai + Burning Sun's Avatar #5252 problem).
 * Fixed a problem with TapEnchantedEffect that could cause cast exceptions (fixes #5509).
+* Fixed that freeform commander don't ignore banned cards from basic commander;
 
 ### SET FIXES
 
@@ -52,6 +53,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 
 * Angel of Jubilation - Fixed that the effects of the Angel did not handle the range of affected players correctly.
+* As Foretold - Fixed that it don't allow to choose which one to use if he/she has multiple cards in play (#5480)
 * Burning-Tree Shaman - Fixed that damage was unpreventable;
 * Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
 * Drastic Revelation - Fixed that it discard not full hand;
@@ -69,6 +71,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Scholar of Athreos - Fixed that damage was dealt instead of life loss.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
+* Grave Betrayal - Fixed that it doesn't work (#5488)
+* Rakshasa Vizier - Fixed that it doesn't trigger at all on when using delve cards (#5479)
+* Rowan Kenrith - Fixed that emblem doesn't work (#5474)
 
 ## ADDED CARDS
 
