@@ -53,12 +53,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Angel of Jubilation - Fixed that the effects of the Angel did not handle the range of affected players correctly.
 * Burning-Tree Shaman - Fixed that damage was unpreventable;
 * Circle of Affliction - Fixed that the triggered ability was wrongly also applied for damage dealt to other players.
+* Drastic Revelation - Fixed that it discard not full hand;
 * Harsh Mentor - Fixed that damage was unpreventable;
 * Immolation Shaman - Fixed that damage was unpreventable;
 * Jace, Architect of Thought's - Fixed that the content of the second pile always showed all three cards.
 * Kess, Dissident Mage - Fixed that it did not allow split cards from graveyard. Fixed some other problems with the card.
+* Loreseeker's Stone F fixed that copies of the card don't increase the cost (#5499);
 * Myth Unbound - Fixed the two working abilities(fixe #5347).
 * Old Fogey - Shortened the generated rule text, so that nothing was cut at the end of the text.
+* Samurai of the Pale Curtain - Fixed that it's not replaces graveyard with exile;
 * Scholar of Athreos - Fixed that damage was dealt instead of life loss.
 * Thief of Sanity - Fixed handling of authorized player for the triggered ability.
 * Vedalken Engineer - Fixed a problem that the promt to choose a color was unintended shown if player got priority.
