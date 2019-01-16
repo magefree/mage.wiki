@@ -6,7 +6,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### User interface (UI)
  * Improved connection dialog, added new buttons to load BETA server and checks servers online status;
- * 
+ * Added new images download dialog:
+  * New sets list with codes, release dates and full search button;
 
 ### Images
  * Added tokens download from scryfall source (RNA and RIX, other sets will be later, see #4174);
@@ -18,6 +19,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Gameplay
  * Added "SCG Con Cube 2018 December"
+ * Added "MTGO Vintage Cube December 2018"
 
 ### Cards
 
@@ -28,6 +30,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
  * Fixed that users can't watch tournament games;
  * Fixed that card viewer doesn't show emblems/planes on right page;
+ * Fixed wrong table selection/open in lobby;
 
 ### Images
 
@@ -38,9 +41,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### AI
 
 ### Other
+* Fixed that freeform commander don't ignore banned cards from basic commander;
+* Fixed that joke sets was legal in commander games;
 * Fixed player target handling of TargetPermanentOrPlayer.java (fixes Shalai + Burning Sun's Avatar #5252 problem).
 * Fixed a problem with TapEnchantedEffect that could cause cast exceptions (fixes #5509).
-* Fixed that freeform commander don't ignore banned cards from basic commander;
+
 
 ### SET FIXES
 
