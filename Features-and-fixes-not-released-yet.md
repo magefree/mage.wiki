@@ -7,7 +7,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
  * Improved connection dialog, added new buttons to load BETA server and checks servers online status;
  * Added new images download dialog:
-  * New sets list with codes, release dates and full search button;
+  * new option to download all modern cards;
+  * new language selection (no needs to selects it in app's preferences);
+  * new re-download mode (no needs to delete zip-files before download from new source or language);
+  * new sorted sets list with codes, release dates and full search button;
+  * all sets are sorted and have released date info;
+  * new language support: Chinese Traditional;
+ * Added working popup hints for buttons and cards while user in choose mode (useful for games);
+ * Draft logs now compatible with MTGO format and can be viewer by third part like https://magic.flooey.org/ (#5450)
 
 ### Images
  * Added tokens download from scryfall source (RNA and RIX, other sets will be later, see #4174);
@@ -79,6 +86,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Grave Betrayal - Fixed that it doesn't work (#5488)
 * Rakshasa Vizier - Fixed that it doesn't trigger at all on when using delve cards (#5479)
 * Rowan Kenrith - Fixed that emblem doesn't work (#5474)
+* Simic Manipulator - Fixed that no legal targets for the activated ability (#5460)
 
 ## ADDED CARDS
 
