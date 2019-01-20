@@ -38,7 +38,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
-* Angelic Voices - Fixed boost condition not checking for only creatures.
+* Angelic Voices - Fixed boost condition not checking only for creature permanents.
 
 ## ADDED CARDS
 
