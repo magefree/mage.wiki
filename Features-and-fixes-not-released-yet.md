@@ -32,6 +32,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
+* Fixed a problem with commander game resatrt e.g. from Karn Liberated.
+
 ### SET FIXES
 
 ### ABILITY FIXES
