@@ -36,6 +36,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 
+* Aftermath - Fixed that aftermath cards were no longer castable from graveyard (fixes #5539).
+
 ### CARD FIXES
 
 * Angelic Voices - Fixed boost condition not checking only for creature permanents.
