@@ -47,7 +47,7 @@ The steps are based on the current xmage.de server installation and can vary, if
 ## 1. Transfer the new version to the server
 
 For this you only need the server folder of the release. So first unpack the release zip file and rename the server folder from "mage-server" to "mage-server1neu". 
-Upload this folder to the folder your XMage server software is installed to on the server. For the xmage.de server this is the /usr/games folder. In this folder the currently active version is always named "mage-server1". So you add with this step a new folder called "mage-server1neu". With the next scheduled restart of the xmage server or if you execute the "xmage start" or "xmage restart" script, the script checks if there is a "mage-server1neu" folder. If so, the old active folder is renamed to "mage-server1[current date/time]" and "mage-server1neu" is renamed to "mage-server1". The needed DB files with user and user records data are copied from the old active to the new active version. Than the XMage server is started.
+Upload this folder to the folder your XMage server software is installed to on the server (maybe you update the needed files from step 3 already before you copy the mage-server1neu folder to the server). For the xmage.de server this is the /usr/games folder. In this folder the currently active version is always named "mage-server1". So you add with this step a new folder called "mage-server1neu". With the next scheduled restart of the xmage server or if you execute the "xmage start" or "xmage restart" script, the script checks if there is a "mage-server1neu" folder. If so, the old active folder is renamed to "mage-server1[current date/time]" and "mage-server1neu" is renamed to "mage-server1". The needed DB files with user and user records data are copied from the old active to the new active version. Than the XMage server is started.
 
 ## 2. Update the \etc\init.d\mage-server-common
 
@@ -74,11 +74,11 @@ However one of the scripts needs to be updated, if the major version number is u
 
 ## 3. Update the specific server files of the new release
 
-The server installation on xmage has three files, that are differnt from the default relase, that you need to update or replace on the server.
+The server installation on xmage needs three files, that are different from the default relase, and you need to update or replace the files on the server directory you copied to the server. You can update/change this files before or after copying the mage-server1neu folder to the server.
 
 **server.msg.txt** 
 
-It includes the server specific messages, that are shown on the button of the xmage client and is locaed in the main mage-server1 directory.
+It includes the server specific messages, that are shown on the button of the xmage client and is located in the main mage-server1 directory.
 
 **config.xml**
 
