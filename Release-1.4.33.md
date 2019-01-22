@@ -2,6 +2,9 @@
 
 ## NEW FEATURES
 
+### Cards
+* Added 9 new cards including Urza, Academy Headmaster;
+
 ### User interface (UI)
 * Lobby: added game name and seats number columns to tables list;
 * Lobby: added cell hints to current and finished tables list, players list;
