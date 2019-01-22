@@ -5,9 +5,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### User interface (UI)
-* Table selection is no longer reset after lobby refresh;
-* Added cell hints to current and finished tables list, players list;
-* Improved target select messages for multi-mode cards;
+* Lobby: added game name and seats number columns to tables list;
+* Lobby: table selection is no longer reset after refresh;
+* Lobby: added cell hints to current and finished tables list, players list;
+* Game: improved target select messages for multi-mode cards;
 
 ### Images
 
