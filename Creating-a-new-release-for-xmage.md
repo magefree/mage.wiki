@@ -33,7 +33,7 @@ Create a new release tag with the new release number with a name in the form "xm
 
 ## 6. Update the Release notes
 
-Go to the [Release-changes](https://github.com/magefree/mage/wiki/Release-changes) wiki page and create the section/page for the new release. Copy the gathered changes from the [Features-and-fixes-not-released-yet](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet) page to the section for the new release. After that reset the Features-and-fixes-not-released-yet page to a initial state.
+Go to the [Release-changes](https://github.com/magefree/mage/wiki/Release-changes) wiki page and create the section/page for the new release. Copy the gathered changes from the [Features-and-fixes-not-released-yet](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet) page to the section for the new release. Generate and add new cards list by perl script from `.\Utils\find_new_cards.pl`. After that reset the Features-and-fixes-not-released-yet page to a initial state.
 
 ## 7. Create the release within github
 
