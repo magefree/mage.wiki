@@ -5,15 +5,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### User interface (UI)
- * Table selection is no longer reset after lobby refresh;
- * Added cell hints to current and finished tables list, players list;
+* Table selection is no longer reset after lobby refresh;
+* Added cell hints to current and finished tables list, players list;
+* Improved target select messages for multi-mode cards;
 
 ### Images
 
 ### Deck editor
 
 ### Gameplay
- * Modern banned list updates: added Krark-Clan Ironworks;
+* Modern banned list updates: added Krark-Clan Ironworks;
 
 ### Cards
 
@@ -24,6 +25,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Improved error messages on download, added auto-cancel on too many errors;
 
 ### Deck editor
 
@@ -33,13 +35,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Other
 
-* Fixed a problem with commander game resatrt e.g. from Karn Liberated.
+* Fixed a problem with commander game restart e.g. from Karn Liberated.
 
 ### SET FIXES
 
 ### ABILITY FIXES
 
 * Aftermath - Fixed that aftermath cards were no longer castable from graveyard (fixes #5539).
+* Fixed some cards which didn't put things on the bottom in a random order;
 
 ### CARD FIXES
 
@@ -48,6 +51,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Vengeful Dreams - Fixed that no target could be selected.
 * Cephalid Pathmage - Fixed that ability not being useable.
 * Regal Behemoth - Fixed error on rollback;
+* Macabre Mockery - Fixed not forcing sacrifice at end step;
+* Bedazzle - Fixed not dealing damage;
+* Growth-Chamber Guardian - Fixed not triggering when it enters with counters;
+* Silhana Wayfinder - Fixed not putting back cards in a random order;
+* Urza's Ajani - Fixed ability targetting issue;
+* Biomancer's Familiar - Fixed cost reduction affects non-creature abilities;
 * 
 
 ## ADDED CARDS
