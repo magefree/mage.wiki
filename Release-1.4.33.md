@@ -50,8 +50,15 @@
 * Xantcha, Sleeper Agent - Fixed error on play;
 
 ## ADDED CARDS
-
-[Add on Release]
+* Aggression in Ice Age
+* Chaos Lord in Ice Age
+* Glyph of Delusion in Legends
+* Ichneumon Druid in Legends
+* Knowledge Vault in Masters Edition III
+* Life Matrix in Legends
+* Seraph in Masters Edition
+* Urza, Academy Headmaster
+* Wiitigo in Masters Edition II
 
 # Release 1.4.33V0 (2019-01-16)
 
