@@ -48,24 +48,26 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 
-* Angelic Voices - Fixed boost condition not checking only for creature permanents.
-* Parallel Thoughts - Fixed handling of replacement effect (was not optional).
-* Vengeful Dreams - Fixed that no target could be selected.
-* Cephalid Pathmage - Fixed that ability not being useable.
-* Regal Behemoth - Fixed error on rollback;
-* Macabre Mockery - Fixed not forcing sacrifice at end step;
-* Bedazzle - Fixed not dealing damage;
-* Growth-Chamber Guardian - Fixed not triggering when it enters with counters;
-* Silhana Wayfinder - Fixed not putting back cards in a random order;
-* Urza's Ajani - Fixed ability targetting issue;
-* Biomancer's Familiar - Fixed cost reduction affects non-creature abilities;
-* Daretti, Ingenious Iconoclast - Fixed card text;
-* Tidehollow Sculler - Fixed error on play;
-* As Foretold - Fixed error on play;
 * Ajani's Pridemate - Fixed "may" text for latest gatherer updates;
-* Xantcha, Sleeper Agent - Fixed error on play;
+* Angelic Voices - Fixed boost condition not checking only for creature permanents.
+* As Foretold - Fixed error on play;
+* Bedazzle - Fixed not dealing damage;
+* Biomancer's Familiar - Fixed cost reduction affects non-creature abilities;
+* Cephalid Pathmage - Fixed that ability not being useable.
+* Daretti, Ingenious Iconoclast - Fixed card text;
+* Domri, Chaos Bringer - Fixed not triggering emblem;
+* Growth-Chamber Guardian - Fixed not triggering when it enters with counters;
 * Krark's Thumb - Fixed that it's not working with multiple copies;
+* Macabre Mockery - Fixed not forcing sacrifice at end step;
+* Parallel Thoughts - Fixed handling of replacement effect (was not optional).
+* Plaguecrafter - Fixed sacrifice text;
 * Price of Fame - Fixed not receiving cost reduction;
+* Regal Behemoth - Fixed error on rollback;
+* Silhana Wayfinder - Fixed not putting back cards in a random order;
+* Tidehollow Sculler - Fixed error on play;
+* Urza's Ajani - Fixed ability targetting issue;
+* Vengeful Dreams - Fixed that no target could be selected.
+* Xantcha, Sleeper Agent - Fixed error on play;
 
 ## ADDED CARDS
 
