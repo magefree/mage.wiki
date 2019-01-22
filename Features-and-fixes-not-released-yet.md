@@ -32,6 +32,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Viewer
 
 ### AI
+* Added RNA cards ratings for AI draft;
 
 ### Other
 
@@ -43,6 +44,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 * Aftermath - Fixed that aftermath cards were no longer castable from graveyard (fixes #5539).
 * Fixed some cards which didn't put things on the bottom in a random order;
+* Improved coin flip messages and logs;
 
 ### CARD FIXES
 
@@ -57,7 +59,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Silhana Wayfinder - Fixed not putting back cards in a random order;
 * Urza's Ajani - Fixed ability targetting issue;
 * Biomancer's Familiar - Fixed cost reduction affects non-creature abilities;
-* 
+* Daretti, Ingenious Iconoclast - Fixed card text;
+* Tidehollow Sculler - Fixed error on play;
+* As Foretold - Fixed error on play;
+* Ajani's Pridemate - Fixed "may" text for latest gatherer updates;
+* Xantcha, Sleeper Agent - Fixed error on play;
+* Krark's Thumb - Fixed that it's not working with multiple copies;
+* Price of Fame - Fixed not receiving cost reduction;
 
 ## ADDED CARDS
 
