@@ -24,7 +24,7 @@ ONLY NEEDED FOR MAJOR RELEASE
 For this change one can use the pearl script [version-bump](https://github.com/magefree/mage/blob/master/Utils/version-bump.pl). If executed it shows the current version number (e.g. "1.4.32") and you are requested to enter the new major version number (e.g. "1.4.33"). The script than automatically updated all the pom.xml files of all projects with the new number.
 
 ## 4. Build a new package
-First take care, that the client db/cards.h2.mv.db file is created/updated with the version you want to release. The current version will be used in the created zip release file for the client part and should be therefore up-to-date. If it's missing the users can't use the deck editor until they connected to a server then. 
+First take care, that the client db/cards.h2.mv.db file is created/updated with the version you want to release. The current version will be used in the created zip release file for the client part and should be therefore up-to-date. If it's missing the users can't use the deck editor until they connected to a server then. Not actual after v33 release - db-files auto-cleanups on new major releases and users must connects to any server.
 Use the pearl script [build-and-package]( https://github.com/magefree/mage/blob/master/Utils/build-and-package.pl) to create a new release zip file. If the script was executed without errors, the new release zip file is saved to your local project directory with the name "xmage.zip".
 
 ## 5. Create a release tag for github
