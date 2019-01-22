@@ -4,15 +4,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 
-### Major changes  
-
 ### User interface (UI)
+ * Table selection is no longer reset after lobby refresh;
+ * Added cell hints to current and finished tables list, players list;
 
 ### Images
 
 ### Deck editor
 
 ### Gameplay
+ * Modern banned list updates: added Krark-Clan Ironworks;
 
 ### Cards
 
@@ -45,6 +46,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Angelic Voices - Fixed boost condition not checking only for creature permanents.
 * Parallel Thoughts - Fixed handling of replacement effect (was not optional).
 * Vengeful Dreams - Fixed that no target could be selected.
+* Cephalid Pathmage - Fixed that ability not being useable.
+* Regal Behemoth - Fixed error on rollback;
+* 
 
 ## ADDED CARDS
 
