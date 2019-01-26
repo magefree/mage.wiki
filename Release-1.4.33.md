@@ -2,6 +2,9 @@
 
 ## NEW FEATURES
 
+### Cards
+* Added 3 new cards;
+
 ### User interface (UI)
 * Added free seats colorozing in tables list (green color on free seats to joins);
 
