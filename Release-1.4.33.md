@@ -1,3 +1,45 @@
+# Release 1.4.33V1c (2019-01-26)
+
+## NEW FEATURES
+
+### User interface (UI)
+* Added free seats colorozing in tables list (green color on free seats to joins);
+
+## FIXES ----------------------------
+
+### User interface (UI)
+* Fixed that chat messages history was editable;
+* Fixed wrong row selecting and cell hints in tables list;
+
+### Images
+* Fixed not working svg symbols download (symbols from main menu);
+
+### Other
+* Fixed error/freeze on broken server connection;
+
+### ABILITY FIXES
+* Fixed that you can't cast cards from opponent exile zone (#5547, #5546);
+* Rules updates to January 2019;
+
+### CARD FIXES
+* Drain Life, Soul Burn - rules updates;
+* Flagbearer - rules updates;
+* Gustha's Scepter - fixed implementation;
+* Hostage Taker and other cards - fixed that you can't cast cards from opponent exile zone;
+* Imprisoned in the Moon - fixed error;
+* Intet, The Dreamer - fixed that it not allow cast without no mana;
+* Kess, Dissident Mage - fixed that it was broken;
+* Kheru Spellsnatcher - improved with special list for no mana cost cards;
+* Minion of the Wastes, Nameless Race - improved implementation;
+* Phyrexian Processor - fixed implementation;
+* Psychic Surgery - fixed that it putting cards on bottom of library;
+* Remembrance - fixed that you can't search after creatures dies (#5549);
+* Revenge - fixed that it uses star wars set card data instead RNA;
+* Rhythm of the Wild - fixed that it not giving Riot to creatures that weren't cast;
+
+## ADDED CARDS
+TODO
+
 # Release 1.4.33V1 (2019-01-22)
 
 ## NEW FEATURES
