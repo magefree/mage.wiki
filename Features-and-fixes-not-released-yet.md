@@ -5,6 +5,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### User interface (UI)
+* Added free seats colorozing in tables list (green color on free seats to joins);
 
 ### Images
 
@@ -19,6 +20,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## FIXES ----------------------------
 
 ### User interface (UI)
+* Fixed that chat messages history was editable;
 
 ### Images
 
@@ -29,12 +31,23 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### AI
 
 ### Other
+* Fixed error/freeze on broken server connection;
 
 ### SET FIXES
 
 ### ABILITY FIXES
+* Fixed that you can't cast cards from opponent exile zone (#5547, #5546);
 
 ### CARD FIXES
+* Minion of the Wastes, Nameless Race - improved implementation;
+* Kheru Spellsnatcher - improved with special list for no mana cost cards;
+* Psychic Surgery - fixed that it putting cards on bottom of library;
+* Phyrexian Processor - fixed implementation;
+* Gustha's Scepter - fixed implementation;
+* Intet, The Dreamer - fixed that it not allow cast without no mana;
+* Rhythm of the Wild - fixed that it not giving Riot to creatures that weren't cast;
+* Kess, Dissident Mage - fixed that it was broken;
+* Hostage Taker and other cards - fixed that you can't cast cards from opponent exile zone;
 
 ## ADDED CARDS
 
