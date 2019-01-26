@@ -38,7 +38,9 @@
 * Rhythm of the Wild - fixed that it not giving Riot to creatures that weren't cast;
 
 ## ADDED CARDS
-TODO
+* Blazing Effigy in Legends
+* Infinite Authority in Legends
+* Voodoo Doll in Masters Edition III
 
 # Release 1.4.33V1 (2019-01-22)
 
