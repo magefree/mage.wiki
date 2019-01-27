@@ -9,12 +9,12 @@ As you enter the abbreviation followed by a tab in the code, the NetBeans editor
 ```java
 class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abilities.effects.OneShotEffect" default="OneShotEffect" editable="false"} {
 
-    public ${effectName}Effect() {
+    ${effectName}Effect() {
         super(Outcome.Benefit);
         this.staticText = "${selection}${cursor}";
     }
 
-    public ${effectName}Effect(final ${effectName}Effect effect) {
+    private ${effectName}Effect(final ${effectName}Effect effect) {
         super(effect);
     }
 
@@ -34,11 +34,11 @@ class ${effectName newVarName default="New"}Effect extends ${osef type="mage.abi
 ```java
 class ${abilityName default="New"}TriggeredAbility extends ${trab type="mage.abilities.TriggeredAbilityImpl" default="TriggeredAbilityImpl" editable="false"} {
 
-    public ${abilityName}TriggeredAbility() {
+    ${abilityName}TriggeredAbility() {
         super(Zone.BATTLEFIELD, null, false);
     }
 
-    public ${abilityName}TriggeredAbility(final ${abilityName}TriggeredAbility ability) {
+    private ${abilityName}TriggeredAbility(final ${abilityName}TriggeredAbility ability) {
         super(ability);
     }
 
