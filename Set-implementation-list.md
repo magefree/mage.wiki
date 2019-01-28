@@ -78,7 +78,7 @@ Hour of Devastation | HOU | 199 | 0 |
 **Post-block sets** ||||
 [Dominaria](https://github.com/magefree/mage/issues/4643) | DOM | 269 | 0 |
 [Guilds of Ravnica](https://github.com/magefree/mage/issues/5294) | GRN | 259 | 0 |
-[Ravnica Allegiance](https://github.com/magefree/mage/issues/5463) | RNA | 259 | ? |
+[Ravnica Allegiance](https://github.com/magefree/mage/issues/5463) | RNA | 259 | 0 |
 |||
 
 # Multiplayer-focused sets
