@@ -11,37 +11,17 @@
 * AI bots uses that rating system for drafts (newest sets gets data from http://www.draftaholicsanonymous.com/ , other sets is auto-generated);
 * Tables with free seats always shows on top of the games list;
 
-### Images
-
-### Deck editor
-
-### Gameplay
-
-### Cards
-
-### Other
-
 ## FIXES ----------------------------
 
 ### User interface (UI)
 * Fixed wrong icons alignment in main menu with big fonts;
 
-### Images
-
-### Deck editor
-
-### Viewer
-
-### AI
-
 ### Other
 * Australian Highlander game mode was updated with new points and fixed;
 
-### SET FIXES
-
 ### ABILITY FIXES
-* Morph ability - fixed error on AI play;
 * Exile - fixed that phase out permanents can be exiled (#5560);
+* Morph ability - fixed error on AI play;
 
 ### CARD FIXES
 * Benthic Biomancer - fixed that triggered ability being optional;
@@ -71,7 +51,6 @@
 * Superior Numbers in Mirage
 * Venarian Gold in Legends
 * Wall of Shadows in Legends
-
 
 # Release 1.4.33V1c (2019-01-26)
 
