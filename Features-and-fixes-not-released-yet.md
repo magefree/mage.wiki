@@ -4,6 +4,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 
+### Cards
+* Added 16 new cards from old sets;
+
 ### User interface (UI)
 * Added draft rating info in Card Viewer;
 * Added draft rating info in Deck Editor (new column);
@@ -54,5 +57,19 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Tasigur, the Golden Fang - fixed that it not working with Silent Gravestone in play;
 
 ## ADDED CARDS
-
-[Add on Release]
+* Brine Hag in Legends
+* Catacomb Dragon in Mirage
+* Chandra, Gremlin Wrangler in Heroes of the Realm
+* Energy Vortex in Mirage
+* Ether Well in Mirage
+* Guiding Spirit in Visions
+* Jeweled Torque in Mercadian Masques
+* Lava Storm in Weatherlight
+* Lost Order of Jarkeld in Masters Edition II
+* Malignant Growth in Mirage
+* Prismatic Boon in Mirage
+* Rats' Feast in Judgment
+* Razor Pendulum in Mirage
+* Superior Numbers in Mirage
+* Venarian Gold in Legends
+* Wall of Shadows in Legends
