@@ -14,22 +14,10 @@
   * Auto-hints for restriction effects (can't block, can't attack, etc);
   * Many hints for cards with city blessing, delirium, spectacle, ferocious, lost life, creatures count, gates, etc;
 
-### Images
-
-### Deck editor
-
-### Gameplay
-
-### Cards
-
-### Other
-
 ## FIXES ----------------------------
 
 ### User interface (UI)
 * Fixed missing svg symbols (13, 14 and Q -- download it again from symbols main menu);
-
-### Images
 
 ### Deck editor
 * Fixed sets list update after first time server connects (on new release);
@@ -38,18 +26,12 @@
 ### Viewer
 * Fixed sets list update after first time server connects (on new release);
 
-### AI
-
 ### Other
 * Fixed server lags (memory issue for users with low memory);
 * Fixed blocker step skips on planeswalker only attacks (#5572);
 * Fixed premodern format with missing Exodus set (#5301);
 * Fixed missing premodern deck in default server's config (#5301);
 * Fixed that choose creature type dialog don't shows custom sets (#5569);
-
-### SET FIXES
-
-### ABILITY FIXES
 
 ### CARD FIXES
 * Accursed Witch - fixed error with transform ability (#5571);
