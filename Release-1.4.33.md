@@ -1,6 +1,7 @@
 # Release 1.4.33V4 (2019-03-01)
 
 ## NEW FEATURES
+* 1.4.33V4a contains hotfix for broken new tourney dialog;
 
 ### Cards
 * Added 2 new cards from old sets (Null Chamber and Peace Talks);
