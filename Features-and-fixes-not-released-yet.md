@@ -9,6 +9,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Improved symbols download window:
+  * fixed that mana symbols don't refresh after download finished (#5592, no more xmage restarts);
+  * fixed that window don't close after download finished;
 
 ### Deck editor
 
@@ -29,8 +32,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Viewer
 
 ### AI
+* Fixed infinite AI choose if there are not enough different targets, e.g. Biomantic Mastery (#5023);
+* Fixed infinite AI choose on invalid targets (#5023);
+* Fixed infinite AI choose to cast wrong card with Epic Experiment (#5023);
 
 ### Other
+* Improved card images loading/drawing (#5587);
+* Fixed errors on non escaped symbols in usernames/emails/passwords;
 
 ### SET FIXES
 
@@ -44,9 +52,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Living Death - fixed that it don't moves cards to exile at the same time;
 * Nettlevine Blight - fixed that it don't re-attached (#5603);
 * Teferi, Hero of Dominaria - fixed error with put on top library ability (#5601);
-* Null Chamber - fixed missing opponent's choose card name dialog;
 * Bruna, Light of Alabaster - fixed error (#5599);
 * Riptide Chronologist - fixed error (#5602);
+* Rivals' Duel - fixed implementation;
+* Goblin Flotilla - fixed text;
+* Combustible Gearhulk - fixed that it allows selects who will make choice (#5588);
+* Karador, Ghost Chieftain - fixed that it allows to play creatures like Dryad Arbor from graveyard (#5586);
+* Endure - fixed error on wrong selection (#5584);
+* Domri, Chaos Bringer - fixed that it saves +1 mana's trigger for next turns (#5582);
 
 
 ## ADDED CARDS
