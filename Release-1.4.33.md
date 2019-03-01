@@ -10,7 +10,7 @@
   * fixed that mana symbols don't refresh after download finished (#5592, no more xmage restarts);
   * fixed that window don't close after download finished;
 
-### Other
+### Performance
 * Improved network performance (traffic reduced from lobby by 60%);
 * Improved connection performance on new release, no more empty cards on startup;
 
