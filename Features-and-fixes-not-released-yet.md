@@ -5,7 +5,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### Cards
-* Added 2 new cards;
+* Added 2 new cards from old sets (Null Chamber and Peace Talks);
 
 ### User interface (UI)
 
