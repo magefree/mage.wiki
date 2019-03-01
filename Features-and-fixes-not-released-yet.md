@@ -5,6 +5,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## NEW FEATURES
 
 ### Cards
+* Added 2 new cards;
 
 ### User interface (UI)
 
@@ -63,4 +64,5 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Teferi, Hero of Dominaria - fixed error with put on top library ability (#5601);
 
 ## ADDED CARDS
-[TODO ON RELEASE]
+* Null Chamber in Mirage
+* Peace Talks in Visions
