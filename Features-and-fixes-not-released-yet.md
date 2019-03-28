@@ -20,6 +20,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
 * Fixed rare error with wrong dialog position after multiple popups (#4318);
 
+* Fixed error message window for long text (auto-size), improved wrong version messages;
+
 ### Images
 
 ### Deck editor
@@ -60,6 +62,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Grim Feast - fixed that life gain ability do not works (#5634);
 * Jango Fett - fixed wrong damage ability instead boost;
 * Star Wars cards - fixed that planewalkers wasn't legendary (#5639);
+* Bull Rancor - fixed missing trample ability;
+* Garruk, Apex Predator - fixed wrong emblem with -1/0 instead +5/+5 ability;
+* Mesmeric Fiend - fixed error while play (#5638);
+* High Alert - fixed that it's allows opponent creatures with defender to attack (#5637);
 
 
 ## ADDED CARDS
