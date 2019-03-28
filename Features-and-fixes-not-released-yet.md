@@ -33,6 +33,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 
 ### Images
+* Fixed token images source from tokens.mtg.onl (now it works again);
 
 ### Deck editor
 
@@ -45,6 +46,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### ABILITY FIXES
+* Control enchanted effect - fixed that it don't change controller sometime e.g. Treasure Map with In Bolas's Clutches, Crown of Doom (#5538);
 
 ### CARD FIXES
 * Urza, Academy Headmaster - fixed that it freeze the game (#5589);
@@ -53,6 +55,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Metamorphic Alteration - fixed wrong layer effects (#5655);
 * Militant Angel - fixed that it damages by creatures count instead opponents count (#5654);
 * Nicol Bolas, God-Pharaoh - fixed wrong +1 ability (#5647);
+* Pyxis of Pandemonium - fixed wrong second ability don't work (#5641);
+* Pithing Needle - fixed that Devoted Druid can use untap ability after being named by Pithing Needle (#5640);
+* Grim Feast - fixed that life gain ability do not works (#5634);
+* Jango Fett - fixed wrong damage ability instead boost;
+* Star Wars cards - fixed that planewalkers wasn't legendary (#5639);
+
 
 ## ADDED CARDS
 TODO
