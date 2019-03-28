@@ -13,11 +13,17 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added LONDON mulligan support (#5600);
 * Added save/load/reset game settings for new table/tourney dialogs;
 
+* Added possible targets highlighting in targets pickup dialogs;
+
+
 * Improved skip buttons and preferences:
  * Added new setting for STACK skip button: stops on full empty stack (default) or on new objects added;
  * Added new dynamic hints for skip buttons to see current settings and modes;
  * Fixed that some skip buttons not de-activated after goal was achieved;
 
+* Added cancel button to all target definition abilities;
+* Added cancel button to tap cost abilities;
+* Added cancel button to sacrifice cost abilities;
 
 * Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
 * Added drag & drop support to import deck (drop file from explorer or text from browser to import);
@@ -29,8 +35,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
 * Fixed rare error with wrong dialog position after multiple popups (#4318);
 
+* Added de-selection to multiple choosing abilities (click on selected permanent to de-select it);
+
 * Fixed error message window for long text (auto-size), improved wrong version messages;
 * Fixed wrong default render mode for cards, MTGO must be default (#4409);
+
+* Added hint about "/FIX" command in game's welcome message (use it to un-freeze game);
+* Fixed game freeze while disconnects on choose target or card in library dialogs;
 
 ### Images
 
@@ -62,6 +73,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Phased out effect - fixed that destroy effects can destoys phased out permanents;
 * Split cards - fixed that some cards can't effects on split cards, e.g. 
 Dire Fleet Daredevil or Dead Man's Chest (#5618);
+* Improved scry and surveils text dialog;
+* Crew ability - added selected and needed power info while choosing, added colorozing;
 
 ### CARD FIXES
 * Urza, Academy Headmaster - fixed that it freeze the game (#5589);
@@ -84,6 +97,11 @@ Dire Fleet Daredevil or Dead Man's Chest (#5618);
 * Isolation Cell - fixed that it cause damage instead lose life;
 * Blood Tithe - fixed that it cause damage instead lose life;
 * Thousand-Year Storm - fixed that it don't counts spells on the same stack as storm (#5620);
+* Elkin Lair - fixed that exiled cards can't be played (#5624);
+* Ghirapur Aether Grid - improved text dialog;
+* Keldon Arsonist - improved text dialog;
+* Armory Automaton - fixed infinite AI choose, added selects target cancel (#5023);
+* Kithkin Armor - fixed wrong ability;
 
 ## ADDED CARDS
 TODO
