@@ -20,6 +20,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 * Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
+* Added drag & drop support to import deck (drop file from explorer or text from browser to import);
 * Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
 
 * Improved mulligan dialog with color, added mulligan info to startup logs;
@@ -58,6 +59,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 * Control enchanted effect - fixed that it don't change controller sometime e.g. Treasure Map with In Bolas's Clutches, Crown of Doom (#5538);
+* Phased out effect - fixed that destroy effects can destoys phased out permanents;
+* Split cards - fixed that some cards can't effects on split cards, e.g. 
+Dire Fleet Daredevil or Dead Man's Chest (#5618);
 
 ### CARD FIXES
 * Urza, Academy Headmaster - fixed that it freeze the game (#5589);
@@ -75,7 +79,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Garruk, Apex Predator - fixed wrong emblem with -1/0 instead +5/+5 ability;
 * Mesmeric Fiend - fixed error while play (#5638);
 * High Alert - fixed that it's allows opponent creatures with defender to attack (#5637);
-
+* Preacher - fixed wrong ability;
+* Ludevic, Necro-Alchemist - fixed that it triggers even in his controller's end step (#5632);
+* Isolation Cell - fixed that it cause damage instead lose life;
+* Blood Tithe - fixed that it cause damage instead lose life;
+* Thousand-Year Storm - fixed that it don't counts spells on the same stack as storm (#5620);
 
 ## ADDED CARDS
 TODO
