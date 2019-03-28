@@ -13,14 +13,23 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added LONDON mulligan support (#5600);
 * Added save/load/reset game settings for new table/tourney dialogs;
 
+* Improved skip buttons and preferences:
+ * Added new setting for STACK skip button: stops on full empty stack (default) or on new objects added;
+ * Added new dynamic hints for skip buttons to see current settings and modes;
+ * Fixed that some skip buttons not de-activated after goal was achieved;
+
+
 * Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
 * Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
+
+* Improved mulligan dialog with color, added mulligan info to startup logs;
 
 * Improved add lands dialog (centered window, hotkeys to close/add);
 * Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
 * Fixed rare error with wrong dialog position after multiple popups (#4318);
 
 * Fixed error message window for long text (auto-size), improved wrong version messages;
+* Fixed wrong default render mode for cards, MTGO must be default (#4409);
 
 ### Images
 
