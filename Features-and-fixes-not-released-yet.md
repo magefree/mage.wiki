@@ -48,6 +48,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Deck editor
 
 ### Gameplay
+* Canadian Highlander game type - updated points list;
 
 ### Other
 
@@ -69,39 +70,46 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### ABILITY FIXES
-* Control enchanted effect - fixed that it don't change controller sometime e.g. Treasure Map with In Bolas's Clutches, Crown of Doom (#5538);
-* Phased out effect - fixed that destroy effects can destoys phased out permanents;
+* Control enchanted effects - fixed that it don't change controller sometime e.g. Treasure Map with In Bolas's Clutches, Crown of Doom (#5538);
+* Phased out effects - fixed that destroy effects can destoys phased out permanents;
 * Split cards - fixed that some cards can't effects on split cards, e.g. 
 Dire Fleet Daredevil or Dead Man's Chest (#5618);
-* Improved scry and surveils text dialog;
+* Scry and surveil effects - improved  text dialog;
 * Crew ability - added selected and needed power info while choosing, added colorozing;
 
 ### CARD FIXES
-* Urza, Academy Headmaster - fixed that it freeze the game (#5589);
+* Aminatou's Augury - fixed that it can cast only one card instead multiple (#5619);
+* Armory Automaton - fixed infinite AI choose, added selects target cancel (#5023);
+* Blood Tithe - fixed that it cause damage instead lose life;
+* Bull Rancor - fixed missing trample ability;
+* Cabal Therapist - fixed that it targeting only opponents;
+* Elkin Lair - fixed that exiled cards can't be played (#5624);
+* Garruk, Apex Predator - fixed wrong emblem with -1/0 instead +5/+5 ability;
+* Ghirapur Aether Grid - improved text dialog;
+* Grim Feast - fixed that life gain ability do not works (#5634);
+* High Alert - fixed that it's allows opponent creatures with defender to attack (#5637);
+* Isolation Cell - fixed that it cause damage instead lose life;
+* Jango Fett - fixed wrong damage ability instead boost;
+* Keldon Arsonist - improved text dialog;
 * Kindred Summons - fixed wrong AI plays (#5653);
-* The Tabernacle at Pendrell Vale - fixed problems after user leaves the game (#5653);
+* Ludevic, Necro-Alchemist - fixed that it triggers even in his controller's end step (#5632);
+* Mesmeric Fiend - fixed error while play (#5638);
 * Metamorphic Alteration - fixed wrong layer effects (#5655);
 * Militant Angel - fixed that it damages by creatures count instead opponents count (#5654);
 * Nicol Bolas, God-Pharaoh - fixed wrong +1 ability (#5647);
-* Pyxis of Pandemonium - fixed wrong second ability don't work (#5641);
 * Pithing Needle - fixed that Devoted Druid can use untap ability after being named by Pithing Needle (#5640);
-* Grim Feast - fixed that life gain ability do not works (#5634);
-* Jango Fett - fixed wrong damage ability instead boost;
-* Star Wars cards - fixed that planewalkers wasn't legendary (#5639);
-* Bull Rancor - fixed missing trample ability;
-* Garruk, Apex Predator - fixed wrong emblem with -1/0 instead +5/+5 ability;
-* Mesmeric Fiend - fixed error while play (#5638);
-* High Alert - fixed that it's allows opponent creatures with defender to attack (#5637);
 * Preacher - fixed wrong ability;
-* Ludevic, Necro-Alchemist - fixed that it triggers even in his controller's end step (#5632);
-* Isolation Cell - fixed that it cause damage instead lose life;
-* Blood Tithe - fixed that it cause damage instead lose life;
+* Priest of Forgotten Gods - fixed that it affects only first target instead all (#5614);
+* Pyxis of Pandemonium - fixed wrong second ability don't work (#5641);
+* Star Wars cards - fixed that planewalkers wasn't legendary (#5639);
+* The Tabernacle at Pendrell Vale - fixed problems after user leaves the game (#5653);
 * Thousand-Year Storm - fixed that it don't counts spells on the same stack as storm (#5620);
-* Elkin Lair - fixed that exiled cards can't be played (#5624);
-* Ghirapur Aether Grid - improved text dialog;
-* Keldon Arsonist - improved text dialog;
-* Armory Automaton - fixed infinite AI choose, added selects target cancel (#5023);
-* Kithkin Armor - fixed wrong ability;
+* Urza, Academy Headmaster - fixed that it freeze the game (#5589);
 
 ## ADDED CARDS
-TODO
+* Benevolent Unicorn in Mirage
+* Bone Mask in Mirage
+* Garbage Elemental in Unstable
+* Kithkin Armor in Weatherlight
+* Mercadian Lift in Mercadian Masques
+* Retraced Image in Torment
