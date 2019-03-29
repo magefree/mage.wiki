@@ -93,9 +93,10 @@ Dire Fleet Daredevil or Dead Man's Chest (#5618);
 * Keldon Arsonist - improved text dialog;
 * Kindred Summons - fixed wrong AI plays (#5653);
 * Ludevic, Necro-Alchemist - fixed that it triggers even in his controller's end step (#5632);
-* Mesmeric Fiend - fixed error while play (#5638);
+* Mesmeric Fiend - fixed error while play (#5638, #5661);
 * Metamorphic Alteration - fixed wrong layer effects (#5655);
 * Militant Angel - fixed that it damages by creatures count instead opponents count (#5654);
+* Mindstorm Crown - fixed wrong damage;
 * Nicol Bolas, God-Pharaoh - fixed wrong +1 ability (#5647);
 * Pithing Needle - fixed that Devoted Druid can use untap ability after being named by Pithing Needle (#5640);
 * Preacher - fixed wrong ability;
@@ -104,6 +105,7 @@ Dire Fleet Daredevil or Dead Man's Chest (#5618);
 * Star Wars cards - fixed that planewalkers wasn't legendary (#5639);
 * The Tabernacle at Pendrell Vale - fixed problems after user leaves the game (#5653);
 * Thousand-Year Storm - fixed that it don't counts spells on the same stack as storm (#5620);
+* Toothy, Imaginary Friend - fixed that it doesn't draw cards after zone leaves (#4991);
 * Urza, Academy Headmaster - fixed that it freeze the game (#5589);
 
 ## ADDED CARDS
