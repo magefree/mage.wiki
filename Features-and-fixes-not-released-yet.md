@@ -2,6 +2,15 @@
 
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## CHANGES PREVIEW
+
+### New deck editor and export
+* Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
+* Added drag & drop support to import deck (drop file from explorer or text from browser to import);
+* Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
+![shot_190329_110106](https://user-images.githubusercontent.com/8344157/55215081-f895cf80-5211-11e9-9018-e4ef2fc31e86.png)
+
+
 ## NEW FEATURES
 
 ### Cards
@@ -24,10 +33,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added cancel button to all target definition abilities;
 * Added cancel button to tap cost abilities;
 * Added cancel button to sacrifice cost abilities;
-
-* Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
-* Added drag & drop support to import deck (drop file from explorer or text from browser to import);
-* Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
 
 * Improved mulligan dialog with color, added mulligan info to startup logs;
 
