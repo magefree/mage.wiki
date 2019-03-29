@@ -45,10 +45,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Improved skip buttons and preferences
 * Added new setting for STACK skip button: stops on full empty stack (default) or on new objects added;
+* Added new settings for STOP skip on declare blocker step (stops on any and on zero blockers available);
+* Improved STOP skip on declare blocker step -- now it's stops on priority BEFORE blocker (e.g. can cast instants and crew abilities);
 * Added new dynamic hints for skip buttons to see current settings and modes;
 * Fixed that some skip buttons not de-activated after goal was achieved;
 
 ![shot_190317_024842](https://user-images.githubusercontent.com/8344157/55216312-d3a35b80-5215-11e9-9599-c17340266bf5.png)
+![shot_190329_175454](https://user-images.githubusercontent.com/8344157/55237532-cc974000-524b-11e9-84d8-b7f69a28dd16.png)
 
 ### Improved dialogs and other fixes
 * Improved mulligan dialog with color, added mulligan info to startup logs;
