@@ -1,4 +1,6 @@
-## CHANGES PREVIEW
+# Release 1.4.34V0 (2019-03-29)
+
+## CHANGES
 
 ### New cards
 * Benevolent Unicorn in Mirage
