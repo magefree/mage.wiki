@@ -19,6 +19,29 @@ Here we are maintaining a list of things that were already fixed by the develope
 ![shot_190329_110833](https://user-images.githubusercontent.com/8344157/55215372-0435c600-5213-11e9-9e99-9661a9adb9a3.png)
 ![shot_190329_111116](https://user-images.githubusercontent.com/8344157/55215483-67bff380-5213-11e9-91b6-d88c7ff8989d.png)
 
+### New target highlighting
+* Added possible targets highlighting in targets pickup dialogs;
+* Added blockers and their possible targets highlighting on declare blockers step;
+* Added de-selection to multiple choosing abilities (click on selected permanent to de-select it);
+* Fixed wrong attackers draw in images render mode;
+
+![shot_190329_111922](https://user-images.githubusercontent.com/8344157/55216076-3f38f900-5215-11e9-8446-ff91b731f726.png)
+![shot_190329_112334](https://user-images.githubusercontent.com/8344157/55216067-36482780-5215-11e9-8d51-b54e84abea29.png)
+
+### New cancel buttons
+* Added cancel button to all target definition abilities;
+* Added cancel button to tap cost abilities;
+* Added cancel button to sacrifice cost abilities;
+
+![shot_190329_112359](https://user-images.githubusercontent.com/8344157/55216168-78716900-5215-11e9-96a8-7c64c256fc6c.png)
+
+### Improved skip buttons and preferences
+* Added new setting for STACK skip button: stops on full empty stack (default) or on new objects added;
+* Added new dynamic hints for skip buttons to see current settings and modes;
+* Fixed that some skip buttons not de-activated after goal was achieved;
+
+![shot_190317_024842](https://user-images.githubusercontent.com/8344157/55216312-d3a35b80-5215-11e9-9599-c17340266bf5.png)
+
 ## NEW FEATURES
 
 ### Cards
@@ -26,17 +49,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### User interface (UI)
 * Added "what's new" page dialog with latest news (auto-loads on startup or from about dialog);
 
-* Added possible targets highlighting in targets pickup dialogs;
 
 
-* Improved skip buttons and preferences:
- * Added new setting for STACK skip button: stops on full empty stack (default) or on new objects added;
- * Added new dynamic hints for skip buttons to see current settings and modes;
- * Fixed that some skip buttons not de-activated after goal was achieved;
-
-* Added cancel button to all target definition abilities;
-* Added cancel button to tap cost abilities;
-* Added cancel button to sacrifice cost abilities;
 
 * Improved mulligan dialog with color, added mulligan info to startup logs;
 
@@ -44,7 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
 * Fixed rare error with wrong dialog position after multiple popups (#4318);
 
-* Added de-selection to multiple choosing abilities (click on selected permanent to de-select it);
+
 
 * Fixed error message window for long text (auto-size), improved wrong version messages;
 * Fixed wrong default render mode for cards, MTGO must be default (#4409);
