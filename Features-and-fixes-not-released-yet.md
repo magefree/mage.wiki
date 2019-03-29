@@ -8,8 +8,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
 * Added drag & drop support to import deck (drop file from explorer or text from browser to import);
 * Improved deck editor (added hotkeys in import/export dialogs, added copy-paste buttons);
+
 ![shot_190329_110106](https://user-images.githubusercontent.com/8344157/55215081-f895cf80-5211-11e9-9018-e4ef2fc31e86.png)
 
+### New LONDON mulligan and save/load/reset game settings
+* Added selectable mulligan type in new table/torney dialogs, e.g Vancouver, Paris, London and Canadian Highlander (#5600);
+* Added LONDON mulligan support (#5600);
+* Added save/load/reset game settings for new table/tourney dialogs;
+
+![shot_190329_110833](https://user-images.githubusercontent.com/8344157/55215372-0435c600-5213-11e9-9e99-9661a9adb9a3.png)
+![shot_190329_111116](https://user-images.githubusercontent.com/8344157/55215483-67bff380-5213-11e9-91b6-d88c7ff8989d.png)
 
 ## NEW FEATURES
 
@@ -17,10 +25,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### User interface (UI)
 * Added "what's new" page dialog with latest news (auto-loads on startup or from about dialog);
-
-* Added selectable mulligan type in new table/torney dialogs, e.g Vancouver, Paris, London and Canadian Highlander (#5600);
-* Added LONDON mulligan support (#5600);
-* Added save/load/reset game settings for new table/tourney dialogs;
 
 * Added possible targets highlighting in targets pickup dialogs;
 
