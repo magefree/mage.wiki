@@ -4,6 +4,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## CHANGES PREVIEW
 
+### New cards
+* Benevolent Unicorn in Mirage
+* Bone Mask in Mirage
+* Garbage Elemental in Unstable
+* Kithkin Armor in Weatherlight
+* Mercadian Lift in Mercadian Masques
+* Retraced Image in Torment
+
 ### New deck editor and export
 * Added deck export to clipboard or to file (supported formats: XMage, MTG Online, MTG Arena - #5647);
 * Added drag & drop support to import deck (drop file from explorer or text from browser to import);
@@ -54,56 +62,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ![shot_190317_060643](https://user-images.githubusercontent.com/8344157/55216470-3b59a680-5216-11e9-8315-7dd7cac8b3bb.png)
 
-## NEW FEATURES
-
-### Cards
-
-### User interface (UI)
-* Added "what's new" page dialog with latest news (auto-loads on startup or from about dialog);
-
-
-
-
-
-
-
-
-
-### Images
-
-### Deck editor
-
-### Gameplay
-* Canadian Highlander game type - updated points list;
-
-### Other
-
-## FIXES ----------------------------
-
-### User interface (UI)
-
-### Images
-* Fixed token images source from tokens.mtg.onl (now it works again);
-
-### Deck editor
-
-### Viewer
-
-### AI
-
-### Other
-
-### SET FIXES
-
-### ABILITY FIXES
+### Improved abilities and card fixes
+* Crew ability - added selected and needed power info while choosing, added colorozing;
 * Control enchanted effects - fixed that it don't change controller sometime e.g. Treasure Map with In Bolas's Clutches, Crown of Doom (#5538);
 * Phased out effects - fixed that destroy effects can destoys phased out permanents;
 * Split cards - fixed that some cards can't effects on split cards, e.g. 
 Dire Fleet Daredevil or Dead Man's Chest (#5618);
 * Scry and surveil effects - improved  text dialog;
-* Crew ability - added selected and needed power info while choosing, added colorozing;
 
-### CARD FIXES
+![shot_190329_113546](https://user-images.githubusercontent.com/8344157/55216679-d488bd00-5216-11e9-9dda-642c2b59cb47.png)
+
+### Cards and other fixes
+#### Cards
 * Aminatou's Augury - fixed that it can cast only one card instead multiple (#5619);
 * Armory Automaton - fixed infinite AI choose, added selects target cancel (#5023);
 * Blood Tithe - fixed that it cause damage instead lose life;
@@ -134,10 +104,43 @@ Dire Fleet Daredevil or Dead Man's Chest (#5618);
 * Toothy, Imaginary Friend - fixed that it doesn't draw cards after zone leaves (#4991);
 * Urza, Academy Headmaster - fixed that it freeze the game (#5589);
 
+#### Other
+* Added "what's new" page dialog with latest news (auto-loads on new posts updates);
+* Canadian Highlander game type - updated points list;
+* Fixed token images source from tokens.mtg.onl (now it works again);
+
+## NEW FEATURES
+
+### Cards
+
+### User interface (UI)
+
+### Images
+
+### Deck editor
+
+### Gameplay
+
+### Other
+
+## FIXES ----------------------------
+
+### User interface (UI)
+
+### Images
+
+### Deck editor
+
+### Viewer
+
+### AI
+
+### Other
+
+### SET FIXES
+
+### ABILITY FIXES
+
+### CARD FIXES
+
 ## ADDED CARDS
-* Benevolent Unicorn in Mirage
-* Bone Mask in Mirage
-* Garbage Elemental in Unstable
-* Kithkin Armor in Weatherlight
-* Mercadian Lift in Mercadian Masques
-* Retraced Image in Torment
