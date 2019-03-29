@@ -42,6 +42,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ![shot_190317_024842](https://user-images.githubusercontent.com/8344157/55216312-d3a35b80-5215-11e9-9599-c17340266bf5.png)
 
+### Improved dialogs and other fixes
+* Improved mulligan dialog with color, added mulligan info to startup logs;
+* Improved add lands dialog (centered window, hotkeys to close/add);
+* Added hint about "/FIX" command in game's welcome message (use it to un-freeze game);
+* Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
+* Fixed rare error with wrong dialog position after multiple popups (#4318);
+* Fixed error message window for long text (auto-size), improved wrong version messages;
+* Fixed wrong default render mode for cards, MTGO must be default (#4409);
+* Fixed game freeze while disconnects on choose target or card in library dialogs;
+
+![shot_190317_060643](https://user-images.githubusercontent.com/8344157/55216470-3b59a680-5216-11e9-8315-7dd7cac8b3bb.png)
+
 ## NEW FEATURES
 
 ### Cards
@@ -52,19 +64,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 
-* Improved mulligan dialog with color, added mulligan info to startup logs;
-
-* Improved add lands dialog (centered window, hotkeys to close/add);
-* Fixed graveyard and other cards windows size (removed unnecessary scrolls, size optimized, #5659);
-* Fixed rare error with wrong dialog position after multiple popups (#4318);
 
 
 
-* Fixed error message window for long text (auto-size), improved wrong version messages;
-* Fixed wrong default render mode for cards, MTGO must be default (#4409);
 
-* Added hint about "/FIX" command in game's welcome message (use it to un-freeze game);
-* Fixed game freeze while disconnects on choose target or card in library dialogs;
 
 ### Images
 
