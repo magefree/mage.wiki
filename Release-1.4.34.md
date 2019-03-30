@@ -1,4 +1,4 @@
-# Hotfix 1.4.34V0.1 (2019-03-30)
+# Server hotfix 1.4.34V0.1 (2019-03-30)
 ### Other
 * F10 skip button - fixed that it stops on each stack object instead new only;
 ### Cards
