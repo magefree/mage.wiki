@@ -1,3 +1,11 @@
+# Hotfix 1.4.34V0.1 (2019-03-30)
+### Other
+* F10 skip button - fixed that it stops on each stack object instead new only;
+### Cards
+* Vile Manifestation - fixed correct lands cycling from old sets;
+* Oracle en-Vec - fixed error with no cards in hand;
+* Slaughter The Strong - fixed AI freeze the game (#5023);
+
 # Release 1.4.34V0 (2019-03-29)
 
 ## NEW FEATURES
