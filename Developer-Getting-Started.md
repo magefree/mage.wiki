@@ -8,7 +8,7 @@ We recommend using NetBeans or IntelliJ (do not support GUI form design) for dev
 Instructions for:
  * [Netbeans](#netbeans);
  * [IntelliJ IDEA](#IntelliJ-IDEA);
- * [Visual Studio Code (VSC)](#Visual-Studio-Code-(VSC));
+ * [Visual Studio Code (VSC)](#visual-studio-code-vsc);
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
