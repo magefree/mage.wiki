@@ -78,6 +78,57 @@ In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` change the sett
 In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` -> `Java Compiler` change the setting `Use Compiler` to `Eclipse`.
 Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit framework to execute whatever test or test suite you want.
 
+## Visual Studio Code (VSC)
+### Steps to retrieve, build and run XMage
+1. Install VSC (if your version can't works with project and freezes then you can install [VSC Insiders](https://code.visualstudio.com/insiders/));
+2. Clone xmage project to any directory;
+3. Open that folder in VSC;
+4. Install extensions by `Files -> Preferences -> Extensions`:
+ * Language Support for Java(TM) by Red Hat;
+ * Debugger for Java;
+ * Java Extension Pack;
+ * Maven for Java;
+ * Java Test Runner;
+5. Restart IDE and re-open project - it's can ask to import maven configuration and start to scan project files. Wait until finished;
+6. Open terminal window and enter `mvn install -DskipTests` -- maven must build all project files;
+7. If you see error messages then open `Problems` tab and filter it by `error`;
+8. Open `View -> Debug` and press `Add Configuration` -- selects `java` and VSC generates config for you;
+9. Open that config, delete all lines and add that:
+```
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug (Launch) - Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Run Client",
+            "request": "launch",
+            "mainClass": "mage.client.MageFrame",
+            "projectName": "mage-client",
+            "cwd": "${workspaceFolder}/Mage.Client"
+        },
+        {
+            "type": "java",
+            "name": "Run Server",
+            "request": "launch",
+            "mainClass": "mage.server.Main",
+            "projectName": "mage-server",
+            "cwd": "${workspaceFolder}/Mage.Server"
+        }
+    ]
+}
+```
+10. Now you can run client and server apps;
+
+
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
 
