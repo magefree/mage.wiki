@@ -1,10 +1,14 @@
-# IDE
-## Java
+# Java
 * Install the latest JAVA SE JDK 7 or JDK 8 package ([link to download](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 * There are also Java SE Development Kit (JDK) Cobundles that include Java JDK and Netbeans that you can use.
 
 # IDE
-We recommend using NetBeans or IntelliJ (do not support GUI form design) for developing. You can still use Eclipse if you want to. 
+We recommend using NetBeans or IntelliJ (do not support GUI form design) for developing. You can still use Eclipse if you want to.
+
+Instructions for:
+ * [Netbeans](#netbeans);
+ * [IntelliJ IDEA](#IntelliJ-IDEA);
+ * [Visual Studio Code (VSC)](#Visual-Studio-Code-(VSC));
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
