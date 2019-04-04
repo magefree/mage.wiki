@@ -153,9 +153,8 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
    * Name: `Run Client`;
    * Project: `mage-client`;
    * Main class: `mage.client.MageFrame`
-10. Open extra menu from run button in toolbar and select "Organize Favourites" -> Check on client and server configs;
-11. Now you can run client and server apps;
-
+10. Open extra menu from run button in toolbar and select `Organize Favourites`. Check on client and server configs;
+11. Now you can run client and server apps.
 
 ## Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
