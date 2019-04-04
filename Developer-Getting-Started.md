@@ -141,7 +141,7 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 4. Open command line window in xmage root folder and enter `mvn install -DskipTests` -- maven must build all project files;
 5. Open Eclipse and start to import new project from dir;
 6. After import completed wait some time for background project scanning finished;
-7. If you got build error messages like missing JFX then select each maven project in packages and go to Project -> Properties -> Java Build Path -> Libraries tab -> find JRE system library". Press edit and change to alternative JRE, select jre1.8.0_201 (or current xmage's java version) and press finish;
+7. If you got build error messages like missing JFX then select that project in packages list and go to Project -> Properties -> Java Build Path -> Libraries tab -> find JRE system library". Press edit and change to alternative JRE, select jre1.8.0_201 (or current xmage's java version) and press finish;
 8. Open `Project -> Build` to test all builds fine;
 9. Open `Run -> Run Configurations` and add new java application:
  * To run server:
