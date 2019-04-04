@@ -9,6 +9,7 @@ Instructions for:
  * [Netbeans](#netbeans);
  * [IntelliJ IDEA](#IntelliJ-IDEA);
  * [Visual Studio Code (VSC)](#visual-studio-code-vsc);
+ * [Eclipse](#eclipse).
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
@@ -131,6 +132,29 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 }
 ```
 10. Now you can run client and server apps;
+
+## Eclipse
+### Steps to retrieve, build and run XMage
+1. Install Eclipse;
+2. Clone xmage project to any directory: `git clone https://github.com/magefree/mage.git`;
+3. Change Eclipse default file encoding to UTF-8: Window -> Preferences -> General -> Workspace : Text file encoding;
+4. Open command line window in xmage root folder and enter `mvn install -DskipTests` -- maven must build all project files;
+5. Open Eclipse and start to import new project from dir;
+6. After import completed wait some time for background project scanning finished;
+7. If you got build error messages like missing JFX then select each maven project in packages and go to Project -> Properties -> Java Build Path -> Libraries tab -> find JRE system library". Press edit and change to alternative JRE, select jre1.8.0_201 (or current xmage's java version) and press finish;
+8. Open `Project -> Build` to test all builds fine;
+9. Open `Run -> Run Configurations` and add new java application:
+ * To run server:
+   * Name: `Run Server`;
+   * Project: `mage-server`;
+   * Main class: `mage.server.Main`
+   * Program arguments: `-testMode=true`
+ * To run client:
+   * Name: `Run Client`;
+   * Project: `mage-client`;
+   * Main class: `mage.client.MageFrame`
+10. Open extra menu from run button in toolbar and select "Organize Favourites" -> Check on client and server configs;
+11. Now you can run client and server apps;
 
 
 ## Where to go from here
