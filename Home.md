@@ -25,7 +25,7 @@ Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for m
 [Here](http://github.com/magefree/mage/wiki/Release-changes) you can find a log of the latest changes.
 
 ## Running local server
-* Look [here](https://github.com/magefree/mage/issues/5597) for instructions to setup local server and play it with friends (computers with router/NAT);
+* Look [here](https://github.com/magefree/mage/issues/5597#issuecomment-465647095) for instructions to setup local server and play it with friends (computers with router/NAT);
 
 ## Running public server
 * Look [here](https://github.com/magefree/mage/issues/5305#issuecomment-419691369) for instructions to run cloud server with docker (like DigitalOcean);
