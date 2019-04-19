@@ -100,6 +100,7 @@ All cards in this list are silver-bordered.
 * [Whim of Volrath](https://scryfall.com/card/tmp/102/whim-of-volrath)
 ### Miscellaneous
 * [Who // What // When // Where // Why](https://scryfall.com/card/unh/120/who-what-when-where-why)
+* [Spy Kit](https://scryfall.com/card/cn2/79/spy-kit)
 ## Impossible
 These cards all involve things that don't exist in the abstracted environment of a simulator.
 ### Cards that track what people are/do/have/say
