@@ -3,6 +3,23 @@
 # Base/core set editions
 Set Name  |  # Cards | # Missing |
 --- | --- | --- |
+[Limited Edition Alpha] | 295 | 7 |
+[Limited Edition Beta] | 302 | 7 |
+[Unlimited Edition] | 302 | 7 |
+[Revised Edition] | 306 | 5 |
+[Fourth Edition] | 378 | 5 |
+[Fifth Edition] | 449 | 6 |
+[Classic Sixth Edition] | 350 | 0 |
+[Seventh Edition] | 350 | 0 |
+[Eighth Edition] | 350 | 1 |
+[Ninth Edition] | 350 | 1 |
+[Tenth Edition] | 383 | 1 |
+[Magic 2010] | 249 | 0 |
+[Magic 2011] | 249 | 0 |
+[Magic 2012] | 249 | 0 |
+[Magic 2013] | 249 | 0 |
+[Magic 2014] | 249 | 0 |
+[Magic 2015] | 284 | 0 |
 [Core Set 2019](https://github.com/magefree/mage/issues/4987) | 280 | 0 |
 
 # Expansion sets
