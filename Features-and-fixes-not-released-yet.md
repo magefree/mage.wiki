@@ -21,9 +21,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added support to import deck without card amount numbers (txt-format and clipboard);
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
-* Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
+
+* UI: improved hotkeys:
+  * Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
+  * Added F12 hotkey to go in or out from game chat (can be changed in preferences);
+  * Added support for characters keys (no more skip hits in chat or search windows while typing, #4676);
+  * Fixed that user can activate skip button in choose dialogs;
+  * Fixed that mouse clicks outside from chat fields can't reset the focus;
 ![shot_190406_072611](https://user-images.githubusercontent.com/8344157/55664425-69567080-583e-11e9-8944-a2f242c82125.png)
 ![shot_190406_074752](https://user-images.githubusercontent.com/8344157/55664563-f6022e00-5840-11e9-9592-412797000191.png)
+
 
 * Rich man mode
  * Increased rich man draft time limits from 75->25 to 70->40 (#5672); 
@@ -79,6 +86,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Etali, Primal Storm - fixed AI game freeze (#5023);
 * Jaya Ballard - fixed ultimate emblem that it can't exile cards (#5697);
 * Dawnbreak Reclaimer - fixed choosing bug that allows to selects more cards (#5695);
+* Taigam, Sidisi's Hand - fixed that it can dig cards too deep (#5682);
 
 ## ADDED CARDS
 * Elvish House Party
