@@ -8,11 +8,20 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Cards
 
+* Improved connects and disconnects processing:
+ * fixed app freeze on broken server;
+ * fixed app freeze on cancel button clicks;
+ * fixed wrong still connected dialogs on app close or connect;
+ * fixed missing wrong versions message;
+ * improved error logs and messages;
+ * fixed wrong server reconnect on multiple apps runs (#5495); 
+
 ### User interface (UI)
 * Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
 * Added support to import deck without card amount numbers (txt-format and clipboard);
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
+
 
 ### Images
 
@@ -48,6 +57,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### ABILITY FIXES
 * Copy effects - fixed that it copy current P/T values (e.g. after effects applied) instead printed/selected values;
+* Delve ability - improved text;
 
 ### CARD FIXES
 * Mind's Desire - improved exile windows (now it's have one window and auto-hide it);
@@ -55,6 +65,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Firemind Vessel - fixed AI game freeze, improved choose logic (#5023);
 * Meteor Blast - fixed that not allowed to choose targets (#5722);
 * Runechanter's Pike - fixed wrong text;
+* Privileged Position - fixed wrong text;
 
 ## ADDED CARDS
 * Elvish House Party
