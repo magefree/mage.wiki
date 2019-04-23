@@ -9,6 +9,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Cards
 
 ### User interface (UI)
+* Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
 
 ### Images
 
@@ -21,6 +22,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## FIXES ----------------------------
 
 ### User interface (UI)
+* Look at card abilities -- improved dialog (now it's shown that card have extra abilities to call on "no" button);
+* Fixed that sideboarding load side cards without user's sorting;
+* Fixed that server messages and tables list is not refresh after re-connect (#4194);
 
 ### Images
 
@@ -29,14 +33,20 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Viewer
 
 ### AI
+ * Fixed game freeze on choose new targets (#5023); 
+ * Fixed game freeze on put cards to library (#5023);
+ * Fixed errors in cards with "copy the spell for each";
 
 ### Other
 
 ### SET FIXES
 
 ### ABILITY FIXES
+* Copy effects - fixed that it copy current P/T values (e.g. after effects applied) instead printed/selected values;
 
 ### CARD FIXES
+* Mind's Desire - improved exile windows (now it's have one window and auto-hide it);
+* Temporal Aperture - fixed work with land cards;
 
 ## ADDED CARDS
 * Elvish House Party
