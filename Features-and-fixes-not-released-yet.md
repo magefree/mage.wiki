@@ -21,13 +21,22 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added support to import deck without card amount numbers (txt-format and clipboard);
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
+* Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
+![shot_190406_072611](https://user-images.githubusercontent.com/8344157/55664425-69567080-583e-11e9-8944-a2f242c82125.png)
+![shot_190406_074752](https://user-images.githubusercontent.com/8344157/55664563-f6022e00-5840-11e9-9592-412797000191.png)
 
+* Rich man mode
+ * Increased rich man draft time limits from 75->25 to 70->40 (#5672); 
+ * Fixed non random packs in rich man mode (#5672);
+ * Added save/load packs list in random/rich man mode (#5672);
+ * Fixed empty packs pool by default in random/rich men mode;
 
 ### Images
 
 ### Deck editor
 
 ### Gameplay
+
 
 ### Other
 
@@ -58,6 +67,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### ABILITY FIXES
 * Copy effects - fixed that it copy current P/T values (e.g. after effects applied) instead printed/selected values;
 * Delve ability - improved text;
+* Choose card in a graveyard - fixed that some cards uses target instead choose mode and was affected by other effects (Silent Gravestone, Dawnbreak Reclaimer, Gruesome Menagerie and Tariel, Reckoner of Souls, see #5686).
 
 ### CARD FIXES
 * Mind's Desire - improved exile windows (now it's have one window and auto-hide it);
@@ -66,6 +76,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Meteor Blast - fixed that not allowed to choose targets (#5722);
 * Runechanter's Pike - fixed wrong text;
 * Privileged Position - fixed wrong text;
+* Etali, Primal Storm - fixed AI game freeze (#5023);
+* Jaya Ballard - fixed ultimate emblem that it can't exile cards (#5697);
+* Dawnbreak Reclaimer - fixed choosing bug that allows to selects more cards (#5695);
 
 ## ADDED CARDS
 * Elvish House Party
