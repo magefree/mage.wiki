@@ -21,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added support to import deck without card amount numbers (txt-format and clipboard);
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
+* Fixed infinite popup messages about illegal action while skip button activated (#4685);
 
 * UI: improved hotkeys:
   * Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
@@ -53,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Look at card abilities -- improved dialog (now it's shown that card have extra abilities to call on "no" button);
 * Fixed that sideboarding load side cards without user's sorting;
 * Fixed that server messages and tables list is not refresh after re-connect (#4194);
+* Fixed client crush on old systems without JavaFX supports like MacOS 10.9;
 
 ### Images
 
@@ -65,6 +67,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fixed game freeze on put cards to library (#5023);
  * Fixed errors in cards with "copy the spell for each";
  * Fixed game freeze on random targets selection (#5023); 
+ * Fixed game freezes for cards with different human/computer logic (#5023);
 
 ### Other
 * Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
@@ -87,6 +90,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Jaya Ballard - fixed ultimate emblem that it can't exile cards (#5697);
 * Dawnbreak Reclaimer - fixed choosing bug that allows to selects more cards (#5695);
 * Taigam, Sidisi's Hand - fixed that it can dig cards too deep (#5682);
+* The Big Idea - fixed that two dice effect activated until end of turn instead until next usage (#4501);
+* Forgotten Ancient - fixed AI game freeze, improved dialog logic (#5023);
+* Karador, Ghost Chieftain - fixed error (#5673);
 
 ## ADDED CARDS
 * Elvish House Party
