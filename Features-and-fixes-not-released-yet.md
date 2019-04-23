@@ -38,6 +38,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fixed errors in cards with "copy the spell for each";
 
 ### Other
+* Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
 
 ### SET FIXES
 
@@ -47,6 +48,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 * Mind's Desire - improved exile windows (now it's have one window and auto-hide it);
 * Temporal Aperture - fixed work with land cards;
+* Firemind Vessel - fixed AI game freeze, improved choose logic (#5023);
+* Meteor Blast - fixed that not allowed to choose targets (#5722);
+* Runechanter's Pike - fixed wrong text;
 
 ## ADDED CARDS
 * Elvish House Party
