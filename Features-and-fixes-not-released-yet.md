@@ -14,6 +14,7 @@ Here we are maintaining a list of things that were already fixed by the develope
   * Added support for characters keys (no more skip hits in chat or search windows while typing, #4676);
   * Fixed that user can activate skip button in choose dialogs;
   * Fixed that mouse clicks outside from chat fields can't reset the focus;
+
 ![shot_190406_072611](https://user-images.githubusercontent.com/8344157/55664425-69567080-583e-11e9-8944-a2f242c82125.png)
 ![shot_190406_074752](https://user-images.githubusercontent.com/8344157/55664563-f6022e00-5840-11e9-9592-412797000191.png)
 
@@ -47,49 +48,21 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that sideboarding load side cards without user's sorting;
 #### Other
 * Fixed client crush on old systems without JavaFX supports like MacOS 10.9;
+* Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
 
-
-
-
-
-### Images
-
-### Deck editor
-
-### Gameplay
-
-
-### Other
-
-## FIXES ----------------------------
-
-### User interface (UI)
-
-
-### Images
-
-### Deck editor
-
-### Viewer
-
-### AI
+### AI fixes (for local and beta servers)
 * Fixed errors in cards with "copy the spell for each";
 * Fixed game freeze on choose new targets (#5023); 
 * Fixed game freeze on put cards to library (#5023);
 * Fixed game freeze on random targets selection (#5023); 
 * Fixed game freezes for cards with different human/computer logic (#5023);
 
-### Other
-* Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
-
-### SET FIXES
-
-### ABILITY FIXES
+### Abilities fixes
 * Choose card in a graveyard - fixed that some cards uses target instead choose mode and was affected by other effects (Silent Gravestone, Dawnbreak Reclaimer, Gruesome Menagerie and Tariel, Reckoner of Souls, see #5686).
 * Copy effects - fixed that it copy current P/T values (e.g. after effects applied) instead printed/selected values;
 * Delve ability - improved text;
 
-### CARD FIXES
+### Cards fixes
 * Dawnbreak Reclaimer - fixed choosing bug that allows to selects more cards (#5695);
 * Etali, Primal Storm - fixed AI game freeze (#5023);
 * Firemind Vessel - fixed AI game freeze, improved choose logic (#5023);
@@ -107,7 +80,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Temporal Aperture - fixed work with land cards;
 * The Big Idea - fixed that two dice effect activated until end of turn instead until next usage (#4501);
 
-## ADDED CARDS
+### ADDED CARDS
 
 ### From old sets
 * Elvish House Party
