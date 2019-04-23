@@ -4,27 +4,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 
-### Cards
-* 247 new cards from War of the Spark
-* 13 new cards from old sets like 
+### New cards
+* 247 new cards from **War of the Spark** set;
+* 13 new cards from old sets.
 
-* Improved connects and disconnects processing:
- * fixed app freeze on broken server;
- * fixed app freeze on cancel button clicks;
- * fixed wrong still connected dialogs on app close or connect;
- * fixed missing wrong versions message;
- * improved error logs and messages;
- * fixed wrong server reconnect on multiple apps runs (#5495); 
-
-### User interface (UI)
-* Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
-* Added support to import deck without card amount numbers (txt-format and clipboard);
-* Added import xmage and mtgo draft logs as decks in deck editor (#5711);
-* Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
-* Fixed infinite popup messages about illegal action while skip button activated (#4685);
-* Fixed that it possible to auto-submit 40 cards deck instead 60 in constructed formats (#5579);
-
-* UI: improved hotkeys:
+### New hotkeys:
   * Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
   * Added F12 hotkey to go in or out from game chat (can be changed in preferences);
   * Added support for characters keys (no more skip hits in chat or search windows while typing, #4676);
@@ -32,6 +16,27 @@ Here we are maintaining a list of things that were already fixed by the develope
   * Fixed that mouse clicks outside from chat fields can't reset the focus;
 ![shot_190406_072611](https://user-images.githubusercontent.com/8344157/55664425-69567080-583e-11e9-8944-a2f242c82125.png)
 ![shot_190406_074752](https://user-images.githubusercontent.com/8344157/55664563-f6022e00-5840-11e9-9592-412797000191.png)
+
+### Improved connects and disconnects processing
+ * fixed app freeze on broken server;
+ * fixed app freeze on cancel button clicks;
+ * fixed wrong still connected dialogs on app close or connect;
+ * fixed missing wrong versions message;
+ * fixed wrong server reconnect on multiple apps runs (#5495); 
+ * improved error logs and messages;
+
+### UI new features
+* Added import xmage and mtgo draft logs as decks in deck editor (#5711);
+* Added support to import decks/cards without card amount numbers, default is 1 (txt-format and clipboard);
+
+### UI improvements
+* Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
+* Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
+* Fixed infinite popup messages about illegal action while skip button activated (#4685);
+* Fixed that it possible to auto-submit 40 cards deck instead 60 in constructed formats (#5579);
+
+
+
 
 
 * Rich man mode
