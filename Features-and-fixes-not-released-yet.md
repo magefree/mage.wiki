@@ -22,6 +22,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
 * Fixed infinite popup messages about illegal action while skip button activated (#4685);
+* Fixed that it possible to auto-submit 40 cards deck instead 60 in constructed formats (#5579);
 
 * UI: improved hotkeys:
   * Added CTRL/SHIFT/ALT supports for hotkeys (#2042);
@@ -63,11 +64,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Viewer
 
 ### AI
- * Fixed game freeze on choose new targets (#5023); 
- * Fixed game freeze on put cards to library (#5023);
- * Fixed errors in cards with "copy the spell for each";
- * Fixed game freeze on random targets selection (#5023); 
- * Fixed game freezes for cards with different human/computer logic (#5023);
+* Fixed game freeze on choose new targets (#5023); 
+* Fixed game freeze on put cards to library (#5023);
+* Fixed errors in cards with "copy the spell for each";
+* Fixed game freeze on random targets selection (#5023); 
+* Fixed game freezes for cards with different human/computer logic (#5023);
 
 ### Other
 * Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
@@ -93,6 +94,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * The Big Idea - fixed that two dice effect activated until end of turn instead until next usage (#4501);
 * Forgotten Ancient - fixed AI game freeze, improved dialog logic (#5023);
 * Karador, Ghost Chieftain - fixed error (#5673);
+* Regna's Sanction - fixed wrong choose;
+* Jace's Archivist - fixed AI freeze the game (#5023); 
+* Orim's Prayer - fixed that it don't check attackers count;
 
 ## ADDED CARDS
 * Elvish House Party
