@@ -18,32 +18,39 @@ Here we are maintaining a list of things that were already fixed by the develope
 ![shot_190406_074752](https://user-images.githubusercontent.com/8344157/55664563-f6022e00-5840-11e9-9592-412797000191.png)
 
 ### Improved connects and disconnects processing
- * fixed app freeze on broken server;
- * fixed app freeze on cancel button clicks;
- * fixed wrong still connected dialogs on app close or connect;
- * fixed missing wrong versions message;
- * fixed wrong server reconnect on multiple apps runs (#5495); 
- * improved error logs and messages;
+ * Fixed app freeze on broken server;
+ * Fixed app freeze on cancel button clicks;
+ * Fixed wrong still connected dialogs on app close or connect;
+ * Fixed missing wrong versions message;
+ * Fixed wrong server reconnect on multiple apps runs (#5495); 
+ * Improved error logs and messages;
+ * Fixed that server messages and tables list is not refresh after re-connect (#4194);
+
+### Rich man and random mode improvements
+ * Added save/load packs list in random/rich man mode (#5672);
+ * Increased rich man draft time limits from 75->25 to 70->40 (#5672); 
+ * Fixed non random packs in rich man mode (#5672);
+ * Fixed empty packs pool by default in random/rich men mode;
 
 ### UI new features
 * Added import xmage and mtgo draft logs as decks in deck editor (#5711);
 * Added support to import decks/cards without card amount numbers, default is 1 (txt-format and clipboard);
 
 ### UI improvements
-* Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
+#### Battle
 * Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
 * Fixed infinite popup messages about illegal action while skip button activated (#4685);
+* Look at card abilities -- improved dialog (now it's shown that card have extra abilities to call on "no" button);
+* Fixed that cards from Masterpiece Series doesn't draw selectable frames (#5505);
+#### Sideboarding
 * Fixed that it possible to auto-submit 40 cards deck instead 60 in constructed formats (#5579);
+* Fixed that sideboarding load side cards without user's sorting;
+#### Other
+* Fixed client crush on old systems without JavaFX supports like MacOS 10.9;
 
 
 
 
-
-* Rich man mode
- * Increased rich man draft time limits from 75->25 to 70->40 (#5672); 
- * Fixed non random packs in rich man mode (#5672);
- * Added save/load packs list in random/rich man mode (#5672);
- * Fixed empty packs pool by default in random/rich men mode;
 
 ### Images
 
@@ -57,10 +64,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## FIXES ----------------------------
 
 ### User interface (UI)
-* Look at card abilities -- improved dialog (now it's shown that card have extra abilities to call on "no" button);
-* Fixed that sideboarding load side cards without user's sorting;
-* Fixed that server messages and tables list is not refresh after re-connect (#4194);
-* Fixed client crush on old systems without JavaFX supports like MacOS 10.9;
+
 
 ### Images
 
