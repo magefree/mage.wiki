@@ -10,6 +10,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### User interface (UI)
 * Fixed that cards from Masterpiece Series don't draw selectable frames (#5505);
+* Added support to import deck without card amount numbers (txt-format and clipboard);
+* Added import xmage and mtgo draft logs as decks in deck editor (#5711);
+* Fixed non closable card popup hints, fixed memory leaks (#4983, #2803);
 
 ### Images
 
@@ -36,6 +39,7 @@ Here we are maintaining a list of things that were already fixed by the develope
  * Fixed game freeze on choose new targets (#5023); 
  * Fixed game freeze on put cards to library (#5023);
  * Fixed errors in cards with "copy the spell for each";
+ * Fixed game freeze on random targets selection (#5023); 
 
 ### Other
 * Fixed that Freeform Commander not allowing multiples of cards like Persistent Petitioners (#5721);
