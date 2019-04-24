@@ -1,3 +1,13 @@
+# Release 1.4.35V1 (2019-04-24)
+
+## NEW FEATURES
+
+### ADDED CARDS
+* Sylvan Hierophant in Weatherlight
+
+### Cards fixes
+* 
+
 # Release 1.4.35V0 (2019-04-24)
 
 ## NEW FEATURES
