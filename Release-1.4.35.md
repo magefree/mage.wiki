@@ -1,7 +1,5 @@
 # Release 1.4.35V1 (2019-04-24)
 
-## NEW FEATURES
-
 ### New cards
 * Sylvan Hierophant in Weatherlight
 
