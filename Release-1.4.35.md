@@ -2,7 +2,7 @@
 
 ## NEW FEATURES
 
-### ADDED CARDS
+### New cards
 * Sylvan Hierophant in Weatherlight
 
 ### Cards fixes
