@@ -1,14 +1,19 @@
 # Release 1.4.35V2 (2019-04-29)
 
 ### New
-* No more continuous effects stay on battlefield after player leave the game;
+* No more continuous effects stays on battlefield after player leave the game;
 * Until end of your turn - fixed that effects discarded too early in multiplayer games (#5759, #5676);
-* AI: improved work with "must attack" player effects, with pay to attack blockers (#5435);
+
+### Other fixes
+* Improved AI work with "must attack" player effects, with pay to attack blockers (#5435);
+* Fixed Freeform Commander that it not allowing "Freeform Commander Free for All" as a game type (#5755);
 
 ### Cards fixes
-* Melee - fixed that it don't triggers on unblocked attacks and don't untap it;
 * Bolt Bend - fixed that it only works with spells, not abilities ;
-* Tomik, Distinguished Advokist - fixed little fix .
+* Huatli, the Sun's Heart - fixed text;
+* Melee - fixed that it don't triggers on unblocked attacks and don't untap it;
+* Tomik, Distinguished Advokist - fixed that it restricts all card types instead lands;
+
 
 # Release 1.4.35V1 (2019-04-24)
 
