@@ -15,6 +15,10 @@
 * Dovin, Hand of Control - fixed that can cause error (#5758);
 * God-Eternal Rhonas - fixed that it gives Vigilance itself (#5770);
 
+P.S. Public server's owners must add new game type settings in `config.xml` to enable new Freeform Commander:
+```
+<gameType name="Freeform Commander Two Player Duel" jar="mage-game-freeformcommanderduel.jar" className="mage.game.FreeformCommanderDuelMatch" typeName="mage.game.FreeformCommanderDuelType"/>
+```
 
 # Release 1.4.35V2 (2019-04-29)
 
