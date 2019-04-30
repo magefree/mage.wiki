@@ -2,10 +2,15 @@
 
 ### Other fixes
 * Fixed empty hand on startup (different versions compatibility issue);
+* AI: fixed error on cards with target player or planeswalker;
 
+### Abilities fixes
+* Adapt - fixed wrong works with blinked permanents;
 
 ### Cards fixes
-
+* Awakening of Vitu-Ghazi - fixed that it creates non legendary tokens;
+* Dovin, Hand of Control - fixed that can cause error (#5758);
+* God-Eternal Rhonas - fixed that it gives Vigilance itself (#5770);
 
 
 # Release 1.4.35V2 (2019-04-29)
