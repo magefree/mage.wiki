@@ -1,5 +1,8 @@
 # Release 1.4.35V3 (2019-04-30)
 
+### New
+ * Added game type: Freeform Commander Two Player Duel (#5771);
+
 ### Other fixes
 * Fixed empty hand on startup (different versions compatibility issue);
 * AI: fixed error on cards with target player or planeswalker;
