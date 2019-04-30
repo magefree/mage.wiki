@@ -17,7 +17,7 @@
 
 P.S. Public server's owners must add new game type settings in `config.xml` to enable new Freeform Commander:
 ```
-<gameType name="Freeform Commander Two Player Duel" jar="mage-game-freeformcommanderduel.jar" className="mage.game.FreeformCommanderDuelMatch" typeName="mage.game.FreeformCommanderDuelType"/>
+<gameType name="Freeform Commander Two Player Duel" jar="mage-game-freeformcommanderduel-1.4.35.jar" className="mage.game.FreeformCommanderDuelMatch" typeName="mage.game.FreeformCommanderDuelType"/>
 ```
 
 # Release 1.4.35V2 (2019-04-29)
