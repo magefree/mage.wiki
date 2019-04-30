@@ -5,7 +5,7 @@
 
 ### Other fixes
 * Fixed empty hand on startup (different versions compatibility issue);
-* AI: fixed error on cards with target player or planeswalker;
+* Fixed AI error on cards with target player or planeswalker;
 
 ### Abilities fixes
 * Adapt - fixed wrong works with blinked permanents;
