@@ -1,3 +1,13 @@
+# Release 1.4.35V3 (2019-04-30)
+
+### Other fixes
+* Fixed empty hand on startup (different versions compatibility issue);
+
+
+### Cards fixes
+
+
+
 # Release 1.4.35V2 (2019-04-29)
 
 ### New
