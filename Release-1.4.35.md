@@ -10,7 +10,7 @@
 * Proliferate - fixed that it highlights all permanents instead with counters only;
 * Deals combat damage to player or planeswalker - fixed that it doesn't triggers for planeswalkers damage (affected cards: Grateful Apparition, Dreadhorde Butcher, Neheb, Dreadhorde Champion, Guildpact Informant, Storrev, Devkarin Lich, Silent Submersible, and Storm the Citadel);
 * Threshold - fixed that restriction part of ability is not apply in some cards (#5738);
-* Add counters - fixed that some cards doesn't trigger add counter events (affected cards: Crovax the Cursed, Entrails Feaster, Nature's Blessing, Oubliette, Tawnos's Coffin);
+* Add counters - fixed that some cards doesn't trigger add counter events (affected cards: Crovax the Cursed, Entrails Feaster, Nature's Blessing);
 
 ### Cards fixes
 * Bridge from Below - fixed that it doesn't triggers when opponents control our creature (#5777);
