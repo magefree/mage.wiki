@@ -25,7 +25,6 @@
 * Veteran Bodyguard - fixed that redirect damage effect doesn't work (#5738);
 
 
-
 # Release 1.4.35V3 (2019-04-30)
 
 ### New
