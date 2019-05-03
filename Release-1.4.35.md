@@ -1,7 +1,7 @@
 # Release 1.4.35V4 (2019-05-03)
 
 ### New cards
- * Added Fylgja in Ice Age;
+ * Fylgja in Ice Age;
 
 ### Abilities fixes
 * Add counters - fixed that some cards doesn't trigger add counter events (affected cards: Crovax the Cursed, Entrails Feaster, Nature's Blessing);
