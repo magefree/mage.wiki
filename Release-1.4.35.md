@@ -1,3 +1,21 @@
+# Release 1.4.35V4 (2019-05-03)
+
+### New cards
+ * 
+
+### Other fixes
+
+
+### Abilities fixes
+* Proliferate - fixed that it highlights all permanents instead with counters only;
+* Deals combat damage to player or planeswalker - fixed that it doesn't triggers for planeswalkers damage (affected cards: Grateful Apparition, Dreadhorde Butcher, Neheb, Dreadhorde Champion, Guildpact Informant, Storrev, Devkarin Lich, Silent Submersible, and Storm the Citadel);
+
+### Cards fixes
+* Bridge from Below - fixed that it doesn't triggers when opponents control our creature (#5777);
+* Feather, the Redeemed - fixed that it returns to hand re-casted/blinked cards;
+* Orim's Prayer - fixed that it triggers on any attacks instead attacks on you (#5776);
+* Ashiok, Dream Render - fixed that it allows to target two players instead one;
+
 # Release 1.4.35V3 (2019-04-30)
 
 ### New
