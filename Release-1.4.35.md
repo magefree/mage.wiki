@@ -1,3 +1,8 @@
+# Release 1.4.35V4a (2019-05-04)
+
+### Cards fixes
+* Bolas's Citadel - fixed error on land play from library's top;
+
 # Release 1.4.35V4 (2019-05-03)
 
 ### New cards
