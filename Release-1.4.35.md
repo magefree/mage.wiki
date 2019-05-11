@@ -7,18 +7,23 @@
 * MTGO render: improved image quality (less pixelated now);
 * MTGO render: improved PT font (bold, centered and auto-sizeable now);
 
+### Other fixes
+* Fixed wrong deck export to MTGA format for DOM's cards;
+
 ### New cards
 * Bosium Strip in Weatherlight;
 
 ### Abilities fixes
-* During other player's untap step - fixed plays on last end turn;
+* During other player's untap step - fixed wrong plays on last end turn;
 
 ### Cards fixes
+* Gonti, Lord of Luxury - fixed rollback's error;
+* Guided Strike - fixed that it required up to one target instead one;
+* Niv-Mizzet Reborn - added inform message about chosen cards;
+* Standard Bearer - fixed that it can broke spells on false Flagbearer checks (#5784);
 * The Wanderer - fixed that it doesn't prevent noncombat damage to the controller;
 * Tidehollow Sculler - fixed wrong triggered second ability after leaves the battlefield (#5788);
-* Guided Strike - fixed that it required up to one target instead one;
 * Ugin, the Ineffable - fixed that face down name was visible in card's referenced objects list;
-* Niv-Mizzet Reborn - added inform message about chosen cards;
 
 # Hotfix 1.4.35V4a (2019-05-04)
 
