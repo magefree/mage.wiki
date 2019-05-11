@@ -15,11 +15,11 @@ Readable small cards:
 
 ![shot_190510_100729](https://user-images.githubusercontent.com/8344157/57505965-70741100-730b-11e9-993f-f00eca254a60.png)
 
-### Other fixes
-* Fixed wrong deck export to MTGA format for DOM's cards;
-
 ### New cards
 * Bosium Strip in Weatherlight;
+
+### Other fixes
+* Fixed wrong deck export to MTGA format for DOM's cards;
 
 ### Abilities fixes
 * During other player's untap step - fixed wrong plays on last end turn;
@@ -32,6 +32,7 @@ Readable small cards:
 * The Wanderer - fixed that it doesn't prevent noncombat damage to the controller;
 * Tidehollow Sculler - fixed wrong triggered second ability after leaves the battlefield (#5788);
 * Ugin, the Ineffable - fixed that face down name was visible in card's referenced objects list;
+
 
 # Hotfix 1.4.35V4a (2019-05-04)
 
