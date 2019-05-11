@@ -8,9 +8,11 @@
 * MTGO render: improved PT font (bold, centered and auto-sizeable now);
 
 Colorized and damaged PT values:
+
 ![shot_190510_100934](https://user-images.githubusercontent.com/8344157/57506057-bcbf5100-730b-11e9-886e-30753f618693.png)
 
 Readable small cards:
+
 ![shot_190510_100729](https://user-images.githubusercontent.com/8344157/57505965-70741100-730b-11e9-993f-f00eca254a60.png)
 
 ### Other fixes
