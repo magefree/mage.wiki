@@ -18,6 +18,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Other
 ### SET FIXES
 ### ABILITY FIXES
+
+* Fixed player Hexproof ThoughtAsIf handling (fixes #5796). 
+
 ### CARD FIXES
 ### ADDED CARDS
 [TODO]
