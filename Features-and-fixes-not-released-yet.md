@@ -22,5 +22,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed player Hexproof ThoughtAsIf handling (fixes #5796). 
 
 ### CARD FIXES
+
+* Vraska, Swarm's Eminence - Fixed hat ability did not trigger on attacked Planeswalker, fixed filter.
+
 ### ADDED CARDS
 [TODO]
