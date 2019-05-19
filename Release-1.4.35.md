@@ -4,8 +4,8 @@
 * Added support of instant/sourcery/enchantment cast from commander zone (available in freeform mode, #5795);
 
 ### Abilities fixes
-* Planeswalker abilities - fixed that cost counters is not affected by replacement effects (#5802, example combo: Planeswalker + Pir, Imaginative Rascal + Doubling Season);
 * Ascend ability - added card hint with permanents count;
+* Planeswalker abilities - fixed that cost counters is not affected by replacement effects (#5802, example combo: Planeswalker + Pir, Imaginative Rascal + Doubling Season);
 
 ### Cards fixes
 * Armory Automaton - fixed infinite AI choose (#5023);
