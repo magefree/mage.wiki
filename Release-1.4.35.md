@@ -1,3 +1,8 @@
+# Hotfix 1.4.35V6 (2019-05-19)
+
+
+
+
 # Release 1.4.35V5 (2019-05-11)
 
 ### New cards appearance
