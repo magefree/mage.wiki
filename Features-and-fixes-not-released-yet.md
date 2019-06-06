@@ -29,9 +29,225 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 ### ABILITY FIXES
 ### CARD FIXES
-* The Wanderer - fixed that it preventing combat damage to its controller (#5804);
-* Geode Golem - improved work with multiple commanders and lands;
-* Estrid's Invocation - fixed that it being able to copy opposing enchantments;
 * Arclight Phoenix - fixed that triggered ability being incorrectly optional (#5808);
+* Cagemail - fixed that it incorrectly preventing blocking rather than attacking (#5807);
+* Estrid's Invocation - fixed that it being able to copy opposing enchantments;
+* Frenzied Fugue - fixed that it accumulated effects instead one trigger;
+* Geode Golem - improved work with multiple commanders and lands;
+* Orim's Prayer - fixed that it accumulated effects instead one trigger;
+* The Wanderer - fixed that it preventing combat damage to its controller (#5804);
 ### ADDED CARDS
-[TODO]
+#### M19 Gift Pack (5 new cards):
+Angelic Guardian
+Angler Turtle
+Immortal Phoenix
+Rampaging Brontodon
+Vengeant Vampire
+#### Modern Horizons (207 new cards):
+Abominable Treefolk
+Alpine Guide
+Amorphous Axe
+Answered Prayers
+Archmage's Charm
+Arcum's Astrolabe
+Aria of Flame
+Astral Drift
+Ayula's Influence
+Ayula, Queen Among Bears
+Azra Smokeshaper
+Bazaar Trademage
+Bellowing Elk
+Birthing Boughs
+Bladeback Sliver
+Blizzard Strix
+Bogardan Dragonheart
+Cave of Temptation
+Changeling Outcast
+Chillerpillar
+Cleaving Sliver
+Cloudshredder Sliver
+Collected Conjuring
+Collector Ouphe
+Conifer Wurm
+Cordial Vampire
+Crashing Footfalls
+Cunning Evasion
+Dead of Winter
+Deep Forest Hermit
+Defile
+Dregscape Sliver
+Echo of Eons
+Endling
+Enduring Sliver
+Ephemerate
+Etchings of the Chosen
+Everdream
+Excavating Anurid
+Eyekite
+Face of Divinity
+Faerie Seer
+Fallen Shinobi
+Farmstead Gleaner
+Feaster of Fools
+Fiery Islet
+First Sliver's Chosen
+First-Sphere Gargantua
+Fists of Flame
+Force of Despair
+Force of Negation
+Force of Rage
+Force of Vigor
+Force of Virtue
+Fountain of Ichor
+Frostwalk Bastion
+Frostwalla
+Generous Gift
+Geomancer's Gambit
+Giver of Runes
+Glacial Revelation
+Gluttonous Slug
+Goatnap
+Goblin Champion
+Goblin Engineer
+Goblin Oriflamme
+Goblin War Party
+Good-Fortune Unicorn
+Graveshifter
+Hall of Heliod's Generosity
+Headless Specter
+Hexdrinker
+Hogaak, Arisen Necropolis
+Hollowhead Sliver
+Ice-Fang Coatl
+Iceberg Cancrix
+Icehide Golem
+Igneous Elemental
+Impostor of the Sixth Pride
+Ingenious Infiltrator
+Irregular Cohort
+Kaya's Guile
+King of the Pride
+Knight of Old Benalia
+Lancer Sliver
+Lavabelly Sliver
+Lesser Masticore
+Lightning Skelemental
+Llanowar Tribe
+Magmatic Sinkhole
+Marit Lage's Slumber
+Martyr's Soul
+Mind Rake
+Mirrodin Besieged
+Mist-Syndicate Naga
+Mob
+Moonblade Shinobi
+Morophon, the Boundless
+Mother Bear
+Mox Tantalite
+Munitions Expert
+Murasa Behemoth
+Nature's Chant
+Ninja of the New Moon
+Nurturing Peatland
+On Thin Ice
+Oneirophage
+Orcish Hellraiser
+Ore-Scale Guardian
+Pashalik Mons
+Phantasmal Form
+Phantom Ninja
+Plague Engineer
+Planebound Accomplice
+Pondering Mage
+Prismatic Vista
+Putrid Goblin
+Pyrophobia
+Quakefoot Cyclops
+Rain of Revelation
+Ranger-Captain of Eos
+Rank Officer
+Ransack the Lab
+Ravenous Giant
+Reap the Past
+Recruit the Worthy
+Reprobation
+Return from Extinction
+Rhox Veteran
+Rime Tender
+Rotwidow Pack
+Ruination Rioter
+Saddled Rimestag
+Sadistic Obsession
+Savage Swipe
+Scale Up
+Scour All Possibilities
+Scrapyard Recombiner
+Scuttling Sliver
+Seasoned Pyromancer
+Segovian Angel
+Settle Beyond Reality
+Shatter Assumptions
+Shenanigans
+Silent Clearing
+Silumgar Scavenger
+Sisay, Weatherlight Captain
+Sling-Gang Lieutenant
+Smiting Helix
+Smoke Shroud
+Soul-Strike Technique
+Soulherder
+Spell Snuff
+Spinehorn Minotaur
+Spiteful Sliver
+Splicer's Skill
+Springbloom Druid
+Stirring Address
+Stream of Thought
+String of Disappearances
+Sunbaked Canyon
+Sword of Sinew and Steel
+Sword of Truth and Justice
+Talisman of Conviction
+Talisman of Creativity
+Talisman of Curiosity
+Talisman of Hierarchy
+Talisman of Resilience
+Tectonic Reformation
+Tempered Sliver
+The First Sliver
+Thornado
+Throatseeker
+Throes of Chaos
+Thundering Djinn
+Treefolk Umbra
+Treetop Ambusher
+Tribute Mage
+Trumpeting Herd
+Trustworthy Scout
+Twin-Silk Spider
+Twisted Reflection
+Umezawa's Charm
+Unbound Flourishing
+Undead Augur
+Universal Automaton
+Unsettled Mariner
+Urza, Lord High Artificer
+Valiant Changeling
+Vengeful Devil
+Venomous Changeling
+Vesperlark
+Viashino Sandsprinter
+Volatile Claws
+Wall of One Thousand Cuts
+Warteye Witch
+Watcher for Tomorrow
+Waterlogged Grove
+Weather the Storm
+Webweaver Changeling
+Windcaller Aven
+Winding Way
+Winds of Abandon
+Winter's Rest
+Wrenn and Six
+Yawgmoth, Thran Physician
+Zhalfirin Decoy
