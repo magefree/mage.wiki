@@ -5,6 +5,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * New game mode: Oathbreaker (available in Duel and Multiplayer formats, #5678);
 * Added new set M19 Gift Pack (G18) with 5 new cards (#5779);
 * Added new set Modern Horizons (MH1) with 255 new cards (#5607);
+* Commander: added support of lands as commander (#5795);
 ### Cards
 ### User interface (UI)
 ### Images
@@ -30,5 +31,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 * The Wanderer - fixed that it preventing combat damage to its controller (#5804);
 * Geode Golem - improved work with multiple commanders and lands;
+* Estrid's Invocation - fixed that it being able to copy opposing enchantments;
+* Arclight Phoenix - fixed that triggered ability being incorrectly optional (#5808);
 ### ADDED CARDS
 [TODO]
