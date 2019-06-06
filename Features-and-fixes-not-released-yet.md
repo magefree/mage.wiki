@@ -2,6 +2,7 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## NEW FEATURES
+* New game mode: Oathbreaker (available in Duel and Multiplayer formats, #5678);
 ### Cards
 ### User interface (UI)
 ### Images
@@ -12,7 +13,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## FIXES ----------------------------
 ### User interface (UI)
+* UI: improved hand request dialog (users can ask your hand once per game, reset it by re-activate button);
 ### Images
+* Fixed two face card images that it uses wrong image from random set;
+* Improved images download from scryfall (now many old and rare sets available to to download);
 ### Deck editor
 ### Viewer
 ### AI
@@ -23,5 +27,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### ABILITY FIXES
 ### CARD FIXES
 * The Wanderer - fixed that it preventing combat damage to its controller (#5804);
+* Geode Golem - improved work with multiple commanders and lands;
 ### ADDED CARDS
 [TODO]
