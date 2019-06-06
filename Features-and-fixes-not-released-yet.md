@@ -3,8 +3,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## NEW FEATURES
 * New game mode: Oathbreaker (available in Duel and Multiplayer formats, #5678);
-* Added new set M19 Gift Pack (G18) with 5 new cards (#5779);
-* Added new set Modern Horizons (MH1) with 255 new cards (#5607);
+* Added new set M19 Gift Pack (G18) with 5 cards (#5779);
+* Added new set Modern Horizons (MH1) with 255 cards (#5607);
 * Commander: added support of lands as commander (#5795);
 ### Cards
 ### User interface (UI)
