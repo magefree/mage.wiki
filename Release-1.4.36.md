@@ -1,13 +1,13 @@
 # Release 1.4.36V0 (2019-06-06)
 
 ## Oathbreaker
-* Added new popular game mode: [Oathbreaker](https://weirdcards.org/oathbreaker) (available in Duel and Multiplayer formats, #5678);
+* Added new popular game mode: [Oathbreaker](https://weirdcards.org/oathbreaker) (Duel and Multiplayer formats, #5678);
 * Added support of 1+1 and 2+2 deck types (commanders + signature spells);
 
 ## Modern Horizons and other cards
 * Added new set Modern Horizons (MH1) with 255 cards (#5607);
 * Added new set M19 Gift Pack (G18) with 5 cards (#5779);
-* Full cards list available 
+* Full cards list available in [github page](https://github.com/magefree/mage/wiki/Release-1.4.36#new-cards-list);
 
 ## Images download improves
 * Improved images download from scryfall (now many old and rare sets available to to download);
@@ -31,6 +31,7 @@
 * The Wanderer - fixed that it preventing combat damage to its controller (#5804);
 
 ### New cards list
+
 #### M19 Gift Pack (5 new cards):
 * Angelic Guardian
 * Angler Turtle
