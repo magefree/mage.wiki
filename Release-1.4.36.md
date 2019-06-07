@@ -1,3 +1,10 @@
+# Hotfix 1.4.36V1 (2019-06-07)
+
+## Abilities fixes
+
+## Cards fixes
+
+
 # Release 1.4.36V0 (2019-06-06)
 
 ## Oathbreaker
