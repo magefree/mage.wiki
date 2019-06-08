@@ -1,3 +1,9 @@
+# Hotfix 1.4.36V2 (2019-06-08)
+
+## Other
+* Fixed missing banned check in Oathbreaker's decks;
+
+
 # Hotfix 1.4.36V1 (2019-06-07)
 
 ## Other
