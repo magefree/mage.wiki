@@ -1,21 +1,34 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## Improved player's panel
- * added cards count for commander zone icon;
- * added colorized text for non empty mana pool;
- * added colorized text for playable/choosable cards in grave/exile/command zones;
+## Improved GUI
+ * Added cards count for commander zone icon;
+ * Added colorized text for non empty mana pool;
+ * Added colorized text for playable/choosable cards in grave/exile/command zones;
+ * Added playable/activateable cards highlight in all zone and windows (mana abilities, commander, graveyard, revealed, etc);
 
+![shot_190630_232449](https://user-images.githubusercontent.com/8344157/60401145-4e21a580-9b8e-11e9-9ac2-4b23d6fdbc2d.png)
 ![shot_190630_231321](https://user-images.githubusercontent.com/8344157/60401010-a8ba0200-9b8c-11e9-88a2-8d42a61c0716.png)
 
+## Improved AI
+### Target amount abilities:
+ * added support to search targets from multiple opponents instead one;
+ * added new priorities (kills most valuable first);
+ * added bad and good conditions (choose most valuable in good case and most weakest in bad case, e.g. damage yourself);
+ * fixed that AI targets opponent for good ability instead yourself;
+### Other
+ * Fixed AI game freeze if it can't pay X mana (#5023); 
+ * Planeswalkers gets more priority in targets selection or keeps;
 
+## Other
+* Images: added tokens from Modern Horizons (MH1);
+* Images: fixed missing symbols download for sets;
 
 
 ## NEW FEATURES
 ### Cards
 ### User interface (UI)
 ### Images
-* Images: added tokens from Modern Horizons (MH1);
 ### Deck editor
 ### Gameplay
 ### Other
@@ -30,6 +43,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 ### ABILITY FIXES
 ### CARD FIXES
+* Voracious Dragon - fixed that it doesn't deal damage after devour;
+* Westvale Abbey - fixed wrong text;
+* Quakefoot Cyclops - fixed wrong targets number;
+
 ### ADDED CARDS
 * Aerial Assault
 * Aether Gust
