@@ -1,7 +1,7 @@
 # Release 1.4.37V0 (2019-06-30)
 
 ## New cards
-Added full Core Set 2020 (M20) with all 306 cards (tokens and images can be downloaded from scryfall source). Full cards list can be founded in [github's page](https://github.com/magefree/mage/wiki/Release-1.4.37#release1437v0-2019-06-30).
+Added full Core Set 2020 (M20) with all 306 cards (tokens and images can be downloaded from scryfall source). Full cards list can be founded in [github's page](https://github.com/magefree/mage/wiki/Release-1.4.37#release-1437v0-2019-06-30).
 
 ![Core_Set_2020](https://user-images.githubusercontent.com/8344157/60401284-ef5d2b80-9b8f-11e9-9b96-b0f2b44a4b79.png)
 
