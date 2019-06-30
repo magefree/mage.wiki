@@ -42,10 +42,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Other
 ### SET FIXES
 ### ABILITY FIXES
+* Alternative spells - fixed that it always selected to cast if available;
+
 ### CARD FIXES
+* Ajani, Wise Counselor - fixed not working ultimate ability (#5857);
+* Quakefoot Cyclops - fixed wrong targets number;
 * Voracious Dragon - fixed that it doesn't deal damage after devour;
 * Westvale Abbey - fixed wrong text;
-* Quakefoot Cyclops - fixed wrong targets number;
 
 ### ADDED CARDS
 * Aerial Assault
