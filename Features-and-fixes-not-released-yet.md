@@ -1,10 +1,21 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## Improved player's panel
+ * added cards count for commander zone icon;
+ * added colorized text for non empty mana pool;
+ * added colorized text for playable/choosable cards in grave/exile/command zones;
+
+![shot_190630_231321](https://user-images.githubusercontent.com/8344157/60401010-a8ba0200-9b8c-11e9-88a2-8d42a61c0716.png)
+
+
+
+
 ## NEW FEATURES
 ### Cards
 ### User interface (UI)
 ### Images
+* Images: added tokens from Modern Horizons (MH1);
 ### Deck editor
 ### Gameplay
 ### Other
