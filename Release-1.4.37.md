@@ -1,3 +1,15 @@
+# Hotfix 1.4.37V1 (2019-07-02)
+
+## Other fixes
+* UI: fixed wrong deck import from cubes and other sources without cards amount;
+
+## Card fixes
+* Brought Back - fixed that it return permanents untapped instead tapped;
+* Chandra's Embercat - fixed that mana not casting Chandra planeswalkers;
+* Chandra, Acolyte of Flame - fixed that elemental tokens don't sacrificed (#5872);
+* Veil of Summer - fixed that hexproof from color abilities not working on players;
+* Woodland Champion - fixed that it doesn't trigger on tokens put (#5871);
+
 # Release 1.4.37V0 (2019-06-30)
 
 ## New cards
