@@ -4,8 +4,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Other fixes
 
 ## Abilities fixes
+* Cast from top of the library - fixed that it can't cast cards with flash and same effects, affected cards: Vizier of the Menagerie, Mystic Forge, Precognition Field, Temporal Aperture (#5816);
 
 ## Cards fixes
+* Boneclad Necromancer - fixed that it can target non-creature cards in graveyard (#5875);
+* Library of Leng - fixed that it triggers on discarded cards from cost part instead only effect part (#3047);
+* Marauding Raptor - fixed that it deals damage to yourself;
+* Ajani's Chosen - fixed error in combo with Estrid, the Masked's token (#5285);
+* Vizier of the Menagerie
 
 
 ## NEW FEATURES
