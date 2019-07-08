@@ -2,14 +2,11 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Other fixes
-* UI: fixed wrong deck import from cubes and other sources without cards amount;
 
-## Card fixes
-* Brought Back - fixed that it return permanents untapped instead tapped;
-* Chandra's Embercat - fixed that mana not casting Chandra planeswalkers;
-* Chandra, Acolyte of Flame - fixed that elemental tokens don't sacrificed (#5872);
-* Veil of Summer - fixed that hexproof from color abilities not working on players;
-* Woodland Champion - fixed that it doesn't trigger on tokens put (#5871);
+## Abilities fixes
+
+## Cards fixes
+
 
 ## NEW FEATURES
 ### Cards
