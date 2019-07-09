@@ -11,6 +11,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Wall of Dust - fixed that it doesn't restrict attack on next turn;
 * Chandra, Acolyte of Flame - fixed that -2 ability cost as -3 (#5891); 
 * Chandra, Acolyte of Flame - fixed that it can give counter to creatures instead planeswalkers only;
+* Enslaved Horror - fixed text;
 
 ## NEW FEATURES
 ### Cards
