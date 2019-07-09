@@ -6,7 +6,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Abilities fixes
 
 ## Cards fixes
-
+* Dream Leash - fixed that it can't select target permanent;
+* Curse of the Cabal - fixed not working sacrifice ability;
+* Wall of Dust - fixed that it doesn't restrict attack on next turn;
 
 ## NEW FEATURES
 ### Cards
