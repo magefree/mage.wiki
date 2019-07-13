@@ -27,6 +27,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Thousand-Year Storm - added logs and card hint info about storm count value;
 * Wall of Dust - fixed that it doesn't restrict attack on next turn;
 
+![shot_190713_175617](https://user-images.githubusercontent.com/8344157/61172641-0ccec400-a598-11e9-86a5-2dc36a3e624c.png)
+![shot_190713_175043](https://user-images.githubusercontent.com/8344157/61172642-0ccec400-a598-11e9-95ab-57b693908e37.png)
+
 ## NEW FEATURES
 ### Cards
 ### User interface (UI)
