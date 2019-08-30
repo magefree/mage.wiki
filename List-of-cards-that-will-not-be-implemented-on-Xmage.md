@@ -95,6 +95,7 @@ All cards in this list are silver-bordered.
 * [New Blood](https://scryfall.com/card/c17/19/new-blood)
 * [Sleight of Mind](https://scryfall.com/card/5ed/124/sleight-of-mind)
 * [Spectral Shift](https://scryfall.com/card/5dn/37/spectral-shift)
+* [Swirl the Mists](https://scryfall.com/card/chk/94/swirl-the-mists)
 * [Trait Doctoring](https://scryfall.com/card/dgm/18/trait-doctoring)
 * [Very Cryptic Command](https://scryfall.com/card/ust/49f/very-cryptic-command) (f)*
 * [Whim of Volrath](https://scryfall.com/card/tmp/102/whim-of-volrath)
