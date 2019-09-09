@@ -59,27 +59,22 @@
 ### Throne of Eldraine
 * Alela, Artful Provocateur
 * All That Glitters
-* Animating Faerie
 * Arcane Signet
 * Arcanist's Owl
 * Bake into a Pie
 * Banish into Fable
-* Beanstalk Giant
 * Belle of the Brawl
 * Chittering Witch
 * Chulane, Teller of Tales
 * Corridor Monitor
 * Crystal Slipper
 * Embereth Paladin
-* Embereth Shieldbreaker
 * Embereth Skyblazer
 * Enchanted Carriage
 * Eye Collector
 * Faerie Formation
 * Faerie Vandal
 * Fireborn Knight
-* Flaxen Intruder
-* Foulmire Knight
 * Frogify
 * Garrison Griffin
 * Garruk, Cursed Huntsman
@@ -91,7 +86,6 @@
 * Keeper of Fables
 * Knights' Charge
 * Korvold, Fae-Cursed King
-* Lovestruck Beast
 * Mace of the Valiant
 * Maraleaf Pixie
 * Midnight Clock
@@ -99,10 +93,8 @@
 * Mystical Dispute
 * Oko's Accomplices
 * Oko, Thief of Crowns
-* Order of Midnight
 * Piper of the Swarm
 * Rankle, Master of Pranks
-* Rosethorn Acolyte
 * Run Away Together
 * Savvy Hunter
 * Shimmer Dragon
@@ -111,7 +103,6 @@
 * Silverflame Ritual
 * Silverwing Squadron
 * Slaying Fire
-* Smitten Swordmaster
 * Steelbane Hydra
 * Steelclaw Lance
 * Syr Gwyn, Hero of Ashvale
