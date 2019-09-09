@@ -13,6 +13,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added new set: Signature Spellbook: Gideon (SS2);
 * Added new set: Core Set 2020 Promos (PM20);
 * Added new set: San Diego Comic-Con 2019 (PS19);
+* Added missing Core Set 2020 cards from planeswalker decks;
 
 * Updated Aus Highlander points list (added Flash);
 * Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
@@ -25,6 +26,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Abilities fixes
 * Return from graveyard to hand abilities - fixed missing "up to one" text;
+* Commander abilities - fixed rules text for alternative spells;
+* Commander abilities - added support of cards with alternative spells like overload;
+
 
 ## Cards fixes
 * Viridian Claw - fixed wrong text;
@@ -44,14 +48,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Death Baron - fixed that it incorrectly boosting Changelings (#5924);
 * M20 multiple cards text fixes;
 * Repeated Reverberation - fixed that it doesn't trigger for loyalty abilities (#5882);
-
-
+* Corrosive Mentor - fixed that it works with non-creature cards (#5911);
+* Hapatra, Vizier of Poisons - fixed that it doesn't triggers for tokens with wither/infect damage (#5886);
 
 
 
 ## Other
 * Fixed missing Expansion // Explosion card in MTGO Vintage Cube June 2019;
-
+* UI: fixed missing text for tokens in Card Viewer;
 
 
 ## NEW FEATURES
