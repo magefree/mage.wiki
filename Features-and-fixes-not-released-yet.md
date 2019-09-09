@@ -1,19 +1,25 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New sets and cards
+### Basic sets
+* Commander 2019 (C19);
+* Throne of Eldraine (ELD);
+### Promos sets
+* MagicFest 2019 (PF19);
+* M20 Promo Packs (PPP1);
+* Signature Spellbook: Jace (SS1);
+* Signature Spellbook: Gideon (SS2);
+* Core Set 2020 Promos (PM20);
+* San Diego Comic-Con 2019 (PS19);
+### Other
+* Added missing Core Set 2020 cards from planeswalker decks;
+
 ## Other improves
 * New game mode: MTGO Legacy Cube July 2019;
 * New tokens download support: Commander 2018 and Core Set 2019;
 * New images download support: Masterpiece Series Amonkhet (Amonkhet Invocations);
-* Added new set: Throne of Eldraine (ELD);
-* Added new set: Commander 2019 (C19);
-* Added new set: MagicFest 2019 (PF19);
-* Added new set: M20 Promo Packs (PPP1);
-* Added new set: Signature Spellbook: Jace (SS1);
-* Added new set: Signature Spellbook: Gideon (SS2);
-* Added new set: Core Set 2020 Promos (PM20);
-* Added new set: San Diego Comic-Con 2019 (PS19);
-* Added missing Core Set 2020 cards from planeswalker decks;
+
 
 * Updated Aus Highlander points list (added Flash);
 * Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
