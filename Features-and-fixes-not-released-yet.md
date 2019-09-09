@@ -3,7 +3,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Other improves
 * New game mode: MTGO Legacy Cube July 2019;
-* New tokens support: Commander 2018 and Core Set 2019;
+* New tokens download support: Commander 2018 and Core Set 2019;
+* New images download support: Masterpiece Series Amonkhet (Amonkhet Invocations);
 * New set: Throne of Eldraine (ELD);
 * New set: Commander 2019 (C19);
 
@@ -16,6 +17,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ## Abilities fixes
+* Return from graveyard to hand abilities - fixed missing "up to one" text;
 
 ## Cards fixes
 * Viridian Claw - fixed wrong text;
@@ -26,6 +28,17 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Jeskai Infiltrator - fixed that it freeze the game on trigger (#5932);
 * Silent-Blade Oni - fixed that combat damage effect was non optional (#5949);
 * Not of this World - fixed that it not working with modal spells;
+* Tamiyo, Collector of Tales - fixed that it not working with split cards (#5848);
+* Rekindling Phoenix - fixed wrong token creature type;
+* Diffusion Sliver - fixed not working counter ability;
+* Identity Thief - fixed that ability was non optional (#5938);
+* Aether Gust - fixed that it doesn't put cast spell back to deck (#5902);
+
+
+
+## Other
+* Fixed missing Expansion // Explosion card in MTGO Vintage Cube June 2019;
+
 
 
 ## NEW FEATURES
