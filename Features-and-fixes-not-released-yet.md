@@ -1,6 +1,8 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+![release_2019-09-09](https://user-images.githubusercontent.com/8344157/64560940-9ad9e780-d35a-11e9-8355-b8048d5ad75a.png)
+
 ## New sets and cards
 ### Basic sets
 * Commander 2019 (C19, 288 cards, but without 4 cards: Aeon Engine, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth and Mandate of Peace);
