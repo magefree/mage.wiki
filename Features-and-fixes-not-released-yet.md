@@ -9,7 +9,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 * Updated Aus Highlander points list (added Flash);
 * Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
-*
 
 
 ## Abilities fixes
