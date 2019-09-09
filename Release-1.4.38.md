@@ -56,3 +56,132 @@
 * Volrath's Shapeshifter - fixed not working second ability (#5896);
 
 ## ADDED CARDS
+### Throne of Eldraine
+* Alela, Artful Provocateur
+* All That Glitters
+* Animating Faerie
+* Arcane Signet
+* Arcanist's Owl
+* Bake into a Pie
+* Banish into Fable
+* Beanstalk Giant
+* Belle of the Brawl
+* Chittering Witch
+* Chulane, Teller of Tales
+* Corridor Monitor
+* Crystal Slipper
+* Embereth Paladin
+* Embereth Shieldbreaker
+* Embereth Skyblazer
+* Enchanted Carriage
+* Eye Collector
+* Faerie Formation
+* Faerie Vandal
+* Fireborn Knight
+* Flaxen Intruder
+* Foulmire Knight
+* Frogify
+* Garrison Griffin
+* Garruk, Cursed Huntsman
+* Gilded Goose
+* Gluttonous Troll
+* Golden Egg
+* Heraldic Banner
+* Inspiring Veteran
+* Keeper of Fables
+* Knights' Charge
+* Korvold, Fae-Cursed King
+* Lovestruck Beast
+* Mace of the Valiant
+* Maraleaf Pixie
+* Midnight Clock
+* Mind Extraction in Apocalypse
+* Mystical Dispute
+* Oko's Accomplices
+* Oko, Thief of Crowns
+* Order of Midnight
+* Piper of the Swarm
+* Rankle, Master of Pranks
+* Rosethorn Acolyte
+* Run Away Together
+* Savvy Hunter
+* Shimmer Dragon
+* Shinechaser
+* Shining Armor
+* Silverflame Ritual
+* Silverwing Squadron
+* Slaying Fire
+* Smitten Swordmaster
+* Steelbane Hydra
+* Steelclaw Lance
+* Syr Gwyn, Hero of Ashvale
+* Syr Konrad, the Grim
+* Taste of Death
+* The Circle of Loyalty
+* Thorn Mammoth
+* Tome Raider
+* Tome of Legends
+* Tournament Grounds
+* Wellspring in Mirage
+* Wintermoor Commander
+* Wishful Merfolk
+* Witch's Cottage
+* Witching Well
+* Workshop Elders
+
+### Commander 2019
+* Anje Falkenrath
+* Anje's Ravager
+* Apex Altisaur
+* Archfiend of Spite
+* Atla Palani, Nest Tender
+* Backdraft Hellkite
+* Bloodthirsty Blade
+* Bone Miser
+* Cliffside Rescuer
+* Commander's Insignia
+* Curse of Fool's Wisdom
+* Dockside Extortionist
+* Doomed Artisan
+* Elsha of the Infinite
+* Empowered Autogenerator
+* Full Flowering
+* Gerrard, Weatherlight Hero
+* Ghired's Belligerence
+* Ghired, Conclave Exile
+* Gift of Doom
+* Greven, Predator Captain
+* Grismold, the Dreadsower
+* Hate Mirage
+* Idol of Oblivion
+* Ignite the Future
+* Kadena's Silencer
+* Kadena, Slinking Sorcerer
+* Leadership Vacuum
+* Marisi, Breaker of the Coil
+* Mass Diminish
+* Mire in Misery
+* Nightmare Unmaking
+* Ohran Frostfang
+* Pendant of Prosperity
+* Pramikon, Sky Rampart
+* Rayami, First of the Fallen
+* Road of Return
+* Sanctum of Eternity
+* Scaretiller
+* Scroll of Fate
+* Selesnya Eulogist
+* Sevinne's Reclamation
+* Sevinne, the Chronoclasm
+* Skyfire Phoenix
+* Song of the Worldsoul
+* Sudden Substitution
+* Tahngarth, First Mate
+* Tectonic Hellion
+* Thalia's Geistcaller
+* Thieving Amalgam
+* Thought Sponge
+* Voice of Many
+* Volrath, the Shapestealer
+* Wall of Stolen Identity
+* Wildfire Devils
