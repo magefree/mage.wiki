@@ -7,7 +7,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * New set: Throne of Eldraine (ELD);
 * New set: Commander 2019 (C19);
 
-
+* Updated Aus Highlander points list (added Flash);
+* Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
+*
 
 
 ## Abilities fixes
@@ -17,6 +19,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Avacyn's Collar - fixed wrong text;
 * Blight Sickle - fixed wrong text;
 * Kitesail - fixed wrong text;
+* Kethis, the Hidden Hand - fixed that it giving abilities to cards not in the graveyard (#5950);
 
 
 ## NEW FEATURES
