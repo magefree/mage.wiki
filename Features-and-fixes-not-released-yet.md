@@ -9,6 +9,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 * Updated Aus Highlander points list (added Flash);
 * Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
+* Updated Vintage [ban list](https://github.com/magefree/mage/commit/1f1eb08609aea5dbc4e8cefda25e45247e0f46d2);
+* Updated Standard ban list (Rampaging Ferocidon removed);
+* Updated Modern [ban list](https://github.com/magefree/mage/commit/c3b3553e294643aaff31a5f558c4d2dd3fdf8141);
+
 
 
 ## Abilities fixes
@@ -19,6 +23,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Blight Sickle - fixed wrong text;
 * Kitesail - fixed wrong text;
 * Kethis, the Hidden Hand - fixed that it giving abilities to cards not in the graveyard (#5950);
+* Jeskai Infiltrator - fixed that it freeze the game on trigger (#5932);
+* Silent-Blade Oni - fixed that combat damage effect was non optional (#5949);
+* Not of this World - fixed that it not working with modal spells;
 
 
 ## NEW FEATURES
