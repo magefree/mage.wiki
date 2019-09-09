@@ -1,18 +1,18 @@
 # Release 1.4.38V0 (2019-09-09)
 
 ## New sets and cards
-### Basic sets
-* Commander 2019 (C19, 288 cards, but without 4 cards: Aeon Engine, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth and Mandate of Peace);
-* Throne of Eldraine (ELD, 64 cards);
-### Promo sets
-* MagicFest 2019 (PF19, 7 cards);
-* M20 Promo Packs (PPP1, 5 cards);
-* Signature Spellbook: Jace (SS1, 8 cards);
-* Signature Spellbook: Gideon (SS2, 8 cards);
-* Core Set 2020 Promos (PM20, 143 cards);
-* San Diego Comic-Con 2019 (PS19, 5 cards);
-### Other
-* Added missing Core Set 2020 cards from planeswalker decks (38 cards);
+* Basic sets
+  * Commander 2019 (C19, 288 cards, but without 4 cards: Aeon Engine, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth and Mandate of Peace);
+  * Throne of Eldraine (ELD, 64 cards);
+* Promo sets  
+  * MagicFest 2019 (PF19, 7 cards);
+  * M20 Promo Packs (PPP1, 5 cards);
+  * Signature Spellbook: Jace (SS1, 8 cards);
+  * Signature Spellbook: Gideon (SS2, 8 cards);
+  * Core Set 2020 Promos (PM20, 143 cards);
+  * San Diego Comic-Con 2019 (PS19, 5 cards);
+* Other
+  * Added missing Core Set 2020 cards from planeswalker decks (38 cards);
 
 ## Other improves
 * Commander: added support of cards with alternative spells like overload;
