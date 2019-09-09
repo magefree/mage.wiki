@@ -3,17 +3,25 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## New sets and cards
 ### Basic sets
-* Commander 2019 (C19);
-* Throne of Eldraine (ELD);
+* Commander 2019 (C19, 288 cards, but without 4 cards: Aeon Engine, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth and Mandate of Peace);
+* Throne of Eldraine (ELD, 64 cards);
 ### Promos sets
-* MagicFest 2019 (PF19);
-* M20 Promo Packs (PPP1);
-* Signature Spellbook: Jace (SS1);
-* Signature Spellbook: Gideon (SS2);
-* Core Set 2020 Promos (PM20);
-* San Diego Comic-Con 2019 (PS19);
+* MagicFest 2019 (PF19, 7 cards);
+* M20 Promo Packs (PPP1, 5 cards);
+* Signature Spellbook: Jace (SS1, 8 cards);
+* Signature Spellbook: Gideon (SS2, 8 cards);
+* Core Set 2020 Promos (PM20, 143 cards);
+* San Diego Comic-Con 2019 (PS19, 5 cards);
 ### Other
-* Added missing Core Set 2020 cards from planeswalker decks;
+* Added missing Core Set 2020 cards from planeswalker decks (38 cards);
+
+## Updated ban lists and points
+* [Vintage](https://github.com/magefree/mage/commit/1f1eb08609aea5dbc4e8cefda25e45247e0f46d2);
+* [Modern](https://github.com/magefree/mage/commit/c3b3553e294643aaff31a5f558c4d2dd3fdf8141);
+* Standard (Rampaging Ferocidon removed);
+* [DuelCommander](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
+* Oathbreaker (Primeval Titan removed);
+* Aus Highlander (added Flash to points list);
 
 ## Other improves
 * New game mode: MTGO Legacy Cube July 2019;
@@ -21,12 +29,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * New images download support: Masterpiece Series Amonkhet (Amonkhet Invocations);
 
 
-* Updated Aus Highlander points list (added Flash);
-* Updated Duel Commander [ban list](http://www.duelcommander.com/2019/08/august-2019-rules-banned-restricted-update/);
-* Updated Vintage [ban list](https://github.com/magefree/mage/commit/1f1eb08609aea5dbc4e8cefda25e45247e0f46d2);
-* Updated Standard ban list (Rampaging Ferocidon removed);
-* Updated Modern [ban list](https://github.com/magefree/mage/commit/c3b3553e294643aaff31a5f558c4d2dd3fdf8141);
-* Updated Oathbreaker ban list (Primeval Titan removed);
 
 
 
