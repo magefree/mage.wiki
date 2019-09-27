@@ -11,6 +11,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Rankle, Master of Pranks - fixed that it force to select all modes (#5979);
 * Fabled Passage - fixed that it putting lands into play untapped;
 * Wicked Guardian - fixed that it drawing two cards instead of one (#5996);
+* Fires of Invention - fixed that it allowing more than two spells cast;
+* Kazuul, Tyrant of the Cliffs - fixed that it not triggering when a planeswalker is attacked;
+* Heraldic Banner - fixed that it pumping all creatures of the chosen color;
+* Torbran, Thane of Red Fell - fixed that it not increasing damage to players;
+* Joust - fixed that it causing your creature to fight itself;
+* Gadwick, the Wizened - fixed that it not drawing cards;
+* Cauldron's Gift - fixed that it not giving a counter to the creature;
+* Searing Barrage - fixed that it dealing too much to players;
+* Pattern Matcher - fixed that it counting itself when it searches (#5994);
+
 
 
 
