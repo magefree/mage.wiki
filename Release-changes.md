@@ -1,10 +1,13 @@
 ## Features and fixes not released yet
 [[Features and fixes not released yet|Features and fixes not released yet]]
 
+## Release 1.4.39 (CURRENT)
+[[Release 1.4.39|Release 1.4.39]]
+
 ## Release 1.4.38
 [[Release 1.4.38|Release 1.4.38]]
 
-## Release 1.4.37 (CURRENT)
+## Release 1.4.37
 [[Release 1.4.37|Release 1.4.37]]
 
 ## Release 1.4.36
