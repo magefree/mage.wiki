@@ -1,6 +1,10 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New sets
+* Throne of Eldraine (without adventure cards support);
+* Throne of Eldraine Collector's Edition;
+
 ## Cards fixes
 * Run Away Together - fixed that it not resolving;
 * Memory Theft - fixed rollback error;
@@ -20,6 +24,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cauldron's Gift - fixed that it not giving a counter to the creature;
 * Searing Barrage - fixed that it dealing too much to players;
 * Pattern Matcher - fixed that it counting itself when it searches (#5994);
+* Opportunistic Dragon - fixed error;
+* Run Away Together - fixed wrong targeting;
+* Piper of the Swarm - fixed that it boosting P/T rather than granting menace;
+* Irencrag Feat - fixed that it not adding mana;
+* Feasting Troll King - fixed not working ability;
+* Goryo's Vengeance - fixed that it targeting noncreature legendary cards (5992);
+* Wishclaw Talisman - fixed wrong activation cost (#5991);
+
 
 
 
