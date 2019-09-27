@@ -31,7 +31,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Feasting Troll King - fixed not working ability;
 * Goryo's Vengeance - fixed that it targeting noncreature legendary cards (5992);
 * Wishclaw Talisman - fixed wrong activation cost (#5991);
-
+* Worthy Knight - fixed that it only creating tokens if the spell was a human spell;
+* Inspiring Veteran - fixed that he would Give +1/+1 to himself as well (#5982);
+* Vantress Gargoyle - fixed error;
+* Arcanist's Owl - fixed that it not triggering when it enters the battlefield (#5980);
+* Archfiend of Spite - fixed that it doesn't always trigger from combat damage (#5971);
+* Lochmere Serpent - fixed wrong third ability;
 
 
 
@@ -44,6 +49,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: fixed error in card viewer while viewing pages with tokens;
 * UI: improved choose target amount dialog (selected targets can be removed/de-selected);
 * UI: improved choose target amount dialog (added info about selected targets and amount);
+* Images: fixed wrong images in Iconic Masters - IMA set (#5975);
 
 
 ## NEW FEATURES
