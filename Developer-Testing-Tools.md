@@ -43,7 +43,7 @@ Also you have an additional button (smiley) inside the small player status box t
 
 Init.txt contain commands to run at any time. You can combine commands in groups by `[command name]`. Game will ask you what group of commands you want to execute. Also you can comment some lines by `//`. It's useful to have one file for different tests. Look at server logs to see any typo errors in command names.
 
-`Init.txt` example:
+`Init.txt` file example:
 ```
 [init]
 battlefield:Human:Forest:5
