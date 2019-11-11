@@ -135,10 +135,14 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
  * Search `java.test`, select `Java Test Runner` and press `edit in settings.json`;
  * Add that config ([help with all commands](https://github.com/Microsoft/vscode-java-test/wiki/Run-with-Configuration)):
 ``` json
+{
+    "...other settings..." : "",
+
     "java.test.config": {
         "name": "xmage test run",
         "workingDirectory": "${workspaceFolder}/Mage.Tests"
     }
+}
 ```
  * Now you can run tests from IDE:
 ![shot_191111_155125](https://user-images.githubusercontent.com/8344157/68585238-1fe89680-049b-11ea-8353-4981a6c730d4.png)
