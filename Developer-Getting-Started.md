@@ -100,11 +100,8 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 7. If you see error messages then open `Problems` tab and filter it by `error`;
 8. Open `View -> Debug` and press `Add Configuration` -- selects `java` and VSC generates config for you;
 9. Open that config, delete all lines and add that:
-```
+``` json
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
         {
@@ -133,6 +130,18 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 }
 ```
 10. Now you can run client and server apps;
+11. If you want to run tests from IDE (Java Test Runner) then change test config to run it from `${workspaceFolder}/Mage.Tests` folder:
+ * Go to `File -> Preferences -> Setttings`;
+ * Search `java.test`, select `Java Test Runner` and press `edit in settings.json`;
+ * Add that config ([help with all commands](https://github.com/Microsoft/vscode-java-test/wiki/Run-with-Configuration)):
+``` json
+    "java.test.config": {
+        "name": "xmage test run",
+        "workingDirectory": "${workspaceFolder}/Mage.Tests"
+    }
+```
+ * Now you can run tests from IDE:
+![shot_191111_155125](https://user-images.githubusercontent.com/8344157/68585238-1fe89680-049b-11ea-8353-4981a6c730d4.png)
 
 ## Eclipse
 ### Steps to retrieve, build and run XMage
