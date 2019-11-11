@@ -95,6 +95,7 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
  * Maven for Java;
  * Java Test Runner;
 5. Restart IDE and re-open project - it's can ask to import maven configuration and start to scan project files. Wait until finished;
+![shot_191111_152733](https://user-images.githubusercontent.com/8344157/68584014-efebc400-0497-11ea-823d-1285c6b46c07.png)
 6. Open terminal window and enter `mvn install -DskipTests` -- maven must build all project files;
 7. If you see error messages then open `Problems` tab and filter it by `error`;
 8. Open `View -> Debug` and press `Add Configuration` -- selects `java` and VSC generates config for you;
