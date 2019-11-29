@@ -16,6 +16,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added new set: Game Night 2019;
 ### User interface (UI)
 ### Images
+* Added support to download Throne of Eldraine collector cards;
 ### Deck editor
 ### Gameplay
 * Added two new formats: Pioneer and Centurion Commander;
@@ -62,5 +63,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Ember Cleave - fixed wrong text about first strike instead double (#6008);
 * Syr Faren, the Hengehammer - fixed that it gives dynamic boost instead static;
 * Kenrith, the Returned King - fixed wrong black ability (#6007);
+* Lochmere Serpent - fixed that it doesn't targeting cards in graveyards;
+* Thrill of Possibility - fixed wrong text;
+* Covetous Urge - fixed that it allowing any card to be cast;
+* The Cauldron of Eternity - fixed wrong text;
+* Elfhame Sanctuary - fixed that it doesn't revealing the card it finds;
+* Shriekhorn - fixed wrong text;
+* Training Grounds - fixed that it applying to noncreature permanents;
 
 ### ADDED CARDS
