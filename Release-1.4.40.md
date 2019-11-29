@@ -2,7 +2,7 @@
 
 ![shot_191130_012225](https://user-images.githubusercontent.com/8344157/69890564-e96ea080-130f-11ea-9e70-1a5554c24569.png)
 
-## New game modes
+## New deck types
 * Added Pioneer;
 * Added Centurion Commander;
 
