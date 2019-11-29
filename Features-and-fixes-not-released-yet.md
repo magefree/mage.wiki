@@ -24,7 +24,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Viewer
 ### AI
 ### Other
+* Put cards into the graveyard -- fixed that it do not allows to select order for 2-3 cards;
 ### SET FIXES
 ### CARD FIXES
 * Pollenbright Wings - fixed that it untaps all controller lands after attacking (#5126);
+* Watcher for Tomorrow - fixed that it triggers on death instead leave the battlefield (#5854);
+* Wave of Stolen Identity - fixed that untap restrict effect apply after blinks;
 ### ADDED CARDS
