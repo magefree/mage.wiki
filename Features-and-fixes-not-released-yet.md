@@ -27,6 +27,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Put cards into the graveyard - fixed that it do not allows to select order for 2-3 cards;
 * Loses all abilities - fixed that "becomes creature" effect doesn't remove card type (Oko, Thief of Crowns and etc - #6051);
 * When enchanted creature dies, return to hand - fixed that it can triggers on exile from graveyard like Necrogenesis (Demonic Vigor and etc - #6034);
+* Dredge ability - fixed that it allow to dredge for controller instead owner (Animate Dead bug - #6037);
 ### SET FIXES
 ### CARD FIXES
 * Pollenbright Wings - fixed that it untaps all controller lands after attacking (#5126);
@@ -37,6 +38,5 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Identity Thief - fixed that it can die on targeting another copy (#6028);
 * Deafening Silence - fixed that it doesn't work (#6031);
 * Tezzeret, Cruel Machinist - fixed that last ability doesn't work (#6033);
-* Demonic Vigor - fixed (#6034);
-Wall of Stolen Identity
+* Repeated Reverberation - fixed that it doesn't create copies after planeswalker use up all the loyalties (#6049);
 ### ADDED CARDS
