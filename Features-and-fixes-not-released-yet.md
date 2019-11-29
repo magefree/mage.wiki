@@ -11,12 +11,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Removed unnecessary tokens from AKH, HOU and EMN (card duplicates);
 
 ### Cards
-* Added new Commander 2019 cards: Mandate of Peace
+* Added new Commander 2019 cards: Mandate of Peace, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth
+* Added other new cards: Silent Assassin 
 ### User interface (UI)
 ### Images
 ### Deck editor
 ### Gameplay
-* Updated ban list in Vintage, Standard, Legacy and Brawl;
+* Added two new formats: Pioneer and Centurion Commander;
+* Updated ban list in Vintage, Standard, Legacy, Brawl, Pauper;
 * Added Commander 2019 sample decks (look at `/sample-decks/Commander/Commander 2019/`);
 ### Other
 
@@ -52,5 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Leadership Vacuum - fixed error;
 * Elsha of the Infinite - fixed error;
 * Irresistible Prey - fixed not working "must be block" ability (#4980);
+* Obzedat, Ghost Council - fixed incorrectly interacting with other exile effects;
+* Ayara, First of Locthwain - fixed that it trigger on any black permanents instead creatures (#6013);
 
 ### ADDED CARDS
