@@ -12,13 +12,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Cards
 * Added new Commander 2019 cards: Mandate of Peace, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth
-* Added other new cards: Silent Assassin 
+* Added other new cards: Silent Assassin, Calculating Lich, Fiendish Duo, Earthshaker Giant, Highcliff Felidar, Sphinx of Enlightenment;
+* Added new set: Game Night 2019;
 ### User interface (UI)
 ### Images
 ### Deck editor
 ### Gameplay
 * Added two new formats: Pioneer and Centurion Commander;
-* Updated ban list in Vintage, Standard, Legacy, Brawl, Pauper;
+* Updated ban list and points list in all formats;
 * Added Commander 2019 sample decks (look at `/sample-decks/Commander/Commander 2019/`);
 ### Other
 
@@ -56,5 +57,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Irresistible Prey - fixed not working "must be block" ability (#4980);
 * Obzedat, Ghost Council - fixed incorrectly interacting with other exile effects;
 * Ayara, First of Locthwain - fixed that it trigger on any black permanents instead creatures (#6013);
+* Syr Konrad, the Grim - fixed that it trigger on controller graveyard instead any (#6012);
 
 ### ADDED CARDS
