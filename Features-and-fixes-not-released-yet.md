@@ -41,4 +41,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Tezzeret, Cruel Machinist - fixed that last ability doesn't work (#6033);
 * Repeated Reverberation - fixed that it doesn't create copies after planeswalker use up all the loyalties (#6049);
 * Mesmeric Fiend - fixed error on enter the battlefield trigger;
+* Yarok's Fenlurker - fixed error on empty hand;
+* Gift of Doom - fixed that it doesn't work (#6045);
+* Pernicious Deed - fixed that it doesn't trigger cards with dies attachment trigger like Skullclamp (#6047);
 ### ADDED CARDS
