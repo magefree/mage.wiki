@@ -61,5 +61,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Syr Konrad, the Grim - fixed that it trigger on controller graveyard instead any (#6012);
 * Ember Cleave - fixed wrong text about first strike instead double (#6008);
 * Syr Faren, the Hengehammer - fixed that it gives dynamic boost instead static;
+* Kenrith, the Returned King - fixed wrong black ability (#6007);
 
 ### ADDED CARDS
