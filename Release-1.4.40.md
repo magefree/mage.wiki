@@ -1,5 +1,7 @@
 # Release 1.4.40V0 (2019-11-30)
 
+![shot_191130_012225](https://user-images.githubusercontent.com/8344157/69890564-e96ea080-130f-11ea-9e70-1a5554c24569.png)
+
 ## New game modes
 * Added Pioneer;
 * Added Centurion Commander;
