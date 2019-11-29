@@ -15,6 +15,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### Images
 ### Deck editor
 ### Gameplay
+* Updated ban list in Vintage, Standard, Legacy and Brawl;
+* Added Commander 2019 sample decks (look at `/sample-decks/Commander/Commander 2019/`);
 ### Other
 
 ## FIXES ----------------------------
@@ -45,4 +47,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Gift of Doom - fixed that it doesn't work (#6045);
 * Pernicious Deed - fixed that it doesn't trigger cards with dies attachment trigger like Skullclamp (#6047);
 * Escaped Shapeshifter - fixed that it doesn't count Escaped Shapeshifter to apply effect;
+* Krenko, Mob Boss - fixed that it counting only goblin creatures instead any goblins;
+* Leadership Vacuum - fixed error;
+* Elsha of the Infinite - fixed error;
+
 ### ADDED CARDS
