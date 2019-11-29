@@ -21,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added two new formats: Pioneer and Centurion Commander;
 * Updated ban list and points list in all formats;
 * Added Commander 2019 sample decks (look at `/sample-decks/Commander/Commander 2019/`);
+* Updated Freeform Commander Duel life total to 40 (#6010);
 ### Other
 
 ## FIXES ----------------------------
@@ -58,5 +59,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Obzedat, Ghost Council - fixed incorrectly interacting with other exile effects;
 * Ayara, First of Locthwain - fixed that it trigger on any black permanents instead creatures (#6013);
 * Syr Konrad, the Grim - fixed that it trigger on controller graveyard instead any (#6012);
+* Ember Cleave - fixed wrong text about first strike instead double (#6008);
 
 ### ADDED CARDS
