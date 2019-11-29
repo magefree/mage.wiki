@@ -29,5 +29,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 * Pollenbright Wings - fixed that it untaps all controller lands after attacking (#5126);
 * Watcher for Tomorrow - fixed that it triggers on death instead leave the battlefield (#5854);
-* Wave of Stolen Identity - fixed that untap restrict effect apply after blinks;
+* Wall of Stolen Identity - fixed error (#6053);
+* Leyline of Abundance - fixed that it triggers on opponents too (#6052);
+Wall of Stolen Identity
 ### ADDED CARDS
