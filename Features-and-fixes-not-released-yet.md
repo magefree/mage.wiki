@@ -12,7 +12,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### Cards
 * Added new Commander 2019 cards: Mandate of Peace, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth
-* Added other new cards: Silent Assassin, Calculating Lich, Fiendish Duo, Earthshaker Giant, Highcliff Felidar, Sphinx of Enlightenment;
+* Added other XXX new cards;
 * Added new set: Game Night 2019;
 ### User interface (UI)
 ### Images
@@ -60,5 +60,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Ayara, First of Locthwain - fixed that it trigger on any black permanents instead creatures (#6013);
 * Syr Konrad, the Grim - fixed that it trigger on controller graveyard instead any (#6012);
 * Ember Cleave - fixed wrong text about first strike instead double (#6008);
+* Syr Faren, the Hengehammer - fixed that it gives dynamic boost instead static;
 
 ### ADDED CARDS
