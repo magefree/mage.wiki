@@ -1,9 +1,17 @@
 # Release 1.4.40V0 (2019-11-30)
 
 ## New sets and cards
-* Added new set: Game Night 2019;
+* Added set: Game Night 2019;
 * Added 3 Commander 2019 cards: Mandate of Peace, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth;
-* Added 23 other new cards;
+* Added 23 other cards;
+
+## Tokens improves
+* Added tokens support in scryfall download (C19, GRN, DOM, XLN, HOU, AKH, AER, KLD, EMN, SOI, OGW, BFZ);
+* Fixed wrong Elemental token images in BFZ and OGW cards (Omnath, Locus of Rage, Seed Guardian, Chandra Flamecaller);
+* Fixed missing Goblin token in DOM;
+* Fixed missing Bird Illusion token in GRN;
+* Fixed same Zombie token image in C19;
+* Removed unnecessary tokens from AKH, HOU and EMN (card duplicates);
 
 ## ADDED CARDS
 * Apathy in Weatherlight
