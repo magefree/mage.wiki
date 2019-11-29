@@ -1,5 +1,9 @@
 # Release 1.4.40V0 (2019-11-30)
 
+## New game modes
+* Added Pioneer;
+* Added Centurion Commander;
+
 ## New sets and cards
 * Added set: Game Night 2019;
 * Added 3 Commander 2019 cards: Mandate of Peace, Chainer, Nightmare Adept, K'rrik, Son of Yawgmoth;
@@ -12,6 +16,12 @@
 * Fixed missing Bird Illusion token in GRN;
 * Fixed same Zombie token image in C19;
 * Removed unnecessary tokens from AKH, HOU and EMN (card duplicates);
+
+## Other
+* Images: added support in scryfall download for Throne of Eldraine collector cards;
+* Gameplay: updated ban list and points list in all formats;
+* Gameplay: added Commander 2019 sample decks (look at `/sample-decks/Commander/Commander 2019/`);
+* Gameplay: updated Freeform Commander Duel life total to 40 (#6010);
 
 ## ADDED CARDS
 * Apathy in Weatherlight
