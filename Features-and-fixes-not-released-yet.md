@@ -11,6 +11,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Removed unnecessary tokens from AKH, HOU and EMN (card duplicates);
 
 ### Cards
+* Added new Commander 2019 cards: Mandate of Peace
 ### User interface (UI)
 ### Images
 ### Deck editor
@@ -50,5 +51,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Krenko, Mob Boss - fixed that it counting only goblin creatures instead any goblins;
 * Leadership Vacuum - fixed error;
 * Elsha of the Infinite - fixed error;
+* Irresistible Prey - fixed not working "must be block" ability (#4980);
 
 ### ADDED CARDS
