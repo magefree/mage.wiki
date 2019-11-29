@@ -44,4 +44,5 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Yarok's Fenlurker - fixed error on empty hand;
 * Gift of Doom - fixed that it doesn't work (#6045);
 * Pernicious Deed - fixed that it doesn't trigger cards with dies attachment trigger like Skullclamp (#6047);
+* Escaped Shapeshifter - fixed that it doesn't count Escaped Shapeshifter to apply effect;
 ### ADDED CARDS
