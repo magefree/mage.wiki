@@ -28,6 +28,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Loses all abilities - fixed that "becomes creature" effect doesn't remove card type (Oko, Thief of Crowns and etc - #6051);
 * When enchanted creature dies, return to hand - fixed that it can triggers on exile from graveyard like Necrogenesis (Demonic Vigor and etc - #6034);
 * Dredge ability - fixed that it allow to dredge for controller instead owner (Animate Dead bug - #6037);
+* Spells and abilities can't cause you to sacrifice/discard - fixed that it doesn't apply on emblems, stack and other objects (Sigarda, Host of Herons, Tajuru Preserver and Tamiyo, Collector of Tales);
 ### SET FIXES
 ### CARD FIXES
 * Pollenbright Wings - fixed that it untaps all controller lands after attacking (#5126);
@@ -39,4 +40,5 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Deafening Silence - fixed that it doesn't work (#6031);
 * Tezzeret, Cruel Machinist - fixed that last ability doesn't work (#6033);
 * Repeated Reverberation - fixed that it doesn't create copies after planeswalker use up all the loyalties (#6049);
+* Mesmeric Fiend - fixed error on enter the battlefield trigger;
 ### ADDED CARDS
