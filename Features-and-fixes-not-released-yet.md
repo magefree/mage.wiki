@@ -13,9 +13,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Xantcha, Sleeper Agent - fixed that it can cause game freeze (#5989);
 * Rankle, Master of Pranks - fixed that it can't select zero modes (#5979);
 * K'rrik, Son of Yawgmoth - fixed that it can't pay for triggered abilities like Extort (#6060);
+* Volrath, the Shapestealer - fixed that AI give controller's creatures -1/-1 (#6067);
+* Leadership Vacuum - fixed that AI target its controller (#6068);
+* Obzedat, Ghost Council - fixed that it can't return from exile (#6070);
+* Lost Order of Jarkeld - fixed wrong P/T values (#6022);
+
 
 ## Other
 * Game: updated DuelCommander ban list;
+* Game: update Pioneer ban list;
 
 ## NEW FEATURES
 ### Tokens
