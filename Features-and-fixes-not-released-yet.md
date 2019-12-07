@@ -6,7 +6,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed wrong selection count in choose ability mode dialog (cards like Planewide Celebration);
 * Updated card texts with he/she;
 * God Eternal dies abilities - fixed that it doesn't loose die/exile ability (#5969);
-* "mana was spent" abilities - fixed that it doesn't counts mana for non-hand spells (#5985);
+* "Mana was spent" abilities - fixed that it doesn't counts mana for non-hand spells (#5985);
+* Aura - fixed that sometimes it doesn't unattache from lost permanent (#6059);
 
 ## Cards fixes
 * Scourge of the Throne - fixed that additional combat phase does not trigger (#6065);
