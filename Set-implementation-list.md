@@ -83,7 +83,7 @@ Set Name  |  Code | # Cards | # Missing |
 ...
 |||
 **Battle for Zendikar Block** ||||
-Battle for Zendikar | BFZ | 274 | 0 |
+[Battle for Zendikar](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/BattleForZendikar.java) | BFZ | 274 | 0 |
 Oath of the Gatewatch | OGW | 184 | 0 | 
 |||
 **Shadows over Innistrad Block** ||||
