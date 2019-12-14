@@ -80,6 +80,16 @@ Set Name  |  Code | # Cards | # Missing |
 [Planar Chaos](https://github.com/magefree/mage/issues/4957) | PLC | 165 | 0 | 
 [Future Sight](https://github.com/magefree/mage/issues/4958) | FUT | 180 | 0 |
 |||
+...
+|||
+**Battle for Zendikar Block** ||||
+Battle for Zendikar | BFZ | 274 | 0 |
+Oath of the Gatewatch | OGW | 184 | 0 | 
+|||
+**Shadows over Innistrad Block** ||||
+Shadows over Innistrad | SOI | 297 | 0 |
+Eldritch Moon | EMN | 205 | 0 | 
+|||
 **Kaladesh Block** ||||
 [Kaladesh](https://github.com/magefree/mage/issues/2473) | KLD | 264 | 0 |
 Aether Revolt | AER | 184 | 0 | 
