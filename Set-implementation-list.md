@@ -84,14 +84,12 @@ Set Name  |  Code | # Cards | # Missing |
 |||
 **Theros Block** ||||
 [Theros](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/Theros.java) | THS | 249 | 0 |
-[Born of the Gods](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/BornOfTheGods.java) | BNG | 165 | 0 | 
-274 | 0 |
+[Born of the Gods](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/BornOfTheGods.java) | BNG | 165 | 
 [Journey into Nyx](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/JourneyIntoNyx.java) | JOU | 165 | 0 | 
 |||
-|||**Khans of Tarkir Block** ||||
+**Khans of Tarkir Block** ||||
 [Khans of Tarkir](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/KhansOfTarkir.java) | KTK | 269 | 0 |
 [Fate Reforged](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/FateReforged.java) | FRF | 185 | 0 | 
-274 | 0 |
 [Dragons of Tarkir](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/DragonsOfTarkir.java) | DTK | 264 | 0 | 
 |||
 **Battle for Zendikar Block** ||||
