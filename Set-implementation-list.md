@@ -21,6 +21,7 @@ Set Name  |  # Cards | # Missing |
 [Magic 2014] | 249 | 0 |
 [Magic 2015] | 284 | 0 |
 [Core Set 2019](https://github.com/magefree/mage/issues/4987) | 280 | 0 |
+[Core Set 2020](https://github.com/magefree/mage/issues/5847) | 321 | 0 |
 
 # Expansion sets
 
