@@ -84,7 +84,7 @@ Set Name  |  Code | # Cards | # Missing |
 |||
 **Theros Block** ||||
 [Theros](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/Theros.java) | THS | 249 | 0 |
-[Born of the Gods](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/BornOfTheGods.java) | BNG | 165 | 
+[Born of the Gods](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/BornOfTheGods.java) | BNG | 165 | 0 | 
 [Journey into Nyx](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/JourneyIntoNyx.java) | JOU | 165 | 0 | 
 |||
 **Khans of Tarkir Block** ||||
