@@ -62,7 +62,7 @@ Set Name  |  Code | # Cards | # Missing |
 [Torment](https://github.com/magefree/mage/issues/4860) | TOR | 143 | 8 
 [Judgment](https://github.com/magefree/mage/issues/4897) | JUD | 143 | 13 |
 **Onslaught Block** ||||
-[Onslaught](https://github.com/magefree/mage/issues/4900) | ONS | 350 | 11 |
+[Onslaught](https://github.com/magefree/mage/issues/4900) | ONS | 350 | 10 |
 [Legions](https://github.com/magefree/mage/issues/4901) | LGN | 145 | 0 |
 [Scourge](https://github.com/magefree/mage/issues/4902) | SCG | 143 | 3 |
 **Mirrodin Block**||||
