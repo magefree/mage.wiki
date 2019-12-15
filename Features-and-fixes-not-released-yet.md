@@ -21,7 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 ### GENERAL FIXES
 * Fixed some general problems with detection of the power of died creatures and fixed a problem that counters were added to the wrong instance of a card (fixing the problems with Elenda, the Dusk Rose #6035).
-
+* Fixed a problem that DiesTriggeredAbilities from Tokens that were removed by an effect did nevertheless trigger (fixes #5825).
 ### CARD FIXES
 * Mysterious Pathlighter - Fixed a problem with the adding of +1/+1 counters (fixes #6095).
 * Guardian Beast - Fixed handling of prohibiting artifactcontrol and fixed rule text (fixes #5922). 
