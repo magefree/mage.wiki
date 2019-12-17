@@ -13,6 +13,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## FIXES ----------------------------
 ### User interface (UI)
+* Fixed some bad layout (window height too big) of random booster draft tournament dialog.
 ### Images
 ### Deck editor
 ### Viewer
@@ -26,6 +27,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed a problem that DiesTriggeredAbilities from Tokens that were removed by an effect did nevertheless trigger (fixes #5825).
 
 ### CARD FIXES
+* Deathless Knight - Fixed triggered ability.
 * Mysterious Pathlighter - Fixed a problem with the adding of +1/+1 counters (fixes #6095).
 * Guardian Beast - Fixed handling of prohibiting artifactcontrol and fixed rule text (fixes #5922). 
 
