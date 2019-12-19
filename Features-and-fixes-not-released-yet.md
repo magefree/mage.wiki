@@ -28,7 +28,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ### CARD FIXES
 * Deathless Knight - Fixed triggered ability.
-* Deafening Silence - Fixed that it allowed to cast to noncreature spells.
+* Deafening Silence - Fixed that it allowed to cast two noncreature spells.
 * Mysterious Pathlighter - Fixed a problem with the adding of +1/+1 counters (fixes #6095).
 * Guardian Beast - Fixed handling of prohibiting artifactcontrol and fixed rule text (fixes #5922). 
 
