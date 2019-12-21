@@ -9,6 +9,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Improved GUI
 * Added playable card marks in look-at windows;
+* Added playable mark for cards with non hand play, "as though" mana and dynamic alternative costs;
+* Added playable mark for split cards;
 * Fixed some bad layout (window height too big) of random booster draft tournament dialog.
 
 ## New AI
@@ -17,6 +19,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Computer can use permanent targets more smarter with "up to" effects;
 * Improved permanent target choices on card score (as example: boost most valuable, discard most weaker);
 * Added support to play non-hand spells (revealed, looked-at, exiled);
+* Added support to play "as though" mana and alternative costs;
 * Fixed that it could freeze the game on non available targets;
 * Fixed that it couldn't see all available targets;
 * Fixed that it could target wrong permanents (as example: use opponent graveyard instead own);
@@ -26,6 +29,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed a problem that dies triggered abilities from tokens that were removed by an effect did nevertheless trigger (#5825);
 
 ## Abilities fixes
+* As though abilities - improved combo support for non hand play, "as though" mana and dynamic alternative costs with split/adventure cards;
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
 * Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
 * Frogify ability - fixed that AI cast it on own permanents (#6103);
@@ -50,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Ashiok, Nightmare Muse  - added dialog to select spell to cast on exiled card;
 * Mindshrieker - fixed that AI always target itself for discard instead opponents (#6099);
 * Ludevic, Necro-Alchemist - fixed that it triggers on controller turn too, added condition hint;
+* Snarespinner - fixed wrong text;
 
 ## NEW FEATURES
 ### Cubes
