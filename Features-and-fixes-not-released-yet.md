@@ -41,6 +41,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Copy activated ability - fixed that it could raise error after triggering on copied permanents;
 * Devotion abilities - added card hints about current devotion value;
 * Target card abilities - fixed that some rare cards could raise rollback error or couldn't find any targets (as example: Dawnbreak Reclaimer);
+* Exploit abilities - fixed that do not allows to search library at the end (#5925);
 
 
 ## Cards fixes
@@ -61,6 +62,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Snarespinner - fixed wrong text;
 * Sisay, Weatherlight Captain - fixed select prompt text;
 * Drakuseth, Maw of Flames  - fixed that it could combine damage to one target (#6091);
+* Master Splicer - fixed text;
+* Dead Ringers - fixed error (#6084);
 
 
 ## NEW FEATURES
