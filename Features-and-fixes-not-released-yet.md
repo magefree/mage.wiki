@@ -11,7 +11,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added playable card marks in look-at windows;
 * Added playable mark for cards with non hand play, "as though" mana and dynamic alternative costs;
 * Added playable mark for split cards;
-* Fixed some bad layout (window height too big) of random booster draft tournament dialog.
+* Fixed some bad layout (window height too big) of random booster draft tournament dialog;
 
 ## New AI
 * Reworked computer's permanent targeting;
@@ -30,6 +30,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Abilities fixes
 * As though abilities - improved combo support for non hand play, "as though" mana and dynamic alternative costs with split/adventure cards;
+* Alternative costs - added multiple cards/effects support (old version supported only 1 active effect per player);
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
 * Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
 * Frogify ability - fixed that AI cast it on own permanents (#6103);
