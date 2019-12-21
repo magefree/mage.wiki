@@ -24,13 +24,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that it couldn't see all available targets;
 * Fixed that it could target wrong permanents (as example: use opponent graveyard instead own);
 
+## Reworked "as though" effects
+* As though abilities - mproved combo support for non hand play, "as though" mana and dynamic alternative costs with split/adventure cards;
+* Alternative costs - added multiple cards/effects support (old version supported only 1 active effect per player);
+* AI can see and play that cards;
+
 ## Other fixes
 * Fixed some general problems with detection of the power of died creatures and fixed a problem that counters were added to the wrong instance of a card (as example: Elenda, the Dusk Rose #6035);
 * Fixed a problem that dies triggered abilities from tokens that were removed by an effect did nevertheless trigger (#5825);
 
 ## Abilities fixes
-* As though abilities - improved combo support for non hand play, "as though" mana and dynamic alternative costs with split/adventure cards;
-* Alternative costs - added multiple cards/effects support (old version supported only 1 active effect per player);
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
 * Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
 * Frogify ability - fixed that AI cast it on own permanents (#6103);
@@ -56,6 +59,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Mindshrieker - fixed that AI always target itself for discard instead opponents (#6099);
 * Ludevic, Necro-Alchemist - fixed that it triggers on controller turn too, added condition hint;
 * Snarespinner - fixed wrong text;
+* Sisay, Weatherlight Captain - fixed select prompt text;
+* Drakuseth, Maw of Flames  - fixed that it could combine damage to one target (#6091);
+
 
 ## NEW FEATURES
 ### Cubes
