@@ -10,6 +10,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Reworked computer's permanent targeting;
 * Computer can select permanent targets more smarter: boost own creatures and destroy opponent's creatures;
 * Computer can use permanent targets more smarter with "up to" effects;
+* Improved permanent target choices on card score (as example: boost most valuable, discard most weaker);
 * Added support to play non-hand spells;
 * Fixed that it can freeze the game on non available targets;
 
