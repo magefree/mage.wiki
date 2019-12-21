@@ -1,6 +1,13 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New cards
+* Added all 30 adventure cards from Throne of Eldraine;
+* Added Crown of Fury from Onslaught;
+* Added 28 cards from Theros Beyond Death;
+
+
+
 ## NEW FEATURES
 ### Cubes
 * December 2019 Vintage Cube
@@ -33,3 +40,38 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Guardian Beast - Fixed handling of prohibiting artifactcontrol and fixed rule text (fixes #5922). 
 
 ### ADDED CARDS
+Throne of Eldraine (30 cards):
+* Adventure cards
+
+Onslaught (1 card):
+* Crown of Fury
+
+Theros Beyond Death (28 cards):
+* Ashiok, Nightmare Muse
+* Ashiok, Sculptor of Fears
+* Commanding Presence
+* Daxos, Blessed by the Sun
+* Deathbellow War Cry
+* Demon of Loathing
+* Eidolon of Philosophy
+* Elspeth, Sun's Nemesis
+* Elspeth, Undaunted Hero
+* Grasping Giant
+* Hero of the Winds
+* Inevitable End
+* Ironscale Hydra
+* Klothys's Design
+* Leonin of the Lost Pride
+* Memory Drain
+* Mire's Grasp
+* Nyxborn Colossus
+* Nyxborn Courser
+* Serpent of Yawning Depths
+* Setessan Champion
+* Sphinx Mindbreaker
+* Staggering Insight
+* Terror of Mount Velus
+* The Akroan War
+* Treeshaker Chimera
+* Underworld Sentinel
+* Victory's Envoy
