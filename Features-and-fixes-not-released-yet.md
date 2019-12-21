@@ -1,12 +1,13 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## New cards
+## New cards and modes
 * Added 30 adventure cards from Throne of Eldraine;
 * Added 1 card from Onslaught (Crown of Fury);
 * Added 30 cards from Theros Beyond Death;
+* Added December 2019 Vintage Cube;
 
-## Improved UI
+## Improved GUI
 * Added playable card marks in look-at windows;
 * Fixed some bad layout (window height too big) of random booster draft tournament dialog.
 
@@ -48,6 +49,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Spark Double - fixed that copy of spark contained legendary type (#6097);
 * Ashiok, Nightmare Muse  - added dialog to select spell to cast on exiled card;
 * Mindshrieker - fixed that AI always target itself for discard instead opponents (#6099);
+* Ludevic, Necro-Alchemist - fixed that it triggers on controller turn too, added condition hint;
 
 ## NEW FEATURES
 ### Cubes
