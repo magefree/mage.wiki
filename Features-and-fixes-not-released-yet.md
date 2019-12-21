@@ -8,11 +8,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## New AI
 * Reworked computer's permanent targeting;
-* Computer can select permanent targets more smarter: boost own creatures and destroy opponent's creatures;
+* Computer can select permanent targets more smarter (as example: boost own creatures and destroy opponent's creatures);
 * Computer can use permanent targets more smarter with "up to" effects;
 * Improved permanent target choices on card score (as example: boost most valuable, discard most weaker);
-* Added support to play non-hand spells;
+* Added support to play non-hand spells (revealed, looked-at, exiled);
 * Fixed that it can freeze the game on non available targets;
+* Fixed that it can't see all available targets;
+* Fixed that it can target wrong permanents (as example: use opponent graveyard instead own);
+
 
 ## Abilities fixes
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
