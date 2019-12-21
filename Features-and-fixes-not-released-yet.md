@@ -42,6 +42,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Devotion abilities - added card hints about current devotion value;
 * Target card abilities - fixed that some rare cards could raise rollback error or couldn't find any targets (as example: Dawnbreak Reclaimer);
 * Exploit abilities - fixed that do not allows to search library at the end (#5925);
+* Brimstone Volley - fixed wrong condition (#6080);
+* Nicol Bolas, God-Pharaoh - fixed rollback error on +1 ability (#6078);
+* Plasm Capture - fixed that it gives double mana (#6077);
 
 
 ## Cards fixes
