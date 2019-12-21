@@ -20,6 +20,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Abilities fixes
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
 * Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
+* Frogify ability - fixed that AI cast it on own permanents (#6103);
+* Return to hand - fixed that it could raise error with commanders (#6101);
 
 ## Cards fixes
 * Enduring Ideal - improved filter prompt text;
@@ -31,6 +33,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Deafening Silence - fixed that it allowed to cast two non-creature spells;
 * Mysterious Pathlighter - fixed a problem with the adding of +1/+1 counters (#6095);
 * Guardian Beast - fixed handling of prohibiting artifact control and wrong rule text (#5922);
+* Empowered Autogenerator - fixed that it was able to generate any amount of counters after cancel (#5958);
 
 ## NEW FEATURES
 ### Cubes
