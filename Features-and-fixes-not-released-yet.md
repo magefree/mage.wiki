@@ -19,9 +19,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Abilities fixes
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
+* Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
 
 ## Cards fixes
 * Enduring Ideal - improved filter prompt text;
+* Icon of Ancestry - fixed that it allows choosing creatures of non-matching types (#5933);
+* Yennett, Cryptic Sovereign - fixed that it doesn't draw card on declining revealed card to cast (#5926);
+* Zada, Hedron Grinder - fixed that it doesn't allow to choose copies order (#6096);
 
 
 ## NEW FEATURES
