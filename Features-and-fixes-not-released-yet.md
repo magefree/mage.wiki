@@ -16,9 +16,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Computer can use permanent targets more smarter with "up to" effects;
 * Improved permanent target choices on card score (as example: boost most valuable, discard most weaker);
 * Added support to play non-hand spells (revealed, looked-at, exiled);
-* Fixed that it can freeze the game on non available targets;
-* Fixed that it can't see all available targets;
-* Fixed that it can target wrong permanents (as example: use opponent graveyard instead own);
+* Fixed that it could freeze the game on non available targets;
+* Fixed that it couldn't see all available targets;
+* Fixed that it could target wrong permanents (as example: use opponent graveyard instead own);
 
 ## Other fixes
 * Fixed some general problems with detection of the power of died creatures and fixed a problem that counters were added to the wrong instance of a card (as example: Elenda, the Dusk Rose #6035);
@@ -30,7 +30,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Frogify ability - fixed that AI cast it on own permanents (#6103);
 * Return to hand - fixed that it could raise rollback error with commanders (#6101);
 * Copy activated ability - fixed that it could raise error after triggering on copied permanents;
-
+* Devotion abilities - added card hints about current devotion value;
+* Target card abilities - fixed that some rare cards could raise rollback error (as example: Dawnbreak Reclaimer);
 
 
 ## Cards fixes
@@ -46,6 +47,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Empowered Autogenerator - fixed that it was able to generate any amount of counters after cancel (#5958);
 * Spark Double - fixed that copy of spark contained legendary type (#6097);
 * Ashiok, Nightmare Muse  - added dialog to select spell to cast on exiled card;
+* Mindshrieker - fixed that AI always target itself for discard instead opponents (#6099);
 
 ## NEW FEATURES
 ### Cubes
