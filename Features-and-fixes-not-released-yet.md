@@ -4,7 +4,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## New cards
 * Added 30 adventure cards from Throne of Eldraine;
 * Added 1 card from Onslaught (Crown of Fury);
-* Added 28 cards from Theros Beyond Death;
+* Added 30 cards from Theros Beyond Death;
 
 ## New AI
 * Reworked computer's permanent targeting;
@@ -66,9 +66,10 @@ Throne of Eldraine (30 cards):
 Onslaught (1 card):
 * Crown of Fury
 
-Theros Beyond Death (28 cards):
+Theros Beyond Death (30 cards):
 * Ashiok, Nightmare Muse
 * Ashiok, Sculptor of Fears
+* Athreos, Shroud-Veiled
 * Commanding Presence
 * Daxos, Blessed by the Sun
 * Deathbellow War Cry
@@ -93,5 +94,6 @@ Theros Beyond Death (28 cards):
 * Terror of Mount Velus
 * The Akroan War
 * Treeshaker Chimera
+* Underworld Rage-Hound
 * Underworld Sentinel
 * Victory's Envoy
