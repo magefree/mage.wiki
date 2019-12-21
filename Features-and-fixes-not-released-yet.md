@@ -2,10 +2,22 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## New cards
-* Added all 30 adventure cards from Throne of Eldraine;
-* Added Crown of Fury from Onslaught;
+* Added 30 adventure cards from Throne of Eldraine;
+* Added 1 card from Onslaught (Crown of Fury);
 * Added 28 cards from Theros Beyond Death;
 
+## New AI
+* Reworked computer's permanent targeting;
+* Computer can select permanent targets more smarter: boost own creatures and destroy opponent's creatures;
+* Computer can use permanent targets more smarter with "up to" effects;
+* Added support to play non-hand spells;
+* Fixed that it can freeze the game on non available targets;
+
+## Abilities fixes
+* Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
+
+## Cards fixes
+* Enduring Ideal - improved filter prompt text;
 
 
 ## NEW FEATURES
