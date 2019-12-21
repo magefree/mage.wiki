@@ -31,7 +31,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Return to hand - fixed that it could raise rollback error with commanders (#6101);
 * Copy activated ability - fixed that it could raise error after triggering on copied permanents;
 * Devotion abilities - added card hints about current devotion value;
-* Target card abilities - fixed that some rare cards could raise rollback error (as example: Dawnbreak Reclaimer);
+* Target card abilities - fixed that some rare cards could raise rollback error or couldn't find any targets (as example: Dawnbreak Reclaimer);
 
 
 ## Cards fixes
