@@ -1,5 +1,7 @@
 # Release 1.4.41V0 (2019-12-21)
 
+![shot_191221_221528](https://user-images.githubusercontent.com/8344157/71311999-77393980-243f-11ea-966d-51eef9336860.png)
+
 ## New cards and modes
 * Added 30 adventure cards from Throne of Eldraine;
 * Added 30 cards from Theros Beyond Death;
