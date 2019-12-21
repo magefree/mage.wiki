@@ -26,7 +26,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Icon of Ancestry - fixed that it allows choosing creatures of non-matching types (#5933);
 * Yennett, Cryptic Sovereign - fixed that it doesn't draw card on declining revealed card to cast (#5926);
 * Zada, Hedron Grinder - fixed that it doesn't allow to choose copies order (#6096);
-
+* True-Name Nemesis - fixed that AI choose itself (#5929);
+* Deathless Knight - fixed triggered ability;
+* Deafening Silence - fixed that it allowed to cast two non-creature spells;
+* Mysterious Pathlighter - fixed a problem with the adding of +1/+1 counters (#6095);
+* Guardian Beast - fixed handling of prohibiting artifact control and wrong rule text (#5922);
 
 ## NEW FEATURES
 ### Cubes
@@ -54,10 +58,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed a problem that DiesTriggeredAbilities from Tokens that were removed by an effect did nevertheless trigger (fixes #5825).
 
 ### CARD FIXES
-* Deathless Knight - Fixed triggered ability.
-* Deafening Silence - Fixed that it allowed to cast two noncreature spells.
-* Mysterious Pathlighter - Fixed a problem with the adding of +1/+1 counters (fixes #6095).
-* Guardian Beast - Fixed handling of prohibiting artifactcontrol and fixed rule text (fixes #5922). 
 
 ### ADDED CARDS
 Throne of Eldraine (30 cards):
