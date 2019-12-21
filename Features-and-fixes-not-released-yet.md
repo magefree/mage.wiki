@@ -6,6 +6,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added 1 card from Onslaught (Crown of Fury);
 * Added 30 cards from Theros Beyond Death;
 
+## Improved UI
+* Added playable card marks in look-at windows;
+* Fixed some bad layout (window height too big) of random booster draft tournament dialog.
+
 ## New AI
 * Reworked computer's permanent targeting;
 * Computer can select permanent targets more smarter (as example: boost own creatures and destroy opponent's creatures);
@@ -16,12 +20,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that it can't see all available targets;
 * Fixed that it can target wrong permanents (as example: use opponent graveyard instead own);
 
+## Other fixes
+* Fixed some general problems with detection of the power of died creatures and fixed a problem that counters were added to the wrong instance of a card (as example: Elenda, the Dusk Rose #6035);
+* Fixed a problem that dies triggered abilities from tokens that were removed by an effect did nevertheless trigger (#5825);
 
 ## Abilities fixes
 * Reveal cards and put to hand ability - fixed that it was able to move all cards to hand (Brass Herald);
 * Copy spell for each other spell that it could target - fixed that copies of some spells can't be re-targets (#6096); 
 * Frogify ability - fixed that AI cast it on own permanents (#6103);
-* Return to hand - fixed that it could raise error with commanders (#6101);
+* Return to hand - fixed that it could raise rollback error with commanders (#6101);
+* Copy activated ability - fixed that it could raise error after triggering on copied permanents;
+
+
 
 ## Cards fixes
 * Enduring Ideal - improved filter prompt text;
@@ -34,6 +44,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Mysterious Pathlighter - fixed a problem with the adding of +1/+1 counters (#6095);
 * Guardian Beast - fixed handling of prohibiting artifact control and wrong rule text (#5922);
 * Empowered Autogenerator - fixed that it was able to generate any amount of counters after cancel (#5958);
+* Spark Double - fixed that copy of spark contained legendary type (#6097);
+* Ashiok, Nightmare Muse  - added dialog to select spell to cast on exiled card;
 
 ## NEW FEATURES
 ### Cubes
@@ -47,7 +59,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## FIXES ----------------------------
 ### User interface (UI)
-* Fixed some bad layout (window height too big) of random booster draft tournament dialog.
 ### Images
 ### Deck editor
 ### Viewer
@@ -57,8 +68,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed wrong rarity of Concordia Pegasus in M20 (was uncommon now common).
 
 ### GENERAL FIXES
-* Fixed some general problems with detection of the power of died creatures and fixed a problem that counters were added to the wrong instance of a card (fixing the problems with Elenda, the Dusk Rose #6035).
-* Fixed a problem that DiesTriggeredAbilities from Tokens that were removed by an effect did nevertheless trigger (fixes #5825).
 
 ### CARD FIXES
 
