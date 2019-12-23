@@ -20,7 +20,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### GENERAL FIXES
+* Fixed a problem with power/toughness setting of copied transformed permanents (fixes #5893).
 
 ### CARD FIXES
+* Drakuseth, Maw of Flames - Fixed that its triggered ability did unpreventable combat damage instead of preventable normal damage.
+* Expropriate - Fixed a problem that the controller of Expropriate was not able to get control of owned permanents.
 
 ### ADDED CARDS
