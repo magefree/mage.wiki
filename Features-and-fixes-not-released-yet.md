@@ -25,5 +25,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 * Drakuseth, Maw of Flames - Fixed that its triggered ability did unpreventable combat damage instead of preventable normal damage.
 * Expropriate - Fixed a problem that the controller of Expropriate was not able to get control of owned permanents.
+* Kaalia, Zenith Seeker - Added the missing revealing of the cards moved to hand.
 
 ### ADDED CARDS
