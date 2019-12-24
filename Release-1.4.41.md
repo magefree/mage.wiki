@@ -13,7 +13,7 @@
 * Questing Beast - fixed rollback error on damage prevent (#6116);
 * Glacial Revelation - fixed that it couldn't put any snow cards to hand;
 * Kaalia, Zenith Seeker - added the missing revealing of the cards moved to hand;
-* Ludevic, Necro-Alchemist - fixed that it doesn't triggers on controller's turn;
+* Ludevic, Necro-Alchemist - fixed that it doesn't triggers on controller's turn and that it doesn't triggers on no damage;
 * Realm-Cloaked Giant - fixed rollback error on adventure spell cast (#6108);
 
 ## Other
