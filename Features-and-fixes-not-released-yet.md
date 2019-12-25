@@ -20,5 +20,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### GENERAL FIXES
+* Fixed a problem with check playable methods causing e.g. endless loop if Shared Fate was on the battlefield.
+
 ### CARD FIXES
+* Opportunistic Dragon - Fixed that the can't attack effect was not discarded if the Opportunistic Dragon left the battlefield.
+
 ### ADDED CARDS
