@@ -26,6 +26,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### CARD FIXES
 * Expropriate - Fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown.
 * Faerie Artisans - Fixed a problem that the triggering permanent was not copied if it already left the battlefield (fixes #5904).
+* Nissa, Vastwood Seer - Fixed a bug of the Nissa, Sage Animist that the animated lands lost the creature type as soon as Nissa was cast again from command zone or from hand (fixes #5677).
 * Opportunistic Dragon - Fixed that the can't attack or block effect was not discarded if the Opportunistic Dragon left the battlefield.
 * Tragic Arrogance - Fixed a problem that under some circumstances permanents of the wrong player were sacrificed.
 
