@@ -22,6 +22,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### GENERAL FIXES
 * Fixed a problem with check playable methods causing e.g. endless loop if Shared Fate was on the battlefield.
 * Fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (fixes #5905).
+* Reworked GainControlAllEffect that fixed a problem of Varchild, Betrayer of Kjeldor gaining control of creatures entering the battlefield after the Varchild left the battlefield.
 
 ### CARD FIXES
 * Expropriate - Fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown.
