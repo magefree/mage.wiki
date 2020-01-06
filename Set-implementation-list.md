@@ -120,7 +120,7 @@ Hour of Devastation | HOU | 199 | 0 |
 [Ravnica Allegiance](https://github.com/magefree/mage/issues/5463) | RNA | 259 | 0 |
 [War of the Spark](https://github.com/magefree/mage/issues/5662) | WAR | 264 | 0 |
 [Throne of Eldraine](https://github.com/magefree/mage/issues/5961) | ELD | 269 | 0 |
-[Theros: Beyond Death](https://github.com/magefree/mage/issues/6087) | THB | ? | ? |
+[Theros: Beyond Death](https://github.com/magefree/mage/issues/6087) | THB | 254 | ? |
 |||
 
 # Multiplayer-focused sets
