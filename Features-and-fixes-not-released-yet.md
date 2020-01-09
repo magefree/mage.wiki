@@ -57,6 +57,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Lost abilities - fixed that some cards can remove abilities forever(example: Yixlid Jailer - #1147);
 * Play from non hand zone - added missing spell choose dialogs (if card have alternative spells);
 * Put card from hand to battlefield - fixed missing rule text about tapped (example: Arboreal Grazer);
+* Council's Dilemma abilities - improved display of vote;
+* Until your next turn effects - fixed that continuous effects of lost/leaved players can be discarded by combat or some cards before next turn starts;
+* Enters battlefield, played land triggered abilities - fixed multiple rollback errors on missing target;
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
@@ -84,6 +87,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Militia Bugler - fixed that it puts cards in any order instead random;
 * Lim-Dul's Vault - fixed that AI can freeze the game;
 * Carpet of Flowers - fixed that it not triggers again after any zone change (#5315);
+* Fae of Wishes // Granted - fixed that adventure spell targets non lands instead non creatures (#6123);
+* Murderous Rider - fixed that it not going to bottom of the library on death (#6117);
+* Ludevic, Necro-Alchemist - fixed that it draws on controller's damage;
+* Ludevic, Necro-Alchemist - fixed that it doesn't triggers after controller's damage, fixed that it doesn't triggers on no damage;
+* Opportunistic Dragon - fixed that the can't attack effect was not discarded if the Opportunistic Dragon left the battlefield;
+* Questing Beast - fixed rollback error on damage prevent (#6116);
 
 ## NEW FEATURES
 ### Cubes
