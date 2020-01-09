@@ -17,6 +17,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Deck editor: fixed missing loading cursor searching;
 * Deck editor: fixed that RTR cards doesn't shows in deck editor's pioneer format filter;
 
+## AI improves
+* Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
+* Gain control abilities - fixed wrong target chooses by computer (selects weakest permanent instead most powerful);
+* Target of an opponent's choice abilities - fixed that computer was able to cancel card cast, fixed wrong target chooses (Evangelize, Echo Chamber, Arena, Preacher, etc);
+* Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI don't use buyback now);
+* Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI don't use it now);
+* Added old experimental Monte Carlo AI version to distributing (#6114);
+
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
