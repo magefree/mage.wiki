@@ -24,6 +24,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ### CARD FIXES
-
+* Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards.
 
 ### ADDED CARDS
