@@ -11,6 +11,7 @@
 * Game: fixed priority lost for some abilities, fixed priority lost in declare attackers/blockers step;
 * Added auto-chat messages about connection problem with opponents (checks player status every minute);
 * Network data optimization (missing data compress for some server's responses);
+* US server upgraded for less restarts (us.xmage.today);
 
 ## Tapped for mana improves
 * Fixed that it can gives too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
