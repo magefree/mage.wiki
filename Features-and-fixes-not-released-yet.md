@@ -30,7 +30,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
 * Play top card from library - fixed rare rollback error with empty library;
 * Play top card from library - fixed that player can see next top card before casting current top card (example: Bolas's Citadel);
-* Gain ability - fixed wrong apply order for changeling and creature type depended effects (example: Amorphous Axe and Tempered Sliver combo, #6147);
+* Gain abilities - fixed wrong apply order for changeling and creature type depended effects (example: Amorphous Axe and Tempered Sliver combo, #6147);
+* Explore abilities - fixed that it doesn't receive +1/+1 counter on empty library (#6127);
 
 
 ## Cards fixes
@@ -51,6 +52,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Nicol Bolas, God-Pharaoh - fixed rollback error if someone disconnects while choosing cards to exile;
 * Yarok's Fenlurker - fixed rollback error with empty hand;
 * Daxos, Blessed by the Sun - fixed triggering off of noncreature permanents;
+* Gargos, Vicious Watcher - fixed wrong triggering (#5918);
 
 
 ## NEW FEATURES
