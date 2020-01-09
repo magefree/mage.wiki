@@ -8,6 +8,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Split cards shows left and right mana cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure and normal cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure spell name in deck editor's list now;
+![shot_200107_112054](https://user-images.githubusercontent.com/8344157/71878067-34b47400-3144-11ea-937f-b63bca5764cf.png)
+![shot_200107_113208](https://user-images.githubusercontent.com/8344157/71878064-341bdd80-3144-11ea-9541-528ce9c3d2cd.png)
 
 ## Other
 * Game: Canadian Highlander - updated card points;
