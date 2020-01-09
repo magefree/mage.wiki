@@ -9,6 +9,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Adventure cards shows adventure and normal cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure spell name in deck editor's list now;
 * Adventure cards exile windows shows player name now;
+* Improved game logs (card hint works with adventure spell now, added original card info to cast's log);
+* Added adventure spell info in permanent's rules on battlefield;
+* Fixed wrong card name on the stack in image render mode;
+* Added missing adventure card type info in rules (instant or sorcery);
+
 ![shot_200107_112054](https://user-images.githubusercontent.com/8344157/71878067-34b47400-3144-11ea-937f-b63bca5764cf.png)
 ![shot_200107_113208](https://user-images.githubusercontent.com/8344157/71878064-341bdd80-3144-11ea-9541-528ce9c3d2cd.png)
 
@@ -20,6 +25,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: Canadian Highlander - updated card points;
 * Deck editor: fixed missing loading cursor searching;
 * Deck editor: fixed that RTR cards doesn't shows in deck editor's pioneer format filter;
+* Game: Centurion Commander - fixed missing banned cards Gaea, Mishra, Sensei and Yawgmoth;
+* Game: Duel Commander - fixed missing banned card Yuriko;
+* Deck editor: added new xmage export format with extra info about cards (color, CMC, types - #6110);
 
 ## AI improves
 * Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
@@ -28,6 +36,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI don't use buyback now);
 * Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI don't use it now);
 * Added old experimental Monte Carlo AI version to distributing (#6114);
+* Fixed that computer can't target cards on battlefield if it contains tokens;
 
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
@@ -62,6 +71,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Enchanted Evening - fixed not working combo with Starfield of Nyx (#6136);
 * Emry, Lurker of the Loch - fixed that allows lands to be cast (#6137);
 * Distant Memories - fixed missing opponents asking in multiplayer (#6135);
+* Militia Bugler - fixed that it puts cards in any order instead random;
+* Lim-Dul's Vault - fixed that AI can freeze the game;
 
 ## NEW FEATURES
 ### Cubes
