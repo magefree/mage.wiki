@@ -1,8 +1,13 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## Freezes improves
+## Freezes and stability improves
 * Tournaments: fixed that games never starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now, #6150);
+* Game: no more game freezes on commanders from disconnected players in started games;
+* Game: no more game freezes for disconnected players in started games (on mulligan, yes/no choices, etc);
+* Improved /fix command to support disconnected/freezed players;
+* Added chat messages about connection problem with opponents (checks player status every minute);
+* Network data optimization (missing data compress for some server's responses);
 
 ## Adventure and split cards improves
 * Split cards shows left and right mana cost now (in deck editor, hand, etc);
@@ -75,6 +80,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Distant Memories - fixed missing opponents asking in multiplayer (#6135);
 * Militia Bugler - fixed that it puts cards in any order instead random;
 * Lim-Dul's Vault - fixed that AI can freeze the game;
+* Carpet of Flowers - fixed that it not triggers again after any zone change (#5315);
 
 ## NEW FEATURES
 ### Cubes
