@@ -46,6 +46,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
+* Gain control abilities - fixed wrong targets for controlled permanent's abilities in some use cases;
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
 * Play top card from library - fixed rare rollback error with empty library;
 * Play top card from library - fixed that player can see next top card before casting current top card (example: Bolas's Citadel);
