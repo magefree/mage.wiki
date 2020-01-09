@@ -12,6 +12,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ![shot_200107_112054](https://user-images.githubusercontent.com/8344157/71878067-34b47400-3144-11ea-937f-b63bca5764cf.png)
 ![shot_200107_113208](https://user-images.githubusercontent.com/8344157/71878064-341bdd80-3144-11ea-9541-528ce9c3d2cd.png)
 
+## Tapped for mana improves
+* Fixed that it can gives too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
+* Fixed that it asks players to choose in random moments;
+
 ## Other
 * Game: Canadian Highlander - updated card points;
 * Deck editor: fixed missing loading cursor searching;
@@ -30,9 +34,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
 * Play top card from library - fixed rare rollback error with empty library;
 * Play top card from library - fixed that player can see next top card before casting current top card (example: Bolas's Citadel);
+* Play from top library - fixed that unplayable lands marks as playable;
 * Gain abilities - fixed wrong apply order for changeling and creature type depended effects (example: Amorphous Axe and Tempered Sliver combo, #6147);
 * Explore abilities - fixed that it doesn't receive +1/+1 counter on empty library (#6127);
-
+* Lost abilities - fixed that some cards can remove abilities forever(example: Yixlid Jailer - #1147);
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
@@ -53,7 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Yarok's Fenlurker - fixed rollback error with empty hand;
 * Daxos, Blessed by the Sun - fixed triggering off of noncreature permanents;
 * Gargos, Vicious Watcher - fixed wrong triggering (#5918);
-
+* Bolas's Citadel - fixed that it can't play cards with mana and other abilities;
 
 ## NEW FEATURES
 ### Cubes
