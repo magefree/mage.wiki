@@ -2,10 +2,16 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Freezes improves
-* Tournaments: fixed that games are not starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now);
+* Tournaments: fixed that games never starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now);
+
+## Adventure and split cards improves
+* Split cards shows left and right mana cost now (in deck editor, hand, etc);
+* Adventure cards shows adventure and normal cost now (in deck editor, hand, etc);
+* Adventure cards shows adventure spell name in deck editor's list now;
 
 ## Other
 * Game: Canadian Highlander - updated card points;
+* Deck editor: fixed missing loading cursor searching;
 
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
