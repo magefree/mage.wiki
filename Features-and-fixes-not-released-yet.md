@@ -10,6 +10,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added auto-chat messages about connection problem with opponents (checks player status every minute);
 * Network data optimization (missing data compress for some server's responses);
 
+## Tapped for mana improves
+* Fixed that it can gives too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
+* Fixed that it asks players to choose in random moments;
+
 ## Adventure and split cards improves
 * Split cards shows left and right mana cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure and normal cost now (in deck editor, hand, etc);
@@ -22,9 +26,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ![shot_200109_082038](https://user-images.githubusercontent.com/8344157/72037867-f68c9100-32b8-11ea-96d0-7eaaf754ded0.png)
 
-## Tapped for mana improves
-* Fixed that it can gives too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
-* Fixed that it asks players to choose in random moments;
+## AI improves
+* Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI don't use buyback now);
+* Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
+* Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI don't use it now);
+* Target of an opponent's choice abilities - fixed that computer was able to cancel card cast, fixed wrong target chooses (Evangelize, Echo Chamber, Arena, Preacher, etc);
+* Fixed that computer can't target cards on battlefield if it contains tokens;
+* Gain control abilities - fixed wrong target chooses by computer (selects weakest permanent instead most powerful);
+* Added old experimental Monte Carlo AI version to distributing (#6114);
 
 ## Other
 * Game: Canadian Highlander - updated card points;
@@ -34,15 +43,6 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Deck editor: fixed missing loading cursor;
 * Deck editor: fixed that RTR cards doesn't shows in pioneer format filter;
 * Deck editor: added new xmage export format with extra info about cards (color, CMC, types - #6110);
-
-## AI improves
-* Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI don't use buyback now);
-* Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
-* Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI don't use it now);
-* Target of an opponent's choice abilities - fixed that computer was able to cancel card cast, fixed wrong target chooses (Evangelize, Echo Chamber, Arena, Preacher, etc);
-* Fixed that computer can't target cards on battlefield if it contains tokens;
-* Gain control abilities - fixed wrong target chooses by computer (selects weakest permanent instead most powerful);
-* Added old experimental Monte Carlo AI version to distributing (#6114);
 
 ## Abilities fixes
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
