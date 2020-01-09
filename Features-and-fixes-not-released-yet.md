@@ -14,8 +14,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Opportunistic Dragon - fixed that the can't attack or block effect was not discarded if the Opportunistic Dragon left the battlefield;
 * Tragic Arrogance - fixed a problem that under some circumstances permanents of the wrong player were sacrificed;
 * War's Toll - fixed the implementation of the restriction effect;
-* Shared Fate - fixed endless loop if it was on the battlefield.
-
+* Shared Fate - fixed endless loop if it was on the battlefield;
+* Legion's End - fixed that it exiling noncreature permanents;
+* Oath of Mages - fixed that damage replace events works incorrectly with it (example: Torbran's effect ignored);
+* Nicol Bolas, God-Pharaoh - fixed that -4 ability can target own stuff;
+* Thopter Assembly - fixed that it doesn't returns to hand if no other thopters on battlefield;
+* Interplanar Beacon - fixed that it allow to add same mana (#6157);
 
 ## NEW FEATURES
 ### Cubes
