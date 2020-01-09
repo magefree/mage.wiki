@@ -5,8 +5,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Tournaments: fixed that games never starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now, #6150);
 * Game: no more game freezes on commanders from disconnected players in started games;
 * Game: no more game freezes for disconnected players in started games (on mulligan, yes/no choices, etc);
-* Improved /fix command to support disconnected/freezed players;
-* Added chat messages about connection problem with opponents (checks player status every minute);
+* Game: improved /fix command to support disconnected/freezed players;
+* Added auto-chat messages about connection problem with opponents (checks player status every minute);
 * Network data optimization (missing data compress for some server's responses);
 
 ## Adventure and split cards improves
