@@ -59,6 +59,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Daxos, Blessed by the Sun - fixed triggering off of noncreature permanents;
 * Gargos, Vicious Watcher - fixed wrong triggering (#5918);
 * Bolas's Citadel - fixed that it can't play cards with mana and other abilities;
+* Enchanted Evening - fixed not working combo with Starfield of Nyx (#6136);
+* Emry, Lurker of the Loch - fixed that allows lands to be cast (#6137);
+* Distant Memories - fixed missing opponents asking in multiplayer (#6135);
 
 ## NEW FEATURES
 ### Cubes
