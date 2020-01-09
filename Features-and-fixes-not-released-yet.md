@@ -1,6 +1,9 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## Freezes improves
+* Tournaments: fixed that games are not starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now);
+
 ## Other
 * Game: Canadian Highlander - updated card points;
 
@@ -9,6 +12,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
 * Play top card from library - fixed rare rollback error with empty library;
 * Play top card from library - fixed that player can see next top card before casting current top card (example: Bolas's Citadel);
+* Adventure cards - added player name to adventure exile window;
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
