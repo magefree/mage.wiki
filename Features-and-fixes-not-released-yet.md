@@ -15,6 +15,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Other
 * Game: Canadian Highlander - updated card points;
 * Deck editor: fixed missing loading cursor searching;
+* Deck editor: fixed that RTR cards doesn't shows in deck editor's pioneer format filter;
 
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
@@ -38,6 +39,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Thopter Assembly - fixed that it doesn't returns to hand if no other thopters on battlefield;
 * Interplanar Beacon - fixed that it allow to add same mana (#6157);
 * Ereboss Intervention - fixed that it boosting instead unboosting targets;
+* Gadwick, the Wizened - fixed that it killed with his draw ability on the stack if X is 0 and you draw no cards (#6149);
+* Nicol Bolas, God-Pharaoh - fixed rollback error if someone disconnects while choosing cards to exile;
+* Yarok's Fenlurker - fixed rollback error with empty hand;
+* Daxos, Blessed by the Sun - fixed triggering off of noncreature permanents;
+
 
 ## NEW FEATURES
 ### Cubes
