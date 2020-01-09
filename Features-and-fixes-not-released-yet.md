@@ -1,6 +1,9 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New cards
+* 95 new cards from Theros Beyond Death (THB);
+
 ## Freezes and stability improves
 * Tournaments: fixed that games never starts if player got connection problem (disconnected player will force to join after 10 seconds and lose the game now, #6150);
 * Game: no more game freezes on commanders from disconnected players in started games;
