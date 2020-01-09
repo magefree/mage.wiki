@@ -55,6 +55,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Explore abilities - fixed that it doesn't receive +1/+1 counter on empty library (#6127);
 * Lost abilities - fixed that some cards can remove abilities forever(example: Yixlid Jailer - #1147);
 * Play from non hand zone - added missing spell choose dialogs (if card have alternative spells);
+* Put card from hand to battlefield - fixed missing rule text about tapped (example: Arboreal Grazer);
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
