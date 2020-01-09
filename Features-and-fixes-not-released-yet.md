@@ -6,6 +6,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: no more game freezes on commanders from disconnected players in started games;
 * Game: no more game freezes for disconnected players in started games (on mulligan, yes/no choices, etc);
 * Game: improved /fix command to support disconnected/freezed players;
+* Game: fixed player priority lost for some abilities with different choose dialogs;
 * Added auto-chat messages about connection problem with opponents (checks player status every minute);
 * Network data optimization (missing data compress for some server's responses);
 
