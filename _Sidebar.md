@@ -10,3 +10,4 @@
 
 [Developer HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides)
 
+[Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
