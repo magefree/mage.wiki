@@ -28,6 +28,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: Centurion Commander - fixed missing banned cards Gaea, Mishra, Sensei and Yawgmoth;
 * Game: Duel Commander - fixed missing banned card Yuriko;
 * Deck editor: added new xmage export format with extra info about cards (color, CMC, types - #6110);
+* Images: fixed wrong images download for 6ED set;
 
 ## AI improves
 * Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
@@ -47,6 +48,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Gain abilities - fixed wrong apply order for changeling and creature type depended effects (example: Amorphous Axe and Tempered Sliver combo, #6147);
 * Explore abilities - fixed that it doesn't receive +1/+1 counter on empty library (#6127);
 * Lost abilities - fixed that some cards can remove abilities forever(example: Yixlid Jailer - #1147);
+* Play from non hand zone - added missing spell choose dialogs (if card have alternative spells);
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
