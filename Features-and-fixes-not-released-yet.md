@@ -20,7 +20,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ### SET FIXES
 
 ### GENERAL FIXES
-
+* Fixed a problem with wrong P/T of permanets that transform back again to the original source card (fixes #6156).
 
 
 ### CARD FIXES
