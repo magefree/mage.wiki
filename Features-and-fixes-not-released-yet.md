@@ -2,10 +2,13 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Other
-* Fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
+* Game: Canadian Highlander - updated card points;
 
 ## Abilities fixes
 * Gain control abilities - fixed that effect applied after effect's source leaves the battlefield (example: Varchild, Betrayer of Kjeldor with entering to battlefield creatures);
+* Commander change zone - fixed a problem of triggered effects that detect if a creature was exiled but the creature ended in a another zone (e.g. commander) (#5905);
+* Play top card from library - fixed rare rollback error with empty library;
+* Play top card from library - fixed that player can see next top card before casting current top card (example: Bolas's Citadel);
 
 ## Cards fixes
 * Expropriate - fixed a problem that the prompt text of the select permanent selection to get the control of the permanent was not shown;
@@ -20,6 +23,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Nicol Bolas, God-Pharaoh - fixed that -4 ability can target own stuff;
 * Thopter Assembly - fixed that it doesn't returns to hand if no other thopters on battlefield;
 * Interplanar Beacon - fixed that it allow to add same mana (#6157);
+* Ereboss Intervention - fixed that it boosting instead unboosting targets;
 
 ## NEW FEATURES
 ### Cubes
