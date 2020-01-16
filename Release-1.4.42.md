@@ -60,7 +60,7 @@
 * Wild Evocation - fixed that it doesn't work with split or adventure cards (#6184);
 * Yorvo, Lord of Garenbrig - fixed that it doesn't add +1 counter is green creature dies before resolve;
 
-### ADDED CARDS
+## ADDED CARDS
 * Acolyte of Affliction
 * Agonizing Remorse
 * Alirios, Enraptured
