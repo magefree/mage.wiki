@@ -20,6 +20,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Escape abilities - fixed missing game log about cast with Escape;
 * Escape abilities - fixed that it can't cast cards with targets;
 * Choose card in hand - fixed rollback error for some cards like Nicol Bolas, Dragon-God and many other;
+* Moving commanders between zones - added game log about moving (Leadership Vacuum and other);
+
+…not reported in the game log.
 
 ## Cards fixes
 * Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
@@ -54,6 +57,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Marisi, Breaker of the Coil - fixed that it can't cast ability;
 * Aether Gust - fixed that AI targets own objects first (#6159);
 * Vivien, Arkbow Ranger - fixed target handling of +1 ability;
+* Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
 
 ## NEW FEATURES
 ### Cubes
