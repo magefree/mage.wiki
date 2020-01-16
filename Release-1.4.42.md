@@ -14,7 +14,7 @@
 
 ## Abilities fixes
 * Choose card in hand - fixed rollback error for some cards like Nicol Bolas, Dragon-God and many other;
-* Deals damage to player - fixed that some cards deals combat damageinstead non-combat;
+* Deals damage to player - fixed that some cards deals combat damage instead non-combat;
 * Escape abilities - fixed missing game log about cast with Escape;
 * Escape abilities - fixed that it can't cast cards with targets;
 * Escape abilities - removed additional cost text from card rules;
