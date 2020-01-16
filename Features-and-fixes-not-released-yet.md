@@ -2,6 +2,8 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Other
+* Deck editor: fixed error message "layout mismatch" for decks with special cards number (PUMA set and other);
+* Game: updated ban list in Modern (Mox Opal, Mycosynth Lattice, Oko, Thief of Crowns);
 
 ## Abilities fixes
 * Transform abilities - fixed a problem with wrong P/T of permanets that transform back again to the original source card (#6156);
@@ -9,6 +11,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Escape abilities - removed additional cost text from card rules;
 * Deals damage to player - fixed that some cards deals combat damageinstead non-combat;
 * Target card from exile - fixed rollback error while AI try to play some cards with targets from exile;
+* Sagas abilities - fixed that some sagas from THB set not working;
+* My turn condition - added card hints about turn;
 
 ## Cards fixes
 * Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
@@ -22,6 +26,19 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Thassa, Deep-Dwelling - fixed text;
 * Yorvo, Lord of Garenbrig - fixed that it doesn't add +1 counter is green creature dies before resolve;
 * Mogis, God of Slaughter - fixed that it deals combat damage, fixed wrong AI targeting;
+* Haktos the Unscarred - fixed that protection ability not working correctly;
+* Identity Thief - fixed wrong copy effect (#6177);
+* Thirst for Meaning - fixed that it doesn't allow to discard artifact card as pay;
+* Thirst for Knowledge - fixed that it doesn't allow to discard enchantment card as pay;
+* Serra the Benevolent - fixed wrong text for +2 ability;
+* Huatli, Dinosaur Knight - fixed wrong text for -7 ability;
+* Chainweb Aracnir - fixed rollback error on ETB;
+* Brawl - fixed rollback error on gain ability usage;
+* Sludge Strider - fixed rollback error on card usage;
+* Crypsis - fixed rollback error on card usage;
+* Gallia of the Endless Dance - fixed missing boost ability;
+* Polukranos, Unchained - fixed that it not getting counters when entering from a zone other than the stack;
+
 
 ## NEW FEATURES
 ### Cubes
