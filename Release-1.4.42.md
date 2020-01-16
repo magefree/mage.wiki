@@ -1,5 +1,7 @@
 # Release 1.4.42V1 (2020-01-16)
 
+![shot_200116_190904](https://user-images.githubusercontent.com/8344157/72536444-b0749600-3893-11ea-90fc-4e5d7d0c3daf.png)
+
 ## New cards
 * Added 121 new cards from Theros Beyond Death (THB) set, now it completed;
 
