@@ -47,6 +47,7 @@
 * Oreskos Explorer - fixed rollback error;
 * Panopticon Plane - fixed draw card abilities;
 * Polukranos, Unchained - fixed that it not getting counters when entering from a zone other than the stack;
+* Rashmi, Eternities Crafter - fixed not working ability (#6189);
 * Scroll of Fate - fixed rollback bug;
 * Serra the Benevolent - fixed wrong text for +2 ability;
 * Sludge Strider - fixed rollback error on card usage;
