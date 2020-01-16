@@ -3,7 +3,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Other
 * Deck editor: fixed error message "layout mismatch" for decks with special cards number (PUMA set and other);
+* Deck editor: cards from CELD and ELD sets moved to one ELD set;
 * Game: updated ban list in Modern (Mox Opal, Mycosynth Lattice, Oko, Thief of Crowns);
+* Game: updated cards [after oracle and rules from 10.01.2020](https://magic.wizards.com/en/articles/archive/news/oracle-changes-2020-01-10) (#6170);
+* Server: fixed not started games in some cases;
 
 ## Abilities fixes
 * Transform abilities - fixed a problem with wrong P/T of permanets that transform back again to the original source card (#6156);
@@ -13,6 +16,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Target card from exile - fixed rollback error while AI try to play some cards with targets from exile;
 * Sagas abilities - fixed that some sagas from THB set not working;
 * My turn condition - added card hints about turn;
+* Tapped for mana abilities - fixed that it cause rollback error if you cast second card with that effect (Nyxbloom Ancient, etc);
+* Escape abilities - fixed missing game log about cast with Escape;
+* Escape abilities - fixed that it can't cast cards with targets;
+* Choose card in hand - fixed rollback error for some cards like Nicol Bolas, Dragon-God and many other;
 
 ## Cards fixes
 * Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
@@ -38,7 +45,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Crypsis - fixed rollback error on card usage;
 * Gallia of the Endless Dance - fixed missing boost ability;
 * Polukranos, Unchained - fixed that it not getting counters when entering from a zone other than the stack;
-
+* Goblin Clearcutter - fixed that tapped for mana replacement effects ignore his mana;
+* Chrom Mox - fixed that tapped for mana replacement effects ignore his mana;
+* Oreskos Explorer - fixed rollback error;
+* Nicol Bolas, Dragon-God - +1 ability: fixed that opponent can skip exile step, fixed that AI selects wrong cards/permanents;
+* Panopticon Plane - fixed draw card abilities;
+* Scroll of Fate - fixed rollback bug;
+* Marisi, Breaker of the Coil - fixed that it can't cast ability;
+* Aether Gust - fixed that AI targets own objects first (#6159);
+* Vivien, Arkbow Ranger - fixed target handling of +1 ability;
 
 ## NEW FEATURES
 ### Cubes
