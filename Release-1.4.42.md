@@ -3,7 +3,7 @@
 ![shot_200116_190904](https://user-images.githubusercontent.com/8344157/72536444-b0749600-3893-11ea-90fc-4e5d7d0c3daf.png)
 
 ## New cards
-* Added 121 new cards from Theros Beyond Death (THB) set, now it completed;
+* Added 121 new cards from Theros Beyond Death (THB) set, now it is completed;
 
 ## Other
 * Game: updated ban list in Modern (Mox Opal, Mycosynth Lattice, Oko, Thief of Crowns);
@@ -202,14 +202,14 @@
 * US server upgraded for less restarts (us.xmage.today);
 
 ## Tapped for mana improves
-* Fixed that it can gives too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
+* Fixed that it can give too much mana (Mana Reflection and many other cards: #5943, #6106, #6102, #5935, #5385);
 * Fixed that it asks players to choose in random moments;
 
 ## Adventure and split cards improves
 * Split cards shows left and right mana cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure and normal cost now (in deck editor, hand, etc);
 * Adventure cards shows adventure spell name in deck editor's list now;
-* Adventure cards exile windows shows player name now;
+* Adventure cards exile windows now show player name;
 * Improved game logs (card hint works with adventure spell now, added original card info to cast's log);
 * Added adventure spell info in permanent's rules on battlefield;
 * Fixed wrong card name on the stack in image render mode;
@@ -218,12 +218,12 @@
 ![shot_200109_082038](https://user-images.githubusercontent.com/8344157/72037867-f68c9100-32b8-11ea-96d0-7eaaf754ded0.png)
 
 ## AI improves
-* Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI don't use buyback now);
-* Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI don't use kicker now);
-* Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI don't use it now);
+* Buyback abilities - fixed that computer can't cast cards with buyback for normal cost (AI doesn't use buyback now);
+* Kicker abilities - fixed that computer can't cast cards with kicker for normal cost (AI doesn't use kicker now);
+* Replicate abilities - fixed that computer can freeze the game after play card with replicate (AI doesn't use it now);
 * Target of an opponent's choice abilities - fixed that computer was able to cancel card cast, fixed wrong target chooses (Evangelize, Echo Chamber, Arena, Preacher, etc);
-* Fixed that computer can't target cards on battlefield if it contains tokens;
-* Gain control abilities - fixed wrong target chooses by computer (selects weakest permanent instead most powerful);
+* Fixed that computer can't target a card on the battlefield if it contains tokens;
+* Gain control abilities - fixed wrong target chooses by computer (selects weakest permanent instead of most powerful);
 * Added old experimental Monte Carlo AI version to distributing (#6114);
 
 ## Other
@@ -232,7 +232,7 @@
 * Game: Duel Commander - fixed missing banned card Yuriko;
 * Images: fixed wrong images download for 6ED set;
 * Deck editor: fixed missing loading cursor;
-* Deck editor: fixed that RTR cards doesn't shows in pioneer format filter;
+* Deck editor: fixed that RTR cards doesn't show in pioneer format filter;
 * Deck editor: added new xmage export format with extra info about cards (color, CMC, types - #6110);
 
 ## Abilities fixes
@@ -253,7 +253,7 @@
 
 ## Cards fixes
 * Bolas's Citadel - fixed that it can't play cards with mana and other abilities;
-* Carpet of Flowers - fixed that it not triggers again after any zone change (#5315);
+* Carpet of Flowers - fixed that it doesn't trigger again after any zone change (#5315);
 * Daxos, Blessed by the Sun - fixed triggering off of noncreature permanents;
 * Distant Memories - fixed missing opponents asking in multiplayer (#6135);
 * Emry, Lurker of the Loch - fixed that allows lands to be cast (#6137);
