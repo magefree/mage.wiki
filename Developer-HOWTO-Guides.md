@@ -3,6 +3,14 @@ Before proceed read [getting started guide](https://github.com/magefree/mage/wik
 
 Below you can found howto guides or developer's checklist. XMage have some usefull perl scripts in game's folder to generate code, build or process other dev tasks. But all actions can be done manually without perl installation.
 
+Content:
+* [Project prepare and pull request creates](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#project-prepare-and-pull-request-creates)
+* [Add new card](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-card)
+* [Add new token (not done)](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-token)
+* [Add new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-set)
+* [Test other pull request](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#test-other-pull-request)
+* [Build your own release](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#build-your-own-release)
+
 # Project prepare and pull request creates
  1. Make your own copy of xmage repository (fork it from xmage page):
 ![shot_200121_091358](https://user-images.githubusercontent.com/8344157/72777419-00a27e00-3c2f-11ea-921d-ebde965fdcbc.png)
@@ -84,7 +92,7 @@ where:
  - `test-pull-request` -- temporary branch for test;
 3. Open new created branch by `checkout test-pull-request`;
 
-# Build your own release:
+# Build your own release
 If you want to build your own release (nightly build) and distribute it to your friends then follow that:
 1. Install IDE and setup it to build xmage projects (see [Developer Getting Started](https://github.com/magefree/mage/wiki/Developer-Getting-Started));
 2. Build full source code for client and server by `clean install -DskipTests` maven command:
