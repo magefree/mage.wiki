@@ -3,6 +3,18 @@ Before proceed read [getting started guide](https://github.com/magefree/mage/wik
 
 Below you can found howto guides or developer's checklist. XMage have some usefull perl scripts in game's folder to generate code, build or process other dev tasks. But all actions can be done manually without perl installation.
 
+# Project prepare and pull request creates
+ 1. Make your own copy of xmage repository (fork it from xmage page):
+![shot_200121_091358](https://user-images.githubusercontent.com/8344157/72777419-00a27e00-3c2f-11ea-921d-ebde965fdcbc.png)
+2. Go to your project page and make new branch for all changes:
+![shot_200121_091440](https://user-images.githubusercontent.com/8344157/72777479-38112a80-3c2f-11ea-8ced-a714cf090d4c.png)
+3. Use IDE tools to clone your github project:
+![shot_200121_092201](https://user-images.githubusercontent.com/8344157/72777558-80c8e380-3c2f-11ea-9090-3c341f9df81e.png)
+![shot_200121_092316](https://user-images.githubusercontent.com/8344157/72777602-ac4bce00-3c2f-11ea-880b-9e25862acfa9.png)
+4. Switch to your branch by IDE and make any commits to it;
+5. Open your repository on github and press "new pull request button" to create PR for main xmage repository:
+![shot_200121_091507](https://user-images.githubusercontent.com/8344157/72777658-d7362200-3c2f-11ea-8ae8-7924c7f98ed5.png)
+
 # Add new card
  1. Select card to implement (example: "Anvilwrought Raptor");
  2. Find out all info about card ([example from scryfall](https://scryfall.com/card/ths/211));
