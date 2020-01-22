@@ -68,7 +68,6 @@
 * Huatli, Dinosaur Knight - fixed wrong text for -7 ability;
 * Identity Thief - fixed wrong copy effect (#6177);
 * Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
-* Kiss, Dissident Mage - Fixed that it did not exile from graveyard casted split cards;
 * Marisi, Breaker of the Coil - fixed that it can't cast ability;
 * Mogis, God of Slaughter - fixed that it deals combat damage, fixed wrong AI targeting;
 * Momentary Blink - fixed that it return creature under controller instead owner;
