@@ -1,6 +1,32 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New cards
+* Added two new cards: Spectral Shield (ICE)
+
+# Abilities fixes
+* Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
+
+# Other
+* UI: added card hints about active requirement effects (permanent must attack or must block);
+* Cheat engine: added special command [@activate opponent ability];
+![shot_200129_070636](https://user-images.githubusercontent.com/8344157/73324899-fc491700-4265-11ea-91fe-cb3b1b4a8725.png)
+
+# AI improves
+* Computer can play equipment/aura cards more frequent (computer can see and analyse all attached effects now);
+* Computer can attach permanents with bad effects correctly (bad for opponents, good for itself);
+
+## Cards fixes
+* Gargos, Vicious Watcher - fixed that it doesn't triggers on targeting aura (#6238);
+* Flicker of Fate - fixed that it return permanents tapped;
+* Bloodthirsty Blade - fixed wrong text;
+* Hatefull Eidolon - fixed not working draw effect (#6205);
+* Etali, Primal Storm - fixed rollback error on empty library;
+* God Eternal Kefnet - fixed rollback error on empty library;
+* Glory Bearers - fixed that it boost itself too;
+* Ayara, First of Locthwain - fixed that it can choose itself (#6229);
+
+
 ## NEW FEATURES
 ### Cubes
 ### Tokens
