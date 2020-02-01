@@ -4,6 +4,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## New cards
 * Added two new cards: Spectral Shield (ICE) and Barbed Wire (MMQ);
 
+## New game mode - Freeform Unlimited Commander
+* Useful to test EDH Cube decks and other cards (#6211);
+* No deck size limit;
+* No color identity limit;
+* No singleton rule;
+* No commander type limit;
+* Any amount of commanders in sideboard;
+
 ## Other
 * Cheat engine: added special command [@activate opponent ability];
 * UI: added card hints about active requirement effects (permanent must attack or must block);
@@ -19,6 +27,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Abilities fixes
 * Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
 * Infected counters - fixed rollback error on usage;
+* Delay triggered abilities - fixed that copied spell with multiple delayed triggered abilities can freeze the game or missing from stack (example: Arcane Denial with Isochron Scepter, #5437);
 
 ## Cards fixes
 * Gargos, Vicious Watcher - fixed that it doesn't triggers on targeting aura (#6238);
@@ -35,6 +44,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Gadwick, the Wizened - fixed that it doesn't draw cards on ETB;
 * Catalyst Stone - fixed rollback error on usage (#6220);
 * Whirlwind Denial - improved log messages about pay action;
+* Dawn Evangel - fixed not working triggered ability;
+* Bolas's Citadel - fixed that it can't play cards with cycling (#6215);
+* War's Toll - fixed that is applies restriction attack effect from any zone (from command, hand, etc);
+* Extractor Demon - fixed wrong text (#6219);
 
 ## NEW FEATURES
 ### Cubes
