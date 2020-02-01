@@ -2,23 +2,23 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## New cards
-* Added two new cards: Spectral Shield (ICE)
+* Added two new cards: Spectral Shield (ICE) and Barbed Wire (MMQ);
 
-# Abilities fixes
-* Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
-
-# Other
+## Other
 * Cheat engine: added special command [@activate opponent ability];
 * UI: added card hints about active requirement effects (permanent must attack or must block);
 ![shot_200129_070636](https://user-images.githubusercontent.com/8344157/73324899-fc491700-4265-11ea-91fe-cb3b1b4a8725.png)
 * Server: added `/pings` chat command to show players and watchers ping info;
 ![shot_200131_223722](https://user-images.githubusercontent.com/8344157/73565120-5cb0a200-447a-11ea-8db1-ee6b8cfefcae.png)
+* Client: added game logs rotation (`mageclient.log` file will be clean on too big size);
 
-
-
-# AI improves
+## AI improves
 * Computer can play equipment/aura cards more frequent (computer can see and analyse all attached effects now);
 * Computer can attach permanents with bad effects correctly (bad for opponents, good for itself);
+
+## Abilities fixes
+* Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
+* Infected counters - fixed rollback error on usage;
 
 ## Cards fixes
 * Gargos, Vicious Watcher - fixed that it doesn't triggers on targeting aura (#6238);
@@ -30,6 +30,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Glory Bearers - fixed that it boost itself too;
 * Ayara, First of Locthwain - fixed that it can choose itself (#6229);
 * Ashiok's Erasure - fixed that preventing cast ability doesn't work (#6228);
+* Thassa's Oracle - fixed wrong text (#6223); 
+* Vivien's Arkbow - fixed that it can't choose cards to put it on battlefield (#6225);
+* Gadwick, the Wizened - fixed that it doesn't draw cards on ETB;
+* Catalyst Stone - fixed rollback error on usage (#6220);
+* Whirlwind Denial - improved log messages about pay action;
 
 ## NEW FEATURES
 ### Cubes
