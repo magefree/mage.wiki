@@ -33,6 +33,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
 * Infected counters - fixed rollback error on usage;
 * Delay triggered abilities - fixed that copied spell with multiple delayed triggered abilities can freeze the game or missing from stack (example: Arcane Denial with Isochron Scepter, #5437);
+* Target card in hands - fixed that player can stuck/freeze the game if it must select cards from opponent's hand (related #6209);
+* Haunt ability - fixed that it applies after creature flickering (example: Cry of Contrition, see #6203);
 
 ## Cards fixes
 * Gargos, Vicious Watcher - fixed that it doesn't triggers on targeting aura (#6238);
@@ -53,6 +55,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Bolas's Citadel - fixed that it can't play cards with cycling (#6215);
 * War's Toll - fixed that is applies restriction attack effect from any zone (from command, hand, etc);
 * Extractor Demon - fixed wrong text (#6219);
+* Smash to Smithereens - fixed that it doesn't make damage (#6216);
+* Specter's Shriek - fixed that it can't select cards from opponent's hand (#6209);
+* Magus of the Moon Bug - fixed wrong effect applies (#5500);
+
+
 
 ## NEW FEATURES
 ### Cubes
