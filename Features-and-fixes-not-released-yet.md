@@ -12,6 +12,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * No commander type limit;
 * Any amount of commanders in sideboard;
 
+## Double face card improves
+* Fixed that face down card displays without image (now it shows default card's back);
+* Fixed that it doesn't update card image and text after transform button pressed (#6217);
+* Fixed that card lost selection and can't be selected again after transform button pressed;
+
 ## Other
 * Cheat engine: added special command [@activate opponent ability];
 * UI: added card hints about active requirement effects (permanent must attack or must block);
