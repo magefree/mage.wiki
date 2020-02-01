@@ -18,6 +18,7 @@
 
 ## Other
 * UI: fixed that some user defined hotkeys can be broken after last update with abilities choose dialog;
+* UI: improved prevention effect messages (now it shows source object name in message window);
 * UI: added card hints about active requirement effects (permanent must attack or must block);
 ![shot_200129_070636](https://user-images.githubusercontent.com/8344157/73324899-fc491700-4265-11ea-91fe-cb3b1b4a8725.png)
 * Game: added `/pings` chat command to show players and watchers ping info;
@@ -31,6 +32,7 @@
 
 ## Abilities fixes
 * Can't be target/attached effects - fixed that user gets multiple warning message about prevention effect;
+* Can't cast prevention effects - fixed that UI marked affected cards as playable, but they're not;
 * Delay triggered abilities - fixed that copied spell with multiple delayed triggered abilities can freeze the game or missing from stack (example: Arcane Denial with Isochron Scepter, #5437);
 * Haunt ability - fixed that it applies after creature flickering (example: Cry of Contrition, see #6203);
 * Infected counters - fixed rollback error on usage;
