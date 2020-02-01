@@ -29,7 +29,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * God Eternal Kefnet - fixed rollback error on empty library;
 * Glory Bearers - fixed that it boost itself too;
 * Ayara, First of Locthwain - fixed that it can choose itself (#6229);
-
+* Ashiok's Erasure - fixed that preventing cast ability doesn't work (#6228);
 
 ## NEW FEATURES
 ### Cubes
