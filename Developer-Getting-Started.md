@@ -7,7 +7,7 @@
   * [Eclipse](#eclipse)
 * [Code style and formatting](#code-style-and-formatting)
 * [Where to go from here](#where-to-go-from-here)
-* [About other tools and technologies](#other-tools)
+* [About other tools and technologies](#other-tools-and-technologies)
   * [Maven](#maven)
   * [Git](#git)
   * [Perl](#perl)
