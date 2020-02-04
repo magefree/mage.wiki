@@ -1,13 +1,13 @@
 # Content
 * [About java](#java)
 * [About IDE](#ide)
-  * [Netbeans]()
-  * [IntelliJ]()
-  * [Visual Studio Code]()
-  * [Eclipse]()
-* [Code style and formatting]()
-* [Where to go from here]()
-* [Other tools]()
+  * [Netbeans](#netbeans)
+  * [IntelliJ](#intellij-idea)
+  * [Visual Studio Code](#visual-studio-code-vsc)
+  * [Eclipse](#eclipse)
+* [Code style and formatting](#code-style-and-formatting)
+* [Where to go from here](#where-to-go-from-here)
+* [Other tools](#other-tools)
 
 # Java
 * For client/server developing: Oracle's JAVA 8 JDK;
