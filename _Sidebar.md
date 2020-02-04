@@ -1,8 +1,10 @@
 [Home](https://github.com/magefree/mage/wiki)
 
-[Release notes](https://github.com/magefree/mage/wiki/Release-changes)
+[Release notes (current)](https://github.com/magefree/mage/wiki/Release-changes)
 
-[Next release notes](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet)
+[Release notes (upcoming)](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet)
+
+[Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
 
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
 
