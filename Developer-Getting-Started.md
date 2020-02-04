@@ -7,7 +7,12 @@
   * [Eclipse](#eclipse)
 * [Code style and formatting](#code-style-and-formatting)
 * [Where to go from here](#where-to-go-from-here)
-* [Other tools](#other-tools)
+* [About other tools and technologies](#other-tools)
+  * [Maven](#maven)
+  * [Git](#git)
+  * [Perl](#perl)
+  * [H2 database](#h2-database)
+  * [JBoss](#jboss)
 
 # Java
 * For client/server developing: Oracle's JAVA 8 JDK;
@@ -194,7 +199,8 @@ Further reading:
   * Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
   * Read about using [Code Templates](Code-Templates) to help you code cards.  
 
-# Other tools
+# Other tools and technologies
+
 ## Maven
 
 MAGE is a [Maven](http://maven.apache.org/) project so it’s a good idea to have it. A guide on installing it can be found [here](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
