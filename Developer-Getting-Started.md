@@ -6,8 +6,8 @@
 We recommend using NetBeans or IntelliJ (do not support GUI form design) for developing. You can still use Eclipse if you want to.
 
 Instructions for:
- * [Netbeans](#netbeans);
- * [IntelliJ IDEA](#IntelliJ-IDEA);
+ * [Netbeans](#netbeans) (preferred IDE for GUI design);
+ * [IntelliJ IDEA](#IntelliJ-IDEA) (preferred IDE for code edition);
  * [Visual Studio Code (VSC)](#visual-studio-code-vsc);
  * [Eclipse](#eclipse).
 
