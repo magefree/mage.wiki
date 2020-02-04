@@ -1,10 +1,9 @@
 # Java
-* For client/server developing: Oracle's JAVA 8 ([link to download](http://www.oracle.com/technetwork/java/javase/downloads/index.html));
-* For launcher developing: Oracle's JAVA 7;
-* There are also Java SE Development Kit (JDK) Cobundles that include Java JDK and Netbeans that you can use.
+* For client/server developing: Oracle's JAVA 8 JDK;
+* For launcher app developing: Oracle's JAVA 7 JDK;
 
 # IDE
-We recommend using NetBeans or IntelliJ (do not support GUI form design) for developing. You can still use Eclipse if you want to.
+We recommend using IntelliJ for coding and NetBeans for GUI developing. You can still use another IDE tools or editors too.
 
 Instructions for:
  * [Netbeans](#netbeans) (preferred IDE for GUI design);
