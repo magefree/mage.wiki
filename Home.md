@@ -8,13 +8,27 @@ There are public servers where you can play XMage against other players. You can
 You can visit the XMage forum [here](http://www.slightlymagic.net/forum/viewforum.php?f=70).
 
 ## Features
-* Deck editor, with  importer/exporter (load and save from/to clipboard/file)
+* Deck editor, with  importer/exporter (load and save from/to clipboard/file). 
 * Currently supported deck formats:
   * Importer:
-     * Plaintext: XMage (.dck); XMage with information (.dck_info); MTG Arena (.mtga); MTG Online (.dek); Magarena, Apprentice (.dec); Magic Workstation (MWS) (.mwDeck); Official magic.wizards.com website and others (.txt), draft logs (.draft)
-     * XML: Cockatrice (.cod); OCTGN 2/3 (.o8d).
+     * Plaintext:
+       * XMage (.dck)
+       * XMage with information (.dck_info)
+       * MTG Arena (.mtga)
+       * MTG Online (.dek)
+       * Magarena, Apprentice (.dec)
+       * Magic Workstation (MWS) (.mwDeck)
+       * Official magic.wizards.com website and others (.txt)
+       * draft logs! (.draft)
+     * XML:
+       * Cockatrice (.cod)
+       * OCTGN 2/3 (.o8d)
   * Exporter:
-      * Plain text: XMage (.dck); XMage with information (.dck_info); MTG Arena (.mtga); MTG Online (.dek)
+      * Plain text:
+       * XMage (.dck)
+       * XMage with information (.dck_info)
+       * MTG Arena (.mtga)
+       * MTG Online (.dek)
 * Simple computer AI opponent
 * Two player duel or a multiplayer free-for-all game with up to 10 players
 * Supports special formats like Commander (up to 10 players), Cube, Tiny Leaders, Super Standard, Historic Standard
