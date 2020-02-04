@@ -3,7 +3,7 @@
 * For launcher app developing: Oracle's JAVA 7 JDK;
 
 # IDE
-We recommend using IntelliJ for coding and NetBeans for GUI developing. You can still use another IDE tools or editors too.
+We recommend using IntelliJ for coding and NetBeans for GUI developing. You can still use another IDE tools or editors too. Most xmage's developers uses IntelliJ.
 
 Instructions for:
  * [Netbeans](#netbeans) (preferred IDE for GUI design);
@@ -170,15 +170,8 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 10. Open extra menu from run button in toolbar and select `Organize Favourites`. Check on client and server configs;
 11. Now you can run client and server apps.
 
-## Where to go from here
-A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
-
-Further reading:
-  * Read [developer HOWTO guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides) for adding new sets, cards, tokens checklists.
-  * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
-  * Read the [Developer Notes](Developer-Notes).  
-  * Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
-  * Read about using [Code Templates](Code-Templates) to help you code cards.  
+# Code style and formating
+Use default code styling, formatting and import organization. As example: <CTRL+O>, <CTRL+L> in IntelliJ IDE.
 
 # Tools
 ## Maven
@@ -228,3 +221,13 @@ That means if you change the implementation of a card that influences the db rec
 ## JBoss
 The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
+
+# Where to go from here
+A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
+
+Further reading:
+  * Read [developer HOWTO guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides) for adding new sets, cards, tokens checklists.
+  * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
+  * Read the [Developer Notes](Developer-Notes).  
+  * Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
+  * Read about using [Code Templates](Code-Templates) to help you code cards.  
