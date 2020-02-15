@@ -1,10 +1,14 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## Other
+* Becomes creatures abilities - fixed layering bugs and not working combos for some cards: Conspiracy, Opalescence, Necrotic Ooze, Starfield of Nyx and Yixlid Jailer (#6236);
+* Becomes basic land type abilities - fixed layering bug that adds mana abilities in layer 6 instead 4 (rule 305.7, see #6236);
+
 ## Abilities fixes
-* Choose target card from hand - fixed that some cards can't select cards from other player hand (Surgical Extraction, Extirpate and other, see #6210);
-* Put it in library - fixed that that effect applies after source card blinked (Murderous Rider + Athreos, Shroud-Veiled and other, see #6270);
-* Whenever you gain life - fixed that creature with lifelink generates multiple gain life events instead one (Heliod, Sun-Crowned and other, see #6261);
+* Choose target card from hand abilities - fixed that some cards can't select cards from other player hand (Surgical Extraction, Extirpate and other, see #6210);
+* Put it in library abilities - fixed that that effect applies after source card blinked (Murderous Rider + Athreos, Shroud-Veiled and other, see #6270);
+* Whenever you gain life abilities - fixed that creature with lifelink generates multiple gain life events instead one (Heliod, Sun-Crowned and other, see #6261);
 * Become target abilities - fixed that copy and change target dialogs can generate too much targetted events (as example: Bonecrusher Giants with a Clover can be overpowered, see #6158);
 
 
