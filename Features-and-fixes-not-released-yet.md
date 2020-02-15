@@ -5,9 +5,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Becomes creature abilities - fixed not working combos for some cards: Conspiracy, Opalescence, Necrotic Ooze, Starfield of Nyx and Yixlid Jailer (#6236);
 * Becomes basic land abilities - fixed that it adds mana abilities in layer 6 instead layer 4, fixed combo of some cards like Spreading Seas, Blood Moon, Urborg, Tomb of Yawgmoth and etc (rule 305.7, see #6236);
 
-* Improved monohybrid mana:
- * Fixed wrong manually pay by mana pool (it pays generic cost instead colored part of monohybrid);
- * Fixed not working cost reduction effects (now monohybrid cost will be reduced correctly with some limitation, see #6130);
+Improved monohybrid mana:
+* Fixed wrong manually pay by mana pool (it pays generic cost instead colored part of monohybrid);
+* Fixed not working cost reduction effects (now monohybrid cost will be reduced correctly with some limitation, see #6130);
 
 ## Other
 * Game: updated banned list for Centurion Commander;
