@@ -3,9 +3,20 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Abilities fixes
 * Choose target card from hand - fixed that some cards can't select cards from other player hand (Surgical Extraction, Extirpate and other, see #6210);
+* Put it in library - fixed that that effect applies after source card blinked (Murderous Rider + Athreos, Shroud-Veiled and other, see #6270);
+
+
+* Monohybrid mana cost improves:
+ * fixed wrong manually pay by mana pool (it pays generic cost instead colored part of monohybrid);
+ * fixed not working cost reduction effects (now monohybrid cost will be reduced correctly with some limitation, see #6130);
+
+
 
 ## Cards fixes
 * Marsh Flitter - fixed that it can't sacrifice goblin;
+* Sevinne's Reclamation - fixed that it can't cast copied card from graveyard (#6252);
+* Irencrag Feat - fixed that it doesn't allow to cast first spell after it (#6265);
+* Medomai's Prophecy - fixed not working chapter 4 ability (#6262);
 
 ## NEW FEATURES
 ### Cubes
