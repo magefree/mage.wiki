@@ -9,7 +9,7 @@
 * Fixed not working cost reduction effects (now monohybrid cost will be reduced correctly with some limitation, see #6130);
 
 ## Other
-* Game: updated banned list for Centurion Commander;
+* Game: updated banned list for Centurion Commander (#6253);
 
 ## Abilities fixes
 * Become target abilities - fixed that copy and change target dialogs can generate too much targetted events (as example: Bonecrusher Giants with a Clover can be overpowered, see #6158);
