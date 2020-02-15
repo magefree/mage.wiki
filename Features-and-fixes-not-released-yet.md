@@ -1,9 +1,9 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## Other
-* Becomes creatures abilities - fixed layering bugs and not working combos for some cards: Conspiracy, Opalescence, Necrotic Ooze, Starfield of Nyx and Yixlid Jailer (#6236);
-* Becomes basic land type abilities - fixed layering bug that adds mana abilities in layer 6 instead 4 (rule 305.7, see #6236);
+## Improved layers and combos
+* Becomes creature abilities - fixed not working combos for some cards: Conspiracy, Opalescence, Necrotic Ooze, Starfield of Nyx and Yixlid Jailer (#6236);
+* Becomes basic land abilities - fixed that it adds mana abilities in layer 6 instead layer 4, fixed combo of some cards like Spreading Seas, Blood Moon, Urborg, Tomb of Yawgmoth and etc (rule 305.7, see #6236);
 
 ## Abilities fixes
 * Choose target card from hand abilities - fixed that some cards can't select cards from other player hand (Surgical Extraction, Extirpate and other, see #6210);
