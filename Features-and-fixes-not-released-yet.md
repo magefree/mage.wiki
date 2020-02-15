@@ -4,6 +4,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Abilities fixes
 * Choose target card from hand - fixed that some cards can't select cards from other player hand (Surgical Extraction, Extirpate and other, see #6210);
 * Put it in library - fixed that that effect applies after source card blinked (Murderous Rider + Athreos, Shroud-Veiled and other, see #6270);
+* Whenever you gain life - fixed that creature with lifelink generates multiple gain life events instead one (Heliod, Sun-Crowned and other, see #6261);
+* Become target abilities - fixed that copy and change target dialogs can generate too much targetted events (as example: Bonecrusher Giants with a Clover can be overpowered, see #6158);
 
 
 * Monohybrid mana cost improves:
@@ -17,6 +19,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Sevinne's Reclamation - fixed that it can't cast copied card from graveyard (#6252);
 * Irencrag Feat - fixed that it doesn't allow to cast first spell after it (#6265);
 * Medomai's Prophecy - fixed not working chapter 4 ability (#6262);
+* Turbulent Dreams - fixed that it discard but do not return (#6264);
 
 ## NEW FEATURES
 ### Cubes
