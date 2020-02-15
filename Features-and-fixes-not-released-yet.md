@@ -10,6 +10,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Put it in library abilities - fixed that that effect applies after source card blinked (Murderous Rider + Athreos, Shroud-Veiled and other, see #6270);
 * Whenever you gain life abilities - fixed that creature with lifelink generates multiple gain life events instead one (Heliod, Sun-Crowned and other, see #6261);
 * Become target abilities - fixed that copy and change target dialogs can generate too much targetted events (as example: Bonecrusher Giants with a Clover can be overpowered, see #6158);
+* Dymanic mana abilities - fixed missing mana text (affected cards like Priest of Titania);
+* Prevent all damage - fixed wrong text;
 
 
 * Monohybrid mana cost improves:
@@ -24,6 +26,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Irencrag Feat - fixed that it doesn't allow to cast first spell after it (#6265);
 * Medomai's Prophecy - fixed not working chapter 4 ability (#6262);
 * Turbulent Dreams - fixed that it discard but do not return (#6264);
+* Divine Visitation - fixed that it can't replace tokens (#6243);
 
 ## NEW FEATURES
 ### Cubes
