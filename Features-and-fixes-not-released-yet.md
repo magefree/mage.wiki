@@ -12,6 +12,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Become target abilities - fixed that copy and change target dialogs can generate too much targetted events (as example: Bonecrusher Giants with a Clover can be overpowered, see #6158);
 * Dymanic mana abilities - fixed missing mana text (affected cards like Priest of Titania);
 * Prevent all damage - fixed wrong text;
+* Removing attacking creature from combat - implemented comprehensive rules 506.4c: if attacking planeswalker removed then attacking creature must stay in combat (#6245);
 
 
 * Monohybrid mana cost improves:
@@ -27,6 +28,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Medomai's Prophecy - fixed not working chapter 4 ability (#6262);
 * Turbulent Dreams - fixed that it discard but do not return (#6264);
 * Divine Visitation - fixed that it can't replace tokens (#6243);
+* Stinging Lionfish - fixed that it can select any permanent instead non land (#6255);
+* Niv-Mizzet Reborn - fixed that it doesn't allow to select all possible cards, added logs about revealed cards (#6247);
+* Chaos Wand - fixed that exiled spell can't be cast (#6241);
 
 ## NEW FEATURES
 ### Cubes
