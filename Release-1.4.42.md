@@ -1,6 +1,6 @@
 # Release 1.4.42V5 (2020-02-21)
 
-## Other:
+## Other
 * Game: improved forced join on connection problem (player must leave game, more info in join message);
 * Game: improved fix command (more info and fixes);
 * Game: improved game startup message (more info about private messages and players stats);
