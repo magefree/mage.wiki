@@ -1,3 +1,15 @@
+# Release 1.4.42V5 (2020-02-21)
+
+## Abilities fixes
+* Cost increasing abilities - fixed rollback error (#6284); 
+
+## Cards fixes
+* Athreos, Shroud-Veiled - fixed rollback error on usage (#6289);
+* Dead Man's Chest - fixed exile window text;
+* Mangara's Tome - fixed exile window text;
+* Utopia Mycon - fixed unnecessary target choose;
+
+
 # Release 1.4.42V4 (2020-02-15)
 
 ## Improved layers and combos
