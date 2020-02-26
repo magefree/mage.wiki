@@ -30,7 +30,7 @@ cd /d %SERVER_DIR%
 ```
 
 ### How to test
-Server test mode gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. Use that simple `test.dck` file for any tests:
+Server test mode gives you on the games panel an additional button "Quick Start". With this button you can immediately start a game that uses decks that have to be stored with the name `test.dck` in the Mage Client project directory. Use that simple `test.dck` file for any tests. If you haven't that file then xmage will load default deck:
 ```
 5 [XLN:268] Swamp
 5 [XLN:276] Forest
@@ -53,11 +53,19 @@ battlefield:Human:Swamp:5
 battlefield:Human:Island:5
 hand:Human:Lightning Bolt:2
 
+// special command, see SystemUtil for more special commands list
+[@activate opponent ability]
+
 [current test]
 graveyard:Human:Bloodghast:1
 graveyard:Computer:Bloodghast:1
 hand:Human:Bloodghast:1
 hand:Computer:Bloodghast:1
+
+// @ref command example (all refs will be replaced by commands from ref's group)
+[another test]
+@init
+hand:Human:Lightning Bolt:2
 
 [2x bear to me]
 battlefield:Human:Kitesail Corsair:2
