@@ -20,6 +20,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Devouring Hellion - fixed that it not trigger on itself and another creature dies (#6325);
 * Argothian Pixies - fixed wrong combat damage prevention from non-artifacts (#6320);
 * Cream of the Crop - fixed not working library choose (#6321);
+* Abeyance - fixed that it prevents any player from casting instants or sorceries (#6316);
+* Myr Galvanizer - fixed that it untapps opponent myr's too (#6314);
+* Angel's Grace - fixed that it set life to 1 instead prevent it (#6297);
+* Oran-Rief Hydra - fixed that it doesn't work if triggered land leaves/blinked the battlefield (#6299);
+* Thran Turbine - fixed that you can't spend mana for abilities (#6307);
 
 
 
