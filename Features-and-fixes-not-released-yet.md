@@ -6,10 +6,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * added preferences to enable or disable turn number and step info in game logs (default: activated);
 * fixed that json logs can't be disabled without disable other logs in settings;
 
-
 ## Other
 * Rules: chicken subtype replaced by bird subtype (Chicken à la King, Chicken Egg, Fowl Play, Free-Range Chicken, Poultrygeist);
 * Game: fixed that declare blocker step skips all the time on disabled "STOP skip on any/zero blockers" preferences (#6308);
+* Cheat engine: added support of `@ref` command (replace `@ref` by commands from another group, [more info](https://github.com/magefree/mage/commit/67cf4bc5351246d8c50918d7739b8080f03d5820#comments));
 
 
 ## Abilities fixes
