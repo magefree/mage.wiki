@@ -1,6 +1,28 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## Tune info in logs
+* added turn number and step info in game logs;
+* added preferences to enable or disable turn number and step info in game logs (default: activated);
+* fixed that json logs can't be disabled without disable other logs in settings;
+
+
+## Other
+* Rules: chicken subtype replaced by bird subtype (Chicken à la King, Chicken Egg, Fowl Play, Free-Range Chicken, Poultrygeist);
+* Game: fixed that declare blocker step skips all the time on disabled "STOP skip on any/zero blockers" preferences (#6308);
+
+
+## Abilities fixes
+
+## Cards fixes
+* Rowan Kenrith - fixed wrong first ability (#6328);
+* Verix Bladewing - fixed missing kicker ability (#6322);
+* Devouring Hellion - fixed that it not trigger on itself and another creature dies (#6325);
+* Argothian Pixies - fixed wrong combat damage prevention from non-artifacts (#6320);
+* Cream of the Crop - fixed not working library choose (#6321);
+
+
+
 ## NEW FEATURES
 ### Cubes
 ### Tokens
