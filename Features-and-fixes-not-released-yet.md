@@ -17,12 +17,20 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Cards fixes
 * Seize the Soul - fixed that it can target any creatures instead nonwhite, nonblack;
 * Jaded Response - fixed that it doesn't countering multicolored spell (#6414);
+* Mind's Desire - fixed that it doesn't work with split cards (#6337);
+* Divine Visitation - fixed that it triggers for any tokens, not creature tokens only;
 
 ## Other fixes
+* Game: updated ban list in Brawl, Legacy and Modern;
 * UI: fixed font size in what's new button;
 * UI: added euro server button;
 * AI: fixed double triggers of blocker declared event for Monte Carlo AI (with activated block requirement effect, see #6367);
+* AI: fixed wrong targeting for gain control abilities (#6340); 
+* AI: fixed wrong targeting for Fraying Sanity (#6339); 
 * Server: improved compatibility with Java 9+ and OpenJDK 9+ versions in custom servers (#6197);
+* AI: fixed rollback errors on play cards with target stack (Diplomatic Escort, Not of This World, etc);
+* AI: fixed that computer can't use spells and abilities on opponent's pre-combat main step;
+* AI: Non creature tokens - fixed rollback errors in AI games (example: Food token, see #6331);
 
 ## NEW FEATURES
 ### Cubes
