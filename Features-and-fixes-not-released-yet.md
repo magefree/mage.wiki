@@ -2,7 +2,8 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## New game modes
-* Added new draft cube: MTGA Cube 2020 April;
+* Added new draft cube: [MTGA Cube 2020 April](https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-cube-sealed-card-list-2020-04-03);
+* Added special set: [Mystery Booster](https://mtg.gamepedia.com/Mystery_Booster) (it can be used in other game modes like drafts);
 
 ## Planechase mode improves
 * Game: added two missing planes in set (The Zephyr Maze and Trail of the Mage-Rings);
