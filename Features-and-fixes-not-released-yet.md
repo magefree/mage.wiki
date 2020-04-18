@@ -21,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: fixed font size in what's new button;
 * UI: added euro server button;
 * AI: fixed double triggers of blocker declared event for Monte Carlo AI (with activated block requirement effect, see #6367);
+* Server: improved compatibility with Java 9+ and OpenJDK 9+ versions in custom servers (#6197);
 
 ## NEW FEATURES
 ### Cubes
