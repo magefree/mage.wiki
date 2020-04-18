@@ -4,11 +4,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## New game modes
 * Added new draft cube: MTGA Cube 2020 April;
 
+## Planechase mode improves
+* Game: added two missing planes in set (The Zephyr Maze and Trail of the Mage-Rings);
+* UI: added plane hint in game logs (now you can see popup with full plane description);
+* UI: added info about planechase mode in game's startup logs;
+* Images: added images download for planes (tokens from Planechase Anthology);
+
 ## Abilities fixes
 * Can't attack or block until pay abilities - fixed missing card texts (Floodtide Serpent, Qal Sisma Behemoth);
 
 ## Cards fixes
 * Seize the Soul - fixed that it can target any creatures instead nonwhite, nonblack;
+* Jaded Response - fixed that it doesn't countering multicolored spell (#6414);
 
 ## Other fixes
 * UI: fixed font size in what's new button;
