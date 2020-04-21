@@ -1,4 +1,4 @@
-This documents describes the steps that has a developer to to, to release a new public version of XMage (to create a private release you only need to do the "Build a new package" step).
+This documents describes the steps that a developer has to do, to release a new public version of XMage (to create a private release you only need to do the "Build a new package" step).
 It distinguishes technically between a minor and a major release change. Minor release changes can be used if no changes are done concerning the interfaces of the client and server part of xmage. A major release prevents the usage of older clients with another major release number, so problems with that are prevented. Otherwise there are no fixed rules when and why to do minor or major releases.
 
 # Development steps
