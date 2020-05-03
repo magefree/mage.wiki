@@ -55,6 +55,22 @@ Content:
 # Add new token
 TODO
 
+# Add tokens support in new set
+## How's xmage tokens works
+All tokens list stores at `card-pictures-tok.txt` -- that's tokens "database" and that's list manually edited. Each token must be linked to real token class that used in set's card (that's help to use different token images for same name):
+![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
+## How's to add new tokens and downloads:
+  * Open set tokens list at scryfall;
+  * Take first token name and search cards with `(oracle:token set:m19 oracle:token_name)` -- you can find all cards that uses that token;
+![shot_200430_140544](https://user-images.githubusercontent.com/8344157/80698546-b3fef680-8aeb-11ea-827c-6902b4d24d40.png)
+  * Search that cards source code in xmage and look at token creating code. It can use different token classes.
+![shot_200430_140436](https://user-images.githubusercontent.com/8344157/80698457-8fa31a00-8aeb-11ea-947f-524306ca801a.png)
+  * Add each token usage in `card-pictures-tok.txt`. Tokens with same name but different images and clases must have different indexes (1,2,3) and classes:
+![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
+  * Open scryfall tokens source and add direct link to download image for same token's index;
+![shot_200430_140206](https://user-images.githubusercontent.com/8344157/80698208-30450a00-8aeb-11ea-8bc7-6e76f5888f0d.png)
+ * Same for emblems, but it must use specific name notations in tokens and scryfall files.
+
 # Add new set
 1. Create new set's java file in `..\Mage.Sets\src\mage\sets\` folder by copy-paste template from any other set (example: `ExplorersOfIxalan.java`);
 2. Setup official set code and release date (use [scryfall for set's info](https://scryfall.com/sets));
