@@ -7,6 +7,7 @@ Content:
 * [Project prepare and pull request creates](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#project-prepare-and-pull-request-creates)
 * [Add new card](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-card)
 * [Add new token (not done)](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-token)
+* [Add tokens support in new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-tokens-support-in-new-set)
 * [Add new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-set)
 * [Test other pull request](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#test-other-pull-request)
 * [Build your own release](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#build-your-own-release)
