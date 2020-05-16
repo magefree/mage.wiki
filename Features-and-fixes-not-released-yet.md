@@ -6,6 +6,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Rites of Spring - fixed that computer can discards full hand for lands;
 * Sacred Rites - fixed that computer can discards full hand for boost;
 * Wrench Mind - fixed that computer opponent don't try to use 1 card discard option instead 2 cards;
+* Noggin Whack - fixed that it discards all revealed cards instead 2 selected;
 
 
 ## Cards fixes
