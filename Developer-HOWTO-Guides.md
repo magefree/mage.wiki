@@ -61,7 +61,8 @@ TODO
 All tokens list stores at `card-pictures-tok.txt` -- that's tokens "database" and that's list manually edited. Each token must be linked to real token class that used in set's card (that's help to use different token images for same name):
 ![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
 ## How's to add new tokens and downloads:
-  * Open set tokens list at scryfall;
+  * Open set's tokens list at scryfall;
+![shot_200607_061727](https://user-images.githubusercontent.com/8344157/83958766-9d845180-a886-11ea-9639-26b828f90ea0.png)
   * Take first token name and search cards with `(oracle:token set:m19 oracle:token_name)` -- you can find all cards that uses that token;
 ![shot_200430_140544](https://user-images.githubusercontent.com/8344157/80698546-b3fef680-8aeb-11ea-827c-6902b4d24d40.png)
   * Search that cards source code in xmage and look at token creating code. It can use different token classes.
