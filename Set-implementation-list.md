@@ -23,6 +23,7 @@ Set Name  |  # Cards | # Missing |
 [Magic Origins](https://github.com/magefree/mage/blob/master/Mage.Sets/src/mage/sets/MagicOrigins.java) | 272 | 0 |
 [Core Set 2019](https://github.com/magefree/mage/issues/4987) | 280 | 0 |
 [Core Set 2020](https://github.com/magefree/mage/issues/5847) | 321 | 0 |
+[Core Set 2021](https://github.com/magefree/mage/issues/6608) | 274 + 118 | ? |
 
 # Expansion sets
 
