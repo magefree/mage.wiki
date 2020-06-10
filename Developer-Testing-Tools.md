@@ -52,6 +52,7 @@ battlefield:Human:Mountain:5
 battlefield:Human:Swamp:5
 battlefield:Human:Island:5
 hand:Human:Lightning Bolt:2
+library:Human:Doom Blade:2
 
 // special command, see SystemUtil for more special commands list
 [@activate opponent ability]
