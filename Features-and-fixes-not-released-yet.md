@@ -30,7 +30,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Skull Rend - fixed wrong discard and damage effects order;
 * Kaervek's Spite - fixed not working life loses effect;
 * Training Grounds - fixed rollback error;
-* Biomancer's Familiar - fixed cost reduction effect working wrongly for up to 2 mana;
+* Biomancer's Familiar - fixed cost reduction effect working wrongly for up to 2 mana (#6343);
 * Mirari - fixed that the triggering spell was not copied (#6338);
 * Alexi, Zephyr Mage - fixed wrong text;
 * Varchild's War-Riders - fixed that it allows to select controller as new token owner (#6491);
