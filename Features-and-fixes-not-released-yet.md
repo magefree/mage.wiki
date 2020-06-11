@@ -7,12 +7,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Sacred Rites - fixed that computer can discards full hand for boost;
 * Wrench Mind - fixed that computer opponent don't try to use 1 card discard option instead 2 cards;
 * Noggin Whack - fixed that it discards all revealed cards instead 2 selected;
+* Oppressive Rays - fixed that it cast card on own spells (#6426);
 
 ## Abilities fixes
 * Gains control - fixed that it can broke "can't attack effects" (goad) (#6581);
 * Gains control - fixed that it can broke "until end of turn/step effects" (#6581);
 * Gains control - fixed that it can broke cost modification effects (#6581);
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
+* Split cards - added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
+* Split cards - added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
+* Replacements effects - fixed that effects from same named cards applies at random order instead user selected (example: Palisade Giants, see #6298);
 
 
 ## Cards fixes
@@ -20,7 +24,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Kaervek's Spite - fixed not working life loses effect;
 * Training Grounds - fixed rollback error;
 * Biomancer's Familiar - fixed cost reduction effect working wrongly for up to 2 mana;
-* Mirari - fixed that the triggering spell was not copied (#6338). 
+* Mirari - fixed that the triggering spell was not copied (#6338);
+* Alexi, Zephyr Mage - fixed wrong text;
+* Varchild's War-Riders - fixed that it allows to select controller as new token owner (#6491);
+* Oath of Lim-Dul - fixed that it discard cards non simultaneously;
+
 
 ## NEW FEATURES
 ### Cubes
