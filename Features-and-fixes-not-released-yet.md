@@ -12,14 +12,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Gains control - fixed that it can broke "can't attack effects" (goad) (#6581);
 * Gains control - fixed that it can broke "until end of turn/step effects" (#6581);
 * Gains control - fixed that it can broke cost modification effects (#6581);
+* Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
 
-
-* Can't attack effects (goad) - fixed it forget original controller after creature gains control (#6581);
-* Until end of tune/step effects - fixed
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
 * Kaervek's Spite - fixed not working life loses effect;
+* Training Grounds - fixed rollback error;
+* Biomancer's Familiar - fixed cost reduction effect working wrongly for up to 2 mana;
+* Mirari - fixed that the triggering spell was not copied (#6338). 
 
 ## NEW FEATURES
 ### Cubes
