@@ -19,10 +19,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Noggin Whack - fixed that it discards all revealed cards instead 2 selected;
 * Oppressive Rays - fixed that it cast card on own spells (#6426);
 
+## Other
+
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
 * Replacements effects - fixed that effects from same named cards applies at random order instead user selected (example: Palisade Giants, see #6298);
-
+* Multistep effects (rules 608.2) - improved compatibility between applied effects in the steps (e.g. it can correct process destroyed creatures and apply next step's effect to it);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
