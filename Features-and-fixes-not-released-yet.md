@@ -1,6 +1,16 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## Split cards improves
+* Added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
+* Added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
+
+## Gains control improves
+* Now continuous effects don't forger original controller on lost control effects (#6581);
+* Fixed that it can broke "can't attack effects" (goad) (#6581);
+* Fixed that it can broke "until end of turn/step effects" (#6581);
+* Fixed that it can broke cost modification effects (#6581);
+
 ## AI fixes
 * Monomania - fixed that computer opponent keeps bad card in hand instead good;
 * Rites of Spring - fixed that computer can discards full hand for lands;
@@ -10,12 +20,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Oppressive Rays - fixed that it cast card on own spells (#6426);
 
 ## Abilities fixes
-* Gains control - fixed that it can broke "can't attack effects" (goad) (#6581);
-* Gains control - fixed that it can broke "until end of turn/step effects" (#6581);
-* Gains control - fixed that it can broke cost modification effects (#6581);
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
-* Split cards - added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
-* Split cards - added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
 * Replacements effects - fixed that effects from same named cards applies at random order instead user selected (example: Palisade Giants, see #6298);
 
 
