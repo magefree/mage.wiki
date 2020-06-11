@@ -12,7 +12,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Gains control - fixed that it can broke "can't attack effects" (goad) (#6581);
 * Gains control - fixed that it can broke "until end of turn/step effects" (#6581);
 * Gains control - fixed that it can broke cost modification effects (#6581);
-* 
+
 
 * Can't attack effects (goad) - fixed it forget original controller after creature gains control (#6581);
 * Until end of tune/step effects - fixed
