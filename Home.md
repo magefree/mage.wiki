@@ -40,10 +40,6 @@ Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for m
 ## Developer
 
 If you are interested in developing XMage, here are some useful resources:
-* [Developer Getting Started](http://github.com/magefree/mage/wiki/Developer-Getting-Started)
-* [Developer Notes](http://github.com/magefree/mage/wiki/Developer-Notes)
-* [Developer Testing Tools](http://github.com/magefree/mage/wiki/Developer-Testing-Tools)
-* [Developer HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides)
 * [List of cards that will not implemented on xmage (but you can try)](https://github.com/magefree/mage/wiki/List-of-cards-that-will-not-be-implemented-on-Xmage) or [use github to find it](https://github.com/magefree/mage/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22tracking+set%22+is%3Aopen+)
 * [Double Faced Cards](http://github.com/magefree/mage/wiki/Double-Faced-Cards)
 * [Parse spoilers web page to get card data in mtg-cards-data.txt file format](http://github.com/magefree/mage/wiki/Parse-mtgsalvation-spoiler-data)
