@@ -1,24 +1,32 @@
 ## Introduction
 
-MAGE consists of 5 main projects:
-* Mage - contains all game logic
+MAGE consists of 11 main projects:
+* Mage - contains main logic (entities)
+* Mage.Server - RMI server, maintains tables & games, sends updates to clients, and receives client events
 * Mage.Client - Swing UI, displays game state, and sends player events to the server
 * Mage.Common - elements shared between the client and the server
-* Mage.Server - RMI server, maintains tables & games, sends updates to clients, and receives client events
 * Mage.Sets - contains card sets and cards
 
-There are also currently 7 server plug-in projects:
-* Mage.Deck.Constructed - contains deck validator for simple constructed decks
-* Mage.Deck.Limited - contains deck validator for limited format decks
-* Mage.Game.TwoPlayerDuel - contains logic specific to a two player duel
-* Mage.Game.FreeForAll - contains logic specific to a multiplayer free for all duel
-* Mage.Player.AI - contains logic for a computer AI player
-* Mage.Player.AIMinimax - contains logic for a computer minimax AI player
-* Mage.Player.Human - contains logic for a human player
+* Mage.Verify - MTGJSON data verification
+* Mage.Tests - testing API
+
+* Mage.Tournament - tournament-related logic (full list below)
+* Mage.Game - game-related logic (full list below)
+
+* Mage.Deck - deck-related validators (full list below)
+* Mage.Player - player and AI-related logic (full list below)
+
+
+There are also currently many server plug-in projects:
+* Mage.Deck.{Constructed,Limited} - deck validator for decks
+* Mage.Game.{Brawl{Duel,FreeForAll},CanadianHighlanderDuel,Commander{Duel,FreeForAll},FreeForAll, FreeformCommander{Duel,FreeForAll},FreeformUnlimitedCommander,Momir{Duel,Game},Oathbreaker{Duel,FreeForAll},DreadfruitCommanderFreeForAll,TinyLeadersDuel,TwoPlayerDuel}
+* Mage.Player.{AI.{Draftbot,MA,MCTS,Minimax},Human}
+* Mage.Plugins.Counter
+* Mage.Tournament.{BoosterDraft,Constructed,Sealed}
 
 ## Requirements & Documentation
 
-The primary source of requirements and rules is the [Comprehensive Rules guide](http://www.wizards.com/magic/comprules/MagicCompRules090201.pdf).
+The primary source of requirements and rules is the [Comprehensive Rules guide](https://magic.wizards.com/en/game-info/gameplay/rules-and-formats/rules).
 
 Wherever possible, the exact meaning of the guide should be implemented. Class and property names should reflect the entities that the guide refers to. Avoid shortcuts, workarounds, and hacks because these will almost inevitably cause issues or bugs.
 
@@ -48,7 +56,7 @@ The Mage project contains all common game logic. The primary classes of interest
 * mage.abilities.AbilityImpl - contains logic common to all abilities
 * mage.abilities.effects.EffectImpl - contains logic common to all effects
 
-#### Class GameState
+#### GameState class
 
 The mage.game.GameState class holds the current game state. Game state consists a list of all players in the game, the current turn, the spell stack, exiled cards, the battlefield, continuous effects, triggered abilities, etc. A property of _mage.game.GameImpl_ called gameStates holds a list of all past game states in order. A particular game state can be bookmarked and the state of the game can be rolled back to that bookmarked state if an illegal action occurs. Bookmarked states are stored in a property of _mage.game.GameImpl_ called savedStates. savedStates is a stack of pointers into the gameStates collection.
 
