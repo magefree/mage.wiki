@@ -14,6 +14,7 @@
   * [H2 database](#h2-database)
   * [JBoss](#jboss)
 
+
 # Java
 * For client/server developing: Oracle's JAVA 8 JDK;
 * For launcher app developing: Oracle's JAVA 7 JDK;
