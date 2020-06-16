@@ -73,33 +73,3 @@ The Mage.Client project consists of two main parts: an RMI Client that sends mes
 ### Mage.Server
 
 The Mage.Server project manages clients, players, games, tables, and chat rooms.
-
-## Testing the Server
-
-The server can be run in a test mode by supplying the command line argument `-testMode=true`. Test mode disables any deck validation allowing very small decks to be loaded.
-
-When the server is running in test mode, a Quick Start button will be available on the Tables screen. This will create a two player game with a human and AI player, and load each player with a deck named test.dck located in the client root folder.
-
-Test mode also enables a Cheat call from the client. A button labeled `Cheat` can be found on the Client in each player status region. Clicking this button will load a deck called cheat.dck located in the client root folder and send it to the Cheat method. This will put every card in that deck onto the battlefield under the control of the respective player.
-
-A file called `init.txt` – located in the server config folder – can also be used to setup a particular game state. It'll be parsed and loaded when the Cheat button is used. The file has the following format:
-```
-# Format: <zone>:<nickname>:<card name>:<amount>
-#
-# zone ::= hand | battlefield | graveyard | library
-# nickname: Computer | Human | <nickname>
-#
-#
-hand:Human:Lightning Bolt:1
-battlefield:Human:Brindle Boar:2
-graveyard:Computer:Brindle Boar:1
-library:Human:Doom Blade:1
-battlefield:Human:Swamp:2
-```
-**Important!** To use cheat button you need to login with the same nickname as specified in init.txt, the computer's name should be also the same as specified there. For the example above, your nickname should be 'Human' while computer should have 'Computer'. In other words you may use any nicknames, just make sure they are the same both in the game and in init.txt.
-
-In addition, the server's logging level can be changed to display fewer – or more – messages in the console.
-
-## Debugging from your IDE
-
-In case you use Debug mode in your IDE, you may start getting Mage.Client timeouts (mostly happens in IDEA, ok in Eclipse). To manage that use -Ddebug.mage VM argument when running Mage.Client.
