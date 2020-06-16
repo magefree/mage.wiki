@@ -8,9 +8,6 @@ Content:
 * [Adding a new token (not done)](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-token)
 * [Adding token support in new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-tokens-support-in-new-set)
 * [Adding a new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-set)
-* [Testing other pull request](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#test-other-pull-request)
-* [Building your own release](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#build-your-own-release)
-
 
 # Add new card
  1. Select card to implement (example: "Anvilwrought Raptor");
