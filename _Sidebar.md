@@ -8,9 +8,9 @@
 
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
 
-[Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
-
 [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
+
+[Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
 
 [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow)
 
