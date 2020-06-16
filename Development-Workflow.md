@@ -1,3 +1,8 @@
+* [Project preparation and pull request creation](#Project-preparation-and-pull-request-creation)
+* [Testing other pull request](#test-other-pull-request)
+* [Building your own release](#build-your-own-release)
+
+
 # Project preparation and pull request creation
  1. Make your own copy of xmage repository (fork it from xmage page):
 ![shot_200121_091358](https://user-images.githubusercontent.com/8344157/72777419-00a27e00-3c2f-11ea-921d-ebde965fdcbc.png)
