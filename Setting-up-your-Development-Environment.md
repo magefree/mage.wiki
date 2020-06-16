@@ -196,7 +196,8 @@ A good starting point is to look for some simple cards that aren't implemented y
 Further reading:
   * Read [developer HOWTO guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides) for adding new sets, cards, tokens checklists.
   * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
-  * Read the [Developer Notes](Developer-Notes).  
+  * Read the [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview).
+  * Read [Setting up your Development Environment](Setting-up-your-Development-Environment).  
   * Read about how to [test](https://github.com/magefree/mage/wiki/Developer-Testing-Tools).  
   * Read about using [Code Templates](Code-Templates) to help you code cards.  
 
