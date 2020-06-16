@@ -14,7 +14,7 @@
 
 [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow)
 
-[Developer Contributing HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-Contributing-HOWTO-Guides)
+[Development HOWTO Guides](https://github.com/magefree/mage/wiki/Development-HOWTO-Guides)
 
 [Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
 
