@@ -10,7 +10,7 @@
 
 [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
 
-[Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
+[Setting Up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
 
 [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow)
 
