@@ -35,7 +35,9 @@ One of the principles that was adopted was that of not trusting the client. No p
 
 Another design goal was server modularity. The server loads several different types of plug-ins at run-time. These plug-ins control what types of games are available on the server, what types of players are allowed, and what types of decks can be used. Servers can be configured via XML configuration files without having to rebuild. Hopefully, a variety of deck types, game types, and several different levels of AI players will become available over time.
 
-## Mage project
+## Projects
+
+### Mage
 
 The Mage project contains all common game logic. The primary classes of interest are:
 * mage.game.GameImpl - entry point for a game, contains logic common to all game types
@@ -46,25 +48,25 @@ The Mage project contains all common game logic. The primary classes of interest
 * mage.abilities.AbilityImpl - contains logic common to all abilities
 * mage.abilities.effects.EffectImpl - contains logic common to all effects
 
-### Game State
+#### Class GameState
 
 The mage.game.GameState class holds the current game state. Game state consists a list of all players in the game, the current turn, the spell stack, exiled cards, the battlefield, continuous effects, triggered abilities, etc. A property of _mage.game.GameImpl_ called gameStates holds a list of all past game states in order. A particular game state can be bookmarked and the state of the game can be rolled back to that bookmarked state if an illegal action occurs. Bookmarked states are stored in a property of _mage.game.GameImpl_ called savedStates. savedStates is a stack of pointers into the gameStates collection.
 
-## Mage.Common project
+### Mage.Common
 
 Data is passed to the client using views. A view is a simplified version of the game state for the purposes of rendering. All views can be found in the mage.view package.
 
 In order to facilitate server callbacks without requiring an extra RMI connection and port, a callback method on the server is continuously called by the client. The server blocks until there is data to send back to the client, at which point a return value is supplied to the pending client call. The classes that perform this functionality are found in the mage.interfaces.callback package.
 
-## Mage.Client project
+### Mage.Client
 
 The Mage.Client project consists of two main parts: an RMI Client that sends messages/requests to the server and a Swing user interface.
 
-## Mage.Server project
+### Mage.Server
 
 The Mage.Server project manages clients, players, games, tables, and chat rooms.
 
-## Testing strategies
+## Testing the Server
 
 The server can be run in a test mode by supplying the command line argument `-testMode=true`. Test mode disables any deck validation allowing very small decks to be loaded.
 
@@ -90,6 +92,6 @@ battlefield:Human:Swamp:2
 
 In addition, the server's logging level can be changed to display fewer – or more – messages in the console.
 
-## Debugging
+## Debugging from your IDE
 
 In case you use Debug mode in your IDE, you may start getting Mage.Client timeouts (mostly happens in IDEA, ok in Eclipse). To manage that use -Ddebug.mage VM argument when running Mage.Client.
