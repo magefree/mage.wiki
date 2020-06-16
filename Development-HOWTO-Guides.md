@@ -1,5 +1,5 @@
 # Introduction
-Before proceed read [getting started guide](https://github.com/magefree/mage/wiki/Developer-Getting-Started) about tools and project structure.
+Before proceeding, please read [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview) and [Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment).
 
 Below you can found howto guides or developer's checklist. XMage have some usefull perl scripts in game's folder to generate code, build or process other dev tasks. But all actions can be done manually without perl installation.
 
