@@ -8,8 +8,8 @@
 
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
 
-[Developers getting started](https://github.com/magefree/mage/wiki/Developer-Getting-Started)
+[Development Workflow](https://github.com/magefree/mage/wiki/Developer-Getting-Started)
 
-[Developer HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides)
+[Developer Contributing HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-Contributing-HOWTO-Guides)
 
 [Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
