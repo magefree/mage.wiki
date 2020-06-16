@@ -14,4 +14,6 @@
 
 [Developer Contributing HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-Contributing-HOWTO-Guides)
 
+[Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
+
 [Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
