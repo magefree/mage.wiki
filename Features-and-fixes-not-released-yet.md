@@ -40,7 +40,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Oppressive Rays - fixed that it cast card on own spells (#6426);
 * Exile from graveyard cost - now computer can use it with more efficiency;
 
-# Images fixes
+# Images improves
 * Added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Added missing tokens (THB: Gold and Wall, WAR: Citizen, #6528);
 * Added scryfall download support for Mystery Booster set;
@@ -49,25 +49,27 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that tokens in MTGO render mode did not use a variety of images (all same named tokens uses same image);
 * Fixed wrong Wurm token image for some sets (#5604);
 
+# UI improves
+* Improved London Mulligan (cards and card's order do by one choose dialog instead two, #6520);
+* Choose spell to cast dialog - added card name for spell abilities (split, adventure, additional spell, etc, see #6549);
+* Computer opponents now named by unique names, fixed problem with graveyard windows;
+* Fixed broken rarity sorting in card grid (#6508);
+* Fixed that tokens with X doesn't show in Card Viewer (#6541);
+* Fixed wrong card type displaying order on cards (#6055);
+* Fixed wrong color order in color choice dialogs (#6630, #6628);
+
 ## Other
-* Cards: added card hints to Tezzeret, Master of Metal, Tezzeret's Simulacrum, Vraska's Conquistador and other;
-* Cards: fixed many cards with typo or wrong texts;
+* Import: added [mtgjson decks](https://mtgjson.com/downloads/all-decks/) support (#6490);
+* Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
+* Game: new companion rules for activation it once per game (#6597);
+* Game: updated ban lists;
 * Game: fixed problems with win/lose on empty draw condition (example: Laboratory Maniac, see #1681 #6553);
 * Game: fixed that commander color sources can be broken and not allows to cast cards for available mana (#6617);
 * Game: fixed world rule with range of influence (#6590, #545);
 * Game: fixed wrong timestamps of layer effects from dynamic added abilities (example: Blood Moon and Urborg, Tomb of Yawgmoth, see #6585);
-* Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
-* Game: new companion rules for activation it once per game (#6597);
-* Game: updated ban lists;
-* Import: added [mtgjson decks](https://mtgjson.com/downloads/all-decks/) support (#6490);
 * Server: improved compatibility with newest Java and OpenJDK versions (#6531);
-* UI: choose spell to cast dialog - added card name for spell abilities (split, adventure, additional spell, etc, see #6549);
-* UI: computer opponents now named by unique names, fixed problem with graveyard windows;
-* UI: fixed broken rarity sorting in card grid (#6508);
-* UI: fixed that tokens with X doesn't show in Card Viewer (#6541);
-* UI: fixed wrong card type displaying order on cards (#6055);
-* UI: fixed wrong color order in color choice dialogs (#6630, #6628);
-* UI: improved London Mulligan (cards and card's order do by one choose dialog instead two, #6520);
+* Cards: added card hints to Tezzeret, Master of Metal, Tezzeret's Simulacrum, Vraska's Conquistador and other;
+* Cards: fixed many cards with typo or wrong texts;
 
 ## Abilities fixes
 * Ability resolved X times -- added card hints (example: Ashling the Pilgrim);
