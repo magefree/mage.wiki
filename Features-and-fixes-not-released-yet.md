@@ -58,6 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Untap lands - fixed wrong dialog message (#6615);
 * Balance effects - fixed wrong calculations for sacrifice step (6595, #6593, #6532);
 * Damage target effects - fixed that some cards can't make damage after source of effect was destroyed (example: Unlicensed Disintegration, see #6614);
+* Can't attack protection - fixed that it can broke or freeze the game with goad effects (#6599, #6405, #4999, #4270);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -82,6 +83,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Tectonic Giant - fixed that it also triggers on activated abilities instead only for spells (#6397);
 * Bronzehide Lion - fixed that it use Indestructibility while on battlefield instead of end of the turn;
 * Cavern of Souls, Boseiju, Who Shelters All - fixed that it preventing counterspells even after permanent was bounced (#6634, #1219);
+* Desertion - fixed wrong replacement effect;
 
 
 ## NEW FEATURES
