@@ -59,8 +59,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Images: fixed wrong Wurm token image for some sets (#5604);
 * Images: fixed that tokens in MTGO render mode did not use a variety of images (all same named tokens uses same image);
 * Images: fixed Star Wars download from grabbag images source;
+* Images: added missing tokens (THB: Gold and Wall, WAR: Citizen, #6528);
 * Game: fixed that commander color sources can be broken and not allows to cast cards for available mana (#6617);
 * UI: computer opponents now named by unique names, fixed problem with graveyard windows;
+* Server: improved compatibility with newest Java and OpenJDK versions (#6531);
+* UI: improved London Mulligan (cards and card's order do by one choose dialog instead two, #6520);
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
@@ -119,6 +122,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Distended Mindbender - fixed the not working card selection from target players hand;
 * Shark Typhoon - fixed that Shark Tokens gets 0/0 instead CMC (#6572);
 * Crosis, the Purger - fixed wrong hand for discard;
+* Ana Battlemage - fixed that it targeting only opponents;
+* Abandon Hope - fixed that it targeting any player;
+* Cavalier of Flame - fixed wrong discard triggers;
+* Rielle, the Everwise - fixed that it doesn't triggering properly (#6530);
+* Quartzwood Crasher - fixed that it not triggering on damage (#6521, #6512);
 
 ## NEW FEATURES
 ### Cubes
