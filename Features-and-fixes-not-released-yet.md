@@ -64,6 +64,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: computer opponents now named by unique names, fixed problem with graveyard windows;
 * Server: improved compatibility with newest Java and OpenJDK versions (#6531);
 * UI: improved London Mulligan (cards and card's order do by one choose dialog instead two, #6520);
+* Import: added [mtgjson decks](https://mtgjson.com/downloads/all-decks/) support (#6490);
+* Images: added scryfall download support for Mystery Booster set;
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
@@ -84,7 +86,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Emerge ability - fixed that the creature to sacrifice had to be selected twice;
 * Discard cards by multiple players - fixed rollback error;
 * Triggered abilities with modes - fixed that player can skip mode selection (example: skip lose game with Demonic Pact, see #6524);
-* Ability resolved X times -- added card hints (example: Ashling the Pilgrim); 
+* Ability resolved X times -- added card hints (example: Ashling the Pilgrim);
+* Boost effects - fixed wrong text for zero values (-0/-1, -1/-0, etc);
+* As an additional cost to cast - fixed wrong text (reveal cost, etc);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -130,6 +134,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Rielle, the Everwise - fixed that it doesn't triggering properly (#6530, #6489);
 * Quartzwood Crasher - fixed that it not triggering on damage (#6521, #6512);
 * Angel of Serenity - fixed wrong interaction on controller/owner leaves the game (#6502);
+* Expansion // Explosion - added card hint;
+* Dead-Iron Sledge - fixed that it doesn't work properly if equipped creature is blocking (#6445);
+* Infiltration Lens - fixed that it doesn't trigger multiple times (#6444);
 
 ## NEW FEATURES
 ### Cubes
