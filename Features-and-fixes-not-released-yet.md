@@ -8,6 +8,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 
 ## Split cards improves
+* Added suspend/delay abilities support (#946, #6549);
 * Added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
 * Added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
 * Fixed that it doesn't work with dynamic added abilities like flashback (#6327, #6470, #6549);
@@ -42,6 +43,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: fixed wrong color order in color choice dialogs (#6630, #6628);
 * Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
 * Game: new companion rules for activation it once per game (#6597);
+* Game: fixed world rule with range of influence (#6590, #545);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
@@ -93,6 +95,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Marrow-Gnawer - fixed casting cost order and rules text (#6523);
 * Meddling Mage - fixed that if you naming morph creature, you cannot use its morph ability (#6569);
 * Haldan, Avid Arcanist - fixed not working mana any color effect (#6564);
+* Nacatl War-Pride - fixed wrong copied tokens (#6545);
+* Archon of Valor's Reach - fixed rollback error on copies (#6596);
+* Shifting Shadows - fixed not proper handling of gained triggered abilities (#6571).
 
 
 ## NEW FEATURES
