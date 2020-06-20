@@ -2,7 +2,7 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## New sets and cards
-* Choking Vines from Weatherlight set;
+* Choking Vines, Jangling Automaton, Coils of the Medusa from Weatherlight set;
 * Commander 2020 (C21) set (all cards);
 * Ikoria: Lair of Behemoths (IKO)  set (all cards except mutate);
 
@@ -60,6 +60,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Oath of Lim-Dul - fixed that it discard cards non simultaneously;
 * Deadeye Tracker - fixed that it able to target two different graveyards but just one gets exiled (#6472);
 * Preacher - fixed wrong interaction with tokens (#6625);
+* Muldrotha, the Gravetide - fixed that it play one per turn instead one per permanent type (#6461);
+* Memnarch - fixed that the card type changing effect did not work correctly (#6461);
+* Mairsil, the Pretender - fixed rollback error (#6632);
+* Wildwood Scourge - Fixed the missing check for "non Hydra" creatures;
+* See the Truth - fixed that it draws 3 cards all the time (#6646);
 
 
 ## NEW FEATURES
