@@ -84,6 +84,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Emerge ability - fixed that the creature to sacrifice had to be selected twice;
 * Discard cards by multiple players - fixed rollback error;
 * Triggered abilities with modes - fixed that player can skip mode selection (example: skip lose game with Demonic Pact, see #6524);
+* Ability resolved X times -- added card hints (example: Ashling the Pilgrim); 
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -126,8 +127,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Ana Battlemage - fixed that it targeting only opponents;
 * Abandon Hope - fixed that it targeting any player;
 * Cavalier of Flame - fixed wrong discard triggers;
-* Rielle, the Everwise - fixed that it doesn't triggering properly (#6530);
+* Rielle, the Everwise - fixed that it doesn't triggering properly (#6530, #6489);
 * Quartzwood Crasher - fixed that it not triggering on damage (#6521, #6512);
+* Angel of Serenity - fixed wrong interaction on controller/owner leaves the game (#6502);
 
 ## NEW FEATURES
 ### Cubes
