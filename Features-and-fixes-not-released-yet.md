@@ -10,6 +10,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Split cards improves
 * Added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
 * Added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
+* Fixed that it doesn't work with dynamic added abilities like flashback (#6327, #6470, #6549);
+* Improves playable highlights;
 
 ## Gains control improves
 * Now continuous effects don't forger original controller on lost control effects (#6581);
@@ -39,6 +41,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: fixed wrong card type displaying order on cards (#6055);
 * UI: fixed wrong color order in color choice dialogs (#6630, #6628);
 * Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
+* Game: new companion rules for activation it once per game (#6597);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
@@ -59,6 +62,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Balance effects - fixed wrong calculations for sacrifice step (6595, #6593, #6532);
 * Damage target effects - fixed that some cards can't make damage after source of effect was destroyed (example: Unlicensed Disintegration, see #6614);
 * Can't attack protection - fixed that it can broke or freeze the game with goad effects (#6599, #6405, #4999, #4270);
+* Name card abilities - fixed that it can't find split cards or fused spells with entered name (part of #6603, #6549);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -84,6 +88,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Bronzehide Lion - fixed that it use Indestructibility while on battlefield instead of end of the turn;
 * Cavern of Souls, Boseiju, Who Shelters All - fixed that it preventing counterspells even after permanent was bounced (#6634, #1219);
 * Desertion - fixed wrong replacement effect;
+* Qasali Ambusher - fixed that it can't be casted without mana cost (#6540, #6573);
+* Decoy Gambit - fixed that it applies both effects on yes and nothing on no (#6605);
+* Marrow-Gnawer - fixed casting cost order and rules text (#6523);
+* Meddling Mage - fixed that if you naming morph creature, you cannot use its morph ability (#6569);
+* Haldan, Avid Arcanist - fixed not working mana any color effect (#6564);
 
 
 ## NEW FEATURES
