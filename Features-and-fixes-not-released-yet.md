@@ -30,6 +30,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cards: added card hints to Tezzeret, Master of Metal, Tezzeret's Simulacrum, Vraska's Conquistador;
 * Cards: fixed many cards with typo or wrong texts;
 * UI: fixed broken rarity sorting in card grid (#6508);
+* Game: new commander rules for zone leaves (now it triggers as state base actions);
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
