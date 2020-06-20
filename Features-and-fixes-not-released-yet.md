@@ -1,6 +1,12 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
+## New sets and cards
+* Choking Vines from Weatherlight set;
+* Commander 2020 (C21) set (all cards);
+* Ikoria: Lair of Behemoths (IKO)  set (all cards except mutate);
+
+
 ## Split cards improves
 * Added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
 * Added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
@@ -52,7 +58,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Alexi, Zephyr Mage - fixed wrong text;
 * Varchild's War-Riders - fixed that it allows to select controller as new token owner (#6491);
 * Oath of Lim-Dul - fixed that it discard cards non simultaneously;
-* Deadeye Tracker fixed that it able to target two different graveyards but just one gets exiled (#6472);
+* Deadeye Tracker - fixed that it able to target two different graveyards but just one gets exiled (#6472);
+* Preacher - fixed wrong interaction with tokens (#6625);
 
 
 ## NEW FEATURES
