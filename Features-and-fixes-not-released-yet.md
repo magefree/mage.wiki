@@ -11,6 +11,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that it can broke "until end of turn/step effects" (#6581);
 * Fixed that it can broke cost modification effects (#6581);
 
+## Special mana abilities improves
+* Cards with Convoke, Delve, Assist and Improvise abilities calculates available mana and are visible as playable;
+* AI can play that cards and use special mana as pay (except for Assist);
+* Added MTG's rules and restrictions support for activation order of normal and special mana abilities (rule 601.2f, see #768);
+* Added hints and improved messages;
+
 ## AI fixes
 * Monomania - fixed that computer opponent keeps bad card in hand instead good;
 * Rites of Spring - fixed that computer can discards full hand for lands;
@@ -18,13 +24,20 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Wrench Mind - fixed that computer opponent don't try to use 1 card discard option instead 2 cards;
 * Noggin Whack - fixed that it discards all revealed cards instead 2 selected;
 * Oppressive Rays - fixed that it cast card on own spells (#6426);
+* Exile from graveyard cost - now computer can use it with more efficiency;
 
 ## Other
+* Cards: added card hints to Tezzeret, Master of Metal, Tezzeret's Simulacrum, Vraska's Conquistador;
+* Cards: fixed many cards with typo or wrong texts;
+* UI: fixed broken rarity sorting in card grid (#6508);
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
 * Replacements effects - fixed that effects from same named cards applies at random order instead user selected (example: Palisade Giants, see #6298);
 * Multistep effects (rules 608.2) - improved compatibility between applied effects in the steps (e.g. it can correct process destroyed creatures and apply next step's effect to it);
+* Add mana of the chosen color - added info about chosen color to ability choose dialog (#6677);
+* Madness ability - fixed that it ask about madness cast two times (#6674);
+* Devour abilities - fixed that it doesn't trigger simultaneous events after multiple permanents sacrifice (#6254, #6273);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
