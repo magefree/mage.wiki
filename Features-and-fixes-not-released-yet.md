@@ -40,6 +40,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Madness ability - fixed that it ask about madness cast two times (#6674);
 * Devour abilities - fixed that it doesn't trigger simultaneous events after multiple permanents sacrifice (#6254, #6273);
 * Target card in opponent graveyard - fixed wrong highlighting and broken choices for some cards (#6504);
+* As long as Intet remains on the battlefield - fixed that condition were reapplied as the card returned to battlefield;
+* Play card from non hand zone - fixed that additional non-mana costs such as discard or sacrifice are not required to cast spells (#6580);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
