@@ -83,6 +83,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Target card in opponent's hand - fixed that some cards can't chooses from another player's hand (example: Mind Warp, Gruesome Discovery, see #6532);
 * Emerge ability - fixed that the creature to sacrifice had to be selected twice;
 * Discard cards by multiple players - fixed rollback error;
+* Triggered abilities with modes - fixed that player can skip mode selection (example: skip lose game with Demonic Pact, see #6524);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
