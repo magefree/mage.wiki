@@ -17,6 +17,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Fixed that it doesn't work with dynamic added abilities like flashback (#6327, #6470, #6549);
 * Fixed double choose spell dialog (#5506, #6549);
 * Improves playable highlights;
+* UI: fixed wrong card names in rules text and hints (#6549);
 
 ## Gains control improves
 * Now continuous effects don't forger original controller on lost control effects (#6581);
@@ -45,6 +46,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * UI: fixed broken rarity sorting in card grid (#6508);
 * UI: fixed wrong card type displaying order on cards (#6055);
 * UI: fixed wrong color order in color choice dialogs (#6630, #6628);
+* UI: choose spell to cast dialog - added card name for spell abilities (split, adventure, additional spell, etc, see #6549);
+* UI: fixed that tokens with X doesn't show in Card Viewer (#6541);
 * Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
 * Game: new companion rules for activation it once per game (#6597);
 * Game: fixed world rule with range of influence (#6590, #545);
@@ -76,6 +79,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Name card abilities - fixed that it can't find split cards or fused spells with entered name (part of #6603, #6549);
 * Target card in opponent's hand - fixed that some cards can't chooses from another player's hand (example: Mind Warp, Gruesome Discovery, see #6532);
 * Emerge ability - fixed that the creature to sacrifice had to be selected twice;
+* Discard cards by multiple players - fixed rollback error;
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -114,6 +118,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Knollspine Dragon - removed redundant drew card info text;
 * Distended Mindbender - fixed the not working card selection from target players hand;
 * Shark Typhoon - fixed that Shark Tokens gets 0/0 instead CMC (#6572);
+* Crosis, the Purger - fixed wrong hand for discard;
 
 ## NEW FEATURES
 ### Cubes
