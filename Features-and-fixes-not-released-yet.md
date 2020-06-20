@@ -57,6 +57,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Play card from non hand zone - fixed that additional non-mana costs such as discard or sacrifice are not required to cast spells (#6580);
 * Untap lands - fixed wrong dialog message (#6615);
 * Balance effects - fixed wrong calculations for sacrifice step (6595, #6593, #6532);
+* Damage target effects - fixed that some cards can't make damage after source of effect was destroyed (example: Unlicensed Disintegration, see #6614);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
