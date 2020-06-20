@@ -37,7 +37,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cards: fixed many cards with typo or wrong texts;
 * UI: fixed broken rarity sorting in card grid (#6508);
 * UI: fixed wrong card type displaying order on cards (#6055);
-* Game: new commander rules for zone leaves (now it triggers as state base actions);
+* Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
@@ -78,6 +78,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Urborg, Tomb of Yawgmoth - fixed wrong interaction with pain cost from Horizon lands (#6142);
 * Tectonic Giant - fixed that it also triggers on activated abilities instead only for spells (#6397);
 * Bronzehide Lion - fixed that it use Indestructibility while on battlefield instead of end of the turn;
+* Cavern of Souls, Boseiju, Who Shelters All - fixed that it preventing counterspells even after permanent was bounced (#6634, #1219);
 
 
 ## NEW FEATURES
