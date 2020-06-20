@@ -44,6 +44,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
 * Game: new companion rules for activation it once per game (#6597);
 * Game: fixed world rule with range of influence (#6590, #545);
+* Game: updated ban list;
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
@@ -97,8 +98,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Haldan, Avid Arcanist - fixed not working mana any color effect (#6564);
 * Nacatl War-Pride - fixed wrong copied tokens (#6545);
 * Archon of Valor's Reach - fixed rollback error on copies (#6596);
-* Shifting Shadows - fixed not proper handling of gained triggered abilities (#6571).
-
+* Shifting Shadows - fixed not proper handling of gained triggered abilities (#6571);
+* Sakashima the Impostor - fixed that it doesn't trigger after dies (#6586);
 
 ## NEW FEATURES
 ### Cubes
