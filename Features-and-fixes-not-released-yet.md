@@ -36,7 +36,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cards: added card hints to Tezzeret, Master of Metal, Tezzeret's Simulacrum, Vraska's Conquistador;
 * Cards: fixed many cards with typo or wrong texts;
 * UI: fixed broken rarity sorting in card grid (#6508);
+* UI: fixed wrong card type displaying order on cards (#6055);
 * Game: new commander rules for zone leaves (now it triggers as state base actions);
+* Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
+* Images: fixed that some tokens uses wrong images of Elemental (#5834);
+* Images: fixed wrong Wurm token image for some sets (#5604);
+* Images: fixed that tokens in MTGO render mode did not use a variety of images (all same named tokens uses same image);
+* Game: fixed that commander color sources can be broken and not allows to cast cards for available mana (#6617);
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
@@ -48,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Target card in opponent graveyard - fixed wrong highlighting and broken choices for some cards (#6504);
 * As long as Intet remains on the battlefield - fixed that condition were reapplied as the card returned to battlefield;
 * Play card from non hand zone - fixed that additional non-mana costs such as discard or sacrifice are not required to cast spells (#6580);
+* Untap lands - fixed wrong dialog message (#6615);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -65,6 +72,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Mairsil, the Pretender - fixed rollback error (#6632);
 * Wildwood Scourge - Fixed the missing check for "non Hydra" creatures;
 * See the Truth - fixed that it draws 3 cards all the time (#6646);
+* Grip of Chaos - fixed a problem of handling the target not correctly (#6344);
+* Icon of Ancestry - fixed some problems with card like no draw (#6333, #6509);
+* Starfield of Nyx - fixed that it affect opponent creatures (#6638);
+* Urborg, Tomb of Yawgmoth - fixed wrong interaction with pain cost from Horizon lands (#6142);
+* Tectonic Giant - fixed that it also triggers on activated abilities instead only for spells (#6397);
+* Bronzehide Lion - fixed that it use Indestructibility while on battlefield instead of end of the turn;
 
 
 ## NEW FEATURES
