@@ -37,6 +37,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cards: fixed many cards with typo or wrong texts;
 * UI: fixed broken rarity sorting in card grid (#6508);
 * UI: fixed wrong card type displaying order on cards (#6055);
+* UI: fixed wrong color order in color choice dialogs (#6630, #6628);
 * Game: new commander rules for zone leaves (now it triggers as state base actions, #6620);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
@@ -55,6 +56,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * As long as Intet remains on the battlefield - fixed that condition were reapplied as the card returned to battlefield;
 * Play card from non hand zone - fixed that additional non-mana costs such as discard or sacrifice are not required to cast spells (#6580);
 * Untap lands - fixed wrong dialog message (#6615);
+* Balance effects - fixed wrong calculations for sacrifice step (6595, #6593, #6532);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
