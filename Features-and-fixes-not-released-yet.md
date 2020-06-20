@@ -39,6 +39,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Add mana of the chosen color - added info about chosen color to ability choose dialog (#6677);
 * Madness ability - fixed that it ask about madness cast two times (#6674);
 * Devour abilities - fixed that it doesn't trigger simultaneous events after multiple permanents sacrifice (#6254, #6273);
+* Target card in opponent graveyard - fixed wrong highlighting and broken choices for some cards (#6504);
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -49,6 +50,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Alexi, Zephyr Mage - fixed wrong text;
 * Varchild's War-Riders - fixed that it allows to select controller as new token owner (#6491);
 * Oath of Lim-Dul - fixed that it discard cards non simultaneously;
+* Deadeye Tracker fixed that it able to target two different graveyards but just one gets exiled (#6472);
 
 
 ## NEW FEATURES
