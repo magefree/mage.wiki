@@ -6,12 +6,16 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Commander 2020 (C21) set (all cards);
 * Ikoria: Lair of Behemoths (IKO)  set (all cards except mutate);
 
+## New game modes
+* MTGO Vintage Cube (April 2020, #6575);
 
 ## Split cards improves
+* Added plays from non hand zone support for fused spells;
 * Added suspend/delay abilities support (#946, #6549);
 * Added spliced effects support for fused spells, no more double splice pays (#6493, #6549);
 * Added cost modification effects support for fused spells (#227, #2242, #6603, #6549);
 * Fixed that it doesn't work with dynamic added abilities like flashback (#6327, #6470, #6549);
+* Fixed double choose spell dialog (#5506, #6549);
 * Improves playable highlights;
 
 ## Gains control improves
@@ -46,11 +50,14 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed world rule with range of influence (#6590, #545);
 * Game: updated ban list;
 * Game: fixed wrong timestamps of layer effects from dynamic added abilities (example: Blood Moon and Urborg, Tomb of Yawgmoth, see #6585);
+* Game: fixed problems with win/lose on empty draw condition (example: Laboratory Maniac, see #1681 #6553);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
 * Images: fixed that tokens in MTGO render mode did not use a variety of images (all same named tokens uses same image);
+* Images: fixed Star Wars download from grabbag images source;
 * Game: fixed that commander color sources can be broken and not allows to cast cards for available mana (#6617);
+* UI: computer opponents now named by unique names, fixed problem with graveyard windows;
 
 ## Abilities fixes
 * Cost reduction effects - fixed that [some cards](https://github.com/magefree/mage/commit/0a6b693691f7b24d5b3466e238f65906afa37c38) with cost reduction ability don't visible as playable;
@@ -67,6 +74,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Damage target effects - fixed that some cards can't make damage after source of effect was destroyed (example: Unlicensed Disintegration, see #6614);
 * Can't attack protection - fixed that it can broke or freeze the game with goad effects (#6599, #6405, #4999, #4270);
 * Name card abilities - fixed that it can't find split cards or fused spells with entered name (part of #6603, #6549);
+* Target card in opponent's hand - fixed that some cards can't chooses from another player's hand (example: Mind Warp, Gruesome Discovery, see #6532);
+* Emerge ability - fixed that the creature to sacrifice had to be selected twice;
 
 ## Cards fixes
 * Skull Rend - fixed wrong discard and damage effects order;
@@ -102,6 +111,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Shifting Shadows - fixed not proper handling of gained triggered abilities (#6571);
 * Sakashima the Impostor - fixed that it doesn't trigger after dies (#6586);
 * Bazaar Trademage - fixed that it use replacement effect instead trigger (#6582);
+* Knollspine Dragon - removed redundant drew card info text;
+* Distended Mindbender - fixed the not working card selection from target players hand;
+* Shark Typhoon - fixed that Shark Tokens gets 0/0 instead CMC (#6572);
 
 ## NEW FEATURES
 ### Cubes
