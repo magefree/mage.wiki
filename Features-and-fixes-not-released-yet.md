@@ -107,6 +107,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Cavern of Souls, Boseiju, Who Shelters All - fixed that it preventing counterspells even after permanent was bounced (#6634, #1219);
 * Crosis, the Purger - fixed wrong hand for discard;
 * Dead-Iron Sledge - fixed that it doesn't work properly if equipped creature is blocking (#6445);
+* Dead Reckoning - fixed that it make combat damage instead non-combat;
 * Deadeye Tracker - fixed that it able to target two different graveyards but just one gets exiled (#6472);
 * Decoy Gambit - fixed that it applies both effects on yes and nothing on no (#6605);
 * Desertion - fixed wrong replacement effect;
