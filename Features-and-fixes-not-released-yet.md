@@ -45,6 +45,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: new companion rules for activation it once per game (#6597);
 * Game: fixed world rule with range of influence (#6590, #545);
 * Game: updated ban list;
+* Game: fixed wrong timestamps of layer effects from dynamic added abilities (example: Blood Moon and Urborg, Tomb of Yawgmoth, see #6585);
 * Images: added embalm ability tokens and missed Insect token from Amonkhet (see #3201);
 * Images: fixed that some tokens uses wrong images of Elemental (#5834);
 * Images: fixed wrong Wurm token image for some sets (#5604);
@@ -100,6 +101,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Archon of Valor's Reach - fixed rollback error on copies (#6596);
 * Shifting Shadows - fixed not proper handling of gained triggered abilities (#6571);
 * Sakashima the Impostor - fixed that it doesn't trigger after dies (#6586);
+* Bazaar Trademage - fixed that it use replacement effect instead trigger (#6582);
 
 ## NEW FEATURES
 ### Cubes
