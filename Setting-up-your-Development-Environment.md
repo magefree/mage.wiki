@@ -20,7 +20,7 @@
 * For launcher app developing: Oracle's JAVA 7 JDK;
 
 # IDE
-We recommend using IntelliJ for coding and NetBeans for GUI developing. You can still use another IDE tools or editors too. Most xmage's developers uses IntelliJ.
+We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA.
 
 Instructions for:
  * [Netbeans](#netbeans) (preferred IDE for GUI design);
@@ -30,28 +30,31 @@ Instructions for:
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
-1. Install [NetBeans](http://netbeans.org/). We recommend installing at least version 7.2 because it has Git support by default. Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
+1. Install [NetBeans](http://netbeans.org/). Use NetBeans 8. More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
 It's a good idea to raise the java memory netbeans may use by editing the netbeans.conf file in the netbeans "etc" subdirectory. There is a line starting with "netbeans_default_options=". You can set the java memory used by adding/changing the following parameters (raise the values if you have more memory available).
 `-J-Xms756m -J-Xmx756m`
-2. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
- * this is the URL for the repository: `https://github.com/magefree/mage.git/`
- * select the master branch
- * set the repository path to one that does NOT contain spaces (i.e. use c:\MyRepo instead of c:\My Repo). Maven has issues with spaces in your java installation and sometimes repository path.
-3. Now you can use _File -> Open Project_ and point to the location where you downloaded XMage to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the XMage projects should be opened and shown in the "Projects" view.
-4. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on Windows and Linux systems it's necessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
+2. Change NetBeans code format settings for more compatibility with XMage's code style (IntelliJ IDEA style is default):
+  * editor -> formating -> java -> comments -> javadoc -> enabled align parameter and enabled align return;
+  * editor -> formating -> java -> alignment -> multiline alignment -> enabled method parameters.
+3. Start NetBeans and clone the code repository from there: _Team -> Git -> Clone_.
+  * this is the URL for the repository: `https://github.com/magefree/mage.git/`
+  * select the master branch
+  * set the repository path to one that does NOT contain spaces (i.e. use c:\MyRepo instead of c:\My Repo). Maven has issues with spaces in your java installation and sometimes repository path.
+4. Now you can use _File -> Open Project_ and point to the location where you downloaded XMage to open the project. Open the "Mage Root" project and activate the checkbox "Open Required Projects". Now all the XMage projects should be opened and shown in the "Projects" view.
+5. Build the complete project (with dependencies) by selecting the "Mage Root" project and choosing "Build with Dependencies" from the context menu. (At least on Windows and Linux systems it's necessary to deactivate the "Compile On Save" option in the project Properties -> Build -> Compile panel for the "Mage Client", "Mage Server" and "Mage Tests" project to successfully build the project). 
 Don't worry if the test project brings up some failures. That often happens if we've created some test cases for existing bugs and the bugs aren't fixed yet. If all builds before the Test project you're already fine to run the server and the client.
-* _If you use the Java 64-bit version you can get a "BUILD FAILURE" by compiling the "Mage Sets" project. Then the Maven child process that compiles the project needs more memory to compile this project. You can raise the used memory for this task in the project properties. Open the Project properties of "Mage Sets" and select the "Actions". Select the action "Build project" and add the String "Env.MAVEN_OPTS=-Xms2048m -Xmx2048m" to the "Set Properties" field. You can also assign more memory to speed it up more. Try to build the project again._
+  * _If you use the Java 64-bit version you can get a "BUILD FAILURE" by compiling the "Mage Sets" project. Then the Maven child process that compiles the project needs more memory to compile this project. You can raise the used memory for this task in the project properties. Open the Project properties of "Mage Sets" and select the "Actions". Select the action "Build project" and add the String "Env.MAVEN_OPTS=-Xms2048m -Xmx2048m" to the "Set Properties" field. You can also assign more memory to speed it up more. Try to build the project again._
 (thanks to [Set MAVEN_OPTS within Netbeans](http://stackoverflow.com/questions/17348882/netbeans-7-3-how-to-set-maven-opts-e-g-maxpermsize)).
 _If you are running IntelliJ, increase the "Build process heap size" setting under Build, Execution, Deployment -> Compiler._
-5. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
+6. Run "Mage Server" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.server.Main"). 
 Maybe you need to set some options for the virtual machine in the `Run` section of the project properties to avoid **out of memory exceptions**.  
 e.g. `-Xss16m -Xms512m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none`    
 Since Java 8 the MaxPermSize is no longer needed because the memory handling in Java 8 was changed.
-6. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
+7. Run "Mage Client" project by selecting the project and selecting "Run" from the context menu (Main Class to select: "mage.client.MageFrame"). Connect to the local XMage server you started and check if all works as intended.
 It can be useful to set some VM Options in the Run tab of the project properties.   
 `-Xverify:none -client -Xss2m -Xms512m -Xmx512m -XX:+PerfBypassFileSystemCheck`  
 This speeds up the application start and assigns the available memory for the JVM.
-7. That's it. Now you can improve XMage and send us your code additions.
+8. That's it. Now you can improve XMage and send us your code additions.
 
 ### Notes
 Even though Netbeans has native support for both Maven and Git, it’s still useful to have them installed external to the IDE too.
