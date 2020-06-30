@@ -74,9 +74,12 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
-1. Install [NetBeans](http://netbeans.org/). Use **NetBeans 8**. More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
-It's a good idea to raise the java memory netbeans may use by editing the netbeans.conf file in the netbeans "etc" subdirectory. There is a line starting with "netbeans_default_options=". You can set the java memory used by adding/changing the following parameters (raise the values if you have more memory available).
-`-J-Xms756m -J-Xmx756m`
+1. Install [NetBeans](http://netbeans.org/). Use **NetBeans 8**. More recent versions can be broken with xmage (e.g. can't open some dialogs for edition).
+  * Install newest [maven](https://maven.apache.org/) version and change IDE settings to use it instead bundled maven version (if you don't change then you will get https 501 error on project build):
+    * Tools -> Options -> Java -> Maven -> Maven Home
+  * Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
+  * It's a good idea to raise the java memory netbeans may use by editing the netbeans.conf file in the netbeans "etc" subdirectory. There is a line starting with "netbeans_default_options=". You can set the java memory used by adding/changing the following parameters (raise the values if you have more memory available). 
+  * `-J-Xms756m -J-Xmx756m`
 2. Change NetBeans code format settings for more compatibility with XMage's code style (IntelliJ IDEA style is default):
   * editor -> formating -> java -> comments -> javadoc -> enabled align parameter and enabled align return;
   * editor -> formating -> java -> alignment -> multiline alignment -> enabled method parameters.
