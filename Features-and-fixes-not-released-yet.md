@@ -10,9 +10,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: added July 2020 Vintage Cube;
 * Images: fixed wrong images for some tokens (Angel, Beast, Bird, Cat, etc);
 * AI: fixed that computer can cancel "target player or planeswalker" spells on bad effects (can't choose himself);
+* AI: fixed that AI and other players can play cards without additional cost in some use cases (#6760);
 
 ## Abilities fixes
 * Monstrous - added card hint (#6765);
+* Goaded - fixed that creatures can illegally attacking planeswalker controlled by another player (#6781);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
