@@ -1,9 +1,10 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## New cards
-* 
-* 4 new cards from Weatherlight (Circling Vultures, Liege of the Hollows, Sawtooth Ogre, Thran Tome);
+## New sets and cards
+* All cards from Core Set 2021 (M21) set;
+* All cards from Jumpstart (JMP) set;
+* 4 new cards from Weatherlight (WTH) set (Circling Vultures, Liege of the Hollows, Sawtooth Ogre, Thran Tome);
 
 ## Abilities fixes
 
