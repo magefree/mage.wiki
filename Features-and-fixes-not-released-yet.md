@@ -11,10 +11,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Images: fixed wrong images for some tokens (Angel, Beast, Bird, Cat, etc);
 * AI: fixed that computer can cancel "target player or planeswalker" spells on bad effects (can't choose himself);
 * AI: fixed that AI and other players can play cards without additional cost in some use cases (#6760);
+* AI: fixed that it can't play cards affected by cost modification without full mana available (#6698);
 
 ## Abilities fixes
+* Cost modification - fixed that affected cards can't be played without full mana available (#6698);
+* Modal abilities - fixed that target choices and resolves goes in user selected order instead card printed order (#6771);
 * Monstrous - added card hint (#6765);
 * Goaded - fixed that creatures can illegally attacking planeswalker controlled by another player (#6781);
+* Offering - fixed that cost reduction doesn't work from command zone (#4909);
+* Amplify - fixed that it allows reveal itself when put onto battlefield from hand (#6776);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -26,6 +31,13 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Chevill, Bane of Monsters - fixed that it not triggering off of planeswalkers dying;
 * Cryptic Trilobite - fixed that it unable to activate Cascading Cataracts (#6788);
 * Black Mana Battery and other Battery cards - fixed that it adds Storage counters instead Charge (#6787);
+* Oriss, Samite Guardian - fixed that the attack restriction effect did not work (#6784);
+* Canopy Stalker - fixed must be blocked ability (#6783);
+* Bolas's Citadel - fixed that opponent can use Bolas's play ability for own cards (#6741);
+* Chrome Mox, Mox Amber - fixed wrong cost modification effects (#6698);
+* Release to the Wind - fixed that it doesn't let you cast the cards it exiles (#6758);
+* Kestia, the Cultivator - fixed bestow from the Command Zone doesn't attach her to the creature you target (#6763);
+* Extinction Event - fix broken ability;
 
 
 ## NEW FEATURES
