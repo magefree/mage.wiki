@@ -6,12 +6,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 * All cards from Jumpstart (JMP) set;
 * 4 new cards from Weatherlight (WTH) set (Circling Vultures, Liege of the Hollows, Sawtooth Ogre, Thran Tome);
 
+## New game modes
+* Tournament: Jumpstart Elimination;
+* Tournament: Jumpstart Swiss;
+* Cube: July 2020 Vintage Cube;
+
 ## Other
-* Game: added July 2020 Vintage Cube;
 * Images: fixed wrong images for some tokens (Angel, Beast, Bird, Cat, etc);
 * AI: fixed that computer can cancel "target player or planeswalker" spells on bad effects (can't choose himself);
 * AI: fixed that AI and other players can play cards without additional cost in some use cases (#6760);
 * AI: fixed that it can't play cards affected by cost modification without full mana available (#6698);
+* AI: fixed that computer can't play some cards correctly (Ad Nauseam, Crazed Firecat, Fiery Gambit);
+* Game: fixed game freeze on mulligan phase and disconnected player;
 
 ## Abilities fixes
 * Cost modification - fixed that affected cards can't be played without full mana available (#6698);
@@ -20,6 +26,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Goaded - fixed that creatures can illegally attacking planeswalker controlled by another player (#6781);
 * Offering - fixed that cost reduction doesn't work from command zone (#4909);
 * Amplify - fixed that it allows reveal itself when put onto battlefield from hand (#6776);
+* Special actions - fixed that it can be prevented by effects, fixed Companion rollback error (#6753, #6747);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -37,7 +44,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Chrome Mox, Mox Amber - fixed wrong cost modification effects (#6698);
 * Release to the Wind - fixed that it doesn't let you cast the cards it exiles (#6758);
 * Kestia, the Cultivator - fixed bestow from the Command Zone doesn't attach her to the creature you target (#6763);
-* Extinction Event - fix broken ability;
+* Extinction Event - fixed broken ability;
+* Mnemonic Betrayal - fixed that it allow lands to be played from the Exile Zone;
+* Chainer, Nightmare Adept - now will gain haste when it enters the battlefield;
+* Silver Wyvern - fixed rollback error (#6768);
+* Glacial Crevasses - fixed that does not prevent Torbran, Thane of Red Fell damage (#6740);
+* Kaheera, the Orphanguard - fixed the check for subtypes (changeling not working);
 
 
 ## NEW FEATURES
