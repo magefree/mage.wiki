@@ -50,6 +50,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Silver Wyvern - fixed rollback error (#6768);
 * Glacial Crevasses - fixed that does not prevent Torbran, Thane of Red Fell damage (#6740);
 * Kaheera, the Orphanguard - fixed the check for subtypes (changeling not working);
+* Liege of the Hollows - fixed that Squirrels aren't created at the same time (#6751);
+* Invigorate - fixed that ut can be casted from the graveyard (#6739);
 
 
 ## NEW FEATURES
