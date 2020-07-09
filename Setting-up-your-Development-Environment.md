@@ -20,7 +20,8 @@
 * For launcher app developing: Oracle's JAVA 7 JDK;
 
 # IDE
-We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA.
+We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
+* `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
 Instructions for:
  * [IntelliJ IDEA](#IntelliJ-IDEA) (preferred IDE for code edition);
@@ -195,7 +196,8 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 11. Now you can run client and server apps.
 
 # Code style and formatting
-Main code format style and import organization is IntelliJ IDEA (default settings). Use it by <CTRL+O>, <CTRL+L> in IntelliJ IDE. If you use NetBeans then need to change some code format settings for more compatibility (see [Netbeans section](#netbeans)). Also you must use Unix and macOS line peratator (\n) instead windows style (git must convert all lines automaticity, so no needs to change settings -- [more info](https://stackoverflow.com/a/35503242/1276632)).
+Main code format style and import organization is IntelliJ IDEA (default settings). Use it by <CTRL+O>, <CTRL+L> in IntelliJ IDE. If you use NetBeans then need to change some code format settings for more compatibility (see [Netbeans section](#netbeans)). If you use Windows then you must enable git to auto convert line endings to unix style by command:
+* `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
 # Where to go from here
 A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
