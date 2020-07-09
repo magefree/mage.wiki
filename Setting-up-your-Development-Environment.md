@@ -227,6 +227,9 @@ For example, you can use the following command:
 ## Git
 This is the versioning tool we're using. You can get it from [here](http://git-scm.com/). If you aren't familiar with it, here is a quick rundown.
 
+If you use Windows then you must enable git to auto convert line endings to unix style by command:
+* `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
+
 When cloning the repository you'll have a branch located on your PC. The commits you make will be on your local branch. If you want to send your changes to the server you have the following commands:  
 `fetch` <- it gets the latest changes, usually from the master branch (they aren't applied yet)  
 `merge <branch>` <- it merges the changes you've got using fetch within your local branch  
