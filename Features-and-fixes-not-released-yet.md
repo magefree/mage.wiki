@@ -20,6 +20,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed game freeze on mulligan phase and disconnected player;
 * GUI: improved game logs, now they must shown target hints for selected targets (if it have that hints);
 * GUI: added a button on the deck editor to change your cards to the oldest versions (#6522);
+* Game: fixed that creatures can get +1/+1 when user cancel the cast of a spell (#6618);
 
 ## Abilities fixes
 * Cost modification - fixed that affected cards can't be played without full mana available (#6698);
