@@ -36,6 +36,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Card types in graveyard - fixed wrong card type count in some cases with copies (example: Delirium, see #6704);
 * Copy face down permanent - fixed that cloning a face-down permanent doesn't produce a plain 2/2 creature (#3582);
 * Enters under control of opponent - fixed that permanents can be kept even after controller left the game (example: Captive Audience, see #5593);
+* Exile and return to battlefield - fixed that some cards can return commander from command zone but they shouldn't (example: Cloudshift, Conjurer's Closet, see #5151, #5278);
 * Goaded - fixed that creatures can illegally attacking planeswalker controlled by another player (#6781);
 * Monstrous - added card hint (#6765);
 * Morph ability - fixed that card with morph ability marked as playable all the time (#6680);
