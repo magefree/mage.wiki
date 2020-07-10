@@ -21,6 +21,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * GUI: improved game logs, now they must shown target hints for selected targets (if it have that hints);
 * GUI: added a button on the deck editor to change your cards to the oldest versions (#6522);
 * Game: fixed that creatures can get +1/+1 when user cancel the cast of a spell (#6618);
+* Game: fixed that in Oathbreaker format signature spell didn't return to command zone in some cases (#6695);
+* Game: fixed that in Oathbreaker format game freezes on start up (#6695);
 
 ## Abilities fixes
 * Cost modification - fixed that affected cards can't be played without full mana available (#6698);
@@ -38,6 +40,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Put face up ability (Morph) - fixed double text (#6663);
 * Search library and/or graveyard and put in hand - fixed that it shuffle library before card move;
 * Void effect - improved GUI dialog to enter numbers instead select (#6673, #6716);
+* Card types in graveyard - fixed wrong card type count in some cases with copies (example: Delirium, see #6704);
+* Morph ability - fixed that card with morph ability marked as playable all the time (#6680);
+* Special mana payments like convoke/delve - fixed that it can't be used to cast card from command zone (example: Tasigur, the Golden Fang, see #6680);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -70,6 +75,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Chainer, Nightmare Adept - fixed that trigger ability doesn't work in commander (#6578);
 * Elspeth, Undaunted Hero - fixed wrong text;
 * Agyrem Plane - fixed that the effect was not applied to creatures of all players (#6486);
+* Arcane Artisan - fixed that the tokens were not exiled but destroyed (#6710);
 
 
 ## NEW FEATURES
