@@ -25,6 +25,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * GUI: improved game logs, now they must shown target hints for selected targets (if it have that hints);
 * GUI: increased default window size for pick choice dialog, window size can be changeable by the user;
 * GUI: added a button on the deck editor to change your cards to the oldest versions (#6522);
+* GUI: fixed auto-generated names for AI in new tournament dialog;
 
 ## Abilities fixes
 * Cost modification - fixed that affected cards can't be played without full mana available (#6698);
