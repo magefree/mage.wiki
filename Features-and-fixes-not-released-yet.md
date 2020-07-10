@@ -43,6 +43,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Card types in graveyard - fixed wrong card type count in some cases with copies (example: Delirium, see #6704);
 * Morph ability - fixed that card with morph ability marked as playable all the time (#6680);
 * Special mana payments like convoke/delve - fixed that it can't be used to cast card from command zone (example: Tasigur, the Golden Fang, see #6680);
+* Blocks or becomes blocked - fixed that some cards triggers only for creatures (example: Brushwagg, see #6660);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -76,6 +77,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Elspeth, Undaunted Hero - fixed wrong text;
 * Agyrem Plane - fixed that the effect was not applied to creatures of all players (#6486);
 * Arcane Artisan - fixed that the tokens were not exiled but destroyed (#6710);
+* Rise // Fall - fixed that it incorrectly discards land cards (#6699);
 
 
 ## NEW FEATURES
