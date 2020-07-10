@@ -18,6 +18,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * AI: fixed that it can't play cards affected by cost modification without full mana available (#6698);
 * AI: fixed that computer can't play some cards correctly (Ad Nauseam, Crazed Firecat, Fiery Gambit);
 * Game: fixed game freeze on mulligan phase and disconnected player;
+* GUI: improved game logs, now they must shown target hints for selected targets (if it have that hints);
+* GUI: added a button on the deck editor to change your cards to the oldest versions (#6522);
 
 ## Abilities fixes
 * Cost modification - fixed that affected cards can't be played without full mana available (#6698);
@@ -32,6 +34,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Enters under control of opponent - fixed that permanents can be kept even after controller left the game (example: Captive Audience, see #5593);
 * Card hints - added hints to Avatar of Might, Avatar of Will, Avatar of Woe, Dusk Feaster, Rekindled Flame;
 * Copy face down permanent - fixed that cloning a face-down permanent doesn't produce a plain 2/2 creature (#3582);
+* Put face up ability (Morph) - fixed double text (#6663);
+* Search library and/or graveyard and put in hand - fixed that it shuffle library before card move;
+* Void effect - improved GUI dialog to enter numbers instead select (#6673, #6716);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -58,6 +63,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Liege of the Hollows - fixed that Squirrels aren't created at the same time (#6751);
 * Invigorate - fixed that ut can be casted from the graveyard (#6739);
 * Grasping Giant - fixed not working effect (#6732);
+* Inniaz, the Gale Force - fixed wrong text;
+* Mycosynth Lattice - added card hint for the use of floating mana (#1544);
+* Benthic Explorers' - fixed that ability is not being treated as a mana ability (#6714);
+* Chainer, Nightmare Adept - fixed that trigger ability doesn't work in commander (#6578);
+* Elspeth, Undaunted Hero - fixed wrong text;
+* Agyrem Plane - fixed that the effect was not applied to creatures of all players (#6486);
 
 
 ## NEW FEATURES
