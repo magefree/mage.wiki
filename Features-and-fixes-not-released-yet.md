@@ -21,6 +21,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed that in Oathbreaker format game freezes on start up (#6695);
 * Game: fixed game freeze on mulligan phase and disconnected player;
 * Game: fixed that creatures can get +1/+1 when user cancel the cast of a spell (#6618);
+* Game: fixed that launcher script for unix system can be broken in some systems (line ending problem, see #6812);
 * GUI: improved game logs, now they must shown target hints for selected targets (if it have that hints);
 * GUI: increased default window size for pick choice dialog, window size can be changeable by the user;
 * GUI: added a button on the deck editor to change your cards to the oldest versions (#6522);
@@ -67,6 +68,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Extinction Event - fixed broken ability;
 * Glacial Crevasses - fixed that does not prevent Torbran, Thane of Red Fell damage (#6740);
 * Grasping Giant - fixed not working effect (#6732);
+* Ice Cauldron - fixed rollback error on cast (#6815); 
 * Inniaz, the Gale Force - fixed wrong text;
 * Invigorate - fixed that ut can be casted from the graveyard (#6739);
 * Kaheera, the Orphanguard - fixed the check for subtypes (changeling not working);
@@ -74,6 +76,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Liege of the Hollows - fixed that Squirrels aren't created at the same time (#6751);
 * Lurrus of the Dream-Den - fixed that it can't cast permanent from graveyard (#6682);
 * Mnemonic Betrayal - fixed that it allow lands to be played from the Exile Zone;
+* Mudbutton Clanger - fixed that it get counter instead boost (#6810);
 * Mycosynth Lattice - added card hint for the use of floating mana (#1544);
 * Oriss, Samite Guardian - fixed that the attack restriction effect did not work (#6784);
 * Release to the Wind - fixed that it doesn't let you cast the cards it exiles (#6758);
