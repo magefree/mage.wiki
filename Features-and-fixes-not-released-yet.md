@@ -27,6 +27,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Offering - fixed that cost reduction doesn't work from command zone (#4909);
 * Amplify - fixed that it allows reveal itself when put onto battlefield from hand (#6776);
 * Special actions - fixed that it can be prevented by effects, fixed Companion rollback error (#6753, #6747);
+* Artifact you control effects - added card hints;
+* This spell costs less to cast - added card hints for some cards;
+* Enters under control of opponent - fixed that permanents can be kept even after controller left the game (example: Captive Audience, see #5593);
+* Card hints - added hints to Avatar of Might, Avatar of Will, Avatar of Woe, Dusk Feaster, Rekindled Flame;
+* Copy face down permanent - fixed that cloning a face-down permanent doesn't produce a plain 2/2 creature (#3582);
 
 ## Cards fixes
 * Thousand-Year Storm - fixed that it copying spells incorrectly in rare cases (#6645);
@@ -52,6 +57,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Kaheera, the Orphanguard - fixed the check for subtypes (changeling not working);
 * Liege of the Hollows - fixed that Squirrels aren't created at the same time (#6751);
 * Invigorate - fixed that ut can be casted from the graveyard (#6739);
+* Grasping Giant - fixed not working effect (#6732);
 
 
 ## NEW FEATURES
