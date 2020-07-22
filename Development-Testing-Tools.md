@@ -98,3 +98,10 @@ If you make changes to the Mage core, we recommended you run these tests to see 
 It's also recommended that you create new tests for any errors not yet covered by existing tests. If you've created a new test that points out an error, running this test is an easy way to check if a change you made fixes it. This test also helps make other developers aware if changes they make cause this type of error again.
 
 In case you use Debug mode in your IDE, you may start getting Mage.Client timeouts (mostly happens in IDEA, ok in Eclipse). To manage that use -Ddebug.mage VM argument when running Mage.Client.
+
+## Unit tests from command line
+You must build full project first (one time only):
+* Open root folder and run `mvn clean install -DskipTests`
+
+After that you can run single or multiple tests by commands like:
+* `mvn test -Dtest=EquipAbilityTest#testEquipShroud`
