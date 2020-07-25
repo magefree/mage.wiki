@@ -104,4 +104,5 @@ You must build full project first (one time only):
 * Open root folder and run `mvn clean install -DskipTests`
 
 After that you can run single or multiple tests by commands like:
+* `mvn compile`
 * `mvn test -Dtest=EquipAbilityTest#testEquipShroud`
