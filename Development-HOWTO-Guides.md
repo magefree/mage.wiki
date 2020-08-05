@@ -32,7 +32,7 @@ Content:
     * If your card have different images then add new line for each image but with different card numbers like "123a", "123b", "123c";
 8. All done, now time to test:
     * Restart test server and client from your source in test mode (see [testing strategy info](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
-    * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database;
+    * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database or you could just check the box "Force update of card database" in the client application on its startup screen;
     * Make sure your card work fine and have same text as it have on paper (hint: if card's have wrong or missing text then ability settings was incorrect -- try to fix it first);
     * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
     * Try to download card image (use xmage download images window for card's set);
