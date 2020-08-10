@@ -103,6 +103,8 @@ In case you use Debug mode in your IDE, you may start getting Mage.Client timeou
 You must build full project first (one time only):
 * Open root folder and run `mvn clean install -DskipTests`
 
-After that you can run single or multiple tests by commands like:
-* `mvn compile`
-* `mvn test -Dtest=EquipAbilityTest#testEquipShroud`
+You must run all tests to create missing database files (one time only):
+* Open root folder and run `mvn test`
+
+After that you can edit code and run single or multiple tests by commands like:
+* `mvn install test -DfailIfNoTests=false -Dtest=EquipAbilityTest#testEquipShroud`
