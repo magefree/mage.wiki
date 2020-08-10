@@ -104,7 +104,7 @@ You must build full project first (one time only):
 * Open root folder and run `mvn clean install -DskipTests`
 
 You must run all tests to create missing database files (one time only):
-* Open root folder and run `mvn test`
+* Open root folder and run `mvn install`
 
 After that you can edit code and run single or multiple tests by commands like:
 * `mvn install test -DfailIfNoTests=false -Dtest=EquipAbilityTest#testEquipShroud`
