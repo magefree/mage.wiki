@@ -53,6 +53,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * GUI: improved deck editor for small screens (fixed missing horizontal scrollbar, fixed overlapped card hint, see #6881, #6854);
 * GUI: improved deck editor for small screens (fixed panel sizes and scrolls, see #6881);
 * GUI: fixed that deck editor doesn't restore settings after games (cards list hides after draft/sideboarding, see #4350);
+* GUI: fixed auto-generated names for AI in new tournament dialog;
 * Game: fixed that Signature spell in Oathbreaker game mode did not return to command zone if exiled (#6870);
 * Game: fixed that Commander movement did not always work correctly after rollback (#6866);
 * Game: fixed empty text in some choose dialogs (example: Sorcerous Spyglass, see #6841);
@@ -130,6 +131,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Memory Lapse - fixed wrong work with copies (#6823);
 * Crystalline Resonance - fixed that the duration of the copy effect didn't end on the next turn of the controller (#6825);
 * Reflecting Pool - fixed that it can tap for colorless when none of other lands can (#6814);
+* Twinning Glass - fixed that doesn't check if a spell with the same name has already been cast (#6803);
+* Soulshriek - fixed that it update boost params instead locked in, fixed rollback error (#6821, #6817);
 
 ## NEW FEATURES
 ### Cubes
