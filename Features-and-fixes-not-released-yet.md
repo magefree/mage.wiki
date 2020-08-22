@@ -9,6 +9,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Move mouse over legality button to see problems list;
 * Click on legality button to select all illegal cards in current deck;
 * Improved invalid deck message: now it shows most important problems on the top;
+![shot_200822_214405](https://user-images.githubusercontent.com/8344157/90962393-a4ebec00-e4c0-11ea-95b2-c9799a1c71e8.png)
 
 ## Mana calculation and playable cards
 * Significant improved mana calculation and combos for many cards (#6698);
