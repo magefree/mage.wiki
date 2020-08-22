@@ -34,8 +34,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Other
 * GUI: tables list gets additional info about game settings (rollback, spectators and planechase);
-* Cards: fixed typos and wrong text in many cards (#6654);
+* Game: fixed typos and wrong text in many cards (#6654);
 * Server: fixed that too much permanents or mana sources on battlefield can crush or slow down the server (#6938);
+* Game: update ban lists in different formats;
+* GUI: improved attackers draw (if attacker was blocked then arrow colorizes with gray color);
+* GUI: added feedback needed sound notifications (plays only for inactive game or app, see #6853, #6558);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -49,6 +52,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Archetype cards - fixed layer to interact correctly with ability adding/removing continuous effects;
 * Special actions - fixed that cast mode choose dialog ask from wrong player (related to Suspend, Entwine and other abilities, see #6919, #3309);
 * Special mana abilities - fixed that it can be used to skip card's mana payments (#6937);
+* Regeneration abilities - fixed that regeneration shield isn't added to permanent on aura sacrifice cost (example: Stamina, Carapace, see #2221);
+* Regeneration abilities - fixed that regeneration shields accumulated in attached aura instead permanent (bug example: re-attached aura gives old shields to new permanent, see #6846);
+* Regeneration abilities - added card hint with regeneration shields amount and usage status (#6846);
+* Regeneration abilities - fixed that effect do not discarded on source permanent blinked or changes zone;
+* Discard cost - added hint text in card choose dialog about discard;
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
