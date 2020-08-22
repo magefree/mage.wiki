@@ -17,9 +17,11 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Other
 * GUI: tables list gets additional info about game settings (rollback, spectators and planechase);
+* Cards: fixed typos and wrong text in many cards (#6654);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
+* If you control a commander - added card hints;
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
