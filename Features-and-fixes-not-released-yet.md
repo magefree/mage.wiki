@@ -30,6 +30,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Mana calculation and playable cards
 * Significant improved mana calculation and combos for many cards (#6698);
+* Improved cost modification effects (#6684);
 * AI can play cards with complex mana usage;
 
 ## Other
@@ -57,6 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Regeneration abilities - added card hint with regeneration shields amount and usage status (#6846);
 * Regeneration abilities - fixed that effect do not discarded on source permanent blinked or changes zone;
 * Discard cost - added hint text in card choose dialog about discard;
+* You may activate equip abilities any time - fixed that not all Equip abilities were correctly affected by timing change (example: Leonin Shikari, see #6907);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
@@ -74,6 +76,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Vivien, Monsters' Advocate - fixed that -2 ability triggers on noncreature spells (#6922);
 * Nissa, Nature's Artisan - fixed that ultimate ability affects non-creatures (#6930);
 * Najeela, the Blade-Blossom - fixed that it does not give bonus combat for opponents (#6935);
+* Highcliff Felidar - fixed a problem that not always all players were handled (#6826);
+* Transform abilities - fixed duplicated triggered abilities from transformed permanents;
+* Obsidian Fireheart - fixed that ability stops working when owner leave the game (#6855);
+
 
 ## NEW FEATURES
 ### Cubes
