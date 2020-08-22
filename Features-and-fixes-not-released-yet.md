@@ -64,6 +64,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * You may activate equip abilities any time - fixed that not all Equip abilities were correctly affected by timing change (example: Leonin Shikari, see #6907);
 * Raid abilities - added card hints about raid condition, fixed missing ability words;
 * Conditional mana - fixed combo with as though effects (example: Food Chain with Chromatic Orrery, see #6880);
+* Metalcraft abilities - added card hints about artifacts count, fixed missing ability word;
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
@@ -91,6 +92,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Psychic Theft - fixed rollback error on play;
 * Sanguine Indulgence - fixed rollback error on play, fixed card text (#6643);
 * Alpine Houndmaster - fixed that it boost until attack ends instead until end turn, fixed text (#6643);
+* Hamletback Goliath - fixed rollback error (#6882);
+* Hunters' Feast - fixed wrong text (#6878);
+* Pyromancer's Gauntlet - fixed that the effect was applied to all damage of planeswalker not only to planeswalker of the Gauntlets's controller (#6877);
+* Satyr Firedancer - fixed that it doesn't triggers for each opponent (#6388);
 
 
 ## NEW FEATURES
