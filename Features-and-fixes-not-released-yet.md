@@ -41,12 +41,18 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Do if cost paid - fixed that some cards asks player about pay two times (fixed ~30 cards);
 * Do if cost paid - added logs message if the player decided to pay the cost;
 * Offering - fixed handling of hybrid mana in casting costs of offered creatures (supported 118.7e rule, see #6961);
+* Madness - fixed combo with Bag of Holding (#6889);
+* Move cards - fixed that some cards moves permanents in players order instead simultaneously (rules 101.4 support, see #6851);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
 * Karador, Ghost Chieftain - fixed that it doesn't reset after blink (#1893, #3856);
 * Ghostly Pilferer - fixed that it triggers on any events instead opponents only (#6983);
 * Vivien, Nature's Avenger - fixed missing targets for -6 ability (#6972);
+* Hooded Blightfang - fixed combo with Ohran Frostfang/Bow of Nylea cards (#6959);
+* Dreadful Apathy, Followed Footsteps - fixed compatible with blinked cards (#6326);
+* Hex Parasite - fixed game freeze with AI opponent (#6905);
+* Choking Tethers - fixed compatibility with spells and triggers on stack like Emrakul, the Aeons Torn (#6946);
 
 ## NEW FEATURES
 ### Cubes
