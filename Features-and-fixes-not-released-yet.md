@@ -43,6 +43,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * GUI: improved deck editor for small screens (fixed missing horizontal scrollbar, fixed overlapped card hint, see #6881, #6854);
 * GUI: improved deck editor for small screens (fixed panel sizes and scrolls, see #6881);
 * GUI: fixed that deck editor doesn't restore settings after games (cards list hides after draft/sideboarding, see #4350);
+* Game: fixed that Signature spell in Oathbreaker game mode did not return to command zone if exiled (#6870);
+* Game: fixed that Commander movement did not always work correctly after rollback (#6866);
+* Game: fixed empty text in some choose dialogs (example: Sorcerous Spyglass, see #6841);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -96,6 +99,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Hunters' Feast - fixed wrong text (#6878);
 * Pyromancer's Gauntlet - fixed that the effect was applied to all damage of planeswalker not only to planeswalker of the Gauntlets's controller (#6877);
 * Satyr Firedancer - fixed that it doesn't triggers for each opponent (#6388);
+* Fecundity - fixed that not always works with died creatures (#6867);
+* Epitaph Golem - fixed that it put card on top, rather than bottom (#6868);
+* Essence of the Wild - fixed the copy effect;
+* Enigmatic Incarnation - added process action after the sacrifice step (fixed combo with Nightmare Shepherd, see #6250);
+* Helm of Obedience - fixed that the it was always sacrified with no creature was put to battlefield (#6862);
+* Basri's Lieutenant - fixed that it created the token if Lieutenant dies without a +1/+1 token (#6863);
 
 
 ## NEW FEATURES
