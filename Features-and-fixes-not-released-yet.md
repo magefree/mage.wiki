@@ -6,6 +6,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Added missing cards for some sets (example: japan only reprints in WAR);
 * Fixed wrong card numbers in some old sets;
 * Fixed missing and broken images for cards;
+* Fixed and updated all sample decks from \xmage\mage-client\sample-decks\ folder;
 * All ~49k card images are fully downloadable from scryfall source now;
 * GUI: added threads setting in download dialog (increase it for fast download and decrease on too many errors);
 * WARNING: if you use deck file with promo cards then it will be auto-fixed and saved on first usage (old promo cards will be replaced with new one, BUT from normal sets);
@@ -54,6 +55,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Dreadful Apathy, Followed Footsteps - fixed compatible with blinked cards (#6326);
 * Hex Parasite - fixed game freeze with AI opponent (#6905);
 * Choking Tethers - fixed compatibility with spells and triggers on stack like Emrakul, the Aeons Torn (#6946);
+* Haldan Avid Arcanist - fixed that the spend mana effect applies unconditional to all players;
+* Chromatic Orrey - fixed that the spend mana effect applies to all players (#6950);
 
 ## NEW FEATURES
 ### Cubes
