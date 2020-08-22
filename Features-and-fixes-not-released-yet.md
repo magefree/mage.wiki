@@ -15,12 +15,12 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ![shot_200822_220951](https://user-images.githubusercontent.com/8344157/90962856-3c9f0980-e4c4-11ea-8360-04249f122168.png)
 
-
 ## New sets and game modes
 * New deck type: Historic (from MTG: Arena);
 * New set: Double Masters (2XM);
 * New set: Amonkhet Remastered (AKR);
 * New sets: Historic Anthologies;
+* New cards: added 8 cards from Mercadian Masques (Chameleon Spirit, Cornered Market, Insubordination, Port Inspector, Pretender's Claim, Righteous Indignation, Robber Fly, Unnatural Hunger);
 
 ## New deck legality checking
 * Added deck legality check button in deck editor;
