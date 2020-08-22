@@ -2,7 +2,7 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Reworked promo sets and images download
-* Added ~200 promo sets with ~8000 reprints and missing cards;
+* Added ~200 promo sets with ~8000 reprints and missing cards (#6190);
 * Added missing cards for some sets (example: japan only reprints in WAR);
 * Fixed wrong card numbers in some old sets;
 * Fixed missing and broken images for cards;
@@ -43,6 +43,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Offering - fixed handling of hybrid mana in casting costs of offered creatures (supported 118.7e rule, see #6961);
 * Madness - fixed combo with Bag of Holding (#6889);
 * Move cards - fixed that some cards moves permanents in players order instead simultaneously (rules 101.4 support, see #6851);
+* Commander movement - fixed rare rollback error with empty library (#6952);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
