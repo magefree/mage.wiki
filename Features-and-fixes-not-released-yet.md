@@ -40,6 +40,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: update ban lists in different formats;
 * GUI: improved attackers draw (if attacker was blocked then arrow colorizes with gray color);
 * GUI: added feedback needed sound notifications (plays only for inactive game or app, see #6853, #6558);
+* GUI: fixed missing horizontal scrollbar in deck editor for small screens, fixed overlapped deck validate panel or card hint for small screens (#6881, #6854);
+* GUI: fixed that deck editor doesn't restore settings after games (cards list hides after draft/sideboarding, see #4350);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -84,6 +86,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Unesh, Criosphinx Sovereign - fixed that it affect first opponent instead ma the choose (#6902);
 * Bartered Cow - fixed that it does nothing when discarded (#6884);
 * Obosh, the Preypiercer - fixed that the damage doubling was always done, even with 0 CMC (#6871);
+* Planeswalkers Mischief - fixed rollback error on play;
+* Psychic Theft - fixed rollback error on play;
+* Sanguine Indulgence - fixed rollback error on play, fixed card text (#6643);
+* Alpine Houndmaster - fixed that it boost until attack ends instead until end turn, fixed text (#6643);
 
 
 ## NEW FEATURES
