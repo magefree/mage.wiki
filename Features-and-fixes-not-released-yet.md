@@ -35,6 +35,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Other
 * GUI: tables list gets additional info about game settings (rollback, spectators and planechase);
 * Cards: fixed typos and wrong text in many cards (#6654);
+* Server: fixed that too much permanents or mana sources on battlefield can crush or slow down the server (#6938);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -47,6 +48,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Commander movement - fixed rare rollback error with empty library (#6952);
 * Archetype cards - fixed layer to interact correctly with ability adding/removing continuous effects;
 * Special actions - fixed that cast mode choose dialog ask from wrong player (related to Suspend, Entwine and other abilities, see #6919, #3309);
+* Special mana abilities - fixed that it can be used to skip card's mana payments (#6937);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
