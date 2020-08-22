@@ -1,7 +1,18 @@
 # Features and fixes not released yet
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
-## Reworked promo sets
+## Reworked promo sets and images download
+* Added ~200 promo sets with ~8000 reprints and missing cards;
+* Added missing cards for some sets like japan only reprints in WAR;
+* Fixed wrong card numbers in some old sets;
+* Fixed missing and broken images for cards;
+* All ~49k card images are fully downloadable from scryfall source now;
+* GUI: added threads setting in download dialog (increase it for fast download and decrease on too many errors);
+* WARNING: if you use deck file with promo cards then it will be auto-fixed and saved on first usage (old promo cards will be replaced with new one, BUT from normal sets);
+
+## New sets
+* Amonkhet Remastered (AKR);
+* Double Masters (2XM);
 
 ## New deck legality checking
 * Added deck legality check button in deck editor;
