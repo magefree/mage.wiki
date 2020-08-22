@@ -16,9 +16,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 ![shot_200822_220951](https://user-images.githubusercontent.com/8344157/90962856-3c9f0980-e4c4-11ea-8360-04249f122168.png)
 
 
-## New sets
-* Amonkhet Remastered (AKR);
-* Double Masters (2XM);
+## New sets and game modes
+* New game mode: Historic deck type (from MTG: Arena);
+* New set: Amonkhet Remastered (AKR);
+* New set: Double Masters (2XM);
 
 ## New deck legality checking
 * Added deck legality check button in deck editor;
@@ -57,6 +58,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed some corner cases for World Enchantment State-Based actions (704.5k rules support);
 * Game: fixed rollback in some situation like legendary disappear (see #5883, #1983, #5917);
 * Game: fixed that rollback restores user's mana pool payment settings but it must not (#5002);
+* Game: fixed that AI chooses itself as target for bad effects in some cards (see #6838);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -80,6 +82,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Conditional mana - fixed combo with as though effects (example: Food Chain with Chromatic Orrery, see #6880);
 * Metalcraft abilities - added card hints about artifacts count, fixed missing ability word;
 * Meld cards - fixed that the melt status can be randomly changed after rollback or with AI opponents (#6723);
+* Copy abilities - fixed that it can duplicate spell ability in copied card (example: gives wrong extra turnes, combo with Animate Dead, etc, see #6222, #6351, #6824);
+* Goaded abilities - improved compatibility with leaved players (#6832);
+* Converge abilities - fixed compatibility with mana payments from mana pool (example: cast Bring to Light on Cascading Cataracts, see #3816);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
@@ -120,8 +125,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Limited Resources - fixed that it counting only its controller lands (#6409);
 * Duelist's Heritage - fixed that it give to opponent's creature a Double Strike;
 * The Magic Mirror - fixed that it draw the wrong number of cards on the beginning of upkeep (#6840);
-
-
+* Enthralling Hold - fixed that it doesn't blocked by Hexproof (#6834);
+* Memory Lapse - fixed wrong work with copies (#6823);
+* Crystalline Resonance - fixed that the duration of the copy effect didn't end on the next turn of the controller (#6825);
+* Reflecting Pool - fixed that it can tap for colorless when none of other lands can (#6814);
 
 ## NEW FEATURES
 ### Cubes
