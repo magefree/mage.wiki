@@ -9,6 +9,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * All ~49k card images are fully downloadable from scryfall source now;
 * GUI: added threads setting in download dialog (increase it for fast download and decrease on too many errors);
 * WARNING: if you use deck file with promo cards then it will be auto-fixed and saved on first usage (old promo cards will be replaced with new one, BUT from normal sets);
+* WARNING: if you see wrong images bug in some old sets then just re-download images again;
+* WARNING: if you have full images collection and want to clean up it from old files then delete all zip/images files without TOK.zip and re-download images again;
 
 ## New sets
 * Amonkhet Remastered (AKR);
