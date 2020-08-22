@@ -26,7 +26,15 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Move mouse over legality button to see problems list;
 * Click on legality button to select all illegal cards in current deck;
 * Improved invalid deck message: now it shows most important problems on the top;
+
 ![shot_200822_214405](https://user-images.githubusercontent.com/8344157/90962393-a4ebec00-e4c0-11ea-95b2-c9799a1c71e8.png)
+
+## New GUI themes/styles
+* Added themes support in GUI;
+* Theme can be changed in Preferences Dialog;
+* Theme is a method to colorize GUI, change fonts and skip button styles;
+
+![theme](https://user-images.githubusercontent.com/8344157/90965721-c3abac00-e4db-11ea-8069-6ca98e08e426.png)
 
 ## Mana calculation and playable cards
 * Significant improved mana calculation and combos for many cards (#6698);
@@ -46,6 +54,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed that Signature spell in Oathbreaker game mode did not return to command zone if exiled (#6870);
 * Game: fixed that Commander movement did not always work correctly after rollback (#6866);
 * Game: fixed empty text in some choose dialogs (example: Sorcerous Spyglass, see #6841);
+* Games: fixed some corner cases for World Enchantment State-Based actions (704.5k rules support);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -68,6 +77,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Raid abilities - added card hints about raid condition, fixed missing ability words;
 * Conditional mana - fixed combo with as though effects (example: Food Chain with Chromatic Orrery, see #6880);
 * Metalcraft abilities - added card hints about artifacts count, fixed missing ability word;
+* Meld cards - fixed that the melt status can be randomly changed after rollback or with AI opponents (#6723);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
