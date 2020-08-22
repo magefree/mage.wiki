@@ -59,6 +59,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Regeneration abilities - fixed that effect do not discarded on source permanent blinked or changes zone;
 * Discard cost - added hint text in card choose dialog about discard;
 * You may activate equip abilities any time - fixed that not all Equip abilities were correctly affected by timing change (example: Leonin Shikari, see #6907);
+* Raid abilities - added card hints about raid condition, fixed missing ability words;
+* Conditional mana - fixed combo with as though effects (example: Food Chain with Chromatic Orrery, see #6880);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
@@ -79,6 +81,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Highcliff Felidar - fixed a problem that not always all players were handled (#6826);
 * Transform abilities - fixed duplicated triggered abilities from transformed permanents;
 * Obsidian Fireheart - fixed that ability stops working when owner leave the game (#6855);
+* Unesh, Criosphinx Sovereign - fixed that it affect first opponent instead ma the choose (#6902);
+* Bartered Cow - fixed that it does nothing when discarded (#6884);
+* Obosh, the Preypiercer - fixed that the damage doubling was always done, even with 0 CMC (#6871);
 
 
 ## NEW FEATURES
