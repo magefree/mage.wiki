@@ -63,6 +63,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Chromatic Orrey - fixed that the spend mana effect applies to all players (#6950);
 * Domri, Chaos Bringer - fixed broken riot trigger (#6872);
 * Stormwild Capridor - fixed that damage prevention ability can't be turned off by another effects like Stomp (#6915);
+* Vivien, Monsters' Advocate - fixed that -2 ability triggers on noncreature spells (#6922);
+* Nissa, Nature's Artisan - fixed that ultimate ability affects non-creatures (#6930);
+* Najeela, the Blade-Blossom - fixed that it does not give bonus combat for opponents (#6935);
 
 ## NEW FEATURES
 ### Cubes
