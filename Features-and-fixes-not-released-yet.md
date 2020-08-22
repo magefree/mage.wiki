@@ -40,7 +40,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: update ban lists in different formats;
 * GUI: improved attackers draw (if attacker was blocked then arrow colorizes with gray color);
 * GUI: added feedback needed sound notifications (plays only for inactive game or app, see #6853, #6558);
-* GUI: fixed missing horizontal scrollbar in deck editor for small screens, fixed overlapped deck validate panel or card hint for small screens (#6881, #6854);
+* GUI: improved deck editor for small screens (fixed missing horizontal scrollbar, fixed overlapped card hint, see #6881, #6854);
+* GUI: improved deck editor for small screens (fixed panel sizes and scrolls, see #6881);
 * GUI: fixed that deck editor doesn't restore settings after games (cards list hides after draft/sideboarding, see #4350);
 
 ## Abilities fixes
