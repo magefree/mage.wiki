@@ -3,7 +3,7 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## Reworked promo sets and images download
 * Added ~200 promo sets with ~8000 reprints and missing cards;
-* Added missing cards for some sets like japan only reprints in WAR;
+* Added missing cards for some sets (example: japan only reprints in WAR);
 * Fixed wrong card numbers in some old sets;
 * Fixed missing and broken images for cards;
 * All ~49k card images are fully downloadable from scryfall source now;
