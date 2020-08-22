@@ -11,6 +11,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * WARNING: if you use deck file with promo cards then it will be auto-fixed and saved on first usage (old promo cards will be replaced with new one, BUT from normal sets);
 * WARNING: if you see wrong images bug in some old sets then just re-download images again;
 * WARNING: if you have full images collection and want to clean up it from old files then delete all zip/images files without TOK.zip and re-download images again;
+![shot_200822_220951](https://user-images.githubusercontent.com/8344157/90962856-3c9f0980-e4c4-11ea-8360-04249f122168.png)
+
 
 ## New sets
 * Amonkhet Remastered (AKR);
