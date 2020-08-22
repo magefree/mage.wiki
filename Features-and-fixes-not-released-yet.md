@@ -54,7 +54,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Game: fixed that Signature spell in Oathbreaker game mode did not return to command zone if exiled (#6870);
 * Game: fixed that Commander movement did not always work correctly after rollback (#6866);
 * Game: fixed empty text in some choose dialogs (example: Sorcerous Spyglass, see #6841);
-* Games: fixed some corner cases for World Enchantment State-Based actions (704.5k rules support);
+* Game: fixed some corner cases for World Enchantment State-Based actions (704.5k rules support);
+* Game: fixed rollback in some situation like legendary disappear (see #5883, #1983, #5917);
+* Game: fixed that rollback restores user's mana pool payment settings but it must not (#5002);
 
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
@@ -115,6 +117,10 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Enigmatic Incarnation - added process action after the sacrifice step (fixed combo with Nightmare Shepherd, see #6250);
 * Helm of Obedience - fixed that the it was always sacrified with no creature was put to battlefield (#6862);
 * Basri's Lieutenant - fixed that it created the token if Lieutenant dies without a +1/+1 token (#6863);
+* Limited Resources - fixed that it counting only its controller lands (#6409);
+* Duelist's Heritage - fixed that it give to opponent's creature a Double Strike;
+* The Magic Mirror - fixed that it draw the wrong number of cards on the beginning of upkeep (#6840);
+
 
 
 ## NEW FEATURES
