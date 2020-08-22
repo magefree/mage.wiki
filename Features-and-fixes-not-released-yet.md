@@ -18,8 +18,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 
 ## New sets and game modes
 * New game mode: Historic deck type (from MTG: Arena);
-* New set: Amonkhet Remastered (AKR);
 * New set: Double Masters (2XM);
+* New set: Amonkhet Remastered (AKR);
+* New sets: Historic Anthologies;
 
 ## New deck legality checking
 * Added deck legality check button in deck editor;
