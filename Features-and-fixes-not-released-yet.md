@@ -38,6 +38,9 @@ Here we are maintaining a list of things that were already fixed by the develope
 ## Abilities fixes
 * Play from not own hand - added choose dialog to select consumable effect that allow to cast the card (example: Gisa and Geralf, Ghost Chieftain)
 * If you control a commander - added card hints;
+* Do if cost paid - fixed that some cards asks player about pay two times (fixed ~30 cards);
+* Do if cost paid - added logs message if the player decided to pay the cost;
+* Offering - fixed handling of hybrid mana in casting costs of offered creatures (supported 118.7e rule, see #6961);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
