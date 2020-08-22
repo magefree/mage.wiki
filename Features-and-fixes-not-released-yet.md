@@ -45,6 +45,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Madness - fixed combo with Bag of Holding (#6889);
 * Move cards - fixed that some cards moves permanents in players order instead simultaneously (rules 101.4 support, see #6851);
 * Commander movement - fixed rare rollback error with empty library (#6952);
+* Archetype cards - fixed layer to interact correctly with ability adding/removing continuous effects;
+* Special actions - fixed that cast mode choose dialog ask from wrong player (related to Suspend, Entwine and other abilities, see #6919, #3309);
 
 ## Cards fixes
 * Aminatou's Augury - fixed that it can cast only one exile spell (#6987, #5683);
@@ -57,6 +59,8 @@ Here we are maintaining a list of things that were already fixed by the develope
 * Choking Tethers - fixed compatibility with spells and triggers on stack like Emrakul, the Aeons Torn (#6946);
 * Haldan Avid Arcanist - fixed that the spend mana effect applies unconditional to all players;
 * Chromatic Orrey - fixed that the spend mana effect applies to all players (#6950);
+* Domri, Chaos Bringer - fixed broken riot trigger (#6872);
+* Stormwild Capridor - fixed that damage prevention ability can't be turned off by another effects like Stomp (#6915);
 
 ## NEW FEATURES
 ### Cubes
