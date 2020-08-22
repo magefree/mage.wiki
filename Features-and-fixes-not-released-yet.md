@@ -2,7 +2,7 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Reworked promo sets and images download
-* Added ~200 promo sets with ~8000 reprints and missing cards (#6190);
+* Added ~200 promo sets with ~7000 reprints and missing cards (#6190);
 * Added missing cards for some sets (example: japan only reprints in WAR);
 * Fixed wrong card numbers in some old sets;
 * Fixed missing and broken images for cards;
