@@ -2,7 +2,8 @@
 Here we are maintaining a list of things that were already fixed by the developers. Because this fixes are not included in a public release yet, they are not applied to public xmage servers.
 
 ## Cards and sets improves
-* Added new set: Signature Spellbook: Chandra;
+* Added new set: Commander Collection: Green (CC1);
+* Added new set: Signature Spellbook: Chandra (SS3);
 * Updated Mythic Edition: added reprints from WAR set;
 * Updated Dragon's Maze: fixed missing special rare cards from boosters (#7021);
 * Updated Secret Lair Drop: added missing reprints, fixed wrong card numbers (images download);
