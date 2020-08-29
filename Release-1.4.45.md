@@ -1,7 +1,8 @@
 # Release 1.4.45V1 (2020-08-29)
 
 ## Cards and sets improves
-* Added new set: Signature Spellbook: Chandra;
+* Added new set: Commander Collection: Green (CC1);
+* Added new set: Signature Spellbook: Chandra (SS3);
 * Updated Mythic Edition: added reprints from WAR set;
 * Updated Dragon's Maze: fixed missing special rare cards from boosters (#7021);
 * Updated Secret Lair Drop: added missing reprints, fixed wrong card numbers (images download);
