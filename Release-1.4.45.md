@@ -69,7 +69,7 @@
 ![theme](https://user-images.githubusercontent.com/8344157/90965721-c3abac00-e4db-11ea-8069-6ca98e08e426.png)
 
 ## Mana calculation and playable cards
-* Significly improved mana calculation and combos for many cards (#6698);
+* Significantly improved mana calculation and combos for many cards (#6698);
 * Improved cost modification effects compatibility (#6684);
 * AI can play cards with complex mana usage;
 
