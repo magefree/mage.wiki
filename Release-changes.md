@@ -1,140 +1,57 @@
-## Features and fixes not released yet
-[[Features and fixes not released yet|Features and fixes not released yet]]
+# Latest
+* [[Current version: 1.4.45|Release 1.4.45]]
+* [Project news](https://jaydi85.github.io/xmage-web-news/news.html)
+* [[Features and fixes not released yet|Features and fixes not released yet]]
 
-## Release 1.4.45 (CURRENT)
-[[Release 1.4.45|Release 1.4.45]]
+# 2020
+* [[Release 1.4.45|Release 1.4.45]] (July 2020)
+* [[Release 1.4.43|Release 1.4.43]] (June 2020)
+* [[Release 1.4.42|Release 1.4.42]] (January - April 2020)
 
-## Release 1.4.44
-[[Release 1.4.44|Release 1.4.44]]
+# 2019
+* [[Release 1.4.41|Release 1.4.41]] (December 2019)
+* [[Release 1.4.40|Release 1.4.40]] (November - December 2019)
+* [[Release 1.4.39|Release 1.4.39]] (September 2019)
+* [[Release 1.4.38|Release 1.4.38]] (September 2019)
+* [[Release 1.4.37|Release 1.4.37]] (June - July 2019)
+* [[Release 1.4.36|Release 1.4.36]] (June 2019)
+* [[Release 1.4.35|Release 1.4.35]] (April - May 2019)
+* [[Release 1.4.34|Release 1.4.34]] (March 2019)
+* [[Release 1.4.33|Release 1.4.33]] (January - March 2019)
 
-## Release 1.4.43
-[[Release 1.4.43|Release 1.4.43]]
-
-## Release 1.4.42
-[[Release 1.4.42|Release 1.4.42]]
-
-## Release 1.4.41
-[[Release 1.4.41|Release 1.4.41]]
-
-## Release 1.4.40
-[[Release 1.4.40|Release 1.4.40]]
-
-## Release 1.4.39
-[[Release 1.4.39|Release 1.4.39]]
-
-## Release 1.4.38
-[[Release 1.4.38|Release 1.4.38]]
-
-## Release 1.4.37
-[[Release 1.4.37|Release 1.4.37]]
-
-## Release 1.4.36
-[[Release 1.4.36|Release 1.4.36]]
-
-## Release 1.4.35
-[[Release 1.4.35|Release 1.4.35]]
-
-## Release 1.4.34
-[[Release 1.4.34|Release 1.4.34]]
-
-## Release 1.4.33
-[[Release 1.4.33|Release 1.4.33]]
-
-## Release 1.4.32
-[[Release 1.4.32|Release 1.4.32]]
-
-## Release 1.4.31
-[[Release 1.4.31|Release 1.4.31]]
-
-## Release 1.4.30
-[[Release 1.4.30|Release 1.4.30]]
-
-## Release 1.4.29
-[[Release 1.4.29|Release 1.4.29]]
-
-## Release 1.4.28
-[[Release 1.4.28|Release 1.4.28]]
-
-## Release 1.4.27
-[[Release 1.4.27|Release 1.4.27]]
-
-## Release 1.4.26
-[[Release 1.4.26|Release 1.4.26]]
-
-## Release 1.4.25
-[[Release 1.4.25|Release 1.4.25]]
-
-## Release 1.4.24
-[[Release 1.4.24|Release 1.4.24]]
-
-## Release 1.4.23
-[[Release 1.4.23|Release 1.4.23]]
-
-## Release 1.4.22
-[[Release 1.4.22|Release 1.4.22]]
-
-## Release 1.4.21
-[[Release 1.4.21|Release 1.4.21]]
-
-## Release 1.4.20
-[[Release 1.4.20|Release 1.4.20]]
-
-## Release 1.4.19
-[[Release 1.4.19|Release 1.4.19]]
-
-## Release 1.4.18
-[[Release 1.4.18|Release 1.4.18]]
-
-## Release 1.4.17
-[[Release 1.4.17|Release 1.4.17]]
-
-## Release 1.4.16
-[[Release 1.4.16|Release 1.4.16]]
-
-## Release 1.4.15
-[[Release 1.4.15|Release 1.4.15]]
-
-## Release 1.4.14
-[[Release 1.4.14|Release 1.4.14]]
-
-## Release 1.4.13
-[[Release 1.4.13|Release 1.4.13]]
-
-## Release 1.4.12
-[[Release 1.4.12|Release 1.4.12]]
-
-## Release 1.4.11
-[[Release 1.4.11|Release 1.4.11]]
-
-## Release 1.4.10
-[[Release 1.4.10|Release 1.4.10]]
-
-## Release 1.4.9
-[[Release 1.4.9|Release 1.4.9]]
-
-## Release 1.4.8
-[[Release 1.4.8|Release 1.4.8]]
-
-## Release 1.4.7
-[[Release 1.4.7|Release 1.4.7]]
-
-## Release 1.4.6
-[[Release 1.4.6|Release 1.4.6]]
-
-## Release 1.4.5
-[[Release 1.4.5|Release 1.4.5]]
-
-## Release 1.4.4
-[[Release 1.4.4|Release 1.4.4]]
-
-## Release 1.4.3
-[[Release 1.4.3|Release 1.4.3]]
-
-## Release 1.4.2
-[[Release 1.4.2|Release 1.4.2]]
-
-## Release 1.4.1
-[[Release 1.4.1|Release 1.4.1]]
+# Other (2015 - 2018)
+* [[Release 1.4.32|Release 1.4.32]]
+* [[Release 1.4.31|Release 1.4.31]]
+* [[Release 1.4.30|Release 1.4.30]]
+* [[Release 1.4.29|Release 1.4.29]]
+* [[Release 1.4.28|Release 1.4.28]]
+* [[Release 1.4.27|Release 1.4.27]]
+* [[Release 1.4.26|Release 1.4.26]]
+* [[Release 1.4.25|Release 1.4.25]]
+* [[Release 1.4.24|Release 1.4.24]]
+* [[Release 1.4.23|Release 1.4.23]]
+* [[Release 1.4.22|Release 1.4.22]]
+* [[Release 1.4.21|Release 1.4.21]]
+* [[Release 1.4.20|Release 1.4.20]]
+* [[Release 1.4.19|Release 1.4.19]]
+* [[Release 1.4.18|Release 1.4.18]]
+* [[Release 1.4.17|Release 1.4.17]]
+* [[Release 1.4.16|Release 1.4.16]]
+* [[Release 1.4.15|Release 1.4.15]]
+* [[Release 1.4.14|Release 1.4.14]]
+* [[Release 1.4.13|Release 1.4.13]]
+* [[Release 1.4.12|Release 1.4.12]]
+* [[Release 1.4.11|Release 1.4.11]]
+* [[Release 1.4.10|Release 1.4.10]]
+* [[Release 1.4.9|Release 1.4.9]]
+* [[Release 1.4.8|Release 1.4.8]]
+* [[Release 1.4.7|Release 1.4.7]]
+* [[Release 1.4.6|Release 1.4.6]]
+* [[Release 1.4.5|Release 1.4.5]]
+* [[Release 1.4.4|Release 1.4.4]]
+* [[Release 1.4.3|Release 1.4.3]]
+* [[Release 1.4.2|Release 1.4.2]]
+* [[Release 1.4.1|Release 1.4.1]]
 
 ## Release 1.4.0
 [[Release 1.4.0|Release 1.4.0]]
