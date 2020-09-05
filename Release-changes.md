@@ -19,13 +19,15 @@
 * [[Release 1.4.34|Release 1.4.34]] (March 2019)
 * [[Release 1.4.33|Release 1.4.33]] (January - March 2019)
 
-# 2015 - 2018
+# 2018
 * [[Release 1.4.32|Release 1.4.32]]
 * [[Release 1.4.31|Release 1.4.31]]
 * [[Release 1.4.30|Release 1.4.30]]
 * [[Release 1.4.29|Release 1.4.29]]
 * [[Release 1.4.28|Release 1.4.28]]
 * [[Release 1.4.27|Release 1.4.27]]
+
+# 2017
 * [[Release 1.4.26|Release 1.4.26]]
 * [[Release 1.4.25|Release 1.4.25]]
 * [[Release 1.4.24|Release 1.4.24]]
