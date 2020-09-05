@@ -1,3 +1,7 @@
+## Other
+* Server: added comments support in news feed (server.msg.txt);
+* Server: added stats about correctly ended tourneys and games in news feed;
+
 
 ## NEW FEATURES
 ### Cubes
