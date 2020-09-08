@@ -12,7 +12,7 @@
 * Emrakul, the Aeons Torn can't be targeted by cards like Banished Light (#7033);
 * Lurrus of the Dream-Den - fixed that it was also possible to cast non permanent spells;
 * Pelt Collector - fixed missing counter problem;
-* Zhur-Taa Druid, Treasure Nabber and Price of Glory - fixed that nonmana effects were triggered randomly;
+* Zhur-Taa Druid, Treasure Nabber and Price of Glory - fixed that nonmana effects were triggered randomly (example: Price of Glory, see #7042);
 
 
 
