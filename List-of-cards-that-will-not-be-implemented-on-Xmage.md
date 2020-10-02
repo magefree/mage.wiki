@@ -23,6 +23,7 @@ All cards in this list are silver-bordered.
 * [Sly Spy](https://scryfall.com/card/ust/67b/sly-spy) (b)
 * [Sly Spy](https://scryfall.com/card/ust/67d/sly-spy) (d)
 * [Squirrel Farm](https://scryfall.com/card/ugl/66/squirrel-farm)
+* [Symbol Status](https://scryfall.com/card/unh/114/symbol-status)
 * [World-Bottling Kit](https://scryfall.com/card/unh/133/world-bottling-kit)
 * [Zombie Fanboy](https://scryfall.com/card/unh/69/zombie-fanboy)
 ### Contraptions
