@@ -1,6 +1,15 @@
 ## New cards and sets
 * Consolidated Secret Lair Drop Promos with main set;
-New cards: Lucille and Rick, Steadfast Leader from SLD, Preferred Selection from MIR, Selfless Exorcist and Dwarven Scorcher from JUD
+* New cards from SLD: 
+Lucille
+Daryl, Hunter of Walkers
+Glenn, the Voice of Calm
+Rick, Steadfast Leader
+Negan, the Cold Blooded
+Michonne, Ruthless Survivor
+* New cards from MIR: Preferred Selection;
+* New Cards from JUD: Dwarven Scorcher;
+
 
 ## Performance improved
 * Significant network speed improved in games with many cards and players on the table;
@@ -15,6 +24,7 @@ New cards: Lucille and Rick, Steadfast Leader from SLD, Preferred Selection from
 * AI: fixed that computer could discard cards that did not match spell's cost (example: discard costs of Mox Diamond, see #7028);
 * GUI: increased ignore list max size from 100 to 500;
 * GUI: added card's second side names in choose name dialogs;
+* GUI: added render option to hide ability text in big card's info (useful for non english images, see #7100);
 
 ## Abilities fixes
 * Changelings - reworked creature and other types assign, fixed many problems (see #7098);
@@ -42,6 +52,10 @@ New cards: Lucille and Rick, Steadfast Leader from SLD, Preferred Selection from
 * Shark Typhoon - fixed 0/0 tokens on ability left the stack before resolve (#7117);
 * Estrid the Masked - fixed broken ultimate ability (#7124);
 * Archery Training - fixed implementation;
+* Archon of Valors Reach - fixed broken effect (#7103);
+* Eye of Doom - fixed that it uses target instead a choose (#7099);
+* Liliana of the Dark Realms - fixed -3 ability (#7096);
+* Scion of the Ur-Dragon - fixed that it can create duplicated token on combo with Utvara Hellkite (#7083);
 
 
 
