@@ -1,9 +1,10 @@
 ## New cards and sets
 * Consolidated Secret Lair Drop Promos with main set;
-New cards: Lucille from SLD;
+New cards: Lucille and Rick, Steadfast Leader from SLD, Preferred Selection from MIR, Selfless Exorcist and Dwarven Scorcher from JUD
 
 ## Performance improved
 * Significant network speed improved in games with many cards on the table;
+* Improved deck import performance (#7127);
 
 ## Other
 * Server: added stats about correctly ended tourneys and games in news feed;
@@ -39,6 +40,8 @@ New cards: Lucille from SLD;
 * Chainer, Nightmare Adept - fixed that it doesn't triggering off of creatures owned by other players;
 * Shivan Wurm - fixed that it use etb's ability as target instead choose (#7129);
 * Shark Typhoon - fixed 0/0 tokens on ability left the stack before resolve (#7117);
+* Estrid the Masked - fixed broken ultimate ability (#7124);
+* Archery Training - fixed implementation;
 
 
 
