@@ -10,10 +10,14 @@ Michonne, Ruthless Survivor
 * New cards from MIR: Preferred Selection;
 * New Cards from JUD: Dwarven Scorcher;
 
-
 ## Performance improved
 * Significant network speed improved in games with many cards and players on the table;
 * Improved deck import performance (#7127);
+
+## Additional and alternative costs improved
+* Now player must choose additional costs before ability's modes;
+* Improved compatibility of additional cost with cost modification effects (fixed that optional multi-costs doesn't affected by cost modification);
+* Improved compatibility of additional cost with alternative cost (some cards ignores additional cost on alternative usage, e.g. on play free);
 
 ## Other
 * Server: added stats about correctly ended tourneys and games in news feed;
@@ -21,15 +25,18 @@ Michonne, Ruthless Survivor
 * Game: updated Centurion banlist and lifepoints (#7039);
 * Game: updated mtg banlist and Highlander points list;
 * Game: fixed missing card in MTGO Legacy Cube July 2019 (Kozilek, Butcher of Truth);
+* Game: improved stability of rollback/restore feature;
 * AI: fixed that computer could discard cards that did not match spell's cost (example: discard costs of Mox Diamond, see #7028);
 * GUI: increased ignore list max size from 100 to 500;
 * GUI: added card's second side names in choose name dialogs;
 * GUI: added render option to hide ability text in big card's info (useful for non english images, see #7100);
+* GUI: fixed broken mtgjson decks import (#7065);
 
 ## Abilities fixes
 * Changelings - reworked creature and other types assign, fixed many problems (see #7098);
 * Adventure cards - fixed that it can't be cast for free (example: Omniscience, see #7152, #7130, #7040);
 * Adventure cards - fixed that it can't be cast from non hand by two cards: Light up the Stage and Escape to the Wilds (#7154);
+* Special actions - improved and separated special actions from activated abilities (now it compatible with mtg's rules, see #6753);
 
 ## Cards fixes
 * Basandra, Battle Seraph - fixed wrong text, fixed that AI target itself (#7034);
@@ -57,6 +64,11 @@ Michonne, Ruthless Survivor
 * Liliana of the Dark Realms - fixed -3 ability (#7096);
 * Scion of the Ur-Dragon - fixed that it can create duplicated token on combo with Utvara Hellkite (#7083);
 * O-Kagachi, Vengeful Kami - fixed rollback error on play (#7082);
+* Pako, Arcane Retriever - fixed rollback error on play (#7062);
+* Pelt Collector - fixed implementation;
+* Goblin Assassin - added missing rule text of the effect;
+* Midnight Reaper - fixed triggers when it dies face down (#7063);
+* Dance of the Dead - fixed combo with Animate Dead (#7031);
 
 
 
