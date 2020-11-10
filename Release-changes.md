@@ -1,9 +1,10 @@
 # Latest
-* [[Current version: 1.4.45|Release 1.4.45]]
+* [[Current version: 1.4.46|Release 1.4.46]]
 * [Project news](https://jaydi85.github.io/xmage-web-news/news.html)
 * [[Features and fixes not released yet|Features and fixes not released yet]]
 
 # 2020
+* [[Release 1.4.46|Release 1.4.46]] (August - November 2020)
 * [[Release 1.4.45|Release 1.4.45]] (July 2020)
 * [[Release 1.4.43|Release 1.4.43]] (June 2020)
 * [[Release 1.4.42|Release 1.4.42]] (January - April 2020)
