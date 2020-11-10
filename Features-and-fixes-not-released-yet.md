@@ -1,3 +1,7 @@
+## New cards and sets
+* Consolidated Secret Lair Drop Promos with main set;
+New cards: Lucille from SLD;
+
 ## Performance improved
 * Significant network speed improved in games with many cards on the table;
 
@@ -30,6 +34,11 @@
 * Temporal Aperture - fixed that it doesn't work with land (#7141);
 * Firesong and Sunspeaker - fixed that their ability active even after affected by Frogify or Lignify (#7149);
 * Vengeful Rebirth - fixed that it can losing cards;
+* Together Forever - fixed that it doesn't work on counters besides +1/+1 (#7140);
+* Whip of Erebos - fixed that it giving lifelink to opposing creatures (#7133);
+* Chainer, Nightmare Adept - fixed that it doesn't triggering off of creatures owned by other players;
+* Shivan Wurm - fixed that it use etb's ability as target instead choose (#7129);
+* Shark Typhoon - fixed 0/0 tokens on ability left the stack before resolve (#7117);
 
 
 
