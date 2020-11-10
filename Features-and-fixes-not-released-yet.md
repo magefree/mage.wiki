@@ -28,7 +28,8 @@
 * Midnight Clock - fixed rollback error on play (#7168);
 * Disrupting Shoal - fixed that it counter spells by CMC from any payed split card's parts instead combined CMC only;
 * Temporal Aperture - fixed that it doesn't work with land (#7141);
-
+* Firesong and Sunspeaker - fixed that their ability active even after affected by Frogify or Lignify (#7149);
+* Vengeful Rebirth - fixed that it can losing cards;
 
 
 
