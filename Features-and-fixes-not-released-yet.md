@@ -15,6 +15,7 @@ Michonne, Ruthless Survivor
 * Improved deck import performance (#7127);
 * Improved memory usage for images (now xmage will not eat all available memory on 2GB+ settings, see #6375);
 
+
 ## Additional and alternative costs improved
 * Now player must choose additional costs before ability's modes;
 * Improved compatibility of additional cost with cost modification effects (fixed that optional multi-costs doesn't affected by cost modification);
@@ -33,12 +34,14 @@ Michonne, Ruthless Survivor
 * GUI: added card's second side names in choose name dialogs;
 * GUI: added render option to hide ability text in big card's info (useful for non english images, see #7100);
 * GUI: fixed broken mtgjson decks import (#7065);
+* Images: added cleanup routine on startup (app will fix and delete all broken or temporary images files, see #6267);
 
 ## Abilities fixes
 * Changelings - reworked creature and other types assign, fixed many problems (see #7098);
 * Adventure cards - fixed that it can't be cast for free (example: Omniscience, see #7152, #7130, #7040);
 * Adventure cards - fixed that it can't be cast from non hand by two cards: Light up the Stage and Escape to the Wilds (#7154);
 * Special actions - improved and separated special actions from activated abilities (now it compatible with mtg's rules, see #6753);
+* Explore abilities - fixed wrong ability hint text in some cards like Jadelight Ranger (#6958, #6986);
 
 ## Cards fixes
 * Basandra, Battle Seraph - fixed wrong text, fixed that AI target itself (#7034);
