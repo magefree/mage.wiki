@@ -2,8 +2,10 @@
 * Server: added stats about correctly ended tourneys and games in news feed;
 * Server: added comments support in news feed (server.msg.txt);
 * Game: updated Centurion banlist and lifepoints (#7039);
+* Game: updated mtg banlist and Highlander points list;
 * Game: fixed missing card in MTGO Legacy Cube July 2019 (Kozilek, Butcher of Truth);
 * AI: fixed that computer could discard cards that did not match spell's cost (example: discard costs of Mox Diamond, see #7028);
+* GUI: increased ignore list max size from 100 to 500;
 
 ## Abilities fixes
 
@@ -13,6 +15,10 @@
 * Lurrus of the Dream-Den - fixed that it was also possible to cast non permanent spells;
 * Pelt Collector - fixed missing counter problem;
 * Zhur-Taa Druid, Treasure Nabber and Price of Glory - fixed that nonmana effects were triggered randomly (#7042);
+* Martial Impetus - fixed wrong ability;
+* Capricopian - fixed that it attacking multiple players at once (#7161);
+* Martial Impetus - fixed that it boost only creatures that attacking the owner of the aura (#7159);
+
 
 
 
