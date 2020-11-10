@@ -6,8 +6,11 @@
 * Game: fixed missing card in MTGO Legacy Cube July 2019 (Kozilek, Butcher of Truth);
 * AI: fixed that computer could discard cards that did not match spell's cost (example: discard costs of Mox Diamond, see #7028);
 * GUI: increased ignore list max size from 100 to 500;
+* GUI: added card's second side names in choose name dialogs;
 
 ## Abilities fixes
+* Changelings - reworked creature and other types assign, fixed many problems (see #7098);
+* Adventure cards - fixed that it can't be cast for free (example: Omniscience, see #7152, #7130, #7040);
 
 ## Cards fixes
 * Basandra, Battle Seraph - fixed wrong text, fixed that AI target itself (#7034);
@@ -18,6 +21,8 @@
 * Martial Impetus - fixed wrong ability;
 * Capricopian - fixed that it attacking multiple players at once (#7161);
 * Martial Impetus - fixed that it boost only creatures that attacking the owner of the aura (#7159);
+* Midnight Clock - fixed rollback error on play (#7168);
+* Disrupting Shoal - fixed that it counter spells by CMC from any payed split card's parts instead combined CMC only;
 
 
 
