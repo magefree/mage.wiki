@@ -56,6 +56,7 @@ Michonne, Ruthless Survivor
 * Eye of Doom - fixed that it uses target instead a choose (#7099);
 * Liliana of the Dark Realms - fixed -3 ability (#7096);
 * Scion of the Ur-Dragon - fixed that it can create duplicated token on combo with Utvara Hellkite (#7083);
+* O-Kagachi, Vengeful Kami - fixed rollback error on play (#7082);
 
 
 
