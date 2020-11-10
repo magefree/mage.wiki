@@ -74,6 +74,8 @@ Michonne, Ruthless Survivor
 * Goblin Assassin - added missing rule text of the effect;
 * Midnight Reaper - fixed triggers when it dies face down (#7063);
 * Dance of the Dead - fixed combo with Animate Dead (#7031);
+* Primordial Mist - fixed selection of face down targets (#7045);
+* Life and Limb - improved compatibility with other layer effects (related to #7041);
 
 
 
