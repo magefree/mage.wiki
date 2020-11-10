@@ -13,6 +13,7 @@ Michonne, Ruthless Survivor
 ## Performance improved
 * Significant network speed improved in games with many cards and players on the table;
 * Improved deck import performance (#7127);
+* Improved memory usage for images (now xmage will not eat all available memory on 2GB+ settings, see #6375);
 
 ## Additional and alternative costs improved
 * Now player must choose additional costs before ability's modes;
