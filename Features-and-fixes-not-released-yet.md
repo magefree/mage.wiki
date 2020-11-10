@@ -3,7 +3,7 @@
 New cards: Lucille and Rick, Steadfast Leader from SLD, Preferred Selection from MIR, Selfless Exorcist and Dwarven Scorcher from JUD
 
 ## Performance improved
-* Significant network speed improved in games with many cards on the table;
+* Significant network speed improved in games with many cards and players on the table;
 * Improved deck import performance (#7127);
 
 ## Other
