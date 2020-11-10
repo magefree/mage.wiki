@@ -1,3 +1,6 @@
+## Performance improved
+* Significant network speed improved in games with many cards on the table;
+
 ## Other
 * Server: added stats about correctly ended tourneys and games in news feed;
 * Server: added comments support in news feed (server.msg.txt);
@@ -11,6 +14,7 @@
 ## Abilities fixes
 * Changelings - reworked creature and other types assign, fixed many problems (see #7098);
 * Adventure cards - fixed that it can't be cast for free (example: Omniscience, see #7152, #7130, #7040);
+* Adventure cards - fixed that it can't be cast from non hand by two cards: Light up the Stage and Escape to the Wilds (#7154);
 
 ## Cards fixes
 * Basandra, Battle Seraph - fixed wrong text, fixed that AI target itself (#7034);
@@ -23,6 +27,7 @@
 * Martial Impetus - fixed that it boost only creatures that attacking the owner of the aura (#7159);
 * Midnight Clock - fixed rollback error on play (#7168);
 * Disrupting Shoal - fixed that it counter spells by CMC from any payed split card's parts instead combined CMC only;
+* Temporal Aperture - fixed that it doesn't work with land (#7141);
 
 
 
