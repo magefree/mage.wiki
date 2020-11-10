@@ -27,6 +27,7 @@ Michonne, Ruthless Survivor
 * Game: updated mtg banlist and Highlander points list;
 * Game: fixed missing card in MTGO Legacy Cube July 2019 (Kozilek, Butcher of Truth);
 * Game: improved stability of rollback/restore feature;
+* Game: added card hints to many cards (see #7050);
 * AI: fixed that computer could discard cards that did not match spell's cost (example: discard costs of Mox Diamond, see #7028);
 * GUI: increased ignore list max size from 100 to 500;
 * GUI: added card's second side names in choose name dialogs;
