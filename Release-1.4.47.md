@@ -10,8 +10,14 @@
 * GUI: added additional target arrows to stack objects (now you can see triggered or affected permanents and another related links, see #6918);
 * Game: added attackers info to damage logs;
 * Game: added additional info about event source in game logs (example: roll die, lose life, sacrificed, etc);
-
 * Game: added log messages of battlefield aura placement attached to an object;
+
+## Modal Double Faces cards fixes
+* Fixed duplicated choices in choose dialog for double lands (#7197); 
+* Fixed that a second side can't be played from non hand zones in some cases (#7200);
+* Fixed that it can be returned to battlefield as second side instead the main side only (#7212);
+* Fixed that mdf card can duplicate a triggers (example: Skyclave Cleric, see #7187);
+* Fixed that mdf card can raise a triggers from another side (example: Kazandu Mammoth, see #7180);
 
 ## Abilities fixes
 * Can't sacrifice effects - fixed that some rare cards can ignore that effects and make the sacrifice;
@@ -25,11 +31,6 @@
 * Gain cost modification abilities - fixed that commanders can't be played without full mana (example: gained Affinity by Mycosynth Golem, gained Convoke by Chief Engineer, see #7249 #7171, #6698);
 * Gain life for the first time each turn - added card hint about conditional;
 * Kicker abilities - fixed that some cards don't see kicked status of multikicker spells (example: Hallar, the Firefletcher, see #4895);
-* Modal Double Faces cards - fixed duplicated choices in choose dialog for double lands (#7197); 
-* Modal Double Faces cards - fixed that a second side can't be played from non hand zones in some cases (#7200);
-* Modal Double Faces cards - fixed that it can be returned to battlefield as second side instead the main side only (#7212);
-* Modal Double Faces cards - fixed that mdf card can duplicate triggers (example: Skyclave Cleric, see #7187);
-* Modal Double Faces cards - fixed that mdf card can raise triggers from another side (example: Kazandu Mammoth, see #7180);
 * Monarch ability - fixed rollback error on monarch player leaves the game;
 * Tap for mana with sacrifice - fixed that cards can't trigger on tapped for mana events from sacrificed lands (example: Mana Web with Crystal Vein);
 
