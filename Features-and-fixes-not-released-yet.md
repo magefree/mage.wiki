@@ -3,12 +3,14 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 ## New sets and cards
 * New set: Commander Legends (CMR); implemented all cards except [The Prismatic Piper](https://github.com/magefree/mage/issues/7206);
 * New reprints in Secret Lair Drop set;
+* New alternative reprints in Zendikar Rising set;
 
 ## Other
 * GUI: added additional target arrows to stack objects (now you can see triggered or affected permanents and another related links, see #6918);
 * Game: added additional info about event source in game logs (example: roll die, lose life, sacrificed, etc);
 * Game: added attackers info to damage logs;
 * Game: added log messages of battlefield aura placement attached to an object;
+* Game: fixed missing card Verazol, the Split Current in ZNR set (#7185);
 
 ## Abilities fixes
 * Gain cost modification abilities - fixed that commanders can't be played without full mana (example: gained Affinity by Mycosynth Golem, gained Convoke by Chief Engineer, see #7249 #7171, #6698);
@@ -25,6 +27,10 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 * Tap for mana with sacrifice - fixed that cards can't trigger on tapped for mana events from sacrificed lands (example: Mana Web with Crystal Vein);
 * Gain life for the first time each turn - added card hint about conditional;
 * Damage prevention - fixed that planeswalkers miss damage prevention by protection (#7194);
+* Modal Double Faces cards - fixed that a second side can't be played from non hand zones in some cases (#7200);
+* Modal Double Faces cards - fixed duplicated choices in choose dialog for double lands (#7197); 
+* Modal Double Faces cards - fixed that mdf card can duplicate triggers (example: Skyclave Cleric, see #7187);
+* Modal Double Faces cards - fixed that mdf card can raise triggers from another side (example: Kazandu Mammoth, see #7180);
 
 ## Cards fixes
 * Genesis Ultimatum - fixed rollback error on usage (#7220);
@@ -43,7 +49,11 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 * Reviving Vapors - fixed missing gain life part of the effect (#7205);
 * Negan, The Cold Blooded - fixed that it triggers on own creatures instead opponents (#7207);
 * Orah, Skyclave Hierophant - fixed that his ability was also triggered for opponents clerics dying (#7196);
-
+* Path of Ancestry - fixed duplicated triggers on unused mana (#7191);
+* Long-Term Plans and Volrath's Dungeon - fixed that it shows card name in game logs to other players (#7179);
+* Kaza, Roil Chaser - fixed that cost reduction effect can be broken on rollback or cast cancel;
+* Planar Void - fixed that it exiling cards no longer in the graveyard;
+* Riverglide Pathway - fixed wrong mana ability (#7188);
 
 
 ## NEW FEATURES
