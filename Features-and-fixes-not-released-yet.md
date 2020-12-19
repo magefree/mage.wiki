@@ -2,11 +2,13 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 
 ## New sets and cards
 * New set: Commander Legends (CMR); implemented all cards except [The Prismatic Piper](https://github.com/magefree/mage/issues/7206);
+* New reprints in Secret Lair Drop set;
 
 ## Other
 * GUI: added additional target arrows to stack objects (now you can see triggered or affected permanents and another related links, see #6918);
 * Game: added additional info about event source in game logs (example: roll die, lose life, sacrificed, etc);
 * Game: added attackers info to damage logs;
+* Game: added log messages of battlefield aura placement attached to an object;
 
 ## Abilities fixes
 * Gain cost modification abilities - fixed that commanders can't be played without full mana (example: gained Affinity by Mycosynth Golem, gained Convoke by Chief Engineer, see #7249 #7171, #6698);
@@ -21,6 +23,8 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 * Can't sacrifice effects - fixed that some rare cards can ignore that effects and make the sacrifice;
 * Change controller of permanent - fixed that some permanent's abilities can be activated from original controller instead the new one (issues to check)
 * Tap for mana with sacrifice - fixed that cards can't trigger on tapped for mana events from sacrificed lands (example: Mana Web with Crystal Vein);
+* Gain life for the first time each turn - added card hint about conditional;
+* Damage prevention - fixed that planeswalkers miss damage prevention by protection (#7194);
 
 ## Cards fixes
 * Genesis Ultimatum - fixed rollback error on usage (#7220);
@@ -32,6 +36,13 @@ Look at [commits history](https://github.com/magefree/mage/commits/master) for f
 * Library of Leng - fixed that it triggers on discard cost from some cards instead effects only;
 * Godtoucher - fixed that it prevent all damage instead target only;
 * Cradle of Vitality - fixed not working gain life effect (#7235);
+* Flood of Tears - fixed that it counting token permanents (#7226);
+* Sengir, the Dark Baron - fixed that life giving triggered ability not always triggering (#7217);
+* Hans Eriksson - fixed not working triggered fight ability (#7219);
+* Lone Rider - added card hint about conditional;
+* Reviving Vapors - fixed missing gain life part of the effect (#7205);
+* Negan, The Cold Blooded - fixed that it triggers on own creatures instead opponents (#7207);
+* Orah, Skyclave Hierophant - fixed that his ability was also triggered for opponents clerics dying (#7196);
 
 
 
