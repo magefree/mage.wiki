@@ -1,6 +1,6 @@
 Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
-* [Releases page](https://github.com/magefree/mage/releases/) with what's new documentation;
+* [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
 ## NEW FEATURES
 ### Cubes
