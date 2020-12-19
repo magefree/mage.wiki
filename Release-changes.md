@@ -1,8 +1,8 @@
 # Latest
 * [[Current version: 1.4.47|Release 1.4.47]]
 * [Project news](https://jaydi85.github.io/xmage-web-news/news.html)
-* [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
-* [Releases page](https://github.com/magefree/mage/releases/) with what's new documentation;
+* [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes
+* [Releases page](https://github.com/magefree/mage/releases/) with what's new documentation
 
 # 2020
 * [[Release 1.4.47|Release 1.4.47]] (December 2020)
