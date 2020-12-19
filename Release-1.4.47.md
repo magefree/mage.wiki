@@ -12,7 +12,7 @@
 * Game: added additional info about event source in game logs (example: roll die, lose life, sacrificed, etc);
 * Game: added log messages of battlefield aura placement attached to an object;
 
-## Modal Double Faces cards fixes
+## Modal double faces cards fixes
 * Fixed duplicated choices in choose dialog for double lands (#7197); 
 * Fixed that a second side can't be played from non hand zones in some cases (#7200);
 * Fixed that it can be returned to battlefield as second side instead the main side only (#7212);
