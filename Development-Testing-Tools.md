@@ -11,10 +11,10 @@ XMage has a test mode, that helps you with testing implemented cards or other ch
 For doing this in Netbeans you select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=true`.
 
 ### Start server by script
-Create command file `run-server-testmode.cmd` in launcher folder and add text to it (for windows):
+Create command file `run-server-testmode.cmd` in launcher folder and add text to it (for windows). Don't forget to fix version string to actual value:
 ```
 set SERVER_DIR=.\xmage\mage-server
-set JAVA_DIR=.\java\jre1.8.0_131\bin
+set JAVA_DIR=.\java\jre1.8.0_201\bin
 pushd %CD%
 
 cd /d %JAVA_DIR%
@@ -26,7 +26,7 @@ set SERVER_DIR=%CD%
 
 cd /d %SERVER_DIR%
 
-%JAVA_DIR%\java.exe -jar %SERVER_DIR%\lib\mage-server-1.4.27.jar -testMode=true
+%JAVA_DIR%\java.exe -jar %SERVER_DIR%\lib\mage-server-1.4.46.jar -testMode=true
 ```
 
 ### How to test
