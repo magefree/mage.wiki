@@ -21,10 +21,12 @@
 * For launcher app developing: Oracle's JAVA 7 JDK;
 
 # Build
-Project uses maven, so the simplest way to build sources:
+Project uses [maven](https://maven.apache.org/) to compile and build.
+
+Build sources by maven:
 * from project's root folder: `mvn clean install -DskipTests`
 
-If you want to build release package then run perl script:
+Build release package by perl script:
 * from project's `\Utils\` folder: `perl build-and-package`
 
 If you are a developer then follow your IDE instructions below.
