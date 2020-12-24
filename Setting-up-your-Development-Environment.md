@@ -1,5 +1,6 @@
 # Content
 * [About java](#java)
+* [About build](#build)
 * [About IDE](#ide)
   * [IntelliJ](#intellij-idea)
   * [Netbeans](#netbeans)
@@ -18,6 +19,15 @@
 # Java
 * For client/server developing: Oracle's JAVA 8 JDK;
 * For launcher app developing: Oracle's JAVA 7 JDK;
+
+# Build
+Project uses maven, so the simplest way to build sources:
+* from project's root folder: `mvn clean install -DskipTests`
+
+If you want to build release package then run perl script:
+* from project's `\Utils\` folder: `perl build-and-package`
+
+If you are a developer then follow your IDE instructions below.
 
 # IDE
 We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
