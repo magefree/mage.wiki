@@ -3,7 +3,7 @@
 
 XMage allows you to play Magic against one or more online players or computer opponents. It includes full rules enforcement for over **10,000** unique cards (nearly 20,000 counting all cards from different editions). Starting with Eventide, all regular sets have nearly all the cards implemented ([detailed overview](https://github.com/magefree/mage/wiki/Set-implementation-list)).
 
-There are public servers where you can play XMage against other players. You can also host your own server to play against the AI and/or your friends.
+There are public servers where you can play XMage against other players. You can also host your own server to play against the AI and/or your friends. Local server supports a [special test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools) for testing combos and other game situations with pre-defined conditions.
 
 You can visit [the XMage forum](http://www.slightlymagic.net/forum/viewforum.php?f=70).
 
