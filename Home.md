@@ -27,7 +27,7 @@ Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for m
 
 ## Server configuration
 
-Server app can be run on your local computer, in local or public network, on cloud hosting and another environments. [Look here for more details about server configuration](https://github.com/magefree/mage/wiki/Server-Configuration). You can find different examples below.
+Server app can be run on your local computer, in local or public network, on cloud hosting and another environments. [Look here for more details about server configuration](https://github.com/magefree/mage/wiki/Server-configuration). You can find different examples below.
 
 ### Running local server
 * If you want to play with AI opponent on your own computer then no needs in any settings -- just run it from the launcher and connect to `localhost` or `127.0.0.1`;
