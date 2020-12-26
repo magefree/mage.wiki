@@ -23,11 +23,11 @@ Download and install the [latest XMage release](http://XMage.de).
 You will need to have Version 8 or later of the [Java Runtime Environment](http://java.com/en/).
 
 Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for more detailed instructions.
-[Here](http://github.com/magefree/mage/wiki/Release-changes) you can find a log of the latest changes.
+[Here](https://github.com/magefree/mage/wiki/Release-changes) you can find a log of the latest changes.
 
 ## Server configuration
 
-Server app can be run on your local computer, in local or public network, on cloud hosting and another environments. [Look here for more details about server configuration](https://insert_your_wiki_page_here). You can find different examples below.
+Server app can be run on your local computer, in local or public network, on cloud hosting and another environments. [Look here for more details about server configuration](https://github.com/magefree/mage/wiki/Server-Configuration). You can find different examples below.
 
 ### Running local server
 * If you want to play with AI opponent on your own computer then no needs in any settings -- just run it from the launcher and connect to `localhost` or `127.0.0.1`;
@@ -45,13 +45,13 @@ Server app can be run on your local computer, in local or public network, on clo
 ## Developer
 
 If you are interested in developing XMage, here are some useful resources:
-* [Developer Getting Started](http://github.com/magefree/mage/wiki/Developer-Getting-Started)
-* [Developer Notes](http://github.com/magefree/mage/wiki/Developer-Notes)
-* [Developer Testing Tools](http://github.com/magefree/mage/wiki/Development-Testing-Tools)
+* [Developer Getting Started](https://github.com/magefree/mage/wiki/Developer-Getting-Started)
+* [Developer Notes](https://github.com/magefree/mage/wiki/Developer-Notes)
+* [Developer Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
 * [Developer HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides)
 * [List of cards that will not implemented on xmage (but you can try)](https://github.com/magefree/mage/wiki/List-of-cards-that-will-not-be-implemented-on-Xmage) or [use github to find it](https://github.com/magefree/mage/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22tracking+set%22+is%3Aopen+)
-* [Double Faced Cards](http://github.com/magefree/mage/wiki/Double-Faced-Cards)
-* [Parse spoilers web page to get card data in mtg-cards-data.txt file format](http://github.com/magefree/mage/wiki/Parse-mtgsalvation-spoiler-data)
+* [Double Faced Cards](https://github.com/magefree/mage/wiki/Double-Faced-Cards)
+* [Parse spoilers web page to get card data in mtg-cards-data.txt file format](https://github.com/magefree/mage/wiki/Parse-mtgsalvation-spoiler-data)
 * [Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=4554)
 * [Tournament Relevant Card Requests](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=14062)
 * [Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
