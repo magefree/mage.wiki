@@ -4,6 +4,8 @@
 
 [Release notes (upcoming)](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet)
 
+[Server configuration](https://github.com/magefree/mage/wiki/Server-configuration)
+
 [Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
 
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
