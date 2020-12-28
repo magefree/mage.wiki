@@ -2,8 +2,8 @@ Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
-## New modes
-* Added MTGO Vintage Cube December 2020;
+## New game modes
+* MTGO Vintage Cube December 2020;
 
 ## Other
 * AI: fixed that computer can fires targeting event twice (example: Unsettled Mariner, see #7094);
