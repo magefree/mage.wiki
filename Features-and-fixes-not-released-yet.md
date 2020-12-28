@@ -25,3 +25,4 @@ Useful pages:
 * Wheel of Misfortune - fixed that it shows wrong chooses in game logs (#7292);
 * Szat's Will - fixed that it creates 1 token instead highest power (#7295);
 * Archelos, Lagoon Mystic - fixed broken ETB effect (#7283);
+* Ashen Rider - fixed that the dies trigger triggers if it was copied by other creatures like Volrath the Shapestealer (#7107);
