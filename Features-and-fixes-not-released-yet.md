@@ -21,3 +21,5 @@ Useful pages:
 * Backlash - fixed that it deals damage from source instead from target permanent (#7211);
 * Court of Ambition - fixed wrong discard effect and improved logic for AI (#7263);
 * Vivien, Monsters' Advocate - fixed that it allows to skip counter part of the effect (#7264);
+* Wheel of Misfortune - fixed that it shows wrong chooses in game logs (#7292);
+* Szat's Will - fixed that it creates 1 token instead highest power (#7295);
