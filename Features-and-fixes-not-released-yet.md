@@ -2,28 +2,8 @@ Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
-## NEW FEATURES
-### Cubes
-### Tokens
-### Cards
-### User interface (UI)
-### Images
-### Deck editor
-### Gameplay
+## New modes
 
-## FIXES ----------------------------
-### User interface (UI)
-### Images
-### Deck editor
-### Viewer
-### AI
-### Other
-### SET FIXES
+## Abilities fixes
 
-### GENERAL FIXES
-
-
-
-### CARD FIXES
-
-### ADDED CARDS
+## Cards fixes
