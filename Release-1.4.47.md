@@ -1,7 +1,7 @@
 # Release 1.4.47V1 (2020-12-29)
 
 ## New game modes
-* Added MTGO Vintage Cube December 2020;
+* MTGO Vintage Cube December 2020;
 
 ## Other
 * AI: fixed that computer can fires targeting event twice (example: Unsettled Mariner, see #7094);
