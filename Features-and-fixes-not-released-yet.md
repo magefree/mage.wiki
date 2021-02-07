@@ -10,20 +10,32 @@ Useful pages:
 * Custom [jumpstart](https://mtg.fandom.com/wiki/Jumpstart) tourneys (you can upload your own jumpstart decks, see file example in `\xmage\mage-client\sample-decks\Jumpstart\` [folder](https://github.com/magefree/mage/blob/master/Mage.Client/release/sample-decks/Jumpstart/jumpstart_custom.txt));
 * [European Highlander](http://highlandermagic.info/) deck type;
 
+## Card icons
+* Added 12 ability icons: Crew, Deathtouch, Defender, Double strike, First strike, Flying, Hexproof, Indestructible, Infect, Lifelink, Trumple, Vigilance;
+  <br>![card icons](https://user-images.githubusercontent.com/8344157/106357827-00e55700-6322-11eb-98c4-7f6bbec1ffad.png)
+* Added combined ability icon (if card contains too much ability icons then you can see full list as a mouse hint);
+  <br>![combined icons](https://user-images.githubusercontent.com/8344157/107152037-37a11a00-697f-11eb-9bb4-dbb0d599d375.png)
+* Added playable abilities counter (now users can see playable amount and abilities list before clicks on the object);
+  <br>![playable icons](https://user-images.githubusercontent.com/8344157/106357839-0c388280-6322-11eb-94c0-35c3f89ccefe.png)
+* Added preferences settings to enable or disable card icons (preferences -> images tab -> card styles);
+  <br>![preference icons](https://user-images.githubusercontent.com/8344157/106360030-c84c7a00-632f-11eb-8020-649aac0db62d.png)
+
 ## Game GUI improves
-* Cards: fixed that the playable card mark is not displayed for the second side after day/night button click;
 * Dialogs: improved ability picker dialog for double sides, split and adventure cards (if one side is playable then you can see ability name before play/cast it, see #7361);
 * Players: added cards and mana amount info to player's panel hint (example: move mouse over mana icons);
   <br>![mouse over mana](https://user-images.githubusercontent.com/8344157/107151162-8ef0bb80-697a-11eb-982e-5537b20774c5.png)
-* Scrollbars: improved scrollbars speed, so it moves more faster by mouse wheel (hand, stack, battlefield);
-* Scrollbars: added attackers/targets arrows updates on scrollbars or window size changes (now you can use scroll bar and see actual arrows);
 * Scrollbars: added auto-scroll to the last added card in the hand and stack zones;
+* Scrollbars: improved scrollbars speed, so it moves more faster by mouse wheel (hand, stack, battlefield);
 * Scrollbars: fixed scrollbars in hand and stack zones;
 * Windows: added double clicks support for titled windows to minimize/expand a window (example: reveal/graveyard windows);
   <br>![minimize](https://user-images.githubusercontent.com/8344157/106357858-338f4f80-6322-11eb-9618-7621b08e4e1a.png)
 * Windows: fixed duplicated/uncloseable/freezed choose dialogs (example: pick pile, pick target card from the list);
 * Windows: fixed that playable/chooseable cards doesn't highlighting in the exile zone;
-* Other: fixed wrong position of the target arrows (for small permanents or attachments);
+* Arrows: fixed wrong position of the target arrows (for small permanents or attachments);
+* Arrows: added attackers/targets arrows updates on scrollbars or window size changes (now you can use scroll bar and see actual arrows);
+  <br>![attack scrolls](https://user-images.githubusercontent.com/8344157/107151890-80a49e80-697e-11eb-9149-943b9ad1e593.png)
+* Cards: fixed that the playable card mark is not displayed for the second side after day/night button click;
+* Cards: fixed rendering issues in IMAGE mode (improved selection, improved small cards, etc);
 
 
 ## Other GUI improves
