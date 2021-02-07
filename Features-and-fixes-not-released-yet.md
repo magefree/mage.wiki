@@ -5,6 +5,7 @@ Useful pages:
 ## New sets and cards
 * xxx
 * xxx
+[MIR] Unerring Sling, Meddle, Dream Fighter
 
 ## New game modes
 * Custom [jumpstart](https://mtg.fandom.com/wiki/Jumpstart) tourneys (you can upload your own jumpstart decks, see file example in `\xmage\mage-client\sample-decks\Jumpstart\` [folder](https://github.com/magefree/mage/blob/master/Mage.Client/release/sample-decks/Jumpstart/jumpstart_custom.txt));
@@ -45,6 +46,7 @@ Useful pages:
 * Deck editor: added double clicks mode info and hint (double clicks with or without alt);
   <br>![double clicks mode](https://user-images.githubusercontent.com/8344157/107151428-fce9b280-697b-11eb-88bc-706df0800416.png)
 * Deck editor: fixed wrong insert arrows drawing;
+  <br>![insert arrow](https://user-images.githubusercontent.com/8344157/107152247-4f2cd280-6980-11eb-8772-dcc47e0f954a.png)
 * Drafting: added more info to the picked cards (creature type, cmc, color, etc);
 
 
@@ -72,6 +74,7 @@ Useful pages:
 * Copy target spell abilities - improve support of copied creature spells, now tokens will work same way as cards (bug example: lost kicked status for copied spell/token);
 * Equip goaded - fixed in can't attack control in 2 player games (example: Bloodthirsty Blade, see #7466);
 * Mana increase effects - fixed that some infinite mana combos gives 0 mana on too much permanents/effects (example: Nyxbloom Ancient);
+* Double faces and adventure cards: improved support with some "exile and cast" effects like Hostage Taker (#7446);
 
 ## Cards fixes
 * Choice of Damnations - improved AI support, fixed rollback error in AI games;
@@ -84,4 +87,10 @@ Useful pages:
 * Rielle, the Everwise - fixed that it doesn't trigger of cycling (#7368);
 * Release to the Wind - fixed that it can't cast exiled cards (#7415, #7416);
 * Keldon Megaliths - fixed that it doesn't tapping as a cost (#7458);
+* Thief of Sanity - fixed that it can't play modal double faces lands and adventure cards (#7451);
+* Gonti, Lord of Luxury - fixed that it can't play modal double faces lands and adventure cards (#7451);
+* Nightveil Specter - fixed that it can't play modal double faces lands and adventure cards (#7451);
+* Jungle Wurm - fixed wrong calculating (#7449);
+* Wall of Resistance - fixed that it doesn't get +0/+1 counters (#7450);
+
 
