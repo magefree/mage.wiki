@@ -10,8 +10,17 @@ Useful pages:
 * Improved ability picker dialog for double sides, split and adventure cards (if one side is playable then you can see ability name before play/cast it, see #7361);
 
 ## Commander and oathbreaker improves
-* Fixed that some effects can't find MDF commanders on battlefield (example: Fierce Guardianship, #7504);
+* Added support of split cards as commander (signature spell);
+* Added support of adventure cards as commander;
+* Added support of modal double faces cards as commander;
+* Modal double faces cards: fixed that some effects can't find mdf commanders on battlefield (example: Fierce Guardianship, #7504);
+* Modal double faces cards: fixed that color identity doesn't contains second side colors;
 * Oathbreaker: fixed that some cards that refer to commander can affects signature spells too;
+* Aus Highlander: updated points list;
+
+
+
+
 
 ## Other
 * Server: added loaded plugins stats and error message on outdated config.xml;
@@ -22,6 +31,7 @@ Useful pages:
 * Kicker abilities - improved support with copied creature spells (example: Verazol, the Split Current, #7431, #7433);
 * Copy target spell abilities - improve support of copied creature spells, now tokens will work same way as cards (bug example: lost kicked status for copied spell/token);
 * Equip goaded - fixed in can't attack control in 2 player games (example: Bloodthirsty Blade, see #7466);
+* Mana increase effects - fixed that some infinite mana combos gives 0 mana on too much permanents/effects (example: Nyxbloom Ancient);
 
 ## Cards fixes
 * Choice of Damnations - improved AI support, fixed rollback error in AI games;
