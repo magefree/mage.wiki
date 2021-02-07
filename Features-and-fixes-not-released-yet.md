@@ -2,15 +2,38 @@ Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
+## New sets and cards
+* xxx
+* xxx
+
 ## New game modes
-* Custom jumpstart tourneys (you can upload your own jumpstart decks, see file example in `\xmage\mage-client\sample-decks\Jumpstart\` [folder](https://github.com/magefree/mage/blob/master/Mage.Client/release/sample-decks/Jumpstart/jumpstart_custom.txt));
+* Custom [jumpstart](https://mtg.fandom.com/wiki/Jumpstart) tourneys (you can upload your own jumpstart decks, see file example in `\xmage\mage-client\sample-decks\Jumpstart\` [folder](https://github.com/magefree/mage/blob/master/Mage.Client/release/sample-decks/Jumpstart/jumpstart_custom.txt));
 * [European Highlander](http://highlandermagic.info/) deck type;
 
 ## Game GUI improves
-* Fixed that the playable card mark is not displayed for the second side after day/night button click;
-* Improved ability picker dialog for double sides, split and adventure cards (if one side is playable then you can see ability name before play/cast it, see #7361);
-* GUI: added cards and mana amount info to player's panel hint (example: move mouse over mana icons);
-* ![mouse over mana](https://user-images.githubusercontent.com/8344157/107151162-8ef0bb80-697a-11eb-982e-5537b20774c5.png)
+* Cards: fixed that the playable card mark is not displayed for the second side after day/night button click;
+* Dialogs: improved ability picker dialog for double sides, split and adventure cards (if one side is playable then you can see ability name before play/cast it, see #7361);
+* Players: added cards and mana amount info to player's panel hint (example: move mouse over mana icons);
+  <br>![mouse over mana](https://user-images.githubusercontent.com/8344157/107151162-8ef0bb80-697a-11eb-982e-5537b20774c5.png)
+* Scrollbars: improved scrollbars speed, so it moves more faster by mouse wheel (hand, stack, battlefield);
+* Scrollbars: added attackers/targets arrows updates on scrollbars or window size changes (now you can use scroll bar and see actual arrows);
+* Scrollbars: added auto-scroll to the last added card in the hand and stack zones;
+* Scrollbars: fixed scrollbars in hand and stack zones;
+* Windows: added double clicks support for titled windows to minimize/expand a window (example: reveal/graveyard windows);
+  <br>![minimize](https://user-images.githubusercontent.com/8344157/106357858-338f4f80-6322-11eb-9618-7621b08e4e1a.png)
+* Windows: fixed duplicated/uncloseable/freezed choose dialogs (example: pick pile, pick target card from the list);
+* Windows: fixed that playable/chooseable cards doesn't highlighting in the exile zone;
+* Other: fixed wrong position of the target arrows (for small permanents or attachments);
+
+
+## Other GUI improves
+* Deck editor: added more info to the auto-sorted stacks (creature type, cmc, color, etc);
+* Deck editor: added stacks selection/unselection by count label clicks (creature type, cmc, color, etc);
+  <br>![sorted info](https://user-images.githubusercontent.com/8344157/106357878-5883c280-6322-11eb-975a-7d5d26ef1437.png)
+* Deck editor: added double clicks mode info and hint (double clicks with or without alt);
+  <br>![double clicks mode](https://user-images.githubusercontent.com/8344157/107151428-fce9b280-697b-11eb-88bc-706df0800416.png)
+* Deck editor: fixed wrong insert arrows drawing;
+* Drafting: added more info to the picked cards (creature type, cmc, color, etc);
 
 
 ## Commander and oathbreaker improves
