@@ -68,6 +68,7 @@ Useful pages:
 * Server: added loaded plugins stats and error message on outdated config.xml;
 * Game: added a limit to how many tokens are made (500 tokens per player in game, see #7469);
 * Game: fixed wrong card names in some cubes;
+* Game: added new sample deck "\xmage\mage-client\sample-decks\1998\1998 Draw Go World Championship Deck Randy Buehler.dck";
 
 ## Abilities fixes
 * Landwalk abilities - fixed that it counting all lands instead defending player's (#7427);
@@ -77,6 +78,9 @@ Useful pages:
 * Equip goaded - fixed in can't attack control in 2 player games (example: Bloodthirsty Blade, see #7466);
 * Mana increase effects - fixed that some infinite mana combos gives 0 mana on too much permanents/effects (example: Nyxbloom Ancient);
 * Double faces and adventure cards: improved support with some "exile and cast" effects like Hostage Taker (#7446);
+* Affinity effects - improved compatible;
+* Color changes of cards and spells - improved compatible (example: fixed Painter's Servant, see #7325, #6487);
+* Morph lands - allows morph lands to be cast face down at instant speed (example: Zoetic Cavern, see #7169);
 
 ## Cards fixes
 * Choice of Damnations - improved AI support, fixed rollback error in AI games;
@@ -99,4 +103,11 @@ Useful pages:
 * Szat's Will - fixed;
 * Fall from Favor - fixed that creature always uptapping (#7337);
 * God-Eternal Kefnet - fixed compatible work with split cards (#7397);
+* Underworld Breach - fixed that it allows to play no cost cards like Ancestral Vision and Wheel of Fate from graveyard (#7382);
+* Arcane Adaption - fixed that it doesn't check the owner of the commander cards;
+* Wheel of Misfortune - fixed not working effect in some chooses results (#7331);
+* Shaman of Forgotten Ways - fixed available mana calcs for creature spells (#7162);
+* Odric, Master Tactician - fixed not working effect (#7266);
+* Cavern of Souls and similar cards - fixed spamming game logs (#7079);
+* Fleet Swallower - fixed combo with Bruvac the Grandiloquent (#7223);
 
