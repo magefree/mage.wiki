@@ -6,6 +6,7 @@ Useful pages:
 * xxx
 * xxx
 [MIR] Unerring Sling, Meddle, Dream Fighter
+[JUD] Grip of Amnesia
 
 ## New game modes
 * Custom [jumpstart](https://mtg.fandom.com/wiki/Jumpstart) tourneys (you can upload your own jumpstart decks, see file example in `\xmage\mage-client\sample-decks\Jumpstart\` [folder](https://github.com/magefree/mage/blob/master/Mage.Client/release/sample-decks/Jumpstart/jumpstart_custom.txt));
@@ -66,6 +67,7 @@ Useful pages:
 ## Other
 * Server: added loaded plugins stats and error message on outdated config.xml;
 * Game: added a limit to how many tokens are made (500 tokens per player in game, see #7469);
+* Game: fixed wrong card names in some cubes;
 
 ## Abilities fixes
 * Landwalk abilities - fixed that it counting all lands instead defending player's (#7427);
@@ -92,5 +94,9 @@ Useful pages:
 * Nightveil Specter - fixed that it can't play modal double faces lands and adventure cards (#7451);
 * Jungle Wurm - fixed wrong calculating (#7449);
 * Wall of Resistance - fixed that it doesn't get +0/+1 counters (#7450);
-
+* Sakashima of a Thousand Faces - fixed rollback error on usage (#7440, #7420, #7403);
+* Bend or Break - fixed that pile choosing can be skipped;
+* Szat's Will - fixed;
+* Fall from Favor - fixed that creature always uptapping (#7337);
+* God-Eternal Kefnet - fixed compatible work with split cards (#7397);
 
