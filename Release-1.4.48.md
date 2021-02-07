@@ -11,7 +11,7 @@
 * [European Highlander](http://highlandermagic.info/) deck type;
 
 ## Card icons
-* Added 12 ability icons: Crew, Deathtouch, Defender, Double strike, First strike, Flying, Hexproof, Indestructible, Infect, Lifelink, Trumple, Vigilance;
+* Added 12 ability icons: Crew, Deathtouch, Defender, Double strike, First strike, Flying, Hexproof, Indestructible, Infect, Lifelink, Trample, Vigilance;
   <br>![card icons](https://user-images.githubusercontent.com/8344157/106357827-00e55700-6322-11eb-98c4-7f6bbec1ffad.png)
 * Added combined ability icon (if card contains too much ability icons then you can see full list as a mouse hint);
   <br>![combined icons](https://user-images.githubusercontent.com/8344157/107152037-37a11a00-697f-11eb-9bb4-dbb0d599d375.png)
