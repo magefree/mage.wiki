@@ -28,3 +28,7 @@ Useful pages:
 * Surtland Flinger - fixed that it doesn't sacrificing the chosen creature (#7554);
 * Curse of the Swine - fixed wrong exile order and improved support with cards like Ranar the Ever-Watchful (#7544);
 * Gor Muldrak, Amphinologist - fixed that it doesn't working correctly when a player controls no creatures (#7545);
+* Colfenor, the Last Yew - fixed that it doesn't being able to target correctly;
+* Axgard Armory - fixed that it doesn't revealing on the search;
+* Marwyn, the Nurturer - fixed that it doesn't trigger on non elf permanents like Prowess of the Fair (#7535);
+* Obscuring Haze - fixed rollback on usage (#7534);
