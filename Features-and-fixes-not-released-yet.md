@@ -3,7 +3,7 @@ Useful pages:
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
 ## New cards
-* Lorehold Command
+* Strixhaven: School of Mages (STX, 2021), 5 cards: Lorehold Command, Prismari Command, Quandrix Command, Silverquill Command, Witherbloom Command;
 
 ## Other
 * AI: improved support of "as though mana" abilities (now computer can choose correct mana ability to pay, example: Draugr Necromancer);
@@ -40,3 +40,4 @@ Useful pages:
 * Elsha of the Infinite - fixed that it gives flash ability to cards in the hand instead library's top card (#7605);
 * Rune of Might - fixed that it giving flying instead of trample through an equipment;
 * Old-Growth Troll - fixed that card's copy doesn't trigger a death ability (#7601);
+* Bane Alley Broker - improved implementation;
