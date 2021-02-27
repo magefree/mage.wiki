@@ -16,7 +16,9 @@ Useful pages:
 * Damage to planeswalker - improved damage processing to permanents which is both a creature and a planeswalker (example: Gideon Jura, see #7592);
 * Cascade - implemented latest oracle update (#7583);
 * Cascade - fixed spell ability choose for forced cast of mdf and adventure cards (can contains one or both sides);
-* Foretold cards - fixed that it being uncastable after cost reduced to 0 (example: Ethereal Valkyrie, see #7607);
+* Foretell/Foretold - fixed that it being uncastable after cost reduced to 0 (example: Ethereal Valkyrie, see #7607);
+* Foretell/Foretold - fixed that you can look at opponent card (#7596);
+* Attacked and isn't blocked conditional - fixed cards which trigger on unblocked attackers (example: Cloak of Confusion);
 
 ## Cards fixes
 * Draugr Necromancer - fixed combo support with mdf/split/adventure cards (#7620);
@@ -41,3 +43,7 @@ Useful pages:
 * Rune of Might - fixed that it giving flying instead of trample through an equipment;
 * Old-Growth Troll - fixed that card's copy doesn't trigger a death ability (#7601);
 * Bane Alley Broker - improved implementation;
+* Battle for Bretagard - fixed chapter III (#7599);
+* Aquitect's Will - fixed that card's mana can't be used while casting spell (#7597);
+* Haldan, Avid Arcanist - fixed that ability applying to all spells (#7585, #7589);
+* Satyr Enchanter - fixed that draw trigger being optional (#7587);
