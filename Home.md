@@ -45,7 +45,7 @@ Server app can be run on your local computer, in local or public network, on clo
 ## Developer
 
 If you are interested in developing XMage, here are some useful resources:
-* [Developer Getting Started](https://github.com/magefree/mage/wiki/Developer-Getting-Started)
+* [Developer Getting Started](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
 * [Developer Notes](https://github.com/magefree/mage/wiki/Developer-Notes)
 * [Developer Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
 * [Developer HOWTO Guides](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides)
