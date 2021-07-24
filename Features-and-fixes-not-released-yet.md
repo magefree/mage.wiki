@@ -8,7 +8,7 @@ Useful pages:
 * Set: Modern Horizons 2 (MH2);
 * Set: Historic Anthology 5 (HA5);
 * Card: Crown of Awe from ONS;
-* Reprints: added a dozen of miss promo cards in some old sets;
+* Reprints: added a dozen of miss promo cards in some old and Secret Lair sets;
 
 ## GUI improves
 * Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
@@ -85,3 +85,7 @@ Useful pages:
 * Keen Duelist - fixed that it not causing life loss (#7846);
 * Killian, Ink Duelist - fixed playable highlighting (#7786);
 * Ankle Shanker - fixed that it giving deathtouch to everything (#7838);
+* Stumpsquall Hydra - fixed that it not being able to distribute counters (#7823);
+* Sword of the Realms - fixed that it not returning the attached creature to hand (#7818);
+* Mirror Golem - fixed rollback error after card imprint (#7814);
+* Ashaya, Soul of the Wild - fixed combo with Volrath's Shapeshifter (#7812);
