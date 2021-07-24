@@ -89,3 +89,6 @@ Useful pages:
 * Sword of the Realms - fixed that it not returning the attached creature to hand (#7818);
 * Mirror Golem - fixed rollback error after card imprint (#7814);
 * Ashaya, Soul of the Wild - fixed combo with Volrath's Shapeshifter (#7812);
+* Berserk Murlodont - fixed broken triggering ability (#7801);
+* Mnemonic Betrayal - fixed that it not allowing exiled cards to be cast correctly;
+* Zur's Weirding - fixed that it not allowing players to choose not to pay life (#7793);
