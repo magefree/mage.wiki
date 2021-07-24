@@ -6,7 +6,9 @@ Useful pages:
 * Set: Commander 2021 (C21)
 * Set: Strixhaven: School of Mages (STX)
 * Set: Modern Horizons 2 (MH2);
+* Set: Kaladesh Remastered (KLR);
 * Set: Historic Anthology 5 (HA5);
+* Set: Strixhaven Mystical Archive (STA)
 * Card: Crown of Awe from ONS;
 * Reprints: added a dozen of miss promo cards in some old and Secret Lair sets;
 
@@ -109,3 +111,6 @@ Useful pages:
 * Aven Windreader - fixed wrong library in reveal effect (#7733);
 * Zurzoth, Chaos Rider - fixed that it triggering for opponents creatures too (#7697);
 * Roots of Wisdom - fixed that it being able to target any card;
+* Robber of the Rich - improved implementation;
+* Phyrexian Unlife - fixed that it not adding poison counters (#7696);
+* Memory Jar, Magus of the Jar - fixed that it not returning exiled cards to hand;
