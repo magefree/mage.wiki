@@ -19,6 +19,7 @@ Useful pages:
 * Game: added card icon for announced X value (activate ability and card cast):
 * ![shot_210724_210454](https://user-images.githubusercontent.com/8344157/126875914-9ee3550e-04ae-4de4-9cd7-186eb18af517.png)
 * Game: added card icon for face down permanents;
+* Game: added changeable rounds setting in swiss drafts, so you can set 2-3 rounds for 9+ players (#7729, #7470);
 * Game: fixed that look at and reveals dialogs doesn't show card's playable status;
 * Preferences: now size settings applied immediately, so you can preview it with activate game on background;
 * Deck editor: improved cards auto-sorting in deck editor, fixed some sorting bugs for separate mode (#7789);
@@ -62,6 +63,7 @@ Useful pages:
 * Opponents count effects - fixed that it counting leaved opponents;
 * Copy stack ability - improved support;
 * Random card effects - fixed that some effects allows select card instead make it random (example: Make a Wish, Charmbreaker Devils, see #7693);
+* If you gained life this turn - added card hints with useful info;
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -102,3 +104,8 @@ Useful pages:
 * Fleeting Aven - fixed that return to hand ability is optional (#7780);
 * Thrashing Mudspawn - fixed rollback error on usage  (#7775);
 * Hum of the Radix - fixed that it applying to non-artifact spells (#7775);
+* Spectral Deluge - fixed that it counting Islands controlled by other players (#7739);
+* Skyshooter - fixed that it doesn't sacrificing itself to activate (#7738);
+* Aven Windreader - fixed wrong library in reveal effect (#7733);
+* Zurzoth, Chaos Rider - fixed that it triggering for opponents creatures too (#7697);
+* Roots of Wisdom - fixed that it being able to target any card;
