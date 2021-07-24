@@ -22,6 +22,7 @@ Useful pages:
 
 ## Other
 * Game: Tiny Leaders game mode improves (fixed AI game errors, fixed commander dupes on game restart with Karn Liberated, #6113);
+* Game: updated bans list;
 * AI: fixed computer's errors if all players quit the game;
 
 ## Abilities fixes
@@ -37,3 +38,8 @@ Useful pages:
 * Dreadhorde Arcanist - fixed wrong target cards for trigger;
 * Life and Limb - fixed combos with cards like Yavimaya, Cradle of Growth;
 * Rites of Spring - fixed that it lets you search for any number of lands even if you discard nothing (#7960);
+* Flickering Spirit - fixed that it can return to battlefield non exiled cards;
+* Void Mirror - fixed that it doesn't counter cascaded or affinity spells (#7968);
+* Dryad of the Ilysian Grove - fixed that it adds duplicated abilities and slow down the game (#7995);
+* Karn's Temporal Sundering - fixed rollback error with MDF cards (#7993);
+* Mighty Emergence - fixed that it gives the 2/2 counter instead 2x 1/1 (#7996);
