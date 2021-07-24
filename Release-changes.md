@@ -1,10 +1,11 @@
 # Latest
-* [[Current version: 1.4.48|Release 1.4.48]]
+* [[Current version: 1.4.49|Release 1.4.49]]
 * [Project news](https://jaydi85.github.io/xmage-web-news/news.html)
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes
 * [Releases page](https://github.com/magefree/mage/releases/) with downloadable files and documentation
 
 # 2021
+* [[Release 1.4.49|Release 1.4.49]] (March - July 2021)
 * [[Release 1.4.48|Release 1.4.48]] (January - February 2021)
 
 # 2020
