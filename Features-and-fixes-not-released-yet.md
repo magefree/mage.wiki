@@ -13,16 +13,16 @@ Useful pages:
 ## GUI improves
 * Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
 * Game: added new multi amount dialog (example: add X mana in any combination, distribute damage between targets);
+* ![shot_210724_224711](https://user-images.githubusercontent.com/8344157/126878424-04840f03-258c-4920-9ffe-a4c9ddc59cf2.png)
 * Game: added card icon for commander on battlefield;
+* ![shot_210723_195546](https://user-images.githubusercontent.com/8344157/126808990-04b5c3b3-b183-4f5c-9006-d897f1932c85.png)
 * Game: added card icon for announced X value (activate ability and card cast);
+* ![shot_210724_210454](https://user-images.githubusercontent.com/8344157/126875914-9ee3550e-04ae-4de4-9cd7-186eb18af517.png)
 * Game: added card icon for face down permanents;
 * Game: fixed that look at and reveals dialogs doesn't show card's playable status;
 * Preferences: now size settings applied immediately, so you can preview it with activate game on background;
 * Deck editor: improved cards auto-sorting in deck editor, fixed some sorting bugs for separate mode (#7789);
 * Deck editor: added new column "Color Identity", added new sort option (#7571);
-
-![shot_210723_195546](https://user-images.githubusercontent.com/8344157/126808990-04b5c3b3-b183-4f5c-9006-d897f1932c85.png)
-![shot_210724_210454](https://user-images.githubusercontent.com/8344157/126875914-9ee3550e-04ae-4de4-9cd7-186eb18af517.png)
 
 # Draft improves
 * Added additional and improved timing options for pick timeouts (x1.0, x1.5, x2.0, see #8033);
