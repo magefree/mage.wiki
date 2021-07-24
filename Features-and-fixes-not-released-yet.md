@@ -12,6 +12,7 @@ Useful pages:
 
 ## GUI improves
 * Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
+* Game: added new multi amount dialog (example: add X mana in any combination, distribute damage between targets);
 * Game: added card icon for commander on battlefield;
 * Game: added card icon for announced X value (activate ability and card cast);
 * Game: added card icon for face down permanents;
