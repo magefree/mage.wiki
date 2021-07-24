@@ -3,10 +3,12 @@ Useful pages:
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
 ## New cards and sets
-* New reprints: added a dozen of miss promo cards in some old sets;
-* New tokens: Commander 2021;
-* New card: Crown of Awe from ONS;
-* New set: Historic Anthology 5;
+* Set: Commander 2021 (C21)
+* Set: Strixhaven: School of Mages (STX)
+* Set: Modern Horizons 2 (MH2);
+* Set: Historic Anthology 5 (HA5);
+* Card: Crown of Awe from ONS;
+* Reprints: added a dozen of miss promo cards in some old sets;
 
 ## GUI improves
 * Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
@@ -54,6 +56,7 @@ Useful pages:
 * Chroma ability - added card hints about color amount in permanents cost (example: Outrage Shaman);
 * Cast an instant or sorcery spell this turn - fixed rollback error when you cast graveyard spell as first in turn (#7918);
 * Return attached to hand - fixed that it doesn't return a card (example: Guardian Zendikon, see #7885, #7890);
+* Domain conditional - added cards hints with types count (example: Allied Strategies);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -77,3 +80,8 @@ Useful pages:
 * Tergrid, God of Fright - improved support;
 * Gyome, Master Chef - fixed that it counting noncreature permanents (#7913);
 * Valentin, Dean of the Vein - fixed that it counting noncreature permanents (#7913);
+* Bottled Cloiser - fixed rollback error on ability usage (#7849);
+* Nine-Ringed Bo - fixed that ability was able to activate as sorcery speed only (#7863);
+* Keen Duelist - fixed that it not causing life loss (#7846);
+* Killian, Ink Duelist - fixed playable highlighting (#7786);
+* Ankle Shanker - fixed that it giving deathtouch to everything (#7838);
