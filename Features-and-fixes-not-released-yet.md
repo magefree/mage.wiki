@@ -45,6 +45,7 @@ Useful pages:
 * Game: Tiny Leaders game mode improves (fixed AI game errors, fixed commander dupes on game restart with Karn Liberated, #6113);
 * Game: updated bans list;
 * Game: fixed that Freeform Commander require only both creature and legendary instead any of it;
+* Commander: fixed that non hand abilities are castable from command zone (example: Escape, Jumpstart, see #7632);
 * AI: fixed computer's errors if all players quit the game;
 * AI: fixed game freezes with Karn Liberated in the game (#7922);
 * Cards: fixed card rarity in some old sets (Antiquities, Deckmasters);
@@ -71,6 +72,10 @@ Useful pages:
 * If you revealed a Dragon card - improved implementation in cost related abilities;
 * Votes - improved vote dialogs, added extra information and logs;
 * Exchange life effects - improved implementation (example: Profane Transfusion, see #7668);
+* Whenever you clash - improved implementation;
+* Copy spell - improved support, now all copied spells are independent (bug example: Seasons Past fizzled after copy resolve, see #7634, 10f8022);
+* Gain abilities - fixed that objects can get only one instance of triggered ability instead multiple (example: 2+ cascades from copies of Imoti, Celebrant of Bounty, f52753a);
+* Trample - improved combo with deathtouch and fix damage assign (#7633);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -137,3 +142,13 @@ Useful pages:
 * Bronzehide Lion - fixed rollback error on usage (fixes #7564);
 * Halvar, God of Battle - fixed rollback error on attached permanent die;
 * The First Sliver - fixed too long rules text;
+* Vision Charm - fixed wrong effect duration (#7652);
+* Throne of the God-Pharaoh - fixed wrong text (#7647);
+* Crucible of Worlds - fixed that it was able to play lands from another player's graveyard (#7645);
+* Knowledge Exploitation - fixed broken exile ability (#7646);
+* Battle for Bretagard - fixed that it allowing controller to copy tokens they don't control (#7642);
+* Damping Engine - reworked;
+* Wizard Mentor - reworked;
+* Vigor - fixed that it applying to opponent's creatures too;
+* Nivmagus Elemental - reworked;
+* Battle Mammoth - fixed that it triggering too many times;
