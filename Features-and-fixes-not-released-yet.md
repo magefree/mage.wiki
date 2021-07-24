@@ -16,6 +16,7 @@ Useful pages:
 * Game: added card icon for announced X value (activate ability and card cast);
 * Game: added card icon for face down permanents;
 * Game: fixed that look at and reveals dialogs doesn't show card's playable status;
+* Preferences: now size settings applied immediately, so you can preview it with activate game on background;
 * Deck editor: improved cards auto-sorting in deck editor, fixed some sorting bugs for separate mode (#7789);
 * Deck editor: added new column "Color Identity", added new sort option (#7571);
 
@@ -57,6 +58,7 @@ Useful pages:
 * Cast an instant or sorcery spell this turn - fixed rollback error when you cast graveyard spell as first in turn (#7918);
 * Return attached to hand - fixed that it doesn't return a card (example: Guardian Zendikon, see #7885, #7890);
 * Domain conditional - added cards hints with types count (example: Allied Strategies);
+* Opponents count effects - fixed that it counting leaved opponents;
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -92,3 +94,6 @@ Useful pages:
 * Berserk Murlodont - fixed broken triggering ability (#7801);
 * Mnemonic Betrayal - fixed that it not allowing exiled cards to be cast correctly;
 * Zur's Weirding - fixed that it not allowing players to choose not to pay life (#7793);
+* Gerrard, Weatherlight Hero - fixed that it returning all cards and not just ones which were put there this turn;
+* Wild Pair - fixed wrong combo with 0 toughness creatures (#7798);
+* Fleeting Aven - fixed that return to hand ability is optional (#7780);
