@@ -65,7 +65,7 @@ Useful pages:
 * Return attached to hand - fixed that it doesn't return a card (example: Guardian Zendikon, see #7885, #7890);
 * Domain conditional - added cards hints with types count (example: Allied Strategies);
 * Opponents count effects - fixed that it counting leaved opponents;
-* Copy stack ability - improved support;
+* Copy stack ability - improved support and targeting (example: Twinning Staff, see #7662, #7653);
 * Random card effects - fixed that some effects allows select card instead make it random (example: Make a Wish, Charmbreaker Devils, see #7693);
 * If you gained life this turn - added card hints with useful info;
 * If you revealed a Dragon card - improved implementation in cost related abilities;
@@ -132,3 +132,8 @@ Useful pages:
 * Hoarding Dragon - fixed that it doesn't return card to hand (#7670);
 * Hedonist's Trove - reworked;
 * Tuktuk, the Explorer - fixed wrong token creature type (#7673);
+* Rick, Steadfast Leader - fixed wrong boosting and counting;
+* Caller of the Hunt - fixed rollback error on usage, added AI support for the card;
+* Bronzehide Lion - fixed rollback error on usage (fixes #7564);
+* Halvar, God of Battle - fixed rollback error on attached permanent die;
+* The First Sliver - fixed too long rules text;
