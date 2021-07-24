@@ -31,6 +31,12 @@ Useful pages:
 * If creature died this turn - added card hints;
 * Whenever creature is dealt damage - fixed that some triggers can raise multiple times on combat damage (example: Blazing Sunsteel, see #8017);
 * Whenever you exile - fixed that some cards doesn't raise a trigger if you exile non controlled permanents (example: Ranar the Ever-Watchful, see #7572);
+* Bestow - improved aura looking for creature type on ETB (#7899);
+* Cumulative upkeep cost - fixed that it can lost payed state after rollback or action cancel (cards: Aboroth, Karplusan Minotaur, Psychic Vortex, Sheltering Ancient);
+* Effects - fixed that it can lost selected targets or other settings after rollback or action cancel (cards: Citadel of Pain, Crimson Honor Guard, Curfew, Leveler, Mana Cache, Monsoon, Paradigm Shift, Saprazzan Bailiff);
+* Exile all cards from graveyard ability - fixed that it can lost targets after rollback or action cancel (example: Agent of Erebos);
+* Melee ability - fixed that it can lost targets after rollback or action cancel (example: Adriana, Captain of the Guard);
+* Chroma ability - added card hints about color amount in permanents cost (example: Outrage Shaman);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -43,3 +49,4 @@ Useful pages:
 * Dryad of the Ilysian Grove - fixed that it adds duplicated abilities and slow down the game (#7995);
 * Karn's Temporal Sundering - fixed rollback error with MDF cards (#7993);
 * Mighty Emergence - fixed that it gives the 2/2 counter instead 2x 1/1 (#7996);
+* Agonizing Remorse - fixed miss life loss part on no exiled card;
