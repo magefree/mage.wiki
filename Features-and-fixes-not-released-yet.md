@@ -2,10 +2,11 @@ Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
-## New cards
-* Added a dozen of miss promo cards in some old sets;
-* Added Commander 2021 tokens;
-* Crown of Awe from ONS;
+## New cards and sets
+* New reprints: added a dozen of miss promo cards in some old sets;
+* New tokens: Commander 2021;
+* New card: Crown of Awe from ONS;
+* New set: Historic Anthology 5;
 
 ## GUI improves
 * Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
@@ -52,6 +53,7 @@ Useful pages:
 * Melee ability - fixed that it can lost targets after rollback or action cancel (example: Adriana, Captain of the Guard);
 * Chroma ability - added card hints about color amount in permanents cost (example: Outrage Shaman);
 * Cast an instant or sorcery spell this turn - fixed rollback error when you cast graveyard spell as first in turn (#7918);
+* Return attached to hand - fixed that it doesn't return a card (example: Guardian Zendikon, see #7885, #7890);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
