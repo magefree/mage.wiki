@@ -5,13 +5,16 @@ Useful pages:
 ## New cards
 * Added a dozen of miss promo cards in some old sets;
 * Added Commander 2021 tokens;
+* Crown of Awe from ONS;
 
 ## GUI improves
-* Added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
-* Added card icon for commander on battlefield;
-* Added card icon for announced X value (activate ability and card cast);
-* Added card icon for face down permanents;
-* Fixed that look at and reveals dialogs doesn't show card's playable status;
+* Game: added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
+* Game: added card icon for commander on battlefield;
+* Game: added card icon for announced X value (activate ability and card cast);
+* Game: added card icon for face down permanents;
+* Game: fixed that look at and reveals dialogs doesn't show card's playable status;
+* Deck editor: improved cards auto-sorting in deck editor, fixed some sorting bugs for separate mode (#7789);
+* Deck editor: added new column "Color Identity" (#7571);
 
 ![shot_210723_195546](https://user-images.githubusercontent.com/8344157/126808990-04b5c3b3-b183-4f5c-9006-d897f1932c85.png)
 ![shot_210724_210454](https://user-images.githubusercontent.com/8344157/126875914-9ee3550e-04ae-4de4-9cd7-186eb18af517.png)
@@ -25,6 +28,7 @@ Useful pages:
 * Fixed that amass ability uses single Zombie Army token instead different;
 * Fixed broken download of some promo double faces cards (#7891);
 * Fixed broken download of promo cards from some old sets (#7891);
+* Fixed wrong card numbers in some old sets (fixes images download);
 * Now all images from scryfall must be downloadable;
 
 ## Other
@@ -33,7 +37,6 @@ Useful pages:
 * AI: fixed computer's errors if all players quit the game;
 * AI: fixed game freezes with Karn Liberated in the game (#7922);
 * Cards: fixed card rarity in some old sets (Antiquities, Deckmasters);
-
 
 ## Abilities fixes
 * Tapped for mana - fixed not working effects on permanent leaves the battlefield (#7679, #7671, #7770);
@@ -47,6 +50,7 @@ Useful pages:
 * Exile all cards from graveyard ability - fixed that it can lost targets after rollback or action cancel (example: Agent of Erebos);
 * Melee ability - fixed that it can lost targets after rollback or action cancel (example: Adriana, Captain of the Guard);
 * Chroma ability - added card hints about color amount in permanents cost (example: Outrage Shaman);
+* Cast an instant or sorcery spell this turn - fixed rollback error when you cast graveyard spell as first in turn (#7918);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -60,3 +64,6 @@ Useful pages:
 * Karn's Temporal Sundering - fixed rollback error with MDF cards (#7993);
 * Mighty Emergence - fixed that it gives the 2/2 counter instead 2x 1/1 (#7996);
 * Agonizing Remorse - fixed miss life loss part on no exiled card;
+* Clockwork Hydra - fixed wrong targeting (#7948);
+* Soldevi Sentry - fixed wrong rules text (#7939);
+* Hooded Blightfang - fixed that it doesn't destroy planeswalker (#7935);
