@@ -14,7 +14,7 @@ Useful pages:
 * Game: added card icon for face down permanents;
 * Game: fixed that look at and reveals dialogs doesn't show card's playable status;
 * Deck editor: improved cards auto-sorting in deck editor, fixed some sorting bugs for separate mode (#7789);
-* Deck editor: added new column "Color Identity" (#7571);
+* Deck editor: added new column "Color Identity", added new sort option (#7571);
 
 ![shot_210723_195546](https://user-images.githubusercontent.com/8344157/126808990-04b5c3b3-b183-4f5c-9006-d897f1932c85.png)
 ![shot_210724_210454](https://user-images.githubusercontent.com/8344157/126875914-9ee3550e-04ae-4de4-9cd7-186eb18af517.png)
@@ -34,6 +34,7 @@ Useful pages:
 ## Other
 * Game: Tiny Leaders game mode improves (fixed AI game errors, fixed commander dupes on game restart with Karn Liberated, #6113);
 * Game: updated bans list;
+* Game: fixed that Freeform Commander require only both creature and legendary instead any of it;
 * AI: fixed computer's errors if all players quit the game;
 * AI: fixed game freezes with Karn Liberated in the game (#7922);
 * Cards: fixed card rarity in some old sets (Antiquities, Deckmasters);
@@ -67,3 +68,10 @@ Useful pages:
 * Clockwork Hydra - fixed wrong targeting (#7948);
 * Soldevi Sentry - fixed wrong rules text (#7939);
 * Hooded Blightfang - fixed that it doesn't destroy planeswalker (#7935);
+* Precursor Golem - fixed rollback error on targeting (#7924);
+* Darkmoss Bridge - fixed that it gives wrong mana color;
+* Soulhunter Rakshasa - fixed not working ability;
+* Junk Winder - fixed that cost reduction not applying correctly (#7916);
+* Tergrid, God of Fright - improved support;
+* Gyome, Master Chef - fixed that it counting noncreature permanents (#7913);
+* Valentin, Dean of the Vein - fixed that it counting noncreature permanents (#7913);
