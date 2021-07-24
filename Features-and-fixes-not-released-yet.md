@@ -3,12 +3,14 @@ Useful pages:
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
 ## New cards and sets
-* Set: Commander 2021 (C21)
-* Set: Strixhaven: School of Mages (STX)
+* Set: Commander 2021 (C21);
+* Set: Strixhaven: School of Mages (STX);
 * Set: Modern Horizons 2 (MH2);
 * Set: Kaladesh Remastered (KLR);
+* Set: Historic Anthology 4 (HA4);
 * Set: Historic Anthology 5 (HA5);
-* Set: Strixhaven Mystical Archive (STA)
+* Set: Strixhaven Mystical Archive (STA);
+* Set: Time Spiral Remastered (TSR);
 * Card: Crown of Awe from ONS;
 * Reprints: added a dozen of miss promo cards in some old and Secret Lair sets;
 
@@ -66,6 +68,9 @@ Useful pages:
 * Copy stack ability - improved support;
 * Random card effects - fixed that some effects allows select card instead make it random (example: Make a Wish, Charmbreaker Devils, see #7693);
 * If you gained life this turn - added card hints with useful info;
+* If you revealed a Dragon card - improved implementation in cost related abilities;
+* Votes - improved vote dialogs, added extra information and logs;
+* Exchange life effects - improved implementation (example: Profane Transfusion, see #7668);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -114,3 +119,16 @@ Useful pages:
 * Robber of the Rich - improved implementation;
 * Phyrexian Unlife - fixed that it not adding poison counters (#7696);
 * Memory Jar, Magus of the Jar - fixed that it not returning exiled cards to hand;
+* Shared Animosity - fixed that it doesn't correctly counting other creatures (#7692);
+* Imprisoned in the Moon - fixed that it doesn't correctly removing subtypes;
+* Kaza, Roil Chaser - fixed that it doesn't correctly counting spells;
+* Invasion of the Giants - fixed that it doesn't correctly counting spells for its third chapter (#7664);
+* Kaheera, the Orphanguard - fixed that it not correctly counting changelings;
+* Workshop Elders - fixed wrong targeting;
+* Once Upon a Time - improved implementation, possible fix for first cast bug (#6954);
+* Twincast - fixed that it can targeting any spells (#7674);
+* Yorion, Sky Nomad - fixed that it not being usable in a two player match with limited set as deck type;
+* Zirda, the Dawnwaker - fixed that static ability doesn't work when reanimated;
+* Hoarding Dragon - fixed that it doesn't return card to hand (#7670);
+* Hedonist's Trove - reworked;
+* Tuktuk, the Explorer - fixed wrong token creature type (#7673);
