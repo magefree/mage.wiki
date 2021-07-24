@@ -29,8 +29,11 @@ Useful pages:
 * Choose from outside - added card hints about sideboard stats and howto view an outside cards list;
 * If creature died this turn - added card hints;
 * Whenever creature is dealt damage - fixed that some triggers can raise multiple times on combat damage (example: Blazing Sunsteel, see #8017);
+* Whenever you exile - fixed that some cards doesn't raise a trigger if you exile non controlled permanents (example: Ranar the Ever-Watchful, see #7572);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
 * Path of Ancestry - fixed that it doesn't triggers a scry on commander cast (#7917, #7538, #7750);
 * Dreadhorde Arcanist - fixed wrong target cards for trigger;
+* Life and Limb - fixed combos with cards like Yavimaya, Cradle of Growth;
+* Rites of Spring - fixed that it lets you search for any number of lands even if you discard nothing (#7960);
