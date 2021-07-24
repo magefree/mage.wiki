@@ -59,6 +59,8 @@ Useful pages:
 * Return attached to hand - fixed that it doesn't return a card (example: Guardian Zendikon, see #7885, #7890);
 * Domain conditional - added cards hints with types count (example: Allied Strategies);
 * Opponents count effects - fixed that it counting leaved opponents;
+* Copy stack ability - improved support;
+* Random card effects - fixed that some effects allows select card instead make it random (example: Make a Wish, Charmbreaker Devils, see #7693);
 
 ## Cards fixes
 * Winter's Night - fixed duplicated mana in some use cases;
@@ -97,3 +99,5 @@ Useful pages:
 * Gerrard, Weatherlight Hero - fixed that it returning all cards and not just ones which were put there this turn;
 * Wild Pair - fixed wrong combo with 0 toughness creatures (#7798);
 * Fleeting Aven - fixed that return to hand ability is optional (#7780);
+* Thrashing Mudspawn - fixed rollback error on usage  (#7775);
+* Hum of the Radix - fixed that it applying to non-artifact spells (#7775);
