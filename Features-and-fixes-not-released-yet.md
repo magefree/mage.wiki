@@ -3,7 +3,8 @@ Useful pages:
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
 ## New cards
-*
+* Added a dozen of miss promo cards in some old sets;
+* Added Commander 2021 tokens;
 
 ## GUI improves
 * Added popup menu to view player's outside/sideboard at any time (allows to view only own or computer's sideboards);
@@ -20,10 +21,19 @@ Useful pages:
 * Added pick timing info in tables list (info column);
 * Fixed that booster draft starts with wrong pick timeout (#8036);
 
+# Images improves
+* Fixed that amass ability uses single Zombie Army token instead different;
+* Fixed broken download of some promo double faces cards (#7891);
+* Fixed broken download of promo cards from some old sets (#7891);
+* Now all images from scryfall must be downloadable;
+
 ## Other
 * Game: Tiny Leaders game mode improves (fixed AI game errors, fixed commander dupes on game restart with Karn Liberated, #6113);
 * Game: updated bans list;
 * AI: fixed computer's errors if all players quit the game;
+* AI: fixed game freezes with Karn Liberated in the game (#7922);
+* Cards: fixed card rarity in some old sets (Antiquities, Deckmasters);
+
 
 ## Abilities fixes
 * Tapped for mana - fixed not working effects on permanent leaves the battlefield (#7679, #7671, #7770);
