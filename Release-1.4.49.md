@@ -1,8 +1,8 @@
 # Release 1.4.49V3 (2021-08-06)
 
 ## Other
-* Game: fixed that booster from Dark Ascension contains 16 cards instead 15;
 * Game: fixed wrong timeouts in drafts;
+* Game: fixed that booster from Dark Ascension contains 16 cards instead 15;
 
 ## Abilities fixes
 * Additional costs - added support of X costs on free cast (example: Kicker X, see Thieving Skydiver and Etali, Primal Storm combo);
