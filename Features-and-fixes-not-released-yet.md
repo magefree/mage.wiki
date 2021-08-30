@@ -21,6 +21,8 @@ Useful pages:
 * Game: added text popup info in choose dialog (example: choose replacement effect too long texts):
 * ![shot_210814_092319](https://user-images.githubusercontent.com/8344157/129435067-972c728d-dd84-4f9d-9c3d-46a1d341686a.png)
 * Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
+* Images: implemented classic dual lands drawing in MTGO render style (example: Badlands):
+![shot_210830_123500](https://user-images.githubusercontent.com/8344157/131311065-b77cb24f-9b10-4265-a61f-69d304040da0.png)
 
 ## Other
 * Game: fixed wrong booster pass order in drafts (#8075);
@@ -28,12 +30,16 @@ Useful pages:
 * Server: fixed that multiplayer game can be auto-closed on "1x human + 1x AI" remain (see #6178);
 * Game: fixed priority lost on rollback (example: game skips to next step instead current step after a rollback error);
 * Game: added game logs on rollback error;
+* Performance: improved boosters generation time;
+* Game: fixed rare rollback errors in AI games (ConcurrentModificationException);
+* Game: fixed cards disappear in multiplayer games with AI (#6738);
 
 ## Abilities fixes
 * Roll die: improved support, now planar die compatible with roll die effects, improved AI support (#7989);
 * Sacrifice as additional cost - fixed that you can't play card without legal targets for sacrifice (example: Devouring Greed, see #8097);
 * Target permanent or suspended card - added AI support, fixed rollback errors in AI games (example: Shivan Sand-Mage, see #7896);
 * Suspend ability - fixed that suspend can be activated from opponent's hand (AI related);
+* Opponent has less life condition - fixed that it works until end of turn instead immediate discard on opponent leave (example: Anya, Merciless Angel, see #8124);
 
 ## Cards fixes
 * Divine Intervention - reworked implementation;
@@ -51,3 +57,5 @@ Useful pages:
 * Author of Shadows - added special window with exiled and castable cards;
 * Coffin Queen - fixed that exile effect doesn't work after card leave a battlefield (#8132);
 * Wrenn and Six - added combo support with MDFC and split cards (retrace ability);
+* Glamer Spinners - fixed rollback on targeting, added support of blinked cards (#8123);
+* Kopala, Warden of Waves - fixed that it applying both effects to spells;
