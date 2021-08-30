@@ -10,13 +10,14 @@ Useful pages:
 ## GUI improves
 * Dungeons: added images download support (#8012);
 * Dungeons: added card hints with current and next rooms in card rules (#8012);
-* Dungeons: added card popup hints in dungeon select dialog (#8012);
+* Dungeons: added card popup hints in dungeon select dialog (#8012):
 * ![shot_210829_005744](https://user-images.githubusercontent.com/8344157/131230919-18b97d99-a841-49fd-82e9-356878f960b6.png)
 * Card Viewer: fixed that Card Viewer can't open tokens list;
 * Deck Editor: fixed multiple bugs and performance issues with Deck Editor and sets filter/search;
 * Game: added yes/no auto-answers for state base actions dialogs (example: commander change zone):
 * ![shot_210816_022317](https://user-images.githubusercontent.com/8344157/129494460-8b3aa864-2ff4-470f-afd0-72cb225b76b8.png)
-* Game: added card popup info in choose dialog (example: choose dungeon, choose card name);
+* Game: added card popup info in choose dialog (example: choose dungeon, choose card name):
+* ![shot_210830_112609](https://user-images.githubusercontent.com/8344157/131301872-faf05645-92db-482c-96de-c3179601fcd8.png)
 * Game: added text popup info in choose dialog (example: choose replacement effect too long texts):
 * ![shot_210814_092319](https://user-images.githubusercontent.com/8344157/129435067-972c728d-dd84-4f9d-9c3d-46a1d341686a.png)
 * Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
