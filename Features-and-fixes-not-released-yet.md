@@ -7,6 +7,7 @@ Useful pages:
 * Updated set: Forgotten Realms Commander (AFC) - new cards;
 * Updated set: Secret Lair Drop (SLD) - new reprints;
 * New draft cube: MTGO Legacy Cube 2021 May;
+* New draft cube: MTGO Vintage Cube July 2021;
 
 ## Auto-choose replacement effects
 * Now user can remember answer in choose replacement dialog (see details in #6676);
@@ -35,6 +36,7 @@ Useful pages:
 * Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
 * Images: implemented classic dual lands drawing in MTGO render style (example: Badlands):
 * ![shot_210830_123500](https://user-images.githubusercontent.com/8344157/131311065-b77cb24f-9b10-4265-a61f-69d304040da0.png)
+* Images: fixed images download for some sets (ANA*, OGW, see #8082); 
 
 ## Other
 * Game: fixed wrong booster pass order in drafts (#8075);
@@ -45,6 +47,7 @@ Useful pages:
 * Performance: improved boosters generation time;
 * Game: fixed rare rollback errors in AI games (ConcurrentModificationException);
 * Game: fixed cards disappear in multiplayer games with AI (#6738);
+* Game: MH2 set got real life collation logic for booster generation (#7529);
 
 ## Abilities fixes
 * Roll die: improved support, now planar die compatible with roll die effects, improved AI support (#7989);
@@ -72,3 +75,6 @@ Useful pages:
 * Glamer Spinners - fixed rollback on targeting, added support of blinked cards (#8123);
 * Kopala, Warden of Waves - fixed that it applying both effects to spells;
 * Jadzi, Oracle of Arcavios - fixed that it lets you cast cards without paying their additional costs (#7853);
+* Codie, Vociferous Codex - fixed that it freeze the game (#8110);
+* Tergrid, God of Fright - fixed that it pulling cards from exile after Rest in Peace or Leylind of the Void (#8107);
+* Vial Smasher - fixed that triggers continue to hit opponents no longer in the game (#8073);
