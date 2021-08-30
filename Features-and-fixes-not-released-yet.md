@@ -21,60 +21,60 @@ Useful pages:
 * ![shot_210809_111035](https://user-images.githubusercontent.com/8344157/128672486-f4d2e81e-c7c5-4ab9-9c5e-c54635a1e58d.png)
 
 ## GUI improves
-* Dungeons: added images download support (#8012);
-* Dungeons: added card hints with current and next rooms in card rules (#8012);
-* Dungeons: added card popup hints in dungeon select dialog (#8012):
-* ![shot_210829_005744](https://user-images.githubusercontent.com/8344157/131230919-18b97d99-a841-49fd-82e9-356878f960b6.png)
-* Card Viewer: fixed that Card Viewer can't open tokens list;
-* Deck Editor: fixed multiple bugs and performance issues with Deck Editor and sets filter/search;
 * Game: added yes/no auto-answers for state base actions dialogs (example: commander change zone):
 * ![shot_210816_022317](https://user-images.githubusercontent.com/8344157/129494460-8b3aa864-2ff4-470f-afd0-72cb225b76b8.png)
 * Game: added card popup info in choose dialog (example: choose dungeon, choose card name):
 * ![shot_210830_112609](https://user-images.githubusercontent.com/8344157/131301872-faf05645-92db-482c-96de-c3179601fcd8.png)
-* Game: added text popup info in choose dialog (example: choose replacement effect too long texts):
+* Game: added text popup info in choose dialog (example: choose replacement effect with too long texts):
 * ![shot_210814_092319](https://user-images.githubusercontent.com/8344157/129435067-972c728d-dd84-4f9d-9c3d-46a1d341686a.png)
-* Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
+* Dungeons: added images download support (#8012);
+* Dungeons: added card hints with current and next rooms in card rules (#8012);
+* Dungeons: added card popup hints in dungeon select dialog (#8012):
+* ![shot_210829_005744](https://user-images.githubusercontent.com/8344157/131230919-18b97d99-a841-49fd-82e9-356878f960b6.png)
 * Images: implemented classic dual lands drawing in MTGO render style (example: Badlands):
 * ![shot_210830_123500](https://user-images.githubusercontent.com/8344157/131311065-b77cb24f-9b10-4265-a61f-69d304040da0.png)
-* Images: fixed images download for some sets (ANA*, OGW, see #8082); 
+* Deck Editor: fixed multiple bugs and performance issues with Deck Editor and sets filter/search;
+* Card Viewer: fixed that Card Viewer can't open tokens list;
+* Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
 
 ## Other
 * Game: fixed wrong booster pass order in drafts (#8075);
 * Game: improved mana cost symbols order to fit canonical order;
-* Server: fixed that multiplayer game can be auto-closed on "1x human + 1x AI" remain (see #6178);
+* Game: fixed rare rollback errors in AI games (ConcurrentModificationException);
 * Game: fixed priority lost on rollback (example: game skips to next step instead current step after a rollback error);
 * Game: added game logs on rollback error;
-* Performance: improved boosters generation time;
-* Game: fixed rare rollback errors in AI games (ConcurrentModificationException);
+* Game: fixed that multiplayer game can be auto-closed on "1x human + 1x AI" remain (see #6178);
 * Game: fixed cards disappear in multiplayer games with AI (#6738);
-* Game: MH2 set got real life collation logic for booster generation (#7529);
+* Draft: MH2 set got real life collation logic for booster generation (#7529);
+* Images: fixed images download for some sets (ANA*, OGW, see #8082); 
+* Performance: improved boosters generation time;
 
 ## Abilities fixes
 * Roll die: improved support, now planar die compatible with roll die effects, improved AI support (#7989);
-* Sacrifice as additional cost - fixed that you can't play card without legal targets for sacrifice (example: Devouring Greed, see #8097);
-* Target permanent or suspended card - added AI support, fixed rollback errors in AI games (example: Shivan Sand-Mage, see #7896);
-* Suspend ability - fixed that suspend can be activated from opponent's hand (AI related);
 * Opponent has less life condition - fixed that it works until end of turn instead immediate discard on opponent leave (example: Anya, Merciless Angel, see #8124);
+* Sacrifice as additional cost - fixed that you can't play card without legal targets for sacrifice (example: Devouring Greed, see #8097);
+* Suspend ability - fixed that suspend can be activated from opponent's hand (AI related);
+* Target permanent or suspended card - added AI support, fixed rollback errors in AI games (example: Shivan Sand-Mage, see #7896);
 
 ## Cards fixes
-* Divine Intervention - reworked implementation;
-* Waking the Troll - fixed that it sacrifice after chapter I (#8162);
-* Shockmaw Dragon - fixed wrong damage trigger (#8155);
-* Gauntlet of Power - fixed adding mana to the wrong mana pool (#8154);
-* Scrounging Bandar - improved AI support;
-* Hedonist's Trove - fixed that play from non hand effect doesn't work;
-* Puppet Conjuror - fixed that it forces sacrifice on every upkeep (#8145);
-* Glimpse the Cosmos - reworked implementation (#8144);
-* Celestial Convergence - reworked implementation;
-* Knights of the Black Rose - fixed rollback error on usage in monarch games;
-* Dauthi Voidwalker - fixed that it doesn't put counters on every card exiled and doesn't exile every card as supposed (#8141);
-* Wild-Magic Sorcerer - fixed rollback error on usage (#8139);
 * Author of Shadows - added special window with exiled and castable cards;
-* Coffin Queen - fixed that exile effect doesn't work after card leave a battlefield (#8132);
-* Wrenn and Six - added combo support with MDFC and split cards (retrace ability);
-* Glamer Spinners - fixed rollback on targeting, added support of blinked cards (#8123);
-* Kopala, Warden of Waves - fixed that it applying both effects to spells;
-* Jadzi, Oracle of Arcavios - fixed that it lets you cast cards without paying their additional costs (#7853);
+* Celestial Convergence - reworked implementation;
 * Codie, Vociferous Codex - fixed that it freeze the game (#8110);
+* Coffin Queen - fixed that exile effect doesn't work after card leave a battlefield (#8132);
+* Dauthi Voidwalker - fixed that it doesn't put counters on every card exiled and doesn't exile every card as supposed (#8141);
+* Divine Intervention - reworked implementation;
+* Gauntlet of Power - fixed adding mana to the wrong mana pool (#8154);
+* Glamer Spinners - fixed rollback on targeting, added support of blinked cards (#8123);
+* Glimpse the Cosmos - reworked implementation (#8144);
+* Hedonist's Trove - fixed that play from non hand effect doesn't work;
+* Jadzi, Oracle of Arcavios - fixed that it lets you cast cards without paying their additional costs (#7853);
+* Knights of the Black Rose - fixed rollback error on usage in monarch games;
+* Kopala, Warden of Waves - fixed that it applying both effects to spells;
+* Puppet Conjuror - fixed that it forces sacrifice on every upkeep (#8145);
+* Scrounging Bandar - improved AI support;
+* Shockmaw Dragon - fixed wrong damage trigger (#8155);
 * Tergrid, God of Fright - fixed that it pulling cards from exile after Rest in Peace or Leylind of the Void (#8107);
 * Vial Smasher - fixed that triggers continue to hit opponents no longer in the game (#8073);
+* Waking the Troll - fixed that it sacrifice after chapter I (#8162);
+* Wild-Magic Sorcerer - fixed rollback error on usage (#8139);
+* Wrenn and Six - added combo support with MDFC and split cards (retrace ability);
