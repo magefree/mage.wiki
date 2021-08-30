@@ -21,7 +21,7 @@ Useful pages:
 * ![shot_210809_111035](https://user-images.githubusercontent.com/8344157/128672486-f4d2e81e-c7c5-4ab9-9c5e-c54635a1e58d.png)
 
 ## GUI improves
-* Game: added yes/no auto-answers for state base actions dialogs (example: commander change zone):
+* Game: added yes/no auto-answers for state base actions dialogs (example: commander change zone, right click on button to call a menu):
 * ![shot_210816_022317](https://user-images.githubusercontent.com/8344157/129494460-8b3aa864-2ff4-470f-afd0-72cb225b76b8.png)
 * Game: added card popup info in choose dialog (example: choose dungeon, choose card name):
 * ![shot_210830_112609](https://user-images.githubusercontent.com/8344157/131301872-faf05645-92db-482c-96de-c3179601fcd8.png)
