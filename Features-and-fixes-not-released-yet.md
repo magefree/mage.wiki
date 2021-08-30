@@ -2,10 +2,22 @@ Useful pages:
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes;
 * [Releases page](https://github.com/magefree/mage/releases/)  with downloadable files and documentation.
 
-## New cards and sets
+## New cards, sets and game modes
 * New set: Adventures in the Forgotten Realms (AFR);
 * Updated set: Forgotten Realms Commander (AFC) - new cards;
 * Updated set: Secret Lair Drop (SLD) - new reprints;
+* New draft cube: MTGO Legacy Cube 2021 May;
+
+## Auto-choose replacement effects
+* Now user can remember answer in choose replacement dialog (see details in #6676);
+* If you remember a choice then it will be applied first all the time;
+* If you remember multiple choices then it will be applied in saved order;
+* Two remember modes possible from preferences settings (Phases & Priority tab):
+  * remember different answers for each object (object + text - you can save different answers for different objects);
+  * remember for same objects (text - you can save one answer for all objects with same name, uses by default);
+  * you can change and apply that settings in the game by clicks on steps buttons and call preferences dialog;
+* Auto-answers can be reset by battlefield popup menu (right click on battlefield);
+* ![shot_210809_111035](https://user-images.githubusercontent.com/8344157/128672486-f4d2e81e-c7c5-4ab9-9c5e-c54635a1e58d.png)
 
 ## GUI improves
 * Dungeons: added images download support (#8012);
@@ -22,7 +34,7 @@ Useful pages:
 * ![shot_210814_092319](https://user-images.githubusercontent.com/8344157/129435067-972c728d-dd84-4f9d-9c3d-46a1d341686a.png)
 * Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
 * Images: implemented classic dual lands drawing in MTGO render style (example: Badlands):
-![shot_210830_123500](https://user-images.githubusercontent.com/8344157/131311065-b77cb24f-9b10-4265-a61f-69d304040da0.png)
+* ![shot_210830_123500](https://user-images.githubusercontent.com/8344157/131311065-b77cb24f-9b10-4265-a61f-69d304040da0.png)
 
 ## Other
 * Game: fixed wrong booster pass order in drafts (#8075);
@@ -59,3 +71,4 @@ Useful pages:
 * Wrenn and Six - added combo support with MDFC and split cards (retrace ability);
 * Glamer Spinners - fixed rollback on targeting, added support of blinked cards (#8123);
 * Kopala, Warden of Waves - fixed that it applying both effects to spells;
+* Jadzi, Oracle of Arcavios - fixed that it lets you cast cards without paying their additional costs (#7853);
