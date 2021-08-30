@@ -38,14 +38,14 @@ Useful pages:
 * Game: fixed non-closeable choose dialog with empty list on server's error (example: Cabal Therapy, see #8065);
 
 ## Other
-* Game: fixed wrong booster pass order in drafts (#8075);
+* Draft: fixed wrong booster pass order in drafts (#8075);
+* Draft: MH2 set got real life collation logic for booster generation (#7529);
 * Game: improved mana cost symbols order to fit canonical order;
 * Game: fixed rare rollback errors in AI games (ConcurrentModificationException);
 * Game: fixed priority lost on rollback (example: game skips to next step instead current step after a rollback error);
 * Game: added game logs on rollback error;
 * Game: fixed that multiplayer game can be auto-closed on "1x human + 1x AI" remain (see #6178);
 * Game: fixed cards disappear in multiplayer games with AI (#6738);
-* Draft: MH2 set got real life collation logic for booster generation (#7529);
 * Images: fixed images download for some sets (ANA*, OGW, see #8082); 
 * Performance: improved boosters generation time;
 
