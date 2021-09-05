@@ -6,10 +6,30 @@ Useful pages:
 * 
 
 ## Other
-* 
+* GUI: fixed that some choose dialogs doesn't show possible targets (example: Haunting Voyage, #8223);
+* GUI: fixed that choose from list dialog can fizzle some effects like Haunting Voyage (#8223);
+* GUI: fixed that announced X card icon info shows X=0 on next turns (example: Engineered Explosives, #8046);
+* Game: fixed that server can close non started tables with one player by random (#8209);
+* Game: fixed rollback and game freeze on select attackers step with disconnected people;
+* Game: fixed booster generation for Coldsnap set, now snow lands aren't in each set (#8178);
+* Game: fixed booster generation for Kaldheim set, now common run uses correct ratio, added miss cards (#8191);
 
 ## Abilities fixes
-* 
+* Commander storm abilities - fixed rollback error on card usage in non commander games;
+* Dungeons - fixed rollback error on disconnects while choosing dungeon;
+* Tap any number of untapped creatures - added card hint, improved targeting, fixed cheating (example: Harmony Of Nature);
+* Mana pay to cast - fixed random values in games with AI (example: Marath, Will of the Wild, see #8204);
+* Mana pay to cast - fixed wrong mana calc for commanders (example: Marath, Will of the Wild, see #8204);
 
 ## Cards fixes
-* 
+* Goblin Welder - fixed rollback error on usage;
+* Tergrid, God of Fright - fixed rollback with disconnected people;
+* Jace, Architect of Thought - fixed rollback error on ultimate ability usage with disconnected people;
+* Master of Cruelties - fixed rollback error on usage;
+* Hurl Through Hell - fixed that it doesn't exile a creature (#8211);
+* Moritte of the Frost - fixed that it can copy opponent's permanents too (fixes #8214);
+* The Book of Vile Darkness - fixed not working gathered triggers (#8199);
+* Emergent Sequence - fixed that it doesn't put counters if no land play before (#8208);
+* Mycosynth Lattice - fixed that it doesn't work with double faces cards (#8168);
+* Painter's Servant - fixed that it doesn't work with double faces cards (#8168);
+* Wild-Magic Sorcerer - fixed that it doesn't give spells cast from exile cascade (#8193);
