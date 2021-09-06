@@ -5,7 +5,7 @@
 * [Releases page](https://github.com/magefree/mage/releases/) with downloadable files and documentation
 
 # 2021
-* [[Release 1.4.50|Release 1.4.50]] (August 2021)
+* [[Release 1.4.50|Release 1.4.50]] (August - September 2021)
 * [[Release 1.4.49|Release 1.4.49]] (March - July 2021)
 * [[Release 1.4.48|Release 1.4.48]] (January - February 2021)
 
