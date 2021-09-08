@@ -12,7 +12,7 @@ You can visit [the XMage forum](http://www.slightlymagic.net/forum/viewforum.php
 * Supports multiple formats, even draft logs! [(supported deck formats)](https://github.com/magefree/mage/wiki/Supported-deck-formats)
 * Simple or multiple computer AI opponent
 * Two player duel or a multiplayer free-for-all game with up to 10 players
-* Supports special formats like Commander (up to 10 players), Cube, Custom Cubes, Jumpstart, Super Standard, Historic Standard, Richman Cube, Richman Draft, Custom Jumpstart, Freeform Commander
+* Supports special formats like Commander (up to 10 players), Cube, Custom Cubes, Jumpstart, Super Standard, Historic Standard, Historic, Pioneer, Pauper, Canadian Highlander, Richman Cube, Richman Draft, Custom Jumpstart, Freeform Commander
 * There are two tournament types supported (elimination or swiss type handling), which can be played with up to 16 players:
   * Booster (also Cube) draft tournaments (4-16)
   * Sealed (also from Cube) tournaments (2-16)
