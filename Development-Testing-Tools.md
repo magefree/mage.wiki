@@ -96,7 +96,11 @@ Often it's helpful to start the client two times and create a match between two 
 By default unit tests show AI logs (computer's decision process with possible commands and game score). Real games don't use AI logs. But you can enable it in real games by `log4j.properties` setup (use `log4j.logger.mage.player.ai=info` to enable AI logs):
 * for unit tests: `\Mage.Tests\src\test\resources\log4j.properties`
 * for developer server: `\Mage.Server\src\main\resources\log4j.properties`
-* for real/app server: `\xmage\mage-server\config\log4j.properties` (server must runs with command line `-Dlog4j.configuration=file:./config/log4j.properties`)
+* for local/real server: `\xmage\mage-server\config\log4j.properties`
+  * server must runs with additional command line `-Dlog4j.configuration=file:./config/log4j.properties`
+
+AI logs example with description:
+![shot_210926_180643](https://user-images.githubusercontent.com/8344157/134811750-f1168e78-b115-41ff-bdbe-03857699cf2f.png)
 
 ## Unit tests from IDE
 Tests can be created in the Mage Tests project, and can be run by building that project.
