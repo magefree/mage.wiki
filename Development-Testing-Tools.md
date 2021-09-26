@@ -92,6 +92,12 @@ A good first test is also looking at newly implemented cards in the deck editor.
 
 Often it's helpful to start the client two times and create a match between two human players to test something. So you have the full control of playing something or attacking and blocking actions. As said before to add cards to the different zones of the players with the init.txt file works also in this kind of test matches.
 
+## AI testing
+By default unit tests show AI logs (computer's decision process with possible commands and game score). Real games don't use AI logs. But you can enable it in real games by `log4j.properties` setup (use `log4j.logger.mage.player.ai=info` to enable AI logs):
+* for unit tests: `\Mage.Tests\src\test\resources\log4j.properties`
+* for developer server: `\Mage.Server\src\main\resources\log4j.properties`
+* for real/app server: `\xmage\mage-server\config\log4j.properties` (server must runs with command line `-Dlog4j.configuration=file:./config/log4j.properties`)
+
 ## Unit tests from IDE
 Tests can be created in the Mage Tests project, and can be run by building that project.
 If you make changes to the Mage core, we recommended you run these tests to see if your changes break any logic checked by the test cases in the Mage Tests project.
