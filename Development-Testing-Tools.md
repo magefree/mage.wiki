@@ -99,7 +99,7 @@ By default unit tests show AI logs (computer's decision process with possible co
 * for local/real server: `\xmage\mage-server\config\log4j.properties`
   * server must runs with additional command line `-Dlog4j.configuration=file:./config/log4j.properties`
 
-Game simulations runs in different thread with timeout terminations. So you can't stop it to debug by default (debug session stops after 10-20 seconds). You must enable `COMPUTER_DISABLE_TIMEOUT_IN_GAME_SIMULATIONS` - it will disable timeout termination.
+Game simulations runs in different threads with termination by timeout. So you can't stop it to debug by default (debug session stops after 10-20 seconds). You must enable `COMPUTER_DISABLE_TIMEOUT_IN_GAME_SIMULATIONS` - it will disable timeout termination.
 
 AI logs example with description:
 ![shot_210926_180643](https://user-images.githubusercontent.com/8344157/134811750-f1168e78-b115-41ff-bdbe-03857699cf2f.png)
