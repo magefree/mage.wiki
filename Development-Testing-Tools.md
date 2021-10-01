@@ -7,6 +7,13 @@ There are two methods to test app:
 ## Server Test Mode
 XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`. **You can use it even with release version** (no need to install any developers tools or source code).
 
+Test mode allows:
+* add fast game buttons in tables list (duel, commander);
+* add cheat commands button under avatar to setup battlefield and run any cheat commands;
+* disable deck validation;
+* simplify registration and login (no password check, e.g. login under any user)
+* add debug main menu for GUI and rendering testing.
+
 ### Start server by IDE
 For doing this in Netbeans you select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=true`.
 
