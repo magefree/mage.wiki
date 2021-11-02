@@ -127,3 +127,4 @@ You must run all tests to create missing database files (one time only):
 
 After that you can edit code and run single or multiple tests by commands like:
 * `mvn install test -DfailIfNoTests=false -Dtest=EquipAbilityTest#testEquipShroud`
+* `mvn install test -DfailIfNoTests=false -Dtest=VerifyCardDataTest#test_showCardInfo`
