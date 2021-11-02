@@ -34,6 +34,8 @@ Content:
     * Restart test server and client from your source in test mode (see [testing strategy info](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
     * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database or you could just check the box "Force update of card database" in the client application on its startup screen;
     * Make sure your card work fine and have same text as it have on paper (hint: if card's have wrong or missing text then ability settings was incorrect -- try to fix it first);
+    * Warning: xmage doesn't update card text after changes, so you need to clean up `\Mage.Client\db\` folder to generate cards database or run single unit test `test_showCardInfo` to check rules text in real time by command:
+      * `mvn install test -DfailIfNoTests=false -Dtest=VerifyCardDataTest#test_showCardInfo`
     * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
     * Try to download card image (use xmage download images window for card's set);
 8. Commit changes (new card file and changes set file) and pull request it.
