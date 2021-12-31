@@ -50,7 +50,7 @@ Instructions for:
 5. You will then need to create a couple of Run Configurations (see below). Alternatively, everything else could be done from the Terminal window found in IntelliJ (should have a 'Terminal') link at the bottom of the screen.
 6. If you got **OutOfMemory Exception** while building or testing project from IDE then open `Settings -> Build -> Compiler` and increase `Build process heap size` to 1500 MB.
 7. If you got *heap size error* while running maven task then go to project settings maven -> runner and add that default VM option: "-Xmx1000m".
-**Note**: The built-in GUI designer in IntelliJ IDEA will not edit the `.form` files used by XMage. Each form has a `.java` file associated with it that can be edited but developers wishing to use a GUI designer will need to use Netbeans'. There is a non-free plugin that provides a designer for Netbeans forms in IntelliJ but it has not been confirmed to work.
+8. **Note**: The built-in GUI designer in IntelliJ IDEA will not edit the `.form` files used by XMage. Each form has a `.java` file associated with it that can be edited but developers wishing to use a GUI designer will need to use Netbeans'. There is a non-free plugin that provides a designer for Netbeans forms in IntelliJ but it has not been confirmed to work.
 
 ### IntelliJ Run Configurations
 1. Navigate to `Run -> Edit Configurations...` and create the following by first clicking the green + in the top right corner and entering create the run configurations describe below as needed.
