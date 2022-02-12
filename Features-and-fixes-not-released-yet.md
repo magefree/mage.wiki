@@ -12,4 +12,5 @@ Useful pages:
 * 
 
 ## Cards fixes
-* 
+* Knowledge Pool - fixed that it exile with wrong controller (#8688);
+* Heart of Kiran - reworked implementation;
