@@ -22,10 +22,13 @@
 
 _Newer versions of the JDK will not work_.
 
-([Download JAVA 8 JDK here](https://www.oracle.com/java/technologies/downloads/#java8-windows))
+([Download Java 8 JDK here](https://www.oracle.com/java/technologies/downloads/#java8-windows))
+
+([Download Java 7 JDK here](https://www.oracle.com/java/technologies/javase/javase7-archive-downloads.html))
 
 # Build
-Project uses [maven](https://maven.apache.org/) to compile and build.
+Project uses [maven](https://maven.apache.org/) to compile and build. Be sure to follow their [installation guide](https://maven.apache.org/install.html)
+
 
 Build sources by maven:
 * from project's root folder: `mvn clean install -DskipTests`
