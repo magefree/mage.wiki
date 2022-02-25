@@ -20,6 +20,10 @@
 * For client/server developing: Oracle's JAVA 8 JDK;
 * For launcher app developing: Oracle's JAVA 7 JDK;
 
+_Newer versions of the JDK will not work_.
+
+([Download JAVA 8 JDK here](https://www.oracle.com/java/technologies/downloads/#java8-windows))
+
 # Build
 Project uses [maven](https://maven.apache.org/) to compile and build.
 
