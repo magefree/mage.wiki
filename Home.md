@@ -19,7 +19,7 @@ You can visit [the XMage forum](http://www.slightlymagic.net/forum/viewforum.php
 
 
 ## Installation
-Download and install the [latest XMage release](http://XMage.de).
+Download and install the [latest XMage release](https://bit.ly/36sOcCs).
 You will need to have Version 8 or later of the [Java Runtime Environment](http://java.com/en/).
 
 Look [here](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632) for more detailed instructions.
