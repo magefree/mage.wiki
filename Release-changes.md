@@ -1,5 +1,5 @@
 # Latest
-* [[Current version: 1.4.50|Release 1.4.50]]
+* [Current version: 1.4.50](https://bit.ly/3tY2qTS)
 * [Project news](https://jaydi85.github.io/xmage-web-news/news.html)
 * [Commits history page](https://github.com/magefree/mage/commits/master) with full details on changes
 * [Releases page](https://github.com/magefree/mage/releases/) with downloadable files and documentation
