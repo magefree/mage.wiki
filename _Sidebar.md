@@ -14,12 +14,14 @@
 
 [Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
 
+[Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
+
+[Mage Updater](https://github.com/magefree/mage/wiki/Mage-Updater)
+
+[Hosting an xMage server](https://github.com/magefree/mage/wiki/Hosting-an-XMage-server)
+
 [Server configuration](https://github.com/magefree/mage/wiki/Server-configuration)
 
 [Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
 
 [Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
-
-
-
-[Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
