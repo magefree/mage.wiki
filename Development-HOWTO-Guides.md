@@ -4,36 +4,39 @@ Before proceeding, please read [Project Overview](https://github.com/magefree/ma
 Below you can found howto guides or developer's checklist. XMage have some usefull perl scripts in game's folder to generate code, build or process other dev tasks. But all actions can be done manually without perl installation.
 
 Content:
-* [Adding a new card](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-card)
-* [Adding a new token (not done)](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-token)
-* [Adding token support in new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-tokens-support-in-new-set)
-* [Adding a new set](https://github.com/magefree/mage/wiki/Developer-HOWTO-Guides#add-new-set)
+* [Adding a new card](#add-new-card)
+* [Adding a new token (not done)](#add-new-token)
+* [Adding token support in new set](#add-tokens-support-in-new-set)
+* [Adding a new set](#add-new-set)
 
 # Add new card
  1. Select card to implement (example: "Anvilwrought Raptor");
- 2. Find out all info about card ([example from scryfall](https://scryfall.com/card/ths/211));
- 3. Make sure it's not implemented yet -- search source code for "card name";
- 4. Find old card with the same or similar abilities (use [scryfall advanced oracle search](https://scryfall.com/search?as=&order=&q=%28o%3AFlying%2C+o%3Afirst+o%3Astrike%29) or source code search);
- 5. Prepare empty card stub -- generate it by perl script or files copy-paste:
-    * By use of the perl script (explained in the [getting started guide](https://github.com/magefree/mage/wiki/Developer-Getting-Started#perl));
-    * By create new java class file and copy paste source code from any other card to it:
+ 2. Find out all info about card on Scryfall. [Anvilwrought Raptor](https://scryfall.com/card/ths/211);
+ 3. Make sure it's not implemented yet -- search source code for `Anvilwrought Raptor` or the file `AnvilwroughtRaptor.java` (remove spaces)
+ 4. Find old card with the same/similar abilities using [Scryfall's advanced oracle search](https://scryfall.com/search?as=&order=&q=%28o%3AFlying%2C+o%3Afirst+o%3Astrike%29)
+ 5. Prepare empty card stub:
+    * By use of the `gen-card.pl` perl script explained in [Setting up your development evironment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment#perl-1);
+    * By creating a new `.java` class file and copying the source code from a similiar card:
       * Rename java class to card name in [Camel Case Notation](https://en.wikipedia.org/wiki/Camel_case) without any special chars or spaces (example: `Angrath, the Flame-Chained` -> `AngrathTheFlameChained`);
       * Check out card type, cost and subtype of new card;
-      * Remove not necessary abilities or code from old card;
+      * Remove useless abilities/code from the old card;
 6. Add card's abilities:
-    * Use copy paste code from similar card;
+    * Copy paste code from a similar card;
     * Change and setup that code to your cards, e.g. change filter or condition;
-    * Use IDE code complete to hint correct class and method access (they all have same names as they describe on card. Example for flying ability: `this.addAbility(FlyingAbility.getInstance());`);
-7. Add new card to set's list (no need if you use perl script -- it's add cards to the list automatically):
+    * Use IDE code completion to hint the correct class and method access
+      * They all have same names as they would be on a card. E.g. Flying: `this.addAbility(FlyingAbility.getInstance());`
+7. Add new card to set's list:
+    * [ ! ] If you used the perl script in step 5. it will already have done this, so skip to step 8.
     * Find set's file in `..\Mage.Sets\src\mage\sets\YOUR_SET_NAME.java`;
-    * Card's list by alphabetically order;
     * Copy paste line from any other card near and change it to your card;
     * Check out `card name`, `card number`, `card rarity` and `card class name`;
-    * If your card have different images then add new line for each image but with different card numbers like "123a", "123b", "123c";
+    * If your card has different images then add new line for each image but with different card numbers like "123a", "123b", "123c";
 8. All done, now time to test:
-    * Restart test server and client from your source in test mode (see [testing strategy info](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
-    * If xmage can't find your card name (see errors log or check it in deck editor) then delete all `cards*.db` files in developer folder -- it's force to recreate new database or you could just check the box "Force update of card database" in the client application on its startup screen;
-    * Make sure your card work fine and have same text as it have on paper (hint: if card's have wrong or missing text then ability settings was incorrect -- try to fix it first);
+    * Restart test server and client from your source in `test mode`. (See [Testing Strategy](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
+    * If XMage can't find your card name (see errors log or check it in deck editor)
+      * You can try to delete all `cards*.db` files in developer folder -- it forces XMage to recreate a new database.
+      * Alternatively try checking the box "Force update of card database" in the client application on its startup screen;
+    * Make sure your card works fine and has the same text as it has on paper (hint: if card's have wrong or missing text then the ability settings was incorrect -- try to fix it first);
     * Warning: xmage doesn't update card text after changes, so you need to clean up `\Mage.Client\db\` folder to generate cards database or run single unit test `test_showCardInfo` to check rules text in real time by command:
       * `mvn install test -DfailIfNoTests=false -Dtest=VerifyCardDataTest#test_showCardInfo`
     * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
