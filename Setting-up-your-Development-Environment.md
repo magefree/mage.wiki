@@ -10,7 +10,7 @@
 * [About other tools and technologies](#other-tools-and-technologies)
   * [Maven](#maven)
   * [Git](#git)
-  * [Perl](#perl)
+  * [Perl](#perl-1)
   * [H2 database](#h2-database)
   * [JBoss](#jboss)
 * [Where to go from here](#where-to-go-from-here)
@@ -38,8 +38,11 @@ Build sources by maven:
 * From root folder `/mage`, run: `mvn clean install -DskipTests`
 
 ### Perl
-Build release package with perl script:
+Build release package into a bundle with perl script:
 * From `mage/Utils/` folder run: `perl build-and-package`
+
+This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
+
 
 
 If you are a developer then follow your IDE instructions below.
@@ -237,7 +240,7 @@ Main code format style and import organization is IntelliJ IDEA (default setting
 
 ## Maven
 
-To run a Maven task, just open up a console/terminal, go to XMage's root (you'll see a pom.xml file there), type `mvn`, and add any of the following parameters:  
+To run a Maven task, just open up a console/terminal, go to XMage's root folder (you'll see a pom.xml file there), type `mvn`, and add any of the following parameters:  
 `clean` <- cleans the project  
 `install` <- builds the project  
 `-DskipTests` <- skips the tests
@@ -247,9 +250,6 @@ For example, you can use the following command:
 
 ## Git
 This is the versioning tool we're using. You can get it from [here](http://git-scm.com/). If you aren't familiar with it, here is a quick rundown.
-
-If you use Windows then you must enable git to auto convert line endings to unix style by command:
-* `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
 When cloning the repository you'll have a branch located on your PC. The commits you make will be on your local branch. If you want to send your changes to the server you have the following commands:  
 `fetch` <- it gets the latest changes, usually from the master branch (they aren't applied yet)  
@@ -266,12 +266,18 @@ The first command fetches the latest changes from origin. The second command rew
 
 ## Perl
 
-In the `Utils` directory from the `projects` root directory you'll find a couple of Perl scripts. You'll need to have Perl installed to be able to use them. Also install the Text-Template package for it (using the package manager or copy it manually to `..\Perl\lib\Text\` and rename it to Template.pm). Please make sure to read the readme.txt. This file isn't large but contains very useful information. ([template.pm](http://perl.plover.com/Template/Template.txt))
+In the `Utils` directory in the projects root directory you'll find a couple of Perl scripts. You'll need to have [Perl installed](https://www.perl.org/get.html) to be able to use them. If you are Windows install Strawberry Perl. (Same as Perl just different name)
+Also install the Text-Template package for it (using the package manager or copy it manually to `..\Perl\lib\Text\` and rename it to Template.pm). Please make sure to read the readme.txt. This file isn't large but contains very useful information. ([template.pm](http://perl.plover.com/Template/Template.txt))
 
-You have to be inside the `/Util/` folder when running Perl scripts
+You have to be inside the `/Util/` folder when running Perl scripts.  
+```
+$ cd mage/Utils/
+$ perl <perl-script>
+```
+Don't forget to create a file named `author.txt` in the "/mage/Utils/" directory in which you only write your username. This will be used for @author in the generated file.
 
-**Generate Skeleton for New Card.** The script you should definitely be using whenever creating new cards is `gen-card.pl`. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window in your `/[your_project_dir]/utils/` directory and start `gen-card.pl`. You'll be prompted to enter a card name. If you do, the script creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you only have to implement the abilities of the card.
-Don't forget to create a file named `author.txt` in the "..\mage\Utils\" directory in which you only write your username. This will be used for @author in the generated file.
+**Generate Skeleton for New Card.** The script you should definitely be using whenever creating new cards is `gen-card.pl`. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window and run ` perl gen-card.pl`. You'll be prompted to enter a card name. If you do, the script creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you only have to implement the abilities of the card.
+
 
 **Build Bundle.** To build the project into a bundle including client and server with start-scripts, you can execute the according Perl script: `./Utils/build-and-package-console.pl`. This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
 
