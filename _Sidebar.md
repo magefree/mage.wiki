@@ -4,6 +4,10 @@
 
 [Release notes (upcoming)](https://github.com/magefree/mage/wiki/Features-and-fixes-not-released-yet)
 
+[Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
+
+[Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
+
 [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
 
 [Setting Up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
@@ -21,7 +25,3 @@
 [Hosting an xMage server](https://github.com/magefree/mage/wiki/Hosting-an-XMage-server)
 
 [Server configuration](https://github.com/magefree/mage/wiki/Server-configuration)
-
-[Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
-
-[Set implementation list](https://github.com/magefree/mage/wiki/Set-implementation-list)
