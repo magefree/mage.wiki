@@ -1,5 +1,5 @@
 # Content
-* [About java](#java)
+* [About Java](#java)
 * [About build](#build)
 * [About IDE](#ide)
   * [IntelliJ](#intellij-idea)
@@ -7,13 +7,13 @@
   * [Visual Studio Code](#visual-studio-code-vsc)
   * [Eclipse](#eclipse)
 * [Code style and formatting](#code-style-and-formatting)
-* [Where to go from here](#where-to-go-from-here)
 * [About other tools and technologies](#other-tools-and-technologies)
   * [Maven](#maven)
   * [Git](#git)
   * [Perl](#perl)
   * [H2 database](#h2-database)
   * [JBoss](#jboss)
+* [Where to go from here](#where-to-go-from-here)
 
 
 # Java
@@ -27,14 +27,20 @@ _Newer versions of the JDK will not work_.
 ([Download Java 7 JDK here](https://www.oracle.com/java/technologies/javase/javase7-archive-downloads.html))
 
 # Build
-Project uses [maven](https://maven.apache.org/) to compile and build. Be sure to follow their [installation guide](https://maven.apache.org/install.html)
+
+### Maven
+XMage uses Apache Maven to compile and build. [Maven in 5 minutes](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+Be sure to follow their [installation guide](https://maven.apache.org/install.html).  
+Maven is a standardized way of building Java projects. It would be a good idea to get basic knowledge regarding Maven before starting developing.  
 
 
 Build sources by maven:
-* from project's root folder: `mvn clean install -DskipTests`
+* From root folder `/mage`, run: `mvn clean install -DskipTests`
 
-Build release package by perl script:
-* from project's `\Utils\` folder: `perl build-and-package`
+### Perl
+Build release package with perl script:
+* From `mage/Utils/` folder run: `perl build-and-package`
+
 
 If you are a developer then follow your IDE instructions below.
 
@@ -43,7 +49,7 @@ We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI d
 * `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
 Instructions for:
- * [IntelliJ IDEA](#IntelliJ-IDEA) (preferred IDE for code edition);
+ * [IntelliJ IDEA](#IntelliJ-IDEA) (preferred IDE for code editing);
  * [Netbeans](#netbeans) (preferred IDE for GUI design);
  * [Visual Studio Code (VSC)](#visual-studio-code-vsc);
  * [Eclipse](#eclipse).
@@ -129,20 +135,25 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 
 ## Visual Studio Code (VSC)
 ### Steps to retrieve, build and run XMage
-1. Install VSC (if your version can't works with project and freezes then you can install [VSC Insiders](https://code.visualstudio.com/insiders/));
+1. Install VSC  
+    * (If your VSC version doesnt work with the project and freezes, install [VSC Insiders](https://code.visualstudio.com/insiders/));
 2. Clone xmage project to any directory;
 3. Open that folder in VSC;
-4. Install extensions by `Files -> Preferences -> Extensions`:
- * Language Support for Java(TM) by Red Hat;
- * Debugger for Java;
- * Java Extension Pack;
- * Maven for Java;
- * Java Test Runner;
-5. Restart IDE and re-open project - it's can ask to import maven configuration and start to scan project files. Wait until finished;
+4. Install extensions by `Files -> Preferences -> Extensions`:  
+   * Language Support for Java(TM) by Red Hat;
+   * Debugger for Java;
+   * Java Extension Pack;
+   * Maven for Java;
+   * Java Test Runner;
+5. Restart IDE and re-open project  
+    * It might ask to import maven configuration and start to scan project files. Wait until finished;
 ![shot_191111_152733](https://user-images.githubusercontent.com/8344157/68584014-efebc400-0497-11ea-823d-1285c6b46c07.png)
-6. Open terminal window and enter `mvn install -DskipTests` -- maven must build all project files;
-7. If you see error messages then open `Problems` tab and filter it by `error`;
-8. Open `View -> Debug` and press `Add Configuration` -- selects `java` and VSC generates config for you;
+6. Open terminal window and run `mvn install -DskipTests` -- maven must build all project files;  
+    * If you experience errors, a possible solution is to run the command in a terminal outside VS Code
+7. If you see error messages then open `Problems` tab and filter it by `Error`;  
+    * Some errors are false positives and will not cause errors when building the project
+8. Open `Run -> Add Configuration` -- select `java` and VSC generates config for you;  
+    * This file might already exist, and will just open it
 9. Open that config, delete all lines and add that:
 ``` json
 {
@@ -173,11 +184,12 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
     ]
 }
 ```
-10. Now you can run client and server apps;
-11. If you want to run tests from IDE (Java Test Runner) then change test config to run it from `${workspaceFolder}/Mage.Tests` folder:
- * Go to `File -> Preferences -> Setttings`;
- * Search `java.test`, select `Java Test Runner` and press `edit in settings.json`;
- * Add that config ([help with all commands](https://github.com/Microsoft/vscode-java-test/wiki/Run-with-Configuration)):
+  
+  * Now you can run client and server apps  
+10. If you want to run tests from IDE (Java Test Runner Extension), change the test config to run it from `${workspaceFolder}/Mage.Tests` folder:  
+    * Go to `File -> Preferences -> Setttings`;  
+    * Search `java.test`, select `Java Test Runner` and press `edit in settings.json`;  
+    * Add that config ([help with all commands](https://github.com/Microsoft/vscode-java-test/wiki/Run-with-Configuration)):  
 ``` json
 {
     "...other settings..." : "",
@@ -188,7 +200,9 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
     }
 }
 ```
- * Now you can run tests from IDE:
+  
+  * Now you can run tests from IDE:
+  
 ![shot_191111_155125](https://user-images.githubusercontent.com/8344157/68585238-1fe89680-049b-11ea-8353-4981a6c730d4.png)
 
 ## Eclipse
@@ -218,22 +232,10 @@ Even though Netbeans has native support for both Maven and Git, it’s still use
 Main code format style and import organization is IntelliJ IDEA (default settings). Use it by <CTRL+O>, <CTRL+L> in IntelliJ IDE. If you use NetBeans then need to change some code format settings for more compatibility (see [Netbeans section](#netbeans)). If you use Windows then you must enable git to auto convert line endings to unix style by command:
 * `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
-# Where to go from here
-A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
-
-Further reading:
-  * Read [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
-  * Read [Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment).  
-  * Read [Development HOWTO guides](https://github.com/magefree/mage/wiki/Development-HOWTO-Guides) for adding new sets, cards, tokens checklists.
-  * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
-  * Read about [Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools).  
-  * Read about using [Code Templates](Code-Templates) to help you code cards.  
 
 # Other tools and technologies
 
 ## Maven
-
-MAGE is a [Maven](http://maven.apache.org/) project so it’s a good idea to have it. A guide on installing it can be found [here](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
 
 To run a Maven task, just open up a console/terminal, go to XMage's root (you'll see a pom.xml file there), type `mvn`, and add any of the following parameters:  
 `clean` <- cleans the project  
@@ -283,3 +285,13 @@ That means if you change the implementation of a card that influences the db rec
 ## JBoss
 The client server communication of XMage is done by JBoss Remoting 2.
 [Documentation](http://www.jboss.org/jbossremoting/documentation/v2.html)
+
+
+# Where to go from here
+A good starting point is to look for some simple cards that aren't implemented yet and try to implement them (always use the Perl script to generate the Java body of the new card). To know what you have to code in the card class, look for similar cards that are already implemented. It's best to use the included perl scripts to find what cards are already implemented and which need implementing on a per set basis. If you finish the coding them, you can do a pull request to commit the cards or fixes to the XMage main repository. We'll take a look at your committed code and merge it – or give you some feedback on what should be changed.
+
+Further reading:
+  * Index of pages for developers at the [Wiki Home](https://github.com/magefree/mage/wiki#developer)  
+    * Also located on the sidebar
+  * Read about the used tool on this page (take notice of the gen-card.pl script in the Perl section).  
+  * Read about using [Code Templates](Code-Templates) to help you code cards.  
