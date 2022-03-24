@@ -6,9 +6,9 @@
 # Project preparation and pull request creation
  1. Make your own copy of xmage repository (fork it from xmage page):
 ![shot_200121_091358](https://user-images.githubusercontent.com/8344157/72777419-00a27e00-3c2f-11ea-921d-ebde965fdcbc.png)
-2. Go to your project page and make new branch for all changes:
+2. Go to your project page and make new branch for all changes:  
 ![shot_200121_091440](https://user-images.githubusercontent.com/8344157/72777479-38112a80-3c2f-11ea-8ced-a714cf090d4c.png)
-3. Use IDE tools to clone your github project:
+3. Use IDE tools to clone your github project:  
 ![shot_200121_092201](https://user-images.githubusercontent.com/8344157/72777558-80c8e380-3c2f-11ea-9090-3c341f9df81e.png)
 ![shot_200121_092316](https://user-images.githubusercontent.com/8344157/72777602-ac4bce00-3c2f-11ea-880b-9e25862acfa9.png)
 4. Switch to your branch by IDE and make any commits to it;
@@ -40,13 +40,13 @@ If you want to build your own release (nightly build) and distribute it to your 
 3. Build release packs for client and server by `assembly:assembly` maven command:
 ![shot_200121_091150](https://user-images.githubusercontent.com/8344157/72777148-16fc0a00-3c2e-11ea-9fd0-d4606b7e6635.png)
 4. Download official release, run it, update all files, clean up it and prepare for re-release:
- * Delete folder `..xmage\java` (you can't distribute with client -- each OS used different java versions and must download it by launcher);
- * Open `installed.properties` file in launcher folder and remove line `java.version=...` (it's help launcher to download new java on startup);
- * You can also edit line `xmage.version=1.4.29V4 (2018-05-01)` to change it to current versions -- it's help disable update notification about "new version available" on startup;
- * Delete all files and folders in `..xmage\mage-client\plugins\images` (if you want distribute your client with card images and icons then do not clean it);
- * Delete all files in `..xmage\mage-client\db` and in `..\xmage\mage-server\db` (it's help to re-create update cards data);
+    * Delete folder `..xmage\java` (you can't distribute with client -- each OS used different java versions and must download it by launcher);
+    * Open `installed.properties` file in launcher folder and remove line `java.version=...` (it's help launcher to download new java on startup);
+    * You can also edit line `xmage.version=1.4.29V4 (2018-05-01)` to change it to current versions -- it's help disable update notification about "new version available" on startup;
+   * Delete all files and folders in `..xmage\mage-client\plugins\images` (if you want distribute your client with card images and icons then do not clean it);
+   * Delete all files in `..xmage\mage-client\db` and in `..\xmage\mage-server\db` (it's help to re-create update cards data);
 5. Copy zip-files and unpack it to that release folder with file replacement:
-  * `..\Mage.Client\target\mage-client.zip`;
-  * `..\Mage.Server\target\mage-server.zip`;
+   * `..\Mage.Client\target\mage-client.zip`;
+   * `..\Mage.Server\target\mage-server.zip`;
 6. Zip all xmage folder and release that pack -- other users must download it, unzip, run launcher, update java and start to play (do not use "update" again after java download -- it's will rewrite your files with official release;
 7. Some versions is not fully compatible with current official servers and potential can cause bugs and freezes -- try to use it with new server.
