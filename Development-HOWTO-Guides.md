@@ -5,7 +5,7 @@ Below you can found howto guides or developer's checklist. XMage have some usefu
 
 Content:
 * [Adding a new card](#add-new-card)
-* [Adding a new token (not done)](#add-new-token)
+* [Adding a new token (TODO)](#add-new-token)
 * [Adding token support in new set](#add-tokens-support-in-new-set)
 * [Adding a new set](#add-new-set)
 
@@ -41,40 +41,42 @@ Content:
       * `mvn install test -DfailIfNoTests=false -Dtest=VerifyCardDataTest#test_showCardInfo`
     * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
     * Try to download card image (use xmage download images window for card's set);
-8. Commit changes (new card file and changes set file) and pull request it.
+8. Commit changes (card & set file) and open a pull request on github
+    * Using git is mentioned in [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow#project-preparation-and-pull-request-creation)
 
 # Add new token
 TODO
 
 # Add tokens support in new set
-## How's xmage tokens works
-All tokens list stores at `card-pictures-tok.txt` -- that's tokens "database" and that's list manually edited. Each token must be linked to real token class that used in set's card (that's help to use different token images for same name):
+## How XMage token work
+All tokens are stored in a list at `card-pictures-tok.txt`. This is the "database" for tokens, and it is manually edited. Each token must be linked to real a token class, which is used in that set's card (So that the same token can have different images depending on the set):
 ![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
-## How's to add new tokens and downloads:
-  * Open set's tokens list at scryfall;
+
+## How to add new tokens and downloads:
+  * Open the set's [Scryfall token list](https://scryfall.com/sets?type=token);  
 ![shot_200607_061727](https://user-images.githubusercontent.com/8344157/83958766-9d845180-a886-11ea-9639-26b828f90ea0.png)
-  * Take first token name and search cards with `(oracle:token set:m19 oracle:token_name)` -- you can find all cards that uses that token;
+  * Take first token name and search on scryfall with `oracle:token set:m19 oracle:<token_name>` -- you can find all cards that uses that token;  
 ![shot_200430_140544](https://user-images.githubusercontent.com/8344157/80698546-b3fef680-8aeb-11ea-827c-6902b4d24d40.png)
-  * Search that cards source code in xmage and look at token creating code. It can use different token classes.
+  * Search that cards source code in xmage and look at token creating code. It can use different token classes.  
 ![shot_200430_140436](https://user-images.githubusercontent.com/8344157/80698457-8fa31a00-8aeb-11ea-947f-524306ca801a.png)
   * Add each token usage in `card-pictures-tok.txt`. Tokens with same name but different images and classes must have different indexes (1,2,3) and classes:
 ![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
-  * Open scryfall tokens source and add direct link to download image for same token's index;
+  * Open `ScryfallImageSupportTokens.java` and add direct link to download image for same token's index;
 ![shot_200430_140206](https://user-images.githubusercontent.com/8344157/80698208-30450a00-8aeb-11ea-8bc7-6e76f5888f0d.png)
  * Same for emblems, but it must use specific name notations in tokens and scryfall files.
 
 # Add new set
-1. Create new set's java file in `..\Mage.Sets\src\mage\sets\` folder by copy-paste template from any other set (example: `ExplorersOfIxalan.java`);
+1. Create the new set's java file in the `..\Mage.Sets\src\mage\sets\` folder, by copy-pasting a template from any other set (e.g. `ExplorersOfIxalan.java`);
 2. Setup official set code and release date (use [scryfall for set's info](https://scryfall.com/sets));
 3. Add new cards to set ([see above](#add-new-card));
 4. Add new tokens to set ([see above](#add-new-token));
 6. Setup **set symbols download** options:
     1. Go to `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\GathererSets.java`;
-    2. Add set's code to one of the supported list (example: `symbolsBasic`);
+    2. Add set's code to one of the supported list (most likely: `symbolsBasic`);
     3. Add replace code when source uses non standard codes (example: `codeReplacements.put("CMA", "CM1");`);
 6. Setup **card images download** options:
-    1. Find current supporting images sources `DownloadSources` in `..\Mage.Client\src\main\java\org\mage\plugins\card\images\DownloadPictures.java` file;
-    2. For each image source that you can download go to class file and add set's code to support list;
+    1. Find current supporting images sources `DownloadSources` in `..\Mage.Client\src\main\java\org\mage\plugins\card\images\DownloadPicturesService.java` file;
+    2. For each image source that you can download go to class file (example: `ScryfallImageSource.java`);
         1. Add set's code to supported (example for scryfall: `supportedSets.add("OGW");`);
         2. Add replace code when source uses non standard codes (example for scryfall: `put("DD3GVL", "gvl");`);
     3. If set's can be downloaded then remove that code from global ignore list (`ignore.urls` in `C:\mage\Mage.Client\src\main\resources\image.url.properties` file);
