@@ -104,7 +104,7 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
-1. Install [NetBeans](http://netbeans.org/). Use **NetBeans 8**. More recent versions can be broken with xmage (e.g. can't open some dialogs for edition).
+1. Install [NetBeans](http://netbeans.org/). Use **NetBeans 8** ([download link](https://archive.org/details/jdk-8u111-nb-8_2)). More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). 
   * Install newest [maven](https://maven.apache.org/) version and change IDE settings to use it instead bundled maven version (if you don't change then you will get https 501 error on project build):
     * Tools -> Options -> Java -> Maven -> Maven Home
   * Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
