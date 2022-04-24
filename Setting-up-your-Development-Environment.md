@@ -64,7 +64,7 @@ Instructions for:
 3. Open Project -> Structure -> Project SDK and change it to java 1.8;
 4. If you see the following message: "Frameworks detected Protobuf Facet and Web frameworks", click "Configure" and OK to close the popup. Afterwards you should see another message regarding the output directory for Protobuf Facet. Click "Configure" once again. When asked to provide a path, select the root of the project.
 5. You will then need to create a couple of Run Configurations (see below). Alternatively, everything else could be done from the Terminal window found in IntelliJ (should have a 'Terminal') link at the bottom of the screen.
-6. If you got **OutOfMemory Exception** while building or testing project from IDE then open `Settings -> Build -> Compiler` and increase `Build process heap size` to 1500 MB.
+6. If you got **OutOfMemory Exception** while building or testing project from IDE then open `Settings -> Build -> Compiler` and increase `Build process heap size` to 1500 MB. (If this still doesnt work, try increasing to 3000, or 3200)
 7. If you got *heap size error* while running maven task then go to project settings maven -> runner and add that default VM option: "-Xmx1000m".
 8. **Note**: The built-in GUI designer in IntelliJ IDEA will not edit the `.form` files used by XMage. Each form has a `.java` file associated with it that can be edited but developers wishing to use a GUI designer will need to use Netbeans'. There is a non-free plugin that provides a designer for Netbeans forms in IntelliJ but it has not been confirmed to work.
 
