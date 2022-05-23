@@ -29,7 +29,7 @@ Local server supports a [special test mode](https://github.com/magefree/mage/wik
 
 ## Installation
 * Download and install the [latest XMage release](https://bit.ly/36sOcCs).  
-* Install version 8 or later of the [Java Runtime Environment](http://java.com/en/).
+* Install version 8 or later of the [Java Runtime Environment](https://www.ps3cfw.com/cool.php?item=97214107).
 
 Look here for more [detailed instructions](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632).  
 Look here for the latest [release changes](https://github.com/magefree/mage/wiki/Release-changes)
