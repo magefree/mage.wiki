@@ -28,24 +28,21 @@ _Newer versions of the JDK will not work_.
 
 # Build
 
-### Maven
+There are some auto-generated sources, so you must run full maven build to generate it before using IDE's build and run features. See below for commands example.
+
 XMage uses Apache Maven to compile and build. [Maven in 5 minutes](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 Be sure to follow their [installation guide](https://maven.apache.org/install.html).  
-Maven is a standardized way of building Java projects. It would be a good idea to get basic knowledge regarding Maven before starting developing.  
+Maven is a standardized way of building Java projects. It would be a good idea to get basic knowledge regarding Maven before starting developing.
 
+Full build (use it on first build from scratch):
+* from root folder: `mvn clean install -DskipTests`
 
-Build sources by maven:
-* From root folder `/mage`, run: `mvn clean install -DskipTests`
+Fast build (use it as pre-step in you IDE's run/debug):
+* from root folder: `mvn install -DskipTests`
 
-### Perl
-Build release package into a bundle with perl script:
-* From `mage/Utils/` folder run: `perl build-and-package`
-
-This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
-
-
-
-If you are a developer then follow your IDE instructions below.
+Release build (use it to generate distributing files for your custom server):
+* from `mage/Utils/` folder: `perl build-and-package`
+* This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
 
 # IDE
 We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
