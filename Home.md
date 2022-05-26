@@ -28,7 +28,7 @@ There are public servers where you can play XMage against other players. You can
 Local server supports a [special test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools) for testing combos and other game situations with pre-defined conditions.
 
 ## Installation
-* Download and install the [latest XMage release](https://bit.ly/36sOcCs).  
+* Download and install the [latest XMage release](http://xmage.de/).  
 * Install version 8 or later of the [Java Runtime Environment](http://java.com/en/).
 
 Look here for more [detailed instructions](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632).  
