@@ -64,92 +64,92 @@
 * Headonist Trove - Cards can now be cast properly (#8231)
 * Kaldra Compleat - No longer exiles creature that is dealt lethal damage (#8226)
 * Paladin Class - Fixed the amount it increases spell costs by (#8244)
-- Obosh, the Preypiercer - Now properly doubling damage from odd mana value cards (#8257)
-- Nils, Discipline Enforcer - Now properly places counters on targets during end step (#8237)
-- Screeching Bat - No longer stays a 5/5 when transforming back into a bat (#8185)
-- The Deck of Many Things - Fixed so that the card is chosen at random (#8254)
-- Sheltered Valley - No longer triggers if you have 4+ lands, (#8265)
-- Spare Dagger - Properly deals 1 damage when sacrifices (#8273)
-- Calix, Destiny's Hand - -3 loyalty ability provides more information about the chosen targets (#8125)
-- Maddening Hex - Now properly attaches to another opponent on each trigger (#8284)
-- Clockwork Swarm - Now works properly (#8292)
-- Dauthi Voidwalker - Placing counters and exiling now works reliably (#8141)
-- Bold Defense - Now works if not kicked (#8294)
-- Veyran, Voice of Duality - Now only triggers from your own spells (#8287)
-- Vengeful Strange & Accursed Witch - Fixed issues related to rollback
-- Out of Time - Creatures phased out by it did not phase in immediately if it Out of Time was flickerd (#8295)
-- Kelpie Guide - Can now only untap another creature (#8291)
-- Tibalt, Cosmic Impostor - +1 ability no longer triggers a Null Pointer Exception
-- Strength of the Tajuru - Now gives the correct number of +1/+1 counters (#8321)
-- Monk Class - Can now properly cast exiled card (#8318)
-- Skeletal Scrying - Correctly lose life instead of gaining it
-- Flameshot & Ignite Disorder - Corrected rule text (#8108)
-- Yasharn, Implacable Earth - No longer blocks sacrificing a creature as part of a triggered ability (#8329)
-- Gisa, Glorious Resurrector - Now properly returns creatures to the battlefield (#8344)
-- Praetor's Grasp - Works properly if copied (#8352)
-- Willbreaker - No longer continues to target a creature that was flickered (#8304)
-- Opposition Agent - No longer gives you control of an opponent if that opponent is searching someone else library (#8299)
-- Teysa, Envoy of Ghosts - Protection from creatures now works properly (#8285)
-- Fractal Harness - Now properly attaches to the token it creates (#8376)
-- Fractal Harness - No longer 4x the number of counters (#8377)
-- Danse Macabre - Creatures are now properly sacrifices (#8367)
-- Faceless Agent - Fixed toughness
-- Treetop Bracers - Fixed null pointer exception (#8388)
-- Heronblade Elite - Now correctly adds {X} mana (#8393)
-- Veyran, Voice of Duality - Copying ability not working properly (#8389)
-- Harvest Season - You can no longer search for any land if you have no tapped creatures (#8396)
-- Restore Balance - When the lowest number of lands is 0, everyone else now correctly has to sacrifice all of their lands (#7950)
-- Syr Konrad, the Grim - No longer triggers when caused to "lose all abilities" (#8401)
-- Belt of Giant Strength - Cost reduction working properly (#8347)
-- Yixlid Jailer - Now works properly (#8402)
-- Razor Hippogriff - ETB now properly causes life gain (#8403, #8404)
-- Illuminated Folio - Now properly calculates if colors are shared (#8111)
-- Clone Shell - Fixed interaction with Panharmonicon (#5790)
-- Niko Defies Destiny - Now properly causes life gain (#7630)
-- Flame Channeler - Fixed to no longer transform from damage not caused by a spell (# #8418)
-- Teferi, Who Slows the Sunset - Fixed +1 ability. It incorrectly required one of each targets, rather than up to one of each targets (#8423)
-- Isareth the Awakener - Now correctly adds corpse counters
-- Nihiloor - Can no longer take control of opponent's land, and the life loss/gain ability triggers under the correct circumstances (#8420)
-- Virulent Wound - Fixed text
-- Loyal Apprentice - No longer creatures two tokens (#8430)
-- Scour the Desert - Now works (#8435)
-- Stern Judge - Tap ability now functions (#8438)
-- Charmbreaker Devils, Cinderheart Giant, Ghoulraiser, Haunted Fengraf, Make A Wish, and Radiant Scrollwielder - Now correctly return a random card rather than one the controller chooses (#8439)
-- Sefris of the Hidden Ways - Fixed the first ability triggering multiple times per turn and also trigger when it dies (#8442)
-- Ochre Jelly - Token generated now comes in with the correct number of +1/+1 counters on it (#8436)
-- Metamorphic Alteration - Now copies the P/T of the correct side of a face-down card (#8456)
-- Custody Battle - Fix exception (#8449)
-- Mantle of the Ancients - Now correctly boosts equipped creature (#8458)
-- Sludge Monster - Fixed ability which was only applying to one creature at a time (#8459)
-- Gyruda, Doom of Depths - Fixed interaction with effects that exile the milled cards (#8461)
-- Sword of Hours - Fixed calculation for triggered ability
-- Psychic Vortex - No longer targets the land you have to sacrifice (#8460)
-- Quest for Ula's Temple - Reimplemented
-- Bottled Cloister - Fixed null pointer exception (#8451)
-- Master of the Hunt - Fixed text
-- Moonveil Regent - Fixed not drawing cards (#8479)
-- War's Toll - Improved implementation
-- Thalia, Heretic Cathar - Fixed to only affect opponents (#8492)
-- Alpha Brawl - Fixed to correctly deal damage to other creatures (#8494)
-- Arcum Dagsson - Sacrificing the creature now properly triggers any abilities (#8501)
-- Open Titan - They are now playable (#8519)
-- Cephalid Snitch - Correctly removes protection from black (#8520)
-- Homicidal Seclusion - Now only provides lifelink to the single creature (#8505)
-- Nivix Cyclops - Fixed its triggered ability to work properly
-- Pillardrop Rescuer - Fixed so it can only return a creature card from the graveyard
-- Laelia, Bladereforged - Fixed null pointer exception on attack (#8531)
-- Bell Borca - Fixed null pointer exception (#8528)
-- Oko, Thief of Crown - +1 ability correctly replaces type (#8535)
-- Regna's Sanction - No longer taps your own creatures (#8514)
-- Wildwood Rebirth - Can no longer return non-creature card from graveyard
-- Ground Assault - Added hint for the number of lands you control
-- Slate Street Ruffian & similar cards - Fixed discard ability
-- Zombie Boa - Effect now works properly and informs others of color choice
-- Arvinox, the Mind Flail - No longer lets you cast non-permanent spells (#8538)
-- Primordial Mist - No longer allows playing of cards from anywhere (#8536)
-- Bell Borca - Power calculation fixed (#8532)
-- Magus of the Order - Can no longer sacrifice a green planeswalker (#8542)
-- Necromantic Selection - Destroying the creatures not correctly triggers Meren of Clan Nel Toth (#8515)
+* Obosh, the Preypiercer - Now properly doubling damage from odd mana value cards (#8257)
+* Nils, Discipline Enforcer - Now properly places counters on targets during end step (#8237)
+* Screeching Bat - No longer stays a 5/5 when transforming back into a bat (#8185)
+* The Deck of Many Things - Fixed so that the card is chosen at random (#8254)
+* Sheltered Valley - No longer triggers if you have 4+ lands, (#8265)
+* Spare Dagger - Properly deals 1 damage when sacrifices (#8273)
+* Calix, Destiny's Hand - -3 loyalty ability provides more information about the chosen targets (#8125)
+* Maddening Hex - Now properly attaches to another opponent on each trigger (#8284)
+* Clockwork Swarm - Now works properly (#8292)
+* Dauthi Voidwalker - Placing counters and exiling now works reliably (#8141)
+* Bold Defense - Now works if not kicked (#8294)
+* Veyran, Voice of Duality - Now only triggers from your own spells (#8287)
+* Vengeful Strange & Accursed Witch - Fixed issues related to rollback
+* Out of Time - Creatures phased out by it did not phase in immediately if it Out of Time was flickerd (#8295)
+* Kelpie Guide - Can now only untap another creature (#8291)
+* Tibalt, Cosmic Impostor - +1 ability no longer triggers a Null Pointer Exception
+* Strength of the Tajuru - Now gives the correct number of +1/+1 counters (#8321)
+* Monk Class - Can now properly cast exiled card (#8318)
+* Skeletal Scrying - Correctly lose life instead of gaining it
+* Flameshot & Ignite Disorder - Corrected rule text (#8108)
+* Yasharn, Implacable Earth - No longer blocks sacrificing a creature as part of a triggered ability (#8329)
+* Gisa, Glorious Resurrector - Now properly returns creatures to the battlefield (#8344)
+* Praetor's Grasp - Works properly if copied (#8352)
+* Willbreaker - No longer continues to target a creature that was flickered (#8304)
+* Opposition Agent - No longer gives you control of an opponent if that opponent is searching someone else library (#8299)
+* Teysa, Envoy of Ghosts - Protection from creatures now works properly (#8285)
+* Fractal Harness - Now properly attaches to the token it creates (#8376)
+* Fractal Harness - No longer 4x the number of counters (#8377)
+* Danse Macabre - Creatures are now properly sacrifices (#8367)
+* Faceless Agent - Fixed toughness
+* Treetop Bracers - Fixed null pointer exception (#8388)
+* Heronblade Elite - Now correctly adds {X} mana (#8393)
+* Veyran, Voice of Duality - Copying ability not working properly (#8389)
+* Harvest Season - You can no longer search for any land if you have no tapped creatures (#8396)
+* Restore Balance - When the lowest number of lands is 0, everyone else now correctly has to sacrifice all of their lands (#7950)
+* Syr Konrad, the Grim - No longer triggers when caused to "lose all abilities" (#8401)
+* Belt of Giant Strength - Cost reduction working properly (#8347)
+* Yixlid Jailer - Now works properly (#8402)
+* Razor Hippogriff - ETB now properly causes life gain (#8403, #8404)
+* Illuminated Folio - Now properly calculates if colors are shared (#8111)
+* Clone Shell - Fixed interaction with Panharmonicon (#5790)
+* Niko Defies Destiny - Now properly causes life gain (#7630)
+* Flame Channeler - Fixed to no longer transform from damage not caused by a spell (# #8418)
+* Teferi, Who Slows the Sunset - Fixed +1 ability. It incorrectly required one of each targets, rather than up to one of each targets (#8423)
+* Isareth the Awakener - Now correctly adds corpse counters
+* Nihiloor - Can no longer take control of opponent's land, and the life loss/gain ability triggers under the correct circumstances (#8420)
+* Virulent Wound - Fixed text
+* Loyal Apprentice - No longer creatures two tokens (#8430)
+* Scour the Desert - Now works (#8435)
+* Stern Judge - Tap ability now functions (#8438)
+* Charmbreaker Devils, Cinderheart Giant, Ghoulraiser, Haunted Fengraf, Make A Wish, and Radiant Scrollwielder - Now correctly return a random card rather than one the controller chooses (#8439)
+* Sefris of the Hidden Ways - Fixed the first ability triggering multiple times per turn and also trigger when it dies (#8442)
+* Ochre Jelly - Token generated now comes in with the correct number of +1/+1 counters on it (#8436)
+* Metamorphic Alteration - Now copies the P/T of the correct side of a face-down card (#8456)
+* Custody Battle - Fix exception (#8449)
+* Mantle of the Ancients - Now correctly boosts equipped creature (#8458)
+* Sludge Monster - Fixed ability which was only applying to one creature at a time (#8459)
+* Gyruda, Doom of Depths - Fixed interaction with effects that exile the milled cards (#8461)
+* Sword of Hours - Fixed calculation for triggered ability
+* Psychic Vortex - No longer targets the land you have to sacrifice (#8460)
+* Quest for Ula's Temple - Reimplemented
+* Bottled Cloister - Fixed null pointer exception (#8451)
+* Master of the Hunt - Fixed text
+* Moonveil Regent - Fixed not drawing cards (#8479)
+* War's Toll - Improved implementation
+* Thalia, Heretic Cathar - Fixed to only affect opponents (#8492)
+* Alpha Brawl - Fixed to correctly deal damage to other creatures (#8494)
+* Arcum Dagsson - Sacrificing the creature now properly triggers any abilities (#8501)
+* Open Titan - They are now playable (#8519)
+* Cephalid Snitch - Correctly removes protection from black (#8520)
+* Homicidal Seclusion - Now only provides lifelink to the single creature (#8505)
+* Nivix Cyclops - Fixed its triggered ability to work properly
+* Pillardrop Rescuer - Fixed so it can only return a creature card from the graveyard
+* Laelia, Bladereforged - Fixed null pointer exception on attack (#8531)
+* Bell Borca - Fixed null pointer exception (#8528)
+* Oko, Thief of Crown - +1 ability correctly replaces type (#8535)
+* Regna's Sanction - No longer taps your own creatures (#8514)
+* Wildwood Rebirth - Can no longer return non-creature card from graveyard
+* Ground Assault - Added hint for the number of lands you control
+* Slate Street Ruffian & similar cards - Fixed discard ability
+* Zombie Boa - Effect now works properly and informs others of color choice
+* Arvinox, the Mind Flail - No longer lets you cast non-permanent spells (#8538)
+* Primordial Mist - No longer allows playing of cards from anywhere (#8536)
+* Bell Borca - Power calculation fixed (#8532)
+* Magus of the Order - Can no longer sacrifice a green planeswalker (#8542)
+* Necromantic Selection - Destroying the creatures not correctly triggers Meren of Clan Nel Toth (#8515)
 * Odric, Master Tactician - Fixed a null pointer exception (#8497)
 * Sefris of the Hidden Ways - No longer triggers when not in play (#8511)
 * Mogg Infestation - No longer triggers ETB abilities of the sacrificed creatures when creating the Goblin tokens (#8548)
@@ -257,7 +257,6 @@
 * Bloodstone Goblin - No longer triggers of opponent's kicked spells (#8974)
 * Ashiok, Nightmare Muse - Can no longer cast your own cards from exile (#9871)
 * Skeleton Key - Fixed equip cost (#8995)
-* 
 
 ## Other
 * Updates to EDH power level database
