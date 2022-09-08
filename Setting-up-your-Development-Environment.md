@@ -44,6 +44,12 @@ Release build (use it to generate distributing files for your custom server):
 * from `mage/Utils/` folder: `perl build-and-package`
 * This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
 
+Possible build errors:
+1. `java: package mage.game.result.ResultProtos does not exist`
+  * Fix: run full maven build to create auto-generated source by command `mvn install -DskipTests`
+2. Can't find packge to download `com.googlecode.jspf`
+  * Fix: choose JDK 1.8 for the project by `File -> Project structure SDK`
+
 # IDE
 We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
 * `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
