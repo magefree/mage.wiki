@@ -44,13 +44,18 @@ Release build (use it to generate distributing files for your custom server):
 * from `mage/Utils/` folder: `perl build-and-package`
 * This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
 
-Possible build errors and warnings (IntelliJ):
+## Possible build errors and warnings
+
+All
 * `java: package mage.game.result.ResultProtos does not exist`
   * Fix: run full maven build to create auto-generated source by command `mvn install -DskipTests`
 * Can't find packge to download `com.googlecode.jspf`
-  * Fix: choose JDK 1.8 for the project by `File -> Project structure SDK`
+  * Fix: choose JDK 1.8 for the project by `File -> Project structure SDK` (IntelliJ)
+
+IntelliJ
 * `internal java compiler error`
   * Fix: increase compiler's heap size to 1500 or 3000 MB by `Settings -> Build -> Compiler -> Build process heap size`;
+  * ![shot_220908_234616](https://user-images.githubusercontent.com/8344157/189212240-99494697-6421-445f-85f0-18efbbec9832.png)
 * `Cannot resolve symbol 'result'`
   * Fix: install Protocol Buffers plugin to your IntelliJ IDE and reload maven's pom-file from the root folder;
 
