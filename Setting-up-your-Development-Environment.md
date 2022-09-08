@@ -51,6 +51,8 @@ Possible build errors (IntelliJ):
   * Fix: choose JDK 1.8 for the project by `File -> Project structure SDK`
 * `internal java compiler error`
   * Fix: increase compiler's heap size to 1500 or 3000 MB by `Settings -> Build -> Compiler -> Build process heap size`;
+* `Cannot resolve symbol 'result'`
+  * Fix: install Protocol Buffers plugin to your IntelliJ IDE and reload maven's pom-file from the root folder;
 
 # IDE
 We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
