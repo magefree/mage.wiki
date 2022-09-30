@@ -8,7 +8,10 @@ There are two methods to test app:
 XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`. **You can use it even with release version** (no need to install any developers tools or source code).
 
 Test mode:
-* add fast game buttons in tables list (duel, commander);
+* adds three fast game buttons in tables list
+    1. "Quick 2 player": 2 player commander game
+    2. "Quick 4 player": 4 player commander game with limited range of influence (range = 1)
+    3. "Quick start MCTS": 2 player duel with the MCTS AI.
 * add cheat commands button under avatar to setup battlefield and run any cheat commands;
 * disable deck validation;
 * simplify registration and login (no password check, e.g. login under any user)
