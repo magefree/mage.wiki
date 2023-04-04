@@ -73,6 +73,11 @@ graveyard:Computer:Bloodghast:1
 hand:Human:Bloodghast:1
 hand:Computer:Bloodghast:1
 
+[diff set codes example]
+battlefield:Human:XLN-Island:1
+battlefield:Human:UST-Island:1
+battlefield:Human:HOU-Island:1
+
 // @ref command example (all refs will be replaced by commands from ref's group)
 [another test]
 @init
