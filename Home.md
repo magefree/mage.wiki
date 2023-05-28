@@ -2,7 +2,7 @@
 # MAGE - Magic, Another Game Engine
 
 XMage allows you to play Magic against one or more online players or computer opponents!  
-It includes **full rules enforcement** for over **21,000** unique cards and more than 53,000 reprints from different editions.  
+It includes **full rules enforcement** for over **25,000** unique cards and more than 65,000 reprints from different editions.  
 Starting with Eventide, all regular sets have nearly all their cards implemented ([detailed overview](https://github.com/magefree/mage/wiki/Set-implementation-list)).
 
 You can visit the [XMage forum](http://www.slightlymagic.net/forum/viewforum.php?f=70) for more information.
@@ -28,8 +28,8 @@ There are public servers where you can play XMage against other players. You can
 Local server supports a [special test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools) for testing combos and other game situations with pre-defined conditions.
 
 ## Installation
-* Download and install the [latest XMage release](http://xmage.de/).  
 * Install version 8 or later of the [Java Runtime Environment](http://java.com/en/).
+* Download and install the [latest XMage release](http://xmage.today/).
 
 Look here for more [detailed instructions](http://www.slightlymagic.net/forum/viewtopic.php?f=70&t=13632).  
 Look here for the latest [release changes](https://github.com/magefree/mage/wiki/Release-changes)
