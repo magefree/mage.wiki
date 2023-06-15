@@ -86,7 +86,7 @@ Instructions for:
 3. Open `Project structure` menu and select Project SDK to 1.8 (don't use 9.0 -- you will got compilation errors);
 
 #### Maven building and testing
-1. Pick 'Maven' from the popup. Name is 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
+1. Pick 'Maven' from the popup. Name it 'Clean Install'. Change the working directory to the root of the application (This should be the full path, not shortened to ~/IdeaProjects/...). Set the Command line to `clean install -DskipTests` and click "Apply". 
 2. You can create another Maven configuration that does not skip tests by redoing the previous step and removing `-DskipTests`. 
 3. You can create fast built and install configuration for project parts, example, client: create Maven configuration with command line `clean install -DskipTests` and working directory set to `..mage_path\Mage.Client`.
 
