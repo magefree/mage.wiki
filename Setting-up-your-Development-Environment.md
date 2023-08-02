@@ -102,6 +102,7 @@ Instructions for:
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
 2. Configurations for specific tests can also be created the same way by adding `-Dtest=<ClassName>` to the command line. You can use wildcard and regular expressions to match class names or modules. More info on the [Maven Surefire Plugin page](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html).
+3. Another way of creating configurations for specific tests is to create it the same way as above but setting the working directory as the one you want to test.
 
 #### Using configurations
 All the configurations created above should be available in the dropdown menu at the top right of the IntelliJ window. Each run configuration should also create a new tab in the "Run" window at the bottom. Any console output would be visible there.
