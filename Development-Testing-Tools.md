@@ -7,18 +7,20 @@ There are two methods to test app:
 ## Server Test Mode
 XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`. **You can use it even with release version** (no need to install any developers tools or source code).
 
-Test mode:
+Test mode features:
 * adds three fast game buttons in tables list
     1. "Quick 2 player": 2 player commander game
     2. "Quick 4 player": 4 player commander game with limited range of influence (range = 1)
     3. "Quick start MCTS": 2 player duel with the MCTS AI.
 * add cheat commands button under avatar to setup battlefield and run any cheat commands;
 * disable deck validation;
-* simplify registration and login (no password check, e.g. login under any user)
+* simplify registration and login (no password check, e.g. login under any user);
 * add debug main menu for GUI and rendering testing.
 
 ### Start server by IDE
-For doing this in Netbeans you select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=true`.
+If you run app from a source files then no needs in special argument - server will run in test mode by default. But it can be useful to disable test mode, e.g. for deck validation testing. How to do that:
+* For IntelliJ IDEA: open run configuration -> application (see IDE setup for details) and insert in program arguments field: `-testMode=false`
+* For NetBeans: select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=false`
 
 ### Start server by script
 Create command file `run-server-testmode.cmd` in launcher folder and add text to it (for windows). Don't forget to fix version string to actual value:
@@ -36,7 +38,7 @@ set SERVER_DIR=%CD%
 
 cd /d %SERVER_DIR%
 
-%JAVA_DIR%\java.exe -jar %SERVER_DIR%\lib\mage-server-1.4.46.jar -testMode=true
+%JAVA_DIR%\java.exe -jar %SERVER_DIR%\lib\mage-server-1.4.50.jar -testMode=true
 ```
 
 ### How to test
