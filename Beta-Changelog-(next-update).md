@@ -1,9 +1,7 @@
-Keeping track here of changes done in master since last release.
+Keeping track here of changes done in master since last release (up to [bcea598f](https://github.com/magefree/mage/commit/bcea598fbd70a3276a8f041ddeec7465b9cc8d0b)).
 
 Aim is to be understandable for a user with no programming background.
 
-
-(up to [bcea598f](https://github.com/magefree/mage/commit/bcea598fbd70a3276a8f041ddeec7465b9cc8d0b))
 
 **Bug Fixes**:
 - Keyword: [Bestow](https://scryfall.com/search?q=o%3Abestow) ([CR](https://yawgatog.com/resources/magic-rules/#R702103)) was not set properly as an alternative cast method [5f15e962](https://github.com/magefree/mage/commit/5f15e962da785f2996a115370463eb658a078525)
