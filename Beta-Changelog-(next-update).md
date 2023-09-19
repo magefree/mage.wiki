@@ -19,6 +19,6 @@ Aim is to be understandable for a user with no programming background.
 - Launcher: now supports `-Dxmage.testMode=true` in server settings to enable test mode. [c515](https://github.com/magefree/mage/commit/c515ff383ce17ab26b669c24d68befa1703ce76c)
 - Card Text fixes: [230f](https://github.com/magefree/mage/commit/230fb3e060413ad2778b9d87372d8ed8a5ff6551), [8776](https://github.com/magefree/mage/commit/877651deee6c609dfdda0151cd2c5cc2a80ab89a)
 - Card Test Framework: add Emblem testing through new method `addEmblem` [#11164](https://github.com/magefree/mage/pull/11164)
-- [MPS] and [MP2] cards are now of Special Rarity instead of Mythic. [8eb2](https://github.com/magefree/mage/commit/8eb29c8af15d96b9facbf996cc4a7f0791c01466)
+- Kaladesh Inventions [MPS] and Amonkhet Invocations [MP2] cards are now of Special Rarity instead of Mythic. [8eb2](https://github.com/magefree/mage/commit/8eb29c8af15d96b9facbf996cc4a7f0791c01466)
 
 Thanks to JayDi85, xenohedron, Susucr, [add more as more contributors] for theirs contributions.
