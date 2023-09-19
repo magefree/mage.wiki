@@ -1,6 +1,6 @@
 Keeping track here of changes done in master since last release (up to [fa8e](https://github.com/magefree/mage/commit/fa8e93a29db1c1e4c743052d2ebecc5dc79e9de5)).
 
-Aim is to be understandable for a user with no programming background.
+Aim is to be understandable for a user with no programming background, while still helping developers to keep up with the changes.
 
 **New Cards**
 - [CMB1]: [Mirrored Lotus](https://scryfall.com/card/cmb1/107/mirrored-lotus) [#11165](https://github.com/magefree/mage/pull/11165)
