@@ -1,8 +1,11 @@
-Keeping track here of changes done in master since last release (up to [fa8e](https://github.com/magefree/mage/commit/fa8e93a29db1c1e4c743052d2ebecc5dc79e9de5)).
+Keeping track here of changes done in master since last release (up to [3429](https://github.com/magefree/mage/commit/342979a55a1f850d8af2eedf0c615ba9f26c9214)).
 
 Aim is to be understandable for a user with no programming background, while still helping developers to keep up with the changes.
 
-**New Cards**
+**Key change**
+- Network handling client-side has been reworked for better synchronicity with server. This should fix various situations where client is stuck, a particularly noticeable one being the panel for trigger ordering not appearing. [3429](https://github.com/magefree/mage/commit/342979a55a1f850d8af2eedf0c615ba9f26c9214)
+
+**New Card(s)**
 - [CMB1]: [Mirrored Lotus](https://scryfall.com/card/cmb1/107/mirrored-lotus) [#11165](https://github.com/magefree/mage/pull/11165)
 
 **Bug Fixes**:
@@ -17,6 +20,7 @@ Aim is to be understandable for a user with no programming background, while sti
 - Card: [Capital Offense](https://scryfall.com/card/ust/52/capital-offense) has been improved performance-wise  [66d1](https://github.com/magefree/mage/commit/66d132776e7b5781ad2519786205dfd05e87243e)
 - Verify Tests: Improvement on rules retrieval from mtgjson data [bcea](https://github.com/magefree/mage/commit/bcea598fbd70a3276a8f041ddeec7465b9cc8d0b)
 - Launcher: now supports `-Dxmage.testMode=true` in server settings to enable test mode. [c515](https://github.com/magefree/mage/commit/c515ff383ce17ab26b669c24d68befa1703ce76c)
+- Launcher: now supports `-Dxmage.badconnection` to simulate bad network. [3429](https://github.com/magefree/mage/commit/342979a55a1f850d8af2eedf0c615ba9f26c9214)
 - Card Text fixes: [230f](https://github.com/magefree/mage/commit/230fb3e060413ad2778b9d87372d8ed8a5ff6551), [8776](https://github.com/magefree/mage/commit/877651deee6c609dfdda0151cd2c5cc2a80ab89a)
 - Card Test Framework: add Emblem testing through new method `addEmblem` [#11164](https://github.com/magefree/mage/pull/11164)
 - Kaladesh Inventions [MPS] and Amonkhet Invocations [MP2] cards are now of Special Rarity instead of Mythic. [8eb2](https://github.com/magefree/mage/commit/8eb29c8af15d96b9facbf996cc4a7f0791c01466)
