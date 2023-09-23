@@ -3,7 +3,7 @@
 
 **New Cards**
 - [CMB1]: [Mirrored Lotus](https://scryfall.com/card/cmb1/107/mirrored-lotus) [#11165](https://github.com/magefree/mage/pull/11165)
-- [CLB]: [Ilithid Harvester](https://scryfall.com/card/clb/76/illithid-harvester-plant-tadpoles) [2ceb2727](https://github.com/magefree/mage/commit/2ceb2727e553dcbd880c49fe1fa277e1f300c4cd)
+- [CLB]: [Ilithid Harvester](https://scryfall.com/card/clb/76/illithid-harvester-plant-tadpoles) [2ceb](https://github.com/magefree/mage/commit/2ceb2727e553dcbd880c49fe1fa277e1f300c4cd)
 
 **Bug Fixes**:
 - Keyword: [Bestow](https://scryfall.com/search?q=o%3Abestow) was not set properly as an alternative cast method [5f15](https://github.com/magefree/mage/commit/5f15e962da785f2996a115370463eb658a078525)
