@@ -1,11 +1,7 @@
-Keeping track here of changes done in master since last release (up to [3429](https://github.com/magefree/mage/commit/342979a55a1f850d8af2eedf0c615ba9f26c9214)).
-
-Aim is to be understandable for a user with no programming background, while still helping developers to keep up with the changes.
-
 **Key change**
 - Network handling client-side has been reworked for better synchronicity with server. This should fix various situations where client is stuck, a particularly noticeable one being the panel for trigger ordering not appearing. [3429](https://github.com/magefree/mage/commit/342979a55a1f850d8af2eedf0c615ba9f26c9214)
 
-**New Card(s)**
+**New Cards**
 - [CMB1]: [Mirrored Lotus](https://scryfall.com/card/cmb1/107/mirrored-lotus) [#11165](https://github.com/magefree/mage/pull/11165)
 - [CLB]: [Ilithid Harvester](https://scryfall.com/card/clb/76/illithid-harvester-plant-tadpoles) [2ceb2727](https://github.com/magefree/mage/commit/2ceb2727e553dcbd880c49fe1fa277e1f300c4cd)
 
@@ -32,4 +28,4 @@ Aim is to be understandable for a user with no programming background, while sti
 - Refactor on `ContinuousRuleModifying` effects [a915](https://github.com/magefree/mage/commit/a9152e886f183bd98579fb8c87d7a1252bd36c47)
 - Refactor: additional improves for mana choice in some cards [0bf4](https://github.com/magefree/mage/commit/0bf4b63bcf948eb7aa558954c88f79694312dfb9)
 
-Thanks to JayDi85, xenohedron, Susucr, [add more as more contributors] for theirs contributions.
+Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbars for theirs contributions to this release.
