@@ -14,7 +14,7 @@ Keeping a changelog up of changes since last version [1.4.52-V5-beta8](https://g
 
 ## Small Features
 
-- Add a 2s grace timer on drafts between booster appearing and double click picking a card. This should prevent double picking by mistake. [#11188](https://github.com/magefree/mage/pull/11188). Double clicking during the grace period still select the card.
+- Add a 2s grace timer on drafts between booster appearing and double click picking a card. This should prevent double picking by mistake. [#11188](https://github.com/magefree/mage/pull/11188). Double clicking during the grace period selects the card.
 
 ## Misc
 
