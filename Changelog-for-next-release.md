@@ -18,7 +18,7 @@ Keeping a changelog up of changes since last version [1.4.52-V5-beta8](https://g
 
 ## Misc
 
-- Cleanup of some of the Settings panel [a3e5](https://github.com/magefree/mage/commit/a3e5754d1026920b51615d7f0cb1ddb835f3eaa6)
+- Cleanup of some of the Preferences panel [a3e5](https://github.com/magefree/mage/commit/a3e5754d1026920b51615d7f0cb1ddb835f3eaa6)
 - Add Backbone Set files added for [REX](https://scryfall.com/sets/rex), [LCI](https://scryfall.com/sets/lci), [LCC](https://scryfall.com/sets/lcc), [SPG](https://scryfall.com/sets/spg) [#11193](https://github.com/magefree/mage/pull/11193)
 
 Thanks to JayDi85, xenohedron, Susucr, [Add more as contributions go] for theirs contributions to this release.
