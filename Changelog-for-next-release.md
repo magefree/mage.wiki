@@ -2,9 +2,9 @@ Keeping a changelog up of changes since last version:
 
 ## New Cards
 
-- [ICE] [Kjeldoran Guard](https://scryfall.com/card/ice/35/kjeldoran-guard) [#11184](https://github.com/magefree/mage/pull/11184)
-- [WOC] [Throne of Eldraine](https://scryfall.com/card/woc/28/throne-of-eldraine) [#11182](https://github.com/magefree/mage/pull/11182)
-- [CLB1] [Lazier Goblin](https://scryfall.com/card/cmb2/56/lazier-goblin) [#11169](https://github.com/magefree/mage/pull/11169)
+- [ICE] [Kjeldoran Guard](https://scryfall.com/card/ice/35/kjeldoran-guard). [#11184](https://github.com/magefree/mage/pull/11184)
+- [WOC] [Throne of Eldraine](https://scryfall.com/card/woc/28/throne-of-eldraine). [#11182](https://github.com/magefree/mage/pull/11182)
+- [CLB1] [Lazier Goblin](https://scryfall.com/card/cmb2/56/lazier-goblin). [#11169](https://github.com/magefree/mage/pull/11169)
 
 ## Fixes
 
