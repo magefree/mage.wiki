@@ -1,5 +1,6 @@
 Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta8), up to commit [4187](https://github.com/magefree/mage/commit/41874b0b4b595a135db3ad63ec542e89c5826302):
 
+***
 **New Cards**
 
 - [ICE] [Kjeldoran Guard](https://scryfall.com/card/ice/35/kjeldoran-guard). [#11184](https://github.com/magefree/mage/pull/11184)
