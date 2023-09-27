@@ -15,7 +15,7 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - Correct Modern Banlist, that have the correct name for [Yorion, Sky Nomad](https://scryfall.com/card/iko/232/yorion-sky-nomad). [5d39](https://github.com/magefree/mage/commit/5d39d1bb3879710e9fbe23844bccbab7de1d4500)
 - Rework of triggers with targeting predicated. Fixing some spell characteristics related issues. [#11185](https://github.com/magefree/mage/pull/11185)
 - Fix aura effects that were not using last-known information properly when tapping/untapping enchanted permanents. [e66c](https://github.com/magefree/mage/commit/e66c9900f76beee83c54373f240a88a09b1031cd)
-- Fix the cards with the "with a name originally printed in [extension]" [04db](https://github.com/magefree/mage/commit/04dba063aaf690f3e29af6ed76f8bd8b96e74f57)
+- Fix the cards with the "with a name originally printed in [extension]" in their text. [04db](https://github.com/magefree/mage/commit/04dba063aaf690f3e29af6ed76f8bd8b96e74f57)
 
 ***
 **Client Features**
