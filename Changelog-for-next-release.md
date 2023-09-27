@@ -1,9 +1,10 @@
-Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta8), up to commit [68c5](https://github.com/magefree/mage/commit/68c507e15108c7c21991160743abb562e65b6b9a):
+Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta8), up to commit [4187](https://github.com/magefree/mage/commit/41874b0b4b595a135db3ad63ec542e89c5826302):
 
 **New Cards**
 
 - [ICE] [Kjeldoran Guard](https://scryfall.com/card/ice/35/kjeldoran-guard). [#11184](https://github.com/magefree/mage/pull/11184)
 - [WOC] [Throne of Eldraine](https://scryfall.com/card/woc/28/throne-of-eldraine). [#11182](https://github.com/magefree/mage/pull/11182)
+- [WOC] [Shadow Puppeteers](https://scryfall.com/card/woc/12/shadow-puppeteers). [#11183](https://github.com/magefree/mage/pull/11183)
 - [CLB1] [Lazier Goblin](https://scryfall.com/card/cmb2/56/lazier-goblin). [#11169](https://github.com/magefree/mage/pull/11169)
 
 ***
@@ -12,6 +13,9 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - [Aurelia's Fury](https://scryfall.com/card/gtc/144/aurelias-fury) changes from last update were still missing some checks. [6cad](https://github.com/magefree/mage/commit/6cade21c4f5239098b4f0cab99b514c4c299dae8)
 - Fix an error involving autotrigger ordering of the same trigger. [8ebb](https://github.com/magefree/mage/commit/8ebbeef8f4722d80f03196f4797a2ec5e466733c)
 - Correct Modern Banlist, that have the correct name for [Yorion, Sky Nomad](https://scryfall.com/card/iko/232/yorion-sky-nomad). [5d39](https://github.com/magefree/mage/commit/5d39d1bb3879710e9fbe23844bccbab7de1d4500)
+- Rework of triggers with targeting predicated. Fixing some spell characteristics related issues. [#11185](https://github.com/magefree/mage/pull/11185)
+- Fix aura effects that were not using last-known information properly when tapping/untapping enchanted permanents. [e66c](https://github.com/magefree/mage/commit/e66c9900f76beee83c54373f240a88a09b1031cd)
+- Fix the cards with the "with a name originally printed in [extension]" [04db](https://github.com/magefree/mage/commit/04dba063aaf690f3e29af6ed76f8bd8b96e74f57)
 
 ***
 **Client Features**
@@ -19,11 +23,18 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - Add a 2s grace timer on drafts between booster appearing and double click picking a card. This should prevent double picking by mistake. [#11188](https://github.com/magefree/mage/pull/11188). Double clicking during the grace period selects the card.
 
 ***
+**Custom Magic**
+
+- Add support in table/tournament settings for starting games with Emblems that use Cards' text. This allows for a variety of custom gameplay. [#10498](https://github.com/magefree/mage/pull/10498)
+- Tweak the Pillar of the Paruns custom format, 25 starting life & the conjured card is now a custom version with Hexproof and "{T}: add {1}.". [#11197](https://github.com/magefree/mage/pull/11197)
+
+***
 **Misc**
 
 - Cleanup of some of the Preferences panel [a3e5](https://github.com/magefree/mage/commit/a3e5754d1026920b51615d7f0cb1ddb835f3eaa6)
 - Add Backbone Set files added for [REX](https://scryfall.com/sets/rex), [LCI](https://scryfall.com/sets/lci), [LCC](https://scryfall.com/sets/lcc), [SPG](https://scryfall.com/sets/spg) [#11193](https://github.com/magefree/mage/pull/11193)
 - New contextual hints for a few cards counting things [68c5](https://github.com/magefree/mage/commit/68c507e15108c7c21991160743abb562e65b6b9a)
+- Ongoing effort to improve text generation and fix cards with incorrect text. [10f2](https://github.com/magefree/mage/commit/10f2ae0bbc3c6cb8f223e6dd93b9b74592a12079) [4e56](https://github.com/magefree/mage/commit/4e561b6254fe115b9fc0f1ab3725846bac0ac71d)
 
 ***
-Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar [Add more as contributions go] for theirs contributions to this release.
+Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, artemiswkearney, [Add more as contributions go] for theirs contributions to this release.
