@@ -1,4 +1,4 @@
-Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta8), up to commit [4187](https://github.com/magefree/mage/commit/41874b0b4b595a135db3ad63ec542e89c5826302):
+Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta8), up to commit [bec7](https://github.com/magefree/mage/commit/bec7c22990e1625107acff3c2034fdb6d54dfedb):
 
 ***
 **New Cards**
@@ -17,11 +17,12 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - Rework of triggers with targeting predicated. Fixing some spell characteristics related issues. [#11185](https://github.com/magefree/mage/pull/11185)
 - Fix aura effects that were not using last-known information properly when tapping/untapping enchanted permanents. [e66c](https://github.com/magefree/mage/commit/e66c9900f76beee83c54373f240a88a09b1031cd)
 - Fix the cards with the "with a name originally printed in [extension]" in their text. [04db](https://github.com/magefree/mage/commit/04dba063aaf690f3e29af6ed76f8bd8b96e74f57)
+- Fix some possibility for NPE on draft panel [7c53](https://github.com/magefree/mage/commit/7c535658f00b2b07aa4c27843ce3cff0c92b0f1e)
 
 ***
 **Client Features**
 
-- Add a 2s grace timer on drafts between booster appearing and double click picking a card. This should prevent double picking by mistake. [#11188](https://github.com/magefree/mage/pull/11188). Double clicking during the grace period selects the card.
+- Add a 1.5s grace timer on drafts between booster appearing and double click picking a card. This should prevent double picking by mistake. [#11188](https://github.com/magefree/mage/pull/11188). Double clicking during the grace period selects the card. (2s => 1.5s with [bec7](https://github.com/magefree/mage/commit/bec7c22990e1625107acff3c2034fdb6d54dfedb))
 
 ***
 **Custom Magic**
@@ -36,6 +37,7 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - Add Backbone Set files added for [REX](https://scryfall.com/sets/rex), [LCI](https://scryfall.com/sets/lci), [LCC](https://scryfall.com/sets/lcc), [SPG](https://scryfall.com/sets/spg) [#11193](https://github.com/magefree/mage/pull/11193)
 - New contextual hints for a few cards counting things [68c5](https://github.com/magefree/mage/commit/68c507e15108c7c21991160743abb562e65b6b9a)
 - Ongoing effort to improve text generation and fix cards with incorrect text. [10f2](https://github.com/magefree/mage/commit/10f2ae0bbc3c6cb8f223e6dd93b9b74592a12079) [4e56](https://github.com/magefree/mage/commit/4e561b6254fe115b9fc0f1ab3725846bac0ac71d)
+- Refactor and cleanup [1c9e](https://github.com/magefree/mage/commit/1c9e954127d624bf189fb5580c0a11b5b29a12a4) [f4ad](https://github.com/magefree/mage/commit/f4ad8512334a57a20bd564611248ad65901cf596)
 
 ***
 Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, artemiswkearney, [Add more as contributions go] for theirs contributions to this release.
