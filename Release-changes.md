@@ -1,4 +1,5 @@
 # 2023
+* [[1.4.52-V5-beta9|Changelog 1.4.52‐V5‐beta9]] (September 2023)
 * [[1.4.52‐V5‐beta8|Changelog 1.4.52‐V5‐beta8]] (September 2023)
 
 # 2021: no longer updating non-beta
