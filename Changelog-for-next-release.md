@@ -7,6 +7,13 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - [WOC] [Throne of Eldraine](https://scryfall.com/card/woc/28/throne-of-eldraine). [#11182](https://github.com/magefree/mage/pull/11182)
 - [WOC] [Shadow Puppeteers](https://scryfall.com/card/woc/12/shadow-puppeteers). [#11183](https://github.com/magefree/mage/pull/11183)
 - [CLB1] [Lazier Goblin](https://scryfall.com/card/cmb2/56/lazier-goblin). [#11169](https://github.com/magefree/mage/pull/11169)
+- [LTR] Add the [5 new Jumpstart cards](https://scryfall.com/search?q=set%3Altr+is%3Afirstprint+cn%3E%3D824+cn%3C%3D828). [#11216](https://github.com/magefree/mage/pull/11216) [#11217](https://github.com/magefree/mage/pull/11217) [#11218](https://github.com/magefree/mage/pull/11218) [#11219](https://github.com/magefree/mage/pull/11219) [#11220](https://github.com/magefree/mage/pull/11220)
+- [LTC] [Legolas's Quick Reflexes](https://scryfall.com/card/ltc/493/legolass-quick-reflexes). [#11215](https://github.com/magefree/mage/pull/11215)
+- [LTC] [Call Forth the Tempest](https://scryfall.com/card/ltc/509/call-forth-the-tempest). [#11221](https://github.com/magefree/mage/pull/11221)
+- [LTC] [Arboreal Alliance](https://scryfall.com/card/ltc/497/arboreal-alliance). [#11222](https://github.com/magefree/mage/pull/11222)
+- [LTC] [Galadhrim Brigade](https://scryfall.com/card/ltc/502/galadhrim-brigade). [#11223](https://github.com/magefree/mage/pull/11223)
+- [LTC] [Fell Beast of Mordor](https://scryfall.com/card/ltc/513/fell-beast-of-mordor). [#11224](https://github.com/magefree/mage/pull/11224)
+- [LTC] [Galadriel, Light of Valinor](https://scryfall.com/card/ltc/498/galadriel-light-of-valinor). [#11225](https://github.com/magefree/mage/pull/11225)
 
 ***
 **Fixes**
@@ -40,4 +47,4 @@ Keeping a changelog since last version [1.4.52-V5-beta8](https://github.com/mage
 - Refactor and cleanup [1c9e](https://github.com/magefree/mage/commit/1c9e954127d624bf189fb5580c0a11b5b29a12a4) [f4ad](https://github.com/magefree/mage/commit/f4ad8512334a57a20bd564611248ad65901cf596)
 
 ***
-Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, artemiswkearney, [Add more as contributions go] for theirs contributions to this release.
+Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, artemiswkearney for theirs contributions to this release.
