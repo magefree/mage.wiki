@@ -1,24 +1,24 @@
-Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta9), up to commit [c705](https://github.com/magefree/mage/commit/c7057598fe0ea7049f1deda427f42b5780ac28b9):
+Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta9), up to commit [a9fc](https://github.com/magefree/mage/commit/a9fce4b05e3794c85ee7a85e7c87f61eb8fc77a8):
 
 ***
 **New Cards**
 - [WOC] [Court of Lochtwain](https://scryfall.com/card/woc/23/court-of-locthwain). [#10973](https://github.com/magefree/mage/pull/10973)
 - [WOC] [Liberated Livestock](https://scryfall.com/card/woc/5/liberated-livestock). [#11196](https://github.com/magefree/mage/pull/11196)
 - [WHO] [Gallifrey Stands](https://scryfall.com/card/who/132/gallifrey-stands). [9cc0](https://github.com/magefree/mage/commit/9cc0a8a9c24bede2b8d699189e5b21130fc943fd)
-- [WHO] [Into the Time Vortex](https://scryfall.com/card/who/88/into-the-time-vortex) [#11264](https://github.com/magefree/mage/pull/11264)
-- [WHO] [Astrid Peth](https://scryfall.com/card/who/11/astrid-peth) [#11265](https://github.com/magefree/mage/pull/11265)
-- [WHO] [Jenny Flint](https://scryfall.com/card/who/136/jenny-flint) [#11265](https://github.com/magefree/mage/pull/11265)
-- [WHO] [Madame Vastra](https://scryfall.com/card/who/142/madame-vastra) [#11265](https://github.com/magefree/mage/pull/11265)
-- [WHO] [Heaven Sent](https://scryfall.com/card/who/134/heaven-sent) [#11266](https://github.com/magefree/mage/pull/11266)
-- [WHO] [Banish to Another Universe](https://scryfall.com/card/who/13/banish-to-another-universe) [#11272](https://github.com/magefree/mage/pull/11272)
-- [WHO] [Crisis of Conscience](https://scryfall.com/card/who/17/crisis-of-conscience) [#11272](https://github.com/magefree/mage/pull/11272)
-- [WHO] [Cyberman Patrol](https://scryfall.com/card/who/174/cyberman-patrol) [#11272](https://github.com/magefree/mage/pull/11272)
-- [WHO] [Cybermen Squadron](https://scryfall.com/card/who/176/cybermen-squadron) [#11272](https://github.com/magefree/mage/pull/11272)
-- [WHO] [Dalek Squadron](https://scryfall.com/card/who/65/dalek-squadron) [#11272](https://github.com/magefree/mage/pull/11272)
-- [WHO] [Dalek Drone](https://scryfall.com/card/who/64/dalek-drone) [#11273](https://github.com/magefree/mage/pull/11273)
-- [WHO] [Delete](https://scryfall.com/card/who/81/delete) [#11273](https://github.com/magefree/mage/pull/11273)
-- [WHO] [Decaying Time Loop](https://scryfall.com/card/who/80/decaying-time-loop) [#11273](https://github.com/magefree/mage/pull/11273)
-- [WHO] [Jenny, Generated Anomaly](https://scryfall.com/card/who/137/jenny-generated-anomaly) [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Into the Time Vortex](https://scryfall.com/card/who/88/into-the-time-vortex). [#11264](https://github.com/magefree/mage/pull/11264)
+- [WHO] [Astrid Peth](https://scryfall.com/card/who/11/astrid-peth). [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Jenny Flint](https://scryfall.com/card/who/136/jenny-flint). [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Madame Vastra](https://scryfall.com/card/who/142/madame-vastra). [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Heaven Sent](https://scryfall.com/card/who/134/heaven-sent). [#11266](https://github.com/magefree/mage/pull/11266)
+- [WHO] [Banish to Another Universe](https://scryfall.com/card/who/13/banish-to-another-universe). [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Crisis of Conscience](https://scryfall.com/card/who/17/crisis-of-conscience). [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Cyberman Patrol](https://scryfall.com/card/who/174/cyberman-patrol). [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Cybermen Squadron](https://scryfall.com/card/who/176/cybermen-squadron). [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Dalek Squadron](https://scryfall.com/card/who/65/dalek-squadron). [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Dalek Drone](https://scryfall.com/card/who/64/dalek-drone). [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Delete](https://scryfall.com/card/who/81/delete). [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Decaying Time Loop](https://scryfall.com/card/who/80/decaying-time-loop). [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Jenny, Generated Anomaly](https://scryfall.com/card/who/137/jenny-generated-anomaly). [#11273](https://github.com/magefree/mage/pull/11273)
 - [LCI] [Ghalta, Stampede Tyrant](https://scryfall.com/card/lci/185/ghalta-stampede-tyrant). [#11270](https://github.com/magefree/mage/pull/11270)
 
 ***
