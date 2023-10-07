@@ -5,6 +5,21 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - [WOC] [Court of Lochtwain](https://scryfall.com/card/woc/23/court-of-locthwain). [#10973](https://github.com/magefree/mage/pull/10973)
 - [WOC] [Liberated Livestock](https://scryfall.com/card/woc/5/liberated-livestock). [#11196](https://github.com/magefree/mage/pull/11196)
 - [WHO] [Gallifrey Stands](https://scryfall.com/card/who/132/gallifrey-stands). [9cc0](https://github.com/magefree/mage/commit/9cc0a8a9c24bede2b8d699189e5b21130fc943fd)
+- [WHO] [Into the Time Vortex](https://scryfall.com/card/who/88/into-the-time-vortex) [#11264](https://github.com/magefree/mage/pull/11264)
+- [WHO] [Astrid Peth](https://scryfall.com/card/who/11/astrid-peth) [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Jenny Flint](https://scryfall.com/card/who/136/jenny-flint) [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Madame Vastra](https://scryfall.com/card/who/142/madame-vastra) [#11265](https://github.com/magefree/mage/pull/11265)
+- [WHO] [Heaven Sent](https://scryfall.com/card/who/134/heaven-sent) [#11266](https://github.com/magefree/mage/pull/11266)
+- [WHO] [Banish to Another Universe](https://scryfall.com/card/who/13/banish-to-another-universe) [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Crisis of Conscience](https://scryfall.com/card/who/17/crisis-of-conscience) [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Cyberman Patrol](https://scryfall.com/card/who/174/cyberman-patrol) [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Cybermen Squadron](https://scryfall.com/card/who/176/cybermen-squadron) [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Dalek Squadron](https://scryfall.com/card/who/65/dalek-squadron) [#11272](https://github.com/magefree/mage/pull/11272)
+- [WHO] [Dalek Drone](https://scryfall.com/card/who/64/dalek-drone) [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Delete](https://scryfall.com/card/who/81/delete) [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Decaying Time Loop](https://scryfall.com/card/who/80/decaying-time-loop) [#11273](https://github.com/magefree/mage/pull/11273)
+- [WHO] [Jenny, Generated Anomaly](https://scryfall.com/card/who/137/jenny-generated-anomaly) [#11273](https://github.com/magefree/mage/pull/11273)
+- [LCI] [Ghalta, Stampede Tyrant](https://scryfall.com/card/lci/185/ghalta-stampede-tyrant). [#11270](https://github.com/magefree/mage/pull/11270)
 
 ***
 **Major Rework**
@@ -23,6 +38,10 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - Fix the "must target if able" effects like [Standard Bearer](https://scryfall.com/card/apc/18/standard-bearer) bad interaction with multi mode spells. [9d1a](https://github.com/magefree/mage/commit/9d1ad256a5edfe7fe1ebfe2aeb4aed702d24a4f4)
 - Fix [Terraformer](https://scryfall.com/card/rav/70/terraformer) not working. [#11255](https://github.com/magefree/mage/pull/11255)
 - Fix [Disorder in the Court]() returning the exiled permanents now instead of at end of turn. [bc9c](https://github.com/magefree/mage/commit/bc9cb7d24eca1e76575abb503d95ac3ce8961f58) [a516](https://github.com/magefree/mage/commit/a51610589999560ba32dba7bbee9106ee30d2395)
+
+***
+**Custom Magic**
+- New custom options to override starting life total and/or starting hand size in game/tournament settings. [#11259](https://github.com/magefree/mage/pull/11259)
 
 ***
 **Miscellaneous**
