@@ -1,7 +1,8 @@
 Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta9), up to commit [a9fc](https://github.com/magefree/mage/commit/a9fce4b05e3794c85ee7a85e7c87f61eb8fc77a8):
 
 ***
-**New Cards**
+**New Cards** [Scryfall view](https://scryfall.com/search?q=%21%22CourtOfLocthwain%22or%21%22LiberatedLivestock%22or%21%22GallifreyStands%22or%21%22IntoTheTimeVortex%22or%21%22AstridPeth%22or%21%22JennyFlint%22or%21%22MadameVastra%22or%21%22HeavenSent%22or%21%22BanishToAnotherUniverse%22or%21%22CrisisOfConscience%22or%21%22CybermanPatrol%22or%21%22CybermenSquadron%22or%21%22DalekSquadron%22or%21%22DalekDrone%22or%21%22Delete%22or%21%22DecayingTimeLoop%22or%21%22JennyGeneratedAnomaly%22or%21%22GhaltaStampedeTyrant%22)
+
 - [WOC] [Court of Lochtwain](https://scryfall.com/card/woc/23/court-of-locthwain). [#10973](https://github.com/magefree/mage/pull/10973)
 - [WOC] [Liberated Livestock](https://scryfall.com/card/woc/5/liberated-livestock). [#11196](https://github.com/magefree/mage/pull/11196)
 - [WHO] [Gallifrey Stands](https://scryfall.com/card/who/132/gallifrey-stands). [9cc0](https://github.com/magefree/mage/commit/9cc0a8a9c24bede2b8d699189e5b21130fc943fd)
