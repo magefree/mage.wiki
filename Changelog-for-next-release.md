@@ -40,6 +40,7 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - Buffer Time dropdown now has 1/2/3s as choices [cad5](https://github.com/magefree/mage/commit/cad560c01606dcfa477fa26f4452a9810c4ddddb)
 - AI difficulty settings is now 2 by default (from 6) [0baf](https://github.com/magefree/mage/commit/0baf89cb0d2fbc5e4c5144603078f1ad56664306)
 - Rebound no longer ask if you want to cast the spell twice [#11261](https://github.com/magefree/mage/pull/11261)
+- Add hints to various cards. [c1b9](https://github.com/magefree/mage/commit/c1b9398785fb7837bdd81bb2795a9a075aca3256)
 
 ***
 **Custom Magic**
@@ -52,7 +53,6 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - Code Refactor & Cleanup [78b5](https://github.com/magefree/mage/commit/78b5b8bdefe70dd37616cacd2e2dfa8e3d89b8d6) [2d24](https://github.com/magefree/mage/commit/2d24f067f3b2bc50f06b2dffd5016ebd5f19a922) [4273](https://github.com/magefree/mage/commit/4273d3b5ba29f6ccc4664344f25d4bd72d82c304) [ba13](https://github.com/magefree/mage/commit/ba135abc78adfec8423687ef78057c8a5f93b959) [#11283](https://github.com/magefree/mage/pull/11283) [#11288](https://github.com/magefree/mage/pull/11288) [bd7a](https://github.com/magefree/mage/commit/bd7ae640c5c2c2b0103bff36a2d163750af6109a) [fe8b](https://github.com/magefree/mage/commit/fe8b8e1def086f6e16ca5b3dc63dab20255540a7)
 - Refactor together the effects preventing triggers (e.g. Torpor Orb) [bfbd](https://github.com/magefree/mage/commit/bfbdf6b10391270774e029dd7c226bfc1d922d93)
 - Refactor together some effects exiling permanents and returning them end of turn [#11251](https://github.com/magefree/mage/pull/11251)
-- Add hints to various cards. [c1b9](https://github.com/magefree/mage/commit/c1b9398785fb7837bdd81bb2795a9a075aca3256)
 - Add tests (failing) relative to blinking permanents that had etb abilities suppressed not triggering them on re-entry. [c705](https://github.com/magefree/mage/commit/c7057598fe0ea7049f1deda427f42b5780ac28b9)
 - Simplify chatlog format in tests [f653](https://github.com/magefree/mage/commit/f653fd4c34d94c66fb655cd11b231a623ee5475f)
 - Add a Makefile for alternative building of the project [#11284](https://github.com/magefree/mage/pull/11284) [#11293](https://github.com/magefree/mage/pull/11293)
