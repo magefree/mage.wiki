@@ -35,23 +35,26 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - Fix Juju Bubble activation cost being incorrect. [17e2](https://github.com/magefree/mage/commit/17e26759d760b619ee099a3abc286fb7f349168f)
 
 ***
+**Minor changes**
+- [BRO] Booster collation is set up. [#10364](https://github.com/magefree/mage/pull/10364)
+- Buffer Time dropdown now has 1/2/3s as choices [cad5](https://github.com/magefree/mage/commit/cad560c01606dcfa477fa26f4452a9810c4ddddb)
+- AI difficulty settings is now 2 by default (from 6) [0baf](https://github.com/magefree/mage/commit/0baf89cb0d2fbc5e4c5144603078f1ad56664306)
+- Rebound no longer ask if you want to cast the spell twice [#11261](https://github.com/magefree/mage/pull/11261)
+
+***
 **Custom Magic**
 - New custom options to override starting life total and/or starting hand size in game/tournament settings. [#11259](https://github.com/magefree/mage/pull/11259)
 
 ***
-**Miscellaneous**
+**Miscellaneous, mostly for devs to keep track**
 - Ongoing effort on card text & remainder texts. [2b53](https://github.com/magefree/mage/commit/2b53ff989559cf73571f77e82fff41132a948c9e) [718f](https://github.com/magefree/mage/commit/718fd80f5d2f1b60f566ec3399990f2ea9582bc0) [d9ca](https://github.com/magefree/mage/commit/d9ca387fadc3909dff1e63eae8fa69ab58ddc17d) [708e](https://github.com/magefree/mage/commit/708ec9b8e90209d1a69190ea16c31176897c8d88) [df23](https://github.com/magefree/mage/commit/df230654c6393b03abeb050615c960abe6e58887) [c8e2](https://github.com/magefree/mage/commit/c8e2282a7914448c6765a5f167460323913e7c6f) [5ba4](https://github.com/magefree/mage/commit/5ba47db226a9bb7cae576d02d78c743928387aea) [ac20](https://github.com/magefree/mage/commit/ac20483b73aeb4bd82314c76192ee952eee27c85) [8775](https://github.com/magefree/mage/commit/87756a5cfa7cfd4a0e1137cf9bb3de057bae3c9c)
 - Update alternative printing & reprints for [LTR](https://github.com/magefree/mage/commit/88213e2c2bfedbe6ebb7cd9fb67d750bbe3a0813), [LTC](https://github.com/magefree/mage/commit/e87c27ff52c232080c0d1f00859efef9bac718e6), [WOC](https://github.com/magefree/mage/commit/53986a68fa9ed34ee34da6f63f9b03070ab34d36), [LCI](https://github.com/magefree/mage/commit/94e424ac67087fb3e30cf3ee734872011f926aa8), [LCC](https://github.com/magefree/mage/commit/0753f820bc9d26afac39615ea8671a0ad07e2603) and [WHO](https://github.com/magefree/mage/commit/075673aa69ad5088cf20305a360aeb72462d839b).
-- Buffer Time dropdown now has 1/2/3s as choices [cad5](https://github.com/magefree/mage/commit/cad560c01606dcfa477fa26f4452a9810c4ddddb)
-- AI difficulty settings is now 2 by default (from 6) [0baf](https://github.com/magefree/mage/commit/0baf89cb0d2fbc5e4c5144603078f1ad56664306)
 - Code Refactor & Cleanup [78b5](https://github.com/magefree/mage/commit/78b5b8bdefe70dd37616cacd2e2dfa8e3d89b8d6) [2d24](https://github.com/magefree/mage/commit/2d24f067f3b2bc50f06b2dffd5016ebd5f19a922) [4273](https://github.com/magefree/mage/commit/4273d3b5ba29f6ccc4664344f25d4bd72d82c304) [ba13](https://github.com/magefree/mage/commit/ba135abc78adfec8423687ef78057c8a5f93b959) [#11283](https://github.com/magefree/mage/pull/11283) [#11288](https://github.com/magefree/mage/pull/11288) [bd7a](https://github.com/magefree/mage/commit/bd7ae640c5c2c2b0103bff36a2d163750af6109a) [fe8b](https://github.com/magefree/mage/commit/fe8b8e1def086f6e16ca5b3dc63dab20255540a7)
 - Refactor together the effects preventing triggers (e.g. Torpor Orb) [bfbd](https://github.com/magefree/mage/commit/bfbdf6b10391270774e029dd7c226bfc1d922d93)
 - Refactor together some effects exiling permanents and returning them end of turn [#11251](https://github.com/magefree/mage/pull/11251)
 - Add hints to various cards. [c1b9](https://github.com/magefree/mage/commit/c1b9398785fb7837bdd81bb2795a9a075aca3256)
-- Rebound no longer ask if you want to cast the spell twice [#11261](https://github.com/magefree/mage/pull/11261)
 - Add tests (failing) relative to blinking permanents that had etb abilities suppressed not triggering them on re-entry. [c705](https://github.com/magefree/mage/commit/c7057598fe0ea7049f1deda427f42b5780ac28b9)
 - Simplify chatlog format in tests [f653](https://github.com/magefree/mage/commit/f653fd4c34d94c66fb655cd11b231a623ee5475f)
-- [BRO] Booster collation is set up. [#10364](https://github.com/magefree/mage/pull/10364)
 - Add a Makefile for alternative building of the project [#11284](https://github.com/magefree/mage/pull/11284) [#11293](https://github.com/magefree/mage/pull/11293)
 - AI code fixes [10cc](https://github.com/magefree/mage/commit/10ccab3caae23d8576ebf81c9063dd72910faf95) [0d91](https://github.com/magefree/mage/commit/0d9121bf10e3957958b928fd9f74a84b8252e011)
 
