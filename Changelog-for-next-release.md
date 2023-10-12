@@ -59,7 +59,7 @@ Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/mage
 - AI code fixes [10cc](https://github.com/magefree/mage/commit/10ccab3caae23d8576ebf81c9063dd72910faf95) [0d91](https://github.com/magefree/mage/commit/0d9121bf10e3957958b928fd9f74a84b8252e011)
 
 ***
-Thanks to JayDi85, xenohedron, theelk801, ssk97, Susucre, chesse20, PurpleCrowbar, Codermann63, Graph, phughk, [add more] for their contributions to this release.
+Thanks to JayDi85, xenohedron, theelk801, ssk97, Susucre, chesse20, PurpleCrowbar, Codermann63, Grath, phughk, [add more] for their contributions to this release.
 
 ***
 Previous changelogs, starting from Sept 2023:
