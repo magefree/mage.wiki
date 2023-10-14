@@ -1,4 +1,4 @@
-Keeping a changelog since last version [1.4.52-V5-beta9](https://github.com/magefree/mage/releases/tag/1.4.52-V5-beta9), up to commit [74b5](https://github.com/magefree/mage/commit/74b577fa73da2d5c87b93c7217711a14d061f24e):
+Keeping a changelog since last version [1.4.52-V6-beta1](https://github.com/magefree/mage/releases/tag/1.4.52-V6-beta1), up to commit [f42f](https://github.com/magefree/mage/commit/f42f28344c94582065d3b2ebb9c2af699ce68960):
 
 ***
 **New Cards**
