@@ -1,12 +1,12 @@
 ***
 **New Cards**
 
-- [APC] [Suppress](https://scryfall.com/card/apc/52/suppress) [519e](https://github.com/magefree/mage/commit/519ecb35c189b3972b11cb46d7bd153c921e7ac6)
-- [APC] [False Dawn](https://scryfall.com/card/apc/10/false-dawn) [679f](https://github.com/magefree/mage/commit/679fddaf8213b5c0e3d58dea35234ab795bfe713)
-- [ONS] [Kaboom!](https://scryfall.com/card/ons/214/kaboom!) [b3b2](https://github.com/magefree/mage/commit/b3b2713ddf3438bf16537b9cabfb0fd41c777148)
-- [TOR] [Flaming Gambit](https://scryfall.com/card/tor/98/flaming-gambit) [3b7e](https://github.com/magefree/mage/commit/3b7ecfca68dce0b7c4b5408817b0145f5f20dd7e)
-- [SCG] [Exiled Doomslayer](https://scryfall.com/card/scg/13/exiled-doomsayer) [ff74](https://github.com/magefree/mage/commit/ff745d4a5fa1c1e71314f301181e68ae91e06d89)
-- [BRO] Prototype is implemented! [18 Cards with the mechanic](https://scryfall.com/search?q=o%3Aprototype+set%3Abro) [#11249](https://github.com/magefree/mage/pull/11249)
+- [APC] [Suppress](https://scryfall.com/card/apc/52/suppress). [519e](https://github.com/magefree/mage/commit/519ecb35c189b3972b11cb46d7bd153c921e7ac6)
+- [APC] [False Dawn](https://scryfall.com/card/apc/10/false-dawn). [679f](https://github.com/magefree/mage/commit/679fddaf8213b5c0e3d58dea35234ab795bfe713)
+- [ONS] [Kaboom!](https://scryfall.com/card/ons/214/kaboom!). [b3b2](https://github.com/magefree/mage/commit/b3b2713ddf3438bf16537b9cabfb0fd41c777148)
+- [TOR] [Flaming Gambit](https://scryfall.com/card/tor/98/flaming-gambit). [3b7e](https://github.com/magefree/mage/commit/3b7ecfca68dce0b7c4b5408817b0145f5f20dd7e)
+- [SCG] [Exiled Doomslayer](https://scryfall.com/card/scg/13/exiled-doomsayer). [ff74](https://github.com/magefree/mage/commit/ff745d4a5fa1c1e71314f301181e68ae91e06d89)
+- [BRO] Prototype is implemented! [18 Cards with the mechanic](https://scryfall.com/search?q=o%3Aprototype+set%3Abro). [#11249](https://github.com/magefree/mage/pull/11249)
 - [WOC] [Court of Lochtwain](https://scryfall.com/card/woc/23/court-of-locthwain). [#10973](https://github.com/magefree/mage/pull/10973)
 - [WOC] [Liberated Livestock](https://scryfall.com/card/woc/5/liberated-livestock). [#11196](https://github.com/magefree/mage/pull/11196)
 - [WHO] 50 new cards [Scryfall View](https://scryfall.com/search?q=set%3Awho+%28cn%3D9+or+cn%3D11+or+cn%3D12+or+cn%3D13+or+cn%3D16+or+cn%3D17+or+cn%3D28+or+cn%3D33+or+cn%3D35+or+cn%3D37+or+cn%3D42+or+cn%3D43+or+cn%3D48+or+cn%3D52+or+cn%3D53+or+cn%3D55+or+cn%3D62+or+cn%3D64+or+cn%3D65+or+cn%3D73+or+cn%3D80+or+cn%3D81+or+cn%3D85+or+cn%3D88+or+cn%3D89+or+cn%3D90+or+cn%3D93+or+cn%3D98+or+cn%3D100+or+cn%3D104+or+cn%3D109+or+cn%3D112+or+cn%3D117+or+cn%3D129+or+cn%3D132+or+cn%3D134+or+cn%3D136+or+cn%3D137+or+cn%3D141+or+cn%3D142+or+cn%3D157+or+cn%3D159+or+cn%3D171+or+cn%3D172+or+cn%3D174+or+cn%3D175+or+cn%3D176+or+cn%3D178+or+cn%3D184+or+cn%3D189%29). [9cc0](https://github.com/magefree/mage/commit/9cc0a8a9c24bede2b8d699189e5b21130fc943fd) [#11264](https://github.com/magefree/mage/pull/11264) [#11265](https://github.com/magefree/mage/pull/11265) [#11266](https://github.com/magefree/mage/pull/11266) [#11272](https://github.com/magefree/mage/pull/11272) [#11273](https://github.com/magefree/mage/pull/11273) [#11278](https://github.com/magefree/mage/pull/11278) [#11273](https://github.com/magefree/mage/pull/11273) [#11271](https://github.com/magefree/mage/pull/11271) [#11274](https://github.com/magefree/mage/pull/11274) [#11275](https://github.com/magefree/mage/pull/11275) [#11276](https://github.com/magefree/mage/pull/11276) [#11277](https://github.com/magefree/mage/pull/11277) [fbbe](https://github.com/magefree/mage/commit/fbbeacd4a337f5e06c329f1e2c47b7e71631c1f6) [09db](https://github.com/magefree/mage/commit/09dbdccfb2d939d551228d00195c670e69783a65) [a497](https://github.com/magefree/mage/commit/a49704296c317d0a46791bf3888d6fef53f16a92) [2275](https://github.com/magefree/mage/commit/227519f2235c5337987cd1f899efdda21ccf3ce3) [329d](https://github.com/magefree/mage/commit/329dde3336f6b309d8b111dafa4bbf84c5910675) [680a](https://github.com/magefree/mage/commit/680a81b4da77469a2e3c73518a27c67414c334a1) [ad29](https://github.com/magefree/mage/commit/ad29594c56fbd74c53f22798e40697725a6bcf1c) [bdf6](https://github.com/magefree/mage/commit/bdf6aa5379cc1f0d0d1070fc5db7f3592cd44733) [#11299](https://github.com/magefree/mage/pull/11299)
@@ -35,7 +35,7 @@
 - Fix choosing amount (counters, damage) among permanent, when those are not targets. [#e6e2](https://github.com/magefree/mage/commit/e6e241cfcb09afc83062950defd04f8d22f4521b)
 - Fix [Invasion of Alara // Awaken the Maelstrom](https://scryfall.com/card/mom/230/invasion-of-alara-awaken-the-maelstrom) not adding counters properly. [bc99](https://github.com/magefree/mage/commit/bc99fbfbcdde56142b130e161d0dda19d244ebf8)
 - Fix Siege defeated being optional casting. [fa49](https://github.com/magefree/mage/commit/fa49ffd27ff1dce8a536c0dec1cca3a7e50ab575)
-- Fix Juju Bubble activation cost being incorrect. [17e2](https://github.com/magefree/mage/commit/17e26759d760b619ee099a3abc286fb7f349168f)
+- Fix [Juju Bubble](https://scryfall.com/card/vis/147/juju-bubble) activation cost being incorrect. [17e2](https://github.com/magefree/mage/commit/17e26759d760b619ee099a3abc286fb7f349168f)
 
 ***
 **Minor changes**
