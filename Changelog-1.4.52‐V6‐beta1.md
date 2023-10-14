@@ -14,7 +14,7 @@
 - [LCI] [Ojer Axonil, Deepest Might](https://scryfall.com/card/lci/158/ojer-axonil-deepest-might-temple-of-power). [#11195](https://github.com/magefree/mage/pull/11195)
 
 ***
-**Major Rework**
+**Major Reworks**
 - Morph has been reworked. The ability to cast facedown from hand using Morph or Megamorph should now involve a lot less workarounds and weirdness. [#11178](https://github.com/magefree/mage/pull/11178)
 - Effects that modify what is allowed to be cast/play have been reworked. The main noticeable change is that when two of them allow a card to be cast/play, the game will ask for which effect to use. [#11114](https://github.com/magefree/mage/pull/11114).
 
