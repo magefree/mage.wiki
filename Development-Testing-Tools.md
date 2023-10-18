@@ -116,10 +116,11 @@ A good first test is also looking at newly implemented cards in the deck editor.
 Often it's helpful to start the client two times and create a match between two human players to test something. So you have the full control of playing something or attacking and blocking actions. As said before to add cards to the different zones of the players with the init.txt file works also in this kind of test matches.
 
 ## AI testing
-By default unit tests show AI logs (computer's decision process with possible commands and game score). Real games don't use AI logs. But you can enable it in real games by `log4j.properties` setup (use `log4j.logger.mage.player.ai=info` to enable AI logs):
-* for unit tests: `\Mage.Tests\src\test\resources\log4j.properties`
-* for developer server: `\Mage.Server\src\main\resources\log4j.properties`
-* for local/real server: `\xmage\mage-server\config\log4j.properties`
+AI making useful logs for AI debugging (computer's decision process with possible commands and game score). Real games and maven/ci builds don't use AI logs. But you can enable it by `log4j.properties` setup (use `log4j.logger.mage.player.ai=info` to enable AI logs):
+* IDE and maven test runner: `.\Mage.Tests\src\test\resources\log4j.properties`
+* travis-ci test runner: `.travis\log4j.properties`
+* developer server: `.\Mage.Server\src\main\resources\log4j.properties`
+* local/real server: `.\xmage\mage-server\config\log4j.properties`
   * server must runs with additional command line `-Dlog4j.configuration=file:./config/log4j.properties`
 
 Game simulations runs in different threads with termination by timeout. So you can't stop it to debug by default (debug session stops after 10-20 seconds). You must enable `COMPUTER_DISABLE_TIMEOUT_IN_GAME_SIMULATIONS` - it will disable timeout termination.
