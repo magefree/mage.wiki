@@ -150,5 +150,5 @@ mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" -Dtest=VerifyCardData
 
 By default xmage's maven runner uses tree view reporter and shows logs from failed tests only. If you need full logs output then use `treeViewRunnerShowAllLogs`:
 ```
-mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" "-Dxmage.build.tests.treeViewRunnerShowAllLogs" -Dtest=VerifyCardDataTest#test_showCardInfo
+mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" "-Dxmage.build.tests.treeViewRunnerShowAllLogs=true" -Dtest=HexproofTest
 ```
