@@ -3,26 +3,26 @@ Keeping a changelog since last version [1.4.52-V6-beta1](https://github.com/mage
 ***
 **New Cards**
 
-***
-**Major Rework**
-
-***
-**Client improvements**
+- [LEA] [Chaos Orb](https://scryfall.com/card/2ed/236/chaos-orb). The card has been errated to work without any dexterity. [#11306](https://github.com/magefree/mage/pull/11306)
+- [CLB] [Aboleth Spawn](https://scryfall.com/card/clb/662/aboleth-spawn) [#9857](https://github.com/magefree/mage/pull/9857)
+- [WHO] (31 for now) new cards. [Scryfall list](https://scryfall.com/search?q=set%3AWHO+%281+or+cn%3D3+or+cn%3D5+or+cn%3D22+or+cn%3D23+or+cn%3D27+or+cn%3D34+or+cn%3D36+or+cn%3D47+or+cn%3D56+or+cn%3D57+or+cn%3D58+or+cn%3D60+or+cn%3D78+or+cn%3D83+or+cn%3D95+or+cn%3D105+or+cn%3D106+or+cn%3D108+or+cn%3D120+or+cn%3D127+or+cn%3D130+or+cn%3D133+or+cn%3D138+or+cn%3D139+or+cn%3D148+or+cn%3D151+or+cn%3D154+or+cn%3D155+or+cn%3D163+or+cn%3D165+or+cn%3D183%29&unique=cards&as=grid&order=name) 
 
 ***
 **Fixes**
 
-***
-**Minor changes**
-
-***
-**Custom Magic**
+- Fix and cleanup [Dueling Grounds](https://scryfall.com/card/inv/245/dueling-grounds). It is per combat instead of per turn. [e1ed](https://github.com/magefree/mage/commit/e1ed85e306924997578248801599e450a73269c5)
+- Fix [Kogla, the Titan Ape](https://scryfall.com/card/iko/162/kogla-the-titan-ape) fightning being non mandatory [2ce4](https://github.com/magefree/mage/commit/2ce4e8e8a9ea0a27c62aa786ee11a31c65a7f648)
+- Fix [5 cards](https://scryfall.com/search?q=%21%22BlessingOfFrost%22or%21%22FeastOfTheVictoriousDead%22or%21%22StumpsquallHydra%22or%21%22VastwoodHydra%22or%21%22AwakentheMaelstrom%22&unique=cards&as=grid&order=name) distributing counters without targeting. Some wrongly allowed no counters to be distributed although it was possible to distribute, and a couple of them were entirely broken never distributing counters. [#11298](https://github.com/magefree/mage/pull/11298)
+- Fix [Zurgo and Ojutai](https://scryfall.com/card/mom/258/zurgo-and-ojutai) mistakenly triggering on non-combat damage. [3658](https://github.com/magefree/mage/commit/3658dc00cba602a24d68e110596cba1902fa2832)
 
 ***
 **Miscellaneous, mostly for devs to keep track**
 
+- Ongoing effort on card rules, and text appearing on prompts. [dc7d](https://github.com/magefree/mage/commit/dc7d1450f29d0878772bf3409ef9c13693c18a68) [ccb8](https://github.com/magefree/mage/commit/ccb888b17c49dcceb498980ac4b805fde46fff62) [7f29](https://github.com/magefree/mage/commit/7f2924b7644786d56a159c4dab9e5a52ea699b0a) [b3bc](https://github.com/magefree/mage/commit/b3bc6b94aa8e1d48c7aefb888ac4d7f127140653)
+- Travis & the maven test suite have seen config changes to be cleaner. [#11321](https://github.com/magefree/mage/pull/11321)
+
 ***
-Thanks to [Contributors] for their contributions to this release.
+Thanks to JayDi85, xenohedron, theelk801, Rowan-Gudmundsson, Susucre, PurpleCrowbar, Codermann63, [Add more] for their contributions to this release.
 
 ***
 Previous changelogs, starting from Sept 2023:
