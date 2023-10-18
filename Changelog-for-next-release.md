@@ -5,7 +5,7 @@ Keeping a changelog since last version [1.4.52-V6-beta1](https://github.com/mage
 
 - [LEA] [Chaos Orb](https://scryfall.com/card/2ed/236/chaos-orb). The card has been errated to work without any dexterity. [#11306](https://github.com/magefree/mage/pull/11306)
 - [CLB] [Aboleth Spawn](https://scryfall.com/card/clb/662/aboleth-spawn). [#9857](https://github.com/magefree/mage/pull/9857)
-- [WHO] (31 for now) new cards. [Scryfall list](https://scryfall.com/search?q=set%3AWHO+%28cn%3D1+or+cn%3D3+or+cn%3D5+or+cn%3D22+or+cn%3D23+or+cn%3D27+or+cn%3D34+or+cn%3D36+or+cn%3D47+or+cn%3D56+or+cn%3D57+or+cn%3D58+or+cn%3D60+or+cn%3D78+or+cn%3D83+or+cn%3D95+or+cn%3D105+or+cn%3D106+or+cn%3D108+or+cn%3D120+or+cn%3D127+or+cn%3D130+or+cn%3D133+or+cn%3D138+or+cn%3D139+or+cn%3D148+or+cn%3D151+or+cn%3D154+or+cn%3D155+or+cn%3D163+or+cn%3D165+or+cn%3D183%29&unique=cards&as=grid&order=name) 
+- [WHO] (32 for now) new cards. [Scryfall list](https://scryfall.com/search?q=set%3AWHO+%28cn%3D1+or+cn%3D3+or+cn%3D5+or+cn%3D22+or+cn%3D23+or+cn%3D27+or+cn%3D34+or+cn%3D36+or+cn%3D47+or+cn%3D56+or+cn%3D57+or+cn%3D58+or+cn%3D60+or+cn%3D78+or+cn%3D83+or+cn%3D95+or+cn%3D105+or+cn%3D106+or+cn%3D108+or+cn%3D120+or+cn%3D127+or+cn%3D130+or+cn%3D133+or+cn%3D138+or+cn%3D139+or+cn%3D148+or+cn%3D151+or+cn%3D154+or+cn%3D155+or+cn%3D163+or+cn%3D165+or+cn%3D183%29&unique=cards&as=grid&order=name) 
 
 ***
 **Fixes**
