@@ -29,7 +29,7 @@ Keeping a changelog since last version [1.4.52-V6-beta2](https://github.com/mage
 - Improvements on selection for `TargetAmount` [#11341](https://github.com/magefree/mage/pull/11341)
 
 ***
-Thanks to JayDi85, xenohedron, Susucr, ssk97, gravitybone, and Aquid for their contributions to this release.
+Thanks to JayDi85, theelk801, xenohedron, Susucr, ssk97, gravitybone, and Aquid for their contributions to this release.
 
 ***
 Previous changelogs, starting from Sept 2023:
