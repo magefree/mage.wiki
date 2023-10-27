@@ -24,7 +24,7 @@ Keeping a changelog since last version [1.4.52-V6-beta2](https://github.com/mage
 
 ***
 **Miscellaneous, mostly for devs to keep track**
-- Ongoing improvement of rules text and test coverage.
+- Ongoing improvements of rules text and test coverage.
 - Refactored Explore Ability for the new use cases.
 - Improvements on selection for `TargetAmount` [#11341](https://github.com/magefree/mage/pull/11341)
 
