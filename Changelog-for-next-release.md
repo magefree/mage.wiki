@@ -19,7 +19,7 @@ Keeping a changelog since last version [1.4.52-V6-beta2](https://github.com/mage
 - Fix [Zirda, the Dawnwaker](https://scryfall.com/card/iko/233/zirda-the-dawnwaker) not checking its companion requirement properly.
 
 ***
-** Minor changes
+**Minor changes**
 - Unban Chaos Orb in Old School formats (it is restricted)
 
 ***
