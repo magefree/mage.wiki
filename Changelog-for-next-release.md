@@ -17,6 +17,7 @@ Keeping a changelog since last version [1.4.52-V6-beta2](https://github.com/mage
 - Fix [Tyranid Harridan](https://scryfall.com/card/40k/144/tyranid-harridan) not triggering properly on other tyrannids.
 - Fix [Time Out](https://scryfall.com/card/und/28/time-out) and [Quarry Colossus](https://scryfall.com/card/jou/22/quarry-colossus) putting the card one card less deep than expected.
 - Fix [Zirda, the Dawnwaker](https://scryfall.com/card/iko/233/zirda-the-dawnwaker) not checking its companion requirement properly.
+- Fix [Arcane Proxy](https://scryfall.com/card/bro/75/arcane-proxy) not casting the copy for free.
 
 ***
 **Minor changes**
