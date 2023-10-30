@@ -155,7 +155,7 @@ mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" "-Dxmage.build.tests.
 
 # Code coverage and static analyse
 
-It's depends on your developer tools.
+It's depends on your developer tools. If you need fast results then use jacoco's html report for code coverage and IntelliJ IDEA for code inspect.
 
 ## Build in support
 
@@ -169,22 +169,25 @@ It's depends on your developer tools.
 2. Static code analyse by [sonar cloud](https://sonarcloud.io):
   * online version available at https://sonarcloud.io/project/overview?id=magefree_mage
   * core dev can run and upload it to the cloud by `mvn -e sonar:sonar -Dsonar.projectKey=magefree_mage -Dsonar.organization=magefree -Dsonar.host.url=https://sonarcloud.io -Dsonar.token=xxx`
-  * warning, it's require 10+ Gb memory and 15+ hours to process whole analyse;
+  * warning, it's require 10+ Gb memory and 15+ hours to process whole analyse:
 ![shot_231030_084639](https://github.com/magefree/mage/assets/8344157/5d561e11-e423-4aea-a568-12650c1b4464)
 
 ## IntelliJ IDEA support
 
 1. Code coverage by IDE tools - just run test or app with "Run ... with Coverage" command:
 ![shot_231030_082216](https://github.com/magefree/mage/assets/8344157/826b82f3-2065-4442-b409-3b10e5c8ce79)
+
 2. Code coverage import from jacoco report:
   * first run unit tests with enabled jacoco (see above);
   * open search panel and enter "**Show Coverage Data**" or **<CTRL+ALT+F6>**;
-  * in dialog box choose exec-files for your module: `./module_name/target/jacoco.exec`
+  * in dialog box choose exec-files for your module: `./module_name/target/jacoco.exec`:
 ![shot_231030_082945](https://github.com/magefree/mage/assets/8344157/0bd4ab48-9fc0-46e0-a38f-1d648c4c3bc7)
   * open search panel and enter "**Coverage**" to see code coverage panel;
-  * open code editor to see coverage stats at the left;
+  * open code editor to see coverage stats at the left:
+![shot_231030_085305](https://github.com/magefree/mage/assets/8344157/bd837567-b5cb-48de-888d-87dfb47a7271)
 
-
-* it can load coverage data from jacoco files and shows it in code editor:
-  * 
-* 
+3. Static analyse by IDE:
+  * open code editor and click to the right upper corner to see code problems:
+![shot_231030_085501](https://github.com/magefree/mage/assets/8344157/b6b196eb-07d6-4e90-8e06-dd9f8ce01cda)
+  * open **main menu -> Code -> Inspect code** dialog to run same analyse for whole project (warning, it can take some time):
+![shot_231030_090029](https://github.com/magefree/mage/assets/8344157/5f9e3f24-24b8-488b-a976-f223beafdb93)
