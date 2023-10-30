@@ -152,3 +152,39 @@ By default xmage's maven runner uses tree view reporter and shows logs from fail
 ```
 mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" "-Dxmage.build.tests.treeViewRunnerShowAllLogs=true" -Dtest=VerifyCardDataTest#test_showCardInfo
 ```
+
+# Code coverage and static analyse
+
+It's depends on your developer tools.
+
+## Build in support
+
+1. Code coverage stats by [jacoco tools](https://www.jacoco.org/):
+  * build and run tests with coverage data: `mvn install -Djacoco.skip=false -Dmaven.test.failure.ignore=true`
+  * it will generates two type of files:
+    * exec-files can be used by IntelliJ IDEA in show coverage data dialog (see below): `./module_name/target/jacoco.exec`
+    * html-report can be used by devs for offline view: `./Mage.Reports/target/site/jacoco-aggregate/index.html`
+![shot_231030_084744](https://github.com/magefree/mage/assets/8344157/140023cf-f89a-4144-b1af-a52342a541d3)
+
+2. Static code analyse by [sonar cloud](https://sonarcloud.io):
+  * online version available at https://sonarcloud.io/project/overview?id=magefree_mage
+  * core dev can run and upload it to the cloud by `mvn -e sonar:sonar -Dsonar.projectKey=magefree_mage -Dsonar.organization=magefree -Dsonar.host.url=https://sonarcloud.io -Dsonar.token=xxx`
+  * warning, it's require 10+ Gb memory and 15+ hours to process whole analyse;
+![shot_231030_084639](https://github.com/magefree/mage/assets/8344157/5d561e11-e423-4aea-a568-12650c1b4464)
+
+## IntelliJ IDEA support
+
+1. Code coverage by IDE tools - just run test or app with "Run ... with Coverage" command:
+![shot_231030_082216](https://github.com/magefree/mage/assets/8344157/826b82f3-2065-4442-b409-3b10e5c8ce79)
+2. Code coverage import from jacoco report:
+  * first run unit tests with enabled jacoco (see above);
+  * open search panel and enter "**Show Coverage Data**" or **<CTRL+ALT+F6>**;
+  * in dialog box choose exec-files for your module: `./module_name/target/jacoco.exec`
+![shot_231030_082945](https://github.com/magefree/mage/assets/8344157/0bd4ab48-9fc0-46e0-a38f-1d648c4c3bc7)
+  * open search panel and enter "**Coverage**" to see code coverage panel;
+  * open code editor to see coverage stats at the left;
+
+
+* it can load coverage data from jacoco files and shows it in code editor:
+  * 
+* 
