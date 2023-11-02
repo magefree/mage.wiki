@@ -8,7 +8,7 @@ Also you can use additional launcher/java commands:
 * client: `-Dxmage.badconnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs)
 
 ## Server Test Mode
-XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-testMode` option to `true`. **You can use it even with release version** (no need to install any developers tools or source code).
+XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-Dxmage.testMode=true`. **You can use it even with release version** (no need to install any developers tools or source code).
 
 Test mode features:
 * adds three fast game buttons in tables list
@@ -25,7 +25,7 @@ Open launcher -> settings -> java -> server options and add additional param lik
 
 ### Start server by IDE
 If you run app from a source files then no needs in special argument - server will run in test mode by default. But it can be useful to disable test mode, e.g. for deck validation testing. How to do that:
-* For IntelliJ IDEA: open run configuration -> application (see IDE setup for details) and insert in program arguments field: `-testMode=false`
+* For IntelliJ IDEA: open run configuration -> application (see IDE setup for details) and insert in program arguments field: `-testMode=false` or a java arguments: '-Dxmage.testMode=false'
 * For NetBeans: select the Mage Server project and use: Set Configuration -> Customize... -> Categories: -> Run -> Arguments: _ and insert `-testMode=false`
 
 ### Start server by script
@@ -57,7 +57,7 @@ Server test mode gives you on the games panel an additional button "Quick Start"
 5 [XLN:260] Plains
 ```
 
-Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match -- you will see special dialog to choose test commands like adds cards to the hand, library or battlefield. That commands are defined in the file `init.txt` that has to be located in the `Mage.Server/config` (`\xmage\mage-server\config`) directory. This works also for matches not started with the "Quick Start" button. There already exists an `init.txt.example` file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in XMage and get the cards you need in the zone you want to test your changes in.
+Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match -- you will see special dialog to choose test commands like adds cards to the hand, library or battlefield. That commands are defined in the file `init.txt` that has to be located in the `Mage.Server/config` (`\xmage\mage-server\config`) directory. This works also for matches not started with the "Quick Start" button. There already exists an `init.example.txt` file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in XMage and get the cards you need in the zone you want to test your changes in.
 
 Init.txt contain commands to run at any time. You can combine commands in groups by `[command name]`. Game will ask you what group of commands you want to execute. Also you can comment some lines by `//`. It's useful to have one file for different tests. Look at server logs to see any typo errors in command names. It can use default names: `Human` and `Computer`. If you run it for normal game then just replace it to real name too like `user 1`.
 
@@ -91,10 +91,10 @@ battlefield:Human:HOU-Island:1
 @init
 hand:Human:Lightning Bolt:2
 
-[2x bear to me]
+[2x bears to me]
 battlefield:Human:Kitesail Corsair:2
 
-[2x bear to comp]
+[2x bears to comp]
 battlefield:Computer:Kitesail Corsair:2
 //battlefield:Computer:Grizzly Bears:1
 
