@@ -1,4 +1,5 @@
 # 2023
+* [[1.4.52-V6-beta4|Changelog 1.4.52‐V6‐beta4]] (November 2023)
 * [[1.4.52-V6-beta3|Changelog 1.4.52‐V6‐beta3]] (October 2023)
 * [[1.4.52-V6-beta2|Changelog 1.4.52‐V6‐beta2]] (October 2023)
 * [[1.4.52-V6-beta1|Changelog 1.4.52‐V6‐beta1]] (October 2023)
