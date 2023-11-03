@@ -17,12 +17,12 @@
 
 
 ***
-** Client changes **
+**Client changes**
 - QOL: Improve trigger auto ordering and aura attachment. [#10648](https://github.com/magefree/mage/pull/10648)
 - GUI: Improve Multi Amount panel. [81d4](https://github.com/magefree/mage/commit/81d44e615f1058f1c966e59c7f2516c0eb78200c)
 
 ***
-** AI **
+**AI**
 - Fix AI not respecting [Night Soil](https://scryfall.com/card/c13/158/night-soil) restriction of "same graveyard"
 - Hopefully fix AI causing an exception on casting [Suffer the Past](https://scryfall.com/card/c21/155/suffer-the-past) with invalid X
 
