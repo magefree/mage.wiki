@@ -18,7 +18,7 @@
 
 ***
 **AI**
-- Improve the AI decisions casting Auras
+- Improve the AI, notably on targeting decision for casting Auras
 
 ***
 **Miscellaneous, mostly for devs to keep track**
