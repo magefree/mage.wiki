@@ -147,7 +147,12 @@ This speeds up the application start and assigns the available memory for the JV
 8. That's it. Now you can improve XMage and send us your code additions.
 
 ### Notes
+
 Even though Netbeans has native support for both Maven and Git, it’s still useful to have them installed external to the IDE too.
+
+If you catch a runtime errors like "Uncompilable source code - Erroneous tree type" while running app from another IDE then you must open NetBeans and disable **Compile on save**:
+* Project -> Properties -> Build -> Compiling -> Compile on save
+* ![shot_231111_044317](https://github.com/magefree/mage/assets/8344157/2d31741c-0be7-489d-a16d-996ad4ed488e)
 
 ## Visual Studio Code (VSC)
 ### Steps to retrieve, build and run XMage
