@@ -20,4 +20,6 @@
 ***
 Thanks to JayDi85, ssk97, theelk801, xenohedron, Susucr, tirth1, and PurpleCrowbar for their contributions to this release.
 
+(Build 2023-11-18 11:37)
+
 All the changelog in the main post [[Release-changes]]
