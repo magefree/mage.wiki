@@ -15,6 +15,7 @@
 **Miscellaneous, mostly for devs to keep track**
 - Ongoing improvements of rules text, and refactoring old code.
 - A couple parts merged for the new Cost Tracking system. More will follow, a lot of spell payment bugs will be fixed once work is done on this.
+- Rework of deep copy code to allow storage of cost tracking map.
 - Refactor of Vanishing Ability
 
 ***
