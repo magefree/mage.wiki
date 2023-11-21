@@ -59,7 +59,7 @@ Server test mode gives you on the games panel an additional button "Quick Start"
 
 Also you have an additional button (smiley) inside the small player status box to the left. If you push this button during a match -- you will see special dialog to choose test commands like adds cards to the hand, library or battlefield. That commands are defined in the file `init.txt` that has to be located in the `Mage.Server/config` (`\xmage\mage-server\config`) directory. This works also for matches not started with the "Quick Start" button. There already exists an `init.example.txt` file, that explains the needed format of the file. During a test game you can change the `init.txt` file, push the smiley button in XMage and get the cards you need in the zone you want to test your changes in.
 
-Init.txt contain commands to run at any time. You can combine commands in groups by `[command name]`. Game will ask you what group of commands you want to execute. Also you can comment some lines by `//`. It's useful to have one file for different tests. Look at server logs to see any typo errors in command names. It can use default names: `Human` and `Computer`. If you run it for normal game then just replace it to real name too like `user 1`.
+Init.txt contain commands to run at any time. You can combine commands in groups by `[group name]`. Game will ask you what group of commands you want to execute. Also you can comment some lines by `//`. It's useful to have one file for different tests. Look at server logs to see any typo errors in command names. It can use default names: `Human` and `Computer`. If you run it for normal game then just replace it to real name too like `user 1`.
 
 `Init.txt` file example:
 ```
