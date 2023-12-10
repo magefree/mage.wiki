@@ -1,22 +1,22 @@
-Keeping a changelog since last version [1.4.52-V6-beta7](https://github.com/magefree/mage/releases/tag/1.4.52-V6-beta7), up to commit [69ec](https://github.com/magefree/mage/commit/69ec0e894686093f6c0971795d2d102dce590384):
+Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/magefree/mage/releases/tag/1.4.52-V7-beta3), up to commit [d5b5](https://github.com/magefree/mage/commit/d5b582c1b300b912e7af9d9db4f1c50b80cba3b4):
 
 ***
 **New Cards**
-- [UNF] ["Name Sticker" Goblin](https://scryfall.com/card/unf/107m/name-sticker-goblin) (that's the MTGO-only version of [____ Goblin](https://scryfall.com/card/unf/107/_____-goblin))
-- [WHO] [Coward // Killer](https://scryfall.com/card/who/77/coward-killer) [Thijarian Witness](https://scryfall.com/card/who/111/thijarian-witness)
-- [PIP] [Vault 101: Birthday Party](https://scryfall.com/card/pip/28/vault-101:-birthday-party)
+- [MIR] [Circle of Despair](https://scryfall.com/card/mir/259/circle-of-despair) [Barreling Attack](https://scryfall.com/card/mir/157/barreling-attack)
+- [WHO] [Gallifrey Falls // No More](https://scryfall.com/card/who/131/gallifrey-falls-no-more)
 
 ***
 **Fixes**
-- Fix underlying effect of [Banewasp Affliction](https://scryfall.com/card/ala/65/banewasp-affliction) causing the wrong player to lose life.
-- Fix [Tiller Engine](https://scryfall.com/card/dmc/20/tiller-engine) second mode not working.
-- Fix [Become Brutes](https://scryfall.com/card/woe/317/become-brutes) not being able to target your own creatures.
+- Fix [Guardian of Faith](https://scryfall.com/card/afr/18/guardian-of-faith), missed the "another" in its trigger's target.
+- Fix [Animist's Might](https://scryfall.com/card/mat/20/animists-might), dealing only single power of damage.
+- Fix some wrong copying + double faced tokens interactions
 
 ***
 **Miscellaneous, mostly for devs to keep track**
 - Ongoing improvements of rules text, refactoring old code, and test coverage.
+- Add support for double faced tokens (incubator tokens)
 
 ***
-Thanks to JayDi85, xenohedron, Susucr, ssk97, permadeath for their contributions to this release.
+Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, blake-lowe, and Cguy7777 for their contributions to this release.
 
 All the changelog in the main post [[Release-changes]]
