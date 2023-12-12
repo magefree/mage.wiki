@@ -4,6 +4,9 @@ Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/mage
 **New Cards**
 - [MIR] [Circle of Despair](https://scryfall.com/card/mir/259/circle-of-despair) [Barreling Attack](https://scryfall.com/card/mir/157/barreling-attack)
 - [WHO] [Gallifrey Falls // No More](https://scryfall.com/card/who/131/gallifrey-falls-no-more)
+- [LCI] [Fabrication Foundry](https://scryfall.com/card/lci/12/fabrication-foundry) [Unstable Glyphbridge // Sandswirl Wanderglyph
+](https://scryfall.com/card/lci/41/unstable-glyphbridge-sandswirl-wanderglyph)
+- [LCC] [Deeproot Historian](https://scryfall.com/card/lcc/91/deeproot-historian) [March of the Canonized](https://scryfall.com/card/lcc/73/march-of-the-canonized) [Master of Dark Rites](https://scryfall.com/card/lcc/83/master-of-dark-rites)
 
 ***
 **Fixes**
@@ -17,6 +20,6 @@ Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/mage
 - Add support for double faced tokens (incubator tokens)
 
 ***
-Thanks to JayDi85, xenohedron, Susucr, PurpleCrowbar, blake-lowe, and Cguy7777 for their contributions to this release.
+Thanks to JayDi85, xenohedron, ssk97, Susucr, PurpleCrowbar, Grath, arcox, blake-lowe, and Cguy7777 for their contributions to this release.
 
 All the changelog in the main post [[Release-changes]]
