@@ -1,4 +1,4 @@
-Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/magefree/mage/releases/tag/1.4.52-V7-beta3), up to commit [4e1a](https://github.com/magefree/mage/commit/4e1a2218b2cb723ccf100bdd2a2e9b1a341dfcce):
+Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/magefree/mage/releases/tag/1.4.52-V7-beta3), up to commit [0dbd](https://github.com/magefree/mage/commit/0dbd86fb5894aa2d6f6f6c0f146601d90a5f561a):
 
 ***
 **New Cards**
@@ -14,6 +14,10 @@ Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/mage
 - Fix [Animist's Might](https://scryfall.com/card/mat/20/animists-might), dealing only single power of damage.
 - Fix some wrong copying + double faced tokens interactions
 - Fix [Mogg Infestation](https://scryfall.com/card/tpr/146/mogg-infestation) not counting tokens dying.
+
+***
+**Client and QoL Changes**
+- The initial drawn hands are sorted; grouping lands, creatures and others first, then sorting by mv, then by name after that.
 
 ***
 **Miscellaneous, mostly for devs to keep track**
