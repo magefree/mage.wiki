@@ -13,11 +13,13 @@ Keeping a changelog since last version [1.4.52-V7-beta3](https://github.com/mage
 - Fix [Guardian of Faith](https://scryfall.com/card/afr/18/guardian-of-faith), missed the "another" in its trigger's target.
 - Fix [Animist's Might](https://scryfall.com/card/mat/20/animists-might), dealing only single power of damage.
 - Fix some wrong copying + double faced tokens interactions
+- Fix [Mogg Infestation](https://scryfall.com/card/tpr/146/mogg-infestation) not counting tokens dying.
 
 ***
 **Miscellaneous, mostly for devs to keep track**
 - Ongoing improvements of rules text, refactoring old code, and test coverage.
 - Add support for double faced tokens (incubator tokens)
+- RVR has been added for database/image download, no proper booster generation yet
 
 ***
 Thanks to JayDi85, xenohedron, ssk97, Susucr, PurpleCrowbar, Grath, arcox, blake-lowe, and Cguy7777 for their contributions to this release.
