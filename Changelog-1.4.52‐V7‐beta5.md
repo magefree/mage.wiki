@@ -1,3 +1,5 @@
+# Improved stack, choose x and new cards
+
 Improved stack zone:
 * gui: added targets icon with additional info about targets list;
 * gui: targets icons support announced and triggered targets, target choices, etc;
