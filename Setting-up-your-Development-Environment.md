@@ -60,7 +60,7 @@ IntelliJ
   * Fix: install Protocol Buffers plugin to your IntelliJ IDE and reload maven's pom-file from the root folder;
 
 # IDE
-We recommend using IntelliJ for coding (latest version) and NetBeans 8 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
+We recommend using IntelliJ for coding (latest version) and NetBeans 8.2 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
 * `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
 Instructions for:
@@ -117,10 +117,10 @@ Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit 
 
 ## Netbeans
 ### Steps to retrieve, build and run XMage
-1. Install [NetBeans](http://netbeans.org/). Use **NetBeans 8** ([download link](https://archive.org/details/jdk-8u111-nb-8_2)). More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). 
+1. Install [NetBeans 8.2](https://archive.org/details/jdk-8u111-nb-8_2). More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). 
   * Install newest [maven](https://maven.apache.org/) version and change IDE settings to use it instead bundled maven version (if you don't change then you will get https 501 error on project build):
     * Tools -> Options -> Java -> Maven -> Maven Home
-  * Also best you add/install the plugin "Change Line Endings on Save" to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
+  * Also best you add/install the plugin [Change Line Endings on Save](https://github.com/junichi11/netbeans-change-lf/releases/tag/v0.6.0) to avoid problems with line endings, that cause changes of all lines of a file if only some lines are changed.
   * It's a good idea to raise the java memory netbeans may use by editing the netbeans.conf file in the netbeans "etc" subdirectory. There is a line starting with "netbeans_default_options=". You can set the java memory used by adding/changing the following parameters (raise the values if you have more memory available). 
   * `-J-Xms756m -J-Xmx756m`
 2. Change NetBeans code format settings for more compatibility with XMage's code style (IntelliJ IDEA style is default):
