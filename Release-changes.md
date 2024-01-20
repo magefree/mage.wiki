@@ -1,3 +1,6 @@
+# 2024
+* [[1.4.52-V7-beta6|Changelog 1.4.52‐V7‐beta6]] (January 2024)
+
 # 2023
 * [[1.4.52-V7-beta5|Changelog 1.4.52‐V7‐beta5]] (December 2023)
 * [[1.4.52-V7-beta4|Changelog 1.4.52‐V7‐beta4]] (December 2023)
