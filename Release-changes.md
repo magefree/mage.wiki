@@ -1,4 +1,5 @@
 # 2024
+* [[1.4.52-V7-beta8|Changelog 1.4.52‐V7‐beta8]] (March 2024)
 * [[1.4.52-V7-beta7|Changelog 1.4.52‐V7‐beta7]] (January 2024)
 * [[1.4.52-V7-beta6|Changelog 1.4.52‐V7‐beta6]] (January 2024)
 
