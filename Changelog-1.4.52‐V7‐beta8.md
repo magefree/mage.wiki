@@ -66,8 +66,4 @@ New cards and reprints for:
 * SLD: Lara Croft, Tomb Raider;
 * WHO: TARDIS;
 
-Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/) 
-or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
-If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
-
-If you like the project then you can [support it by patreon](http://xmage.today/#donate).
+Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/)
