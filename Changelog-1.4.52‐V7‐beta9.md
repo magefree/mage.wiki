@@ -1,4 +1,4 @@
-#1000 new cards from OTJ, PIP, WHO and other
+# 1000 new cards from OTJ, PIP, WHO and other
 
 New release contains ~1000 new cards from OTJ, BIG, PIP, MKM, MKC, WHO and other sets.
 It also includes new mechanics like Commmit Crime, Plot, Saddle and other.
