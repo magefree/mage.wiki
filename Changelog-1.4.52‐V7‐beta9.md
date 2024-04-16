@@ -4,21 +4,21 @@ New release contains ~1000 new cards from OTJ, BIG, PIP, MKM, MKC, WHO and other
 It also includes new mechanics like Commmit Crime, Plot, Saddle and other.
 
 Other fixes:
-* deck: fixed that Crusade was banned in Premodern;
-* deck: fixed that Snow-Covered Wastes was not allowed as other snow-lands (#11938);
-* deck: fixed wrong deck limit for Once More With Feeling;
-* deck: improved xmage dck-files - now it correctly load a card's amount (related to files from third party services);
+* images: added download support of meld cards (#11778);
+* gui: deck editor - improved popup menu and lands dialog, added commander hint to sideboard;
 * game: added 5-minute match timer option (#11925);
 * game: removed public deck hash info;
-* gui: deck editor - improved popup menu and lands dialog, added commander hint to sideboard;
-* images: added download support of meld cards (#11778);
-* other: improved admin tools (more tables info, auto-connection, fixed bugs, #5388):
-* server: fixed bloated logs on user disconnections;
-* server: fixed that new users can't connect to long living server (if it works too long without restarts, #11285);
-* server: fixed wrong cheating warning on deck construction (#11877);
+* deck: fixed that Crusade was banned in Premodern;
+* deck: fixed that Snow-Covered Wastes were not allowed as other snow-lands (#11938);
+* deck: fixed wrong deck limit for Once More With Feeling;
+* deck: improved xmage dck-files - now it correctly load a card's amount (related to files from third party services);
 * server: improved server stability after some memory overflow errors (card not found errors, related to #11285);
 * server: improved server stability and fixed game freeze on buggy triggers from cards like Nyxbloom Ancient (#11285, #8426);
 * server: removed useless info message about disconnect stats, improved games/tourney stats;
+* server: fixed bloated logs on user disconnections;
+* server: fixed that new users can't connect to long living server (if it works too long without restarts, #11285);
+* server: fixed wrong cheating warning on deck construction (#11877);
+* other: improved admin tools (more tables info, auto-connection, fixed bugs, #5388):
 
 Abilities fixes:
 * Add counters abilities - fixed that it was able to wrongly add additional counter in rare use cases;
