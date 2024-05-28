@@ -151,7 +151,8 @@ AI making useful logs for AI debugging (computer's decision process with possibl
 Game simulations runs in different threads with termination by timeout. So you can't stop it to debug by default (debug session stops after 10-20 seconds). You must enable `COMPUTER_DISABLE_TIMEOUT_IN_GAME_SIMULATIONS` - it will disable timeout termination.
 
 AI logs example with description:
-![shot_210926_180643](https://user-images.githubusercontent.com/8344157/134811750-f1168e78-b115-41ff-bdbe-03857699cf2f.png)
+![shot_240528_173154](https://github.com/magefree/mage/assets/8344157/e1c34aa2-698e-43e4-b1b2-df60c4bccdcd)
+![shot_240528_174421](https://github.com/magefree/mage/assets/8344157/e33a40d7-9795-400a-8740-4e9b956e4549)
 
 ## Unit tests from IDE
 Tests can be created in the Mage Tests project, and can be run by building that project.
