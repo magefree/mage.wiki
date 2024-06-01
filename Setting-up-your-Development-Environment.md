@@ -231,6 +231,35 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
   
 ![shot_191111_155125](https://user-images.githubusercontent.com/8344157/68585238-1fe89680-049b-11ea-8353-4981a6c730d4.png)
 
+11. It can be useful to run single unit test (more [[details about testing are here]](https://github.com/magefree/mage/wiki/Development-Testing-Tools#unit-tests-from-command-line)) like `VerifyCardDataTest.test_showCardInfo` to check fix in card rules without real game run:
+* Choose "Main menu -> Terminal -> Add task" or create `tasks.json` in `.vscode` folder;
+* Add new task configuration:
+``` json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "show card info",
+            "type": "shell",
+            "command": "mvn install test \"-Dsurefire.failIfNoSpecifiedTests=false\" \"-Dxmage.build.tests.treeViewRunnerShowAllLogs=true\" -Dtest=VerifyCardDataTest#test_showCardInfo",
+            "options": {
+                "cwd": "${workspaceFolder}/Mage.Verify"
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
+```
+* Now you can run it by "Main menu -> Terminal -> Run task" and check output logs
+
 ## Eclipse
 ### Steps to retrieve, build and run XMage
 1. Install Eclipse;
