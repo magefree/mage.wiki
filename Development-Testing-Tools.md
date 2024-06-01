@@ -168,6 +168,9 @@ You must build full project first (one time only):
 You must run all tests to create missing database files (one time only):
 * Open root folder and run `mvn install`
 
+Possible problems:
+* If you catch JDK related error like `No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK` then make sure that you setup environment variable `JAVA_HOME` to JDK folder
+
 After that you can edit code and run single or multiple tests by commands like:
 ```
 mvn install test "-Dsurefire.failIfNoSpecifiedTests=false" -Dtest=EquipAbilityTest#testEquipShroud
