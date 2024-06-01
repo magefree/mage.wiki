@@ -231,7 +231,7 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
   
 ![shot_191111_155125](https://user-images.githubusercontent.com/8344157/68585238-1fe89680-049b-11ea-8353-4981a6c730d4.png)
 
-11. It can be useful to run single unit test (more [[details about testing are here]](https://github.com/magefree/mage/wiki/Development-Testing-Tools#unit-tests-from-command-line)) like `VerifyCardDataTest.test_showCardInfo` to check fix in card rules without real game run:
+11. It can be useful to run single unit test (more [about testing](https://github.com/magefree/mage/wiki/Development-Testing-Tools#unit-tests-from-command-line)) like `VerifyCardDataTest.test_showCardInfo` to check fix in card rules without real game run:
 * Choose "Main menu -> Terminal -> Add task" or create `tasks.json` in `.vscode` folder;
 * Add new task configuration:
 ``` json
