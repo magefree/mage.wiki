@@ -26,6 +26,11 @@ _Newer versions of the JDK will not work_.
 
 ([Download Java 7 JDK here](https://www.oracle.com/java/technologies/javase/javase7-archive-downloads.html))
 
+## OpenJDK and command line support
+If you need to execute commands in terminal like maven builds, tests running, etc - then must set up `JAVA_HOME` environment variable to your JDK folder.
+Possible error:
+* `No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK`
+
 # Build
 
 There are some auto-generated sources, so you must run full maven build to generate it before using IDE's build and run features. See below for commands example.
