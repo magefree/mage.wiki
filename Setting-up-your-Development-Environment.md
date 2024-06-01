@@ -239,9 +239,9 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "show card info",
+            "label": "run showCardInfo",
             "type": "shell",
-            "command": "mvn install test \"-Dsurefire.failIfNoSpecifiedTests=false\" \"-Dxmage.build.tests.treeViewRunnerShowAllLogs=true\" -Dtest=VerifyCardDataTest#test_showCardInfo",
+            "command": "mvn install test \"-Dxmage.showCardInfo=${fileBasenameNoExtension}\" \"-Dsurefire.failIfNoSpecifiedTests=false\" \"-Dxmage.build.tests.treeViewRunnerShowAllLogs=true\" -Dtest=VerifyCardDataTest#test_showCardInfo",
             "options": {
                 "cwd": "${workspaceFolder}/Mage.Verify"
             },
@@ -258,7 +258,7 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
     ]
 }
 ```
-* Now you can run it by "Main menu -> Terminal -> Run task" and check output logs
+* Now you can run it by "Main menu -> Terminal -> Run task" and check output logs for current opened file
 
 ## Eclipse
 ### Steps to retrieve, build and run XMage
