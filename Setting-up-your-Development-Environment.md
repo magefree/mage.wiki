@@ -241,7 +241,8 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
         {
             "label": "run showCardInfo",
             "type": "shell",
-            "command": "mvn install test \"-Dxmage.showCardInfo=${fileBasenameNoExtension}\" \"-Dsurefire.failIfNoSpecifiedTests=false\" \"-Dxmage.build.tests.treeViewRunnerShowAllLogs=true\" -Dtest=VerifyCardDataTest#test_showCardInfo",
+            "command": "mvn",
+            "args": ["install", "test", "'-Dxmage.showCardInfo=${fileBasenameNoExtension}'", "'-Dsurefire.failIfNoSpecifiedTests=false'", "'-Dxmage.build.tests.treeViewRunnerShowAllLogs=true'", "'-Dtest=VerifyCardDataTest#test_showCardInfo'"],
             "options": {
                 "cwd": "${workspaceFolder}/Mage.Verify"
             },
