@@ -120,6 +120,23 @@ In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` change the sett
 In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` -> `Java Compiler` change the setting `Use Compiler` to `Eclipse`.
 Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit framework to execute whatever test or test suite you want.
 
+### Check currently opened card file bu JUnit test
+It allows to check current card rules with mtgjson data. Example use cases: you are adding a new card to xmage or fixing card rules.
+
+* Open new JUnit run configuration and set:
+  * Module: `mage-verify`
+  * VM options: `-ea -Dxmage.showCardInfo=$FileNameWithoutExtension$`
+  * Resource type: `Method`
+  * Class name: `mage.verify.VerifyCardDataTest`
+  * Method name: `test_showCardInfo`
+* Now you can run that configuration at any time for opened card file;
+* ![shot_240603_110917](https://github.com/magefree/mage/assets/8344157/2e3db0a9-e365-447c-aad1-4c887f3e2a88)
+
+To enable running JUnit tests from IntelliJ without involving Maven, some compiler changes are needed due to the overall size of the project.
+In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` change the setting `Build process heap size` to `3200`.
+In `Preferences` -> `Build, Execution, Deployment` -> `Compiler` -> `Java Compiler` change the setting `Use Compiler` to `Eclipse`.
+Now open the module `Mage.Tests`, navigate to the test folder and use the JUnit framework to execute whatever test or test suite you want.
+
 ## Netbeans
 ### Steps to retrieve, build and run XMage
 1. Install [NetBeans 8.2](https://archive.org/details/jdk-8u111-nb-8_2). More recent versions can be broken with xmage (e.g. can't open some dialogs for edition). 
