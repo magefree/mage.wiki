@@ -1,7 +1,7 @@
 # Stacked permanents, improved downloader, GUI fixes and 700 new cards
 
 New release contains ~300 newly implemented cards and ~400 reprints from MH3, M3C, PIP, WHO, MKM and other sets. It also includes new mechanics like colorless hybrid mana, radiation, cloak and other.
-Also it inroduce new GUI features like stacked permanents and many GUI related fixes.
+Also, it introduces new GUI features like stacked permanents and many GUI related fixes.
 
 Stacked creatures and tokens
 * Now all creatures and tokens stacked by x5 cards like lands;
@@ -43,14 +43,14 @@ Other fixes
 * game: improved Mystery Booster generation (#12138);
 * launcher: updated client/server run scripts from "mage" folder with actual recommended settings;
 
-# Ability fixes
+Ability fixes
 * Modal double-faced cards - fixed game error on usage with some replacement effects (example: Diluvian Primordial, #12176, #12184);
 * Modal double-faced cards - improved support with copy effects (fixed that copied token has abilities from both sides, #10146, #8476);
 * Triggers for damage, life, milled and other - fixed too much triggers raise in some use cases with multiple source events at the same time;
 * Phantom cards - improved counter remove on multiple damage (example: Phantom Wurm, #12179);
 * Gain abilities - improved combo support with Evoke, Dash and Prowl (example: Hunting Velociraptor, fixed #11714, #12237)
 
-# Card fixes
+Card fixes
 * Annie Joins Up - fixed missing creature check in second trigger (#12199);
 * Anthem Dying - fixed that first strike phase sesulting in double strike (#10232);
 * Azra Oddsmaker - fixed that chosen creature is not indicated to opponent (#12352);
@@ -81,9 +81,9 @@ Other fixes
 * Xanathar, Guild Kingpin - fixed that it does not allow lands to be played from opponent's deck (#12133);
 * Zirda, the Dawnwaker - fixed wrong companion legality (#11346);
 
-# New cards and reprints
+New cards and reprints
 * [MH3] Modern Horizons 3: added 242 new cards;
-* [M3C] Modern Horizons 3 Commander: added 27 new cards; 
+* [M3C] Modern Horizons 3 Commander: added 27 new cards;
 * [PIP] Fallout: added 34 new cards;
 * [YDMU] Alchemy: Dominaria
   * Slimefoot, Thallid Transplant
@@ -111,6 +111,6 @@ Other fixes
   * Slicer, Hired Muscle
 * And hundreds of reprints in different sets
 
-Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/) 
+Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/)
 or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
 If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
