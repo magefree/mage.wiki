@@ -107,8 +107,8 @@ Other fixes
   * Indominus Rex, Alpha
   * Indoraptor, the Perfect Hybrid
 * [BOT] Transformers
- * Slicer, High-Speed Antagonist
- * Slicer, Hired Muscle
+  * Slicer, High-Speed Antagonist
+  * Slicer, Hired Muscle
 * And hundreds of reprints in different sets
 
 Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/) 
