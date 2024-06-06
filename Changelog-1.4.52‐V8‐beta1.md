@@ -1,6 +1,6 @@
 Stacked permanents, improved downloader, GUI fixes and 700 new cards
 
-New release contains ~300 newly implemented cards and ~400 reprints from MH3, M3C, PIP, WHO, MKM and other sets. It also includes new mechanics like radiation, cloak and other.
+New release contains ~300 newly implemented cards and ~400 reprints from MH3, M3C, PIP, WHO, MKM and other sets. It also includes new mechanics like colorless hybrid mana, radiation, cloak and other.
 Also it inroduce new GUI features like stacked permanents and many GUI related fixes.
 
 Stacked creatures and tokens
