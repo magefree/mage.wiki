@@ -5,8 +5,6 @@ Stacked creatures and tokens
 * Only same permanents will be stacked (with same name, PT, abilities and other);
 * ![shot_240606_210530](https://github.com/magefree/mage/assets/8344157/de0d5045-bf78-41e7-96c5-ecc78d74e9f3)
 
-…easure (#12242)
-
 Server stability:
 * improved game stability on player's concede (#11460);
 
