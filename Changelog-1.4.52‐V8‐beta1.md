@@ -12,9 +12,9 @@ Improved images download
   * it's look good in small screens and MTGO render mode (main menu - images);
   * if you use image render mode or 4K monitors then use big images source as before;
   * use "force" checkbox to re-download new images for existing set;
+  * ![shot_240606_213751](https://github.com/magefree/mage/assets/8344157/816847b8-b020-435e-870f-be8f9f0ad548)
 * added tokens download for many new sets;
 * fixed images download for some special cards (#11926);
-* ![shot_240606_213751](https://github.com/magefree/mage/assets/8344157/816847b8-b020-435e-870f-be8f9f0ad548)
 
 Server stability:
 * improved game stability on player's concede (#11460);
