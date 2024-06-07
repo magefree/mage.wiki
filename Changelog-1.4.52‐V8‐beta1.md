@@ -3,8 +3,8 @@
 New release contains ~300 newly implemented cards and ~400 reprints from MH3, M3C, PIP, WHO, MKM and other sets. It also includes new mechanics like colorless hybrid mana, radiation, cloak and other.
 Also, it introduces new GUI features like stacked permanents and many GUI related fixes.
 
-Stacked creatures and tokens
-* Now all creatures and tokens stacked by x5 cards like lands;
+Stacked tokens
+* Now all tokens stacked by x5 cards like lands;
 * Only same permanents will be stacked (with same name, PT, abilities and other);
 * ![shot_240606_210530](https://github.com/magefree/mage/assets/8344157/de0d5045-bf78-41e7-96c5-ecc78d74e9f3)
 
