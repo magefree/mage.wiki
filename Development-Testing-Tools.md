@@ -21,7 +21,8 @@ Test mode features:
 * add debug main menu for GUI and rendering testing.
 
 ### Start server by launcher
-Open launcher -> settings -> java -> server options and add additional param like `-Dxmage.testMode=true`
+Open launcher -> settings -> java -> server options and add additional param:
+* `-Dxmage.testMode=true`
 
 ### Start server by IDE
 If you run app from a source files then no needs in special argument - server will run in test mode by default. But it can be useful to disable test mode, e.g. for deck validation testing. How to do that:
