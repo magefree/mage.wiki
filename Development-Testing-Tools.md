@@ -5,8 +5,9 @@ There are two methods to test app:
  * automatic tests from IDE (unit tests);
 
 Also you can use additional launcher/java commands:
-* client: `-Dxmage.badconnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs)
+* client: `-Dxmage.badconnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs);
 * tests: `-Djava.awt.headless=true` - run tests in headless mode without GUI access (travis CI’s run tests in that mode);
+* images: `-Dxmage.scryfallEnableBulkData=false` - run app without scryfall’s bulk data usage (example: testing api links generation on images download);
 
 ## Server Test Mode
 XMage has a test mode, that helps you with testing implemented cards or other changes. Therefore you have to start the XMage server in the test mode. The test mode will be active if you set the `-Dxmage.testMode=true`. **You can use it even with release version** (no need to install any developers tools or source code).
