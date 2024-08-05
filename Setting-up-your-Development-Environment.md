@@ -76,7 +76,7 @@ Instructions for:
 
 ## IntelliJ IDEA
 ### Retrieving, building and running XMage with Jetbrain IntelliJ
-1. Download and install IntelliJ IDEA from the [official website](https://www.jetbrains.com/idea/). The Community Edition is free and contains everything that's needed to start.
+1. Download and install IntelliJ IDEA from the [official website](https://www.jetbrains.com/idea/). The Community Edition is free and contains everything that's needed to start. (The Community Edition download is below the "Ultimate" edition on the download page.)
 2. Run IntelliJ and navigate to `File -> New -> New from Version Control -> Git`, use `https://github.com/magefree/mage.git/` as the Git Repository URL then click "Clone". Make sure that the path to where the project is cloned has no directories with spaces in their name. Alternatively, you can use the git command line to checkout the repository first and use `File -> New -> New from Existing Source` and find the `pom.xml` file at the root of the repository. On the next screens you can leave everything as-is and click "Next" a few times to create the project. Again, make sure not to put the repo anywhere where its filepath contains spaces.
 3. File -> Project Structure -> Project SDK and change it to java 1.8;
 4. If you see the following message: "Frameworks detected Protobuf Facet and Web frameworks", click "Configure" and OK to close the popup. Afterwards you should see another message regarding the output directory for Protobuf Facet. Click "Configure" once again. When asked to provide a path, select the root of the project.
