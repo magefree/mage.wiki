@@ -11,7 +11,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * now it works x10 faster without threads or API limits (thanks to direct images downloader);
 * fixed wrong errors on searching broken images files (#12430);
 
-## New preferences, sizeable options and HiDPI monitors support
+## New preferences, GUI size options and HiDPI monitors support
 * reworked preferences dialog (removed some useless options, reorganized other, added new sizeable settings);
 * added fast size settings and recommended option for your system (depends on screen resolution);
 * added small screen support, no more hidden hand and scrolls - users can change any element of battlefield;
