@@ -30,7 +30,9 @@ Warning, new version require to re-download mana symbols from main menu.
 
 ## New sizeable hand/stack zones
 * users can size or hide hand/stack zones on battlefield now;
-* selected size will be saved and used for all new or active games;
+* resize it by mouse drag;
+* hide/minimize zone by mouse clicks on splitter's arrows;
+* selected size will be saved and used for all new or active games (even after app restart or reconnect);
 * fixed wrong position of card panel and chats on new game;
 * ![357404692-79e1b20c-2f0c-4254-9859-6403138cd006](https://github.com/user-attachments/assets/be4b3259-54ce-4008-a5cf-18240557caed)
 
