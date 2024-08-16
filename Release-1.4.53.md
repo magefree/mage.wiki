@@ -1,7 +1,7 @@
 # Release 1.4.53V1 (2024-08-14)
 ## Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
 
-New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, etc.
+New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, etc.
 
 Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
 
@@ -31,6 +31,7 @@ Warning, new version require to re-download mana symbols from main menu.
 
 ## New error dialog
 * reworked error dialog with additional information and options;
+* added client version and improved stack trace info;
 * added option for text copy;
 * added option for fast bug create on project's github (new issue will be created with prefilled data);
 
@@ -40,7 +41,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
 
 ## Game fixes
-* game: updated oracle texts and bans list in different formats;
+* game: updated oracle texts, bans list and Canadian Highlander points (#12557);
 * game: fixed wrong commander colors with 2+ color identity (#12429, #7983, #9852)
 * game: added MH3 play booster (#12400);
 
@@ -92,6 +93,9 @@ Warning, new version require to re-download mana symbols from main menu.
 * Spelleater Wolverine - added card hint;
 * Howltooth Hollow - added card hint;
 * Aclazotz, Deepest Betrayal // Temple of the Dead - added card hint for second side;
+* Life of the Party - added card hint;
+* Sardian Avenger - added card hint;
+* Omo, Queen of Vesuva - fixed that it interacting incorrectly with creature lands (#12558);
 
 
 
