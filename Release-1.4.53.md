@@ -1,7 +1,8 @@
 # Release 1.4.53V1 (2024-08-14)
 ## Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
 
-New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, xxx.
+New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, etc.
+
 Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
 
 Warning, new version require to re-download mana symbols from main menu.
@@ -16,7 +17,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * reworked preferences dialog (removed some useless options, reorganized other, added new sizeable settings);
 * added fast size settings and recommended option for your system (depends on screen resolution);
 * added small screen support, no more hidden hand and scrolls - users can change any element of battlefield;
-* added new option to control player panel size;
+* added new option to control player panel size (#12455, #12451, #7563);
 * added new option to control skip and phase buttons size (depends on dialogs font settings);
 * improved fonts, menus and dialogs for better HiDPI support (not finished yet);
 * improved runtime settings update (if you change themes, colors, sizes and other GUI settings then will see result immediately);
@@ -46,13 +47,19 @@ Warning, new version require to re-download mana symbols from main menu.
 ## Server fixes
 * server: fixed game freeze on rollback usage for some use cases;
 * server: fixed game freeze on concede usage for some use cases (#11285, #11460);
-* server: fixed wrong cheater detection in some tourney sideboardings (#11877);
+* server: fixed wrong cheating detection in some tourney sideboardings (#11877);
 * server: fixed game errors in big/late games for some use cases (#11285);
+* server: added logs and stats with a max users online;
+* server: fixed server app freeze on another instance already running, e.g. on app update;
 
 # Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
+* other: fixed app run scripts in client/server folders;
 * cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
+* cards: added missing reprints in Secret Lairs;
+* decks: added 22 commander decks to sample folder (#12498)
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
+* GUI, lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
 
 
 ## Abilities fixes
@@ -60,6 +67,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * Copy effects - fixed that copy effect not being discarded early enough (example: Shifting Woodland in graveyard, #12433);
 * Die triggers - fixed that sacrificed creatures don't trigger their own die trigger (#12195, #12385, #9688, #8481, #10610);
 * Becomes the target - improved combo support with multi-mode spells (example: Kira, Great Glass-Spinner, #12452, #11539, #12439, #12227);
+* Look at effect - fixed that looking at a face-down creature with any effect open an empty window instead of actually revealing the card (#12479);
 
 ## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
@@ -68,10 +76,14 @@ Warning, new version require to re-download mana symbols from main menu.
 * Saheeli the Gifted - added card hint;
 * Unstable Amulet - improved combo support with split/mdf/adventure cards;
 * Faith's Fetters - fixed combo support with Leaden Myr (#12463);
-* Ezuri, Renegade Leader - fixed;
 * Arcane Bombardment - added spell order choose (#12454);
 * The War in Heaven - fixed that it doesn't return anything with its III effect (#12412);
 * Havengul Laboratory // Havengul Mystery - fixed that it doesn't trigger on transform (#12477);
+* Mystic Reflection - fixed that it not working with planeswalkers;
+* Vaultborn Tyrant - fixed that it only triggering once with Flash (#12449);
+* It That Heralds the End - fixed that cost reduces ability benefits opponent (#12503);
+* Maarika, Brutal Gladiator - fixed that trigger doesn't cause opponent to sacrifice anything (#8775, #12507);
+* Induced Amnesia doesn't return exiled cards to owner's hand (#12486);
 
 
 
