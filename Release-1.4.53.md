@@ -13,6 +13,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * now it works x10 faster without threads or API limits (thanks to direct images downloader);
 * added normal size option for scryfall (10 Gb, good quality, it's a default option now);
 * fixed wrong errors on searching broken images files (#12430);
+* fixed Star Wars images download, added Star Wars tokens (#12602, #10411);
+* added missing reprints in Secret Lairs;
 
 ## New preferences, GUI size options and HiDPI monitors support
 * reworked preferences dialog (removed some useless options, reorganized other, added new sizeable settings);
@@ -22,6 +24,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * added new option to control skip and phase buttons size (depends on dialogs font settings);
 * improved fonts, menus and dialogs for better HiDPI support (not finished yet);
 * improved runtime settings update (if you change themes, colors, sizes and other GUI settings then will see result immediately);
+* fixed memory leaks and improved performance for long running app;
 * ![357654918-5acde595-70d8-42af-8cc2-205017dc08f9](https://github.com/user-attachments/assets/b50354db-aa42-438c-8681-7542dd9a73f8)
 
 ## New sizeable hand/stack zones
@@ -41,12 +44,19 @@ Warning, new version require to re-download mana symbols from main menu.
 * Added new choose dialog with card hint and other additional information
 * ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
 
-## Another GUI fixes
+## GUI dialogs improves and fixes
+* game: added storm counter card hint (available in all games by hints button in player panel, #12360);
+* game: improved choose replacement effect dialog - added card hints;
+* game: improved choose creature type dialog - important creature types added to the start of the list and marked as my/opponent (#8478):
+* ![shot_240816_184226](https://github.com/user-attachments/assets/2724506b-b3bc-4802-aef0-c750b96d0b7a)
+* game: improved pick card/trigger dialog - cards list sorted by name now (#11874);
+* game: improved spell choose dialog with mana symbols and card hints support:
+* ![shot_240816_185510](https://github.com/user-attachments/assets/5524cfcd-86cc-4a64-b6b4-427be5728db2)
 * lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
 * game: fixed wrong logs formatting on multiple targets;
-* game: added card hints in choose replacement effect dialog;
-* game: improved choose creature type dialog - important creature types added to the start of the list and marked as my/opponent (#8478);
-* ![shot_240816_184226](https://github.com/user-attachments/assets/2724506b-b3bc-4802-aef0-c750b96d0b7a)
+* game: fixed that pick choice dialog can freeze on search text deleting (#8671);
+* game: fixed slow opening and searching on big lists like card names in pick choice dialogs (#8671);
+
 
 ## Game fixes
 * game: updated oracle texts, bans list and Canadian Highlander points (#12557);
@@ -66,7 +76,6 @@ Warning, new version require to re-download mana symbols from main menu.
 * other: improved app stability in macOS for some configurations (#12261);
 * other: fixed app run scripts in client/server folders;
 * cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
-* cards: added missing reprints in Secret Lairs;
 * other: added 22 commander decks to sample folder (#12498)
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
 
@@ -110,6 +119,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * Rakdos Joins Up - fixed that it wrongly counting tokens as legendary (#12574);
 * Hired Claw - added card hint;
 * Hero of Bretagard - fixed that it triggers when a creature is exiled by an opponent's Crib Swap (#12579);
+* Enduring Tenacity - fixed not working return ability (#12594);
+* Orcish Lumberjack - improved and simplified mana dialogs (#12575);
 
 
 
