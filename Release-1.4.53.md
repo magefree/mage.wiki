@@ -1,12 +1,11 @@
 # Release 1.4.53V1 (2024-08-14)
-## Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
+## Reworked GUI, HiDPI support, better images downloder, 400+ new cards and other
 
 New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, Promise a gift, etc.
 
+New version introduced many improves in GUI like new Preferences dialog, HiDPI monitors support, better sizeable settings, resizeable hand/stack zones and tons of other features.
 
-Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
-
-Warning, new version require to re-download mana symbols from main menu.
+**Warning**, new version require to re-download mana symbols from main menu.
 
 ## New images downloader
 * reworked images download from scryfall source;
@@ -28,8 +27,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * fixed that that auto-target settings doesn't save;
 * ![357654918-5acde595-70d8-42af-8cc2-205017dc08f9](https://github.com/user-attachments/assets/b50354db-aa42-438c-8681-7542dd9a73f8)
 
-## New sizeable hand/stack zones
-* users can size or hide hand/stack zones on battlefield now;
+## New resizeable hand/stack zones
+* users can resize or hide hand/stack zones on battlefield now;
 * resize it by mouse drag;
 * hide/minimize zone by mouse clicks on splitter's arrows;
 * selected size will be saved and used for all new or active games (even after app restart or reconnect);
@@ -67,12 +66,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * game: fixed wrong logs formatting on multiple targets;
 * game: fixed that pick choice dialog can freeze on search text deleting (#8671);
 * game: fixed slow opening and searching on big lists like card names in pick choice dialogs (#8671);
-* game: added zone info for played spells (#12632);
-
-## Game fixes
-* game: updated oracle texts, bans list and Canadian Highlander points (#12557);
-* game: fixed wrong commander colors with 2+ color identity (#12429, #7983, #9852)
-* game: added MH3 play booster (#12400);
+* game: added zone info for played spell logs (#12632);
 
 ## Improved server stability and fixes
 * server: fixed game freeze on rollback usage for some use cases;
@@ -84,67 +78,59 @@ Warning, new version require to re-download mana symbols from main menu.
 * server: fixed wrong cheating detection in some tourney sideboardings (#11877);
 
 ## Other fixes
-* other: improved app stability in macOS for some configurations (#12261);
-* other: fixed app run scripts in client/server folders;
-* other: added 22 commander decks to sample folder (#12498)
+* game: updated oracle texts, bans list and Canadian Highlander points (#12557);
+* game: added MH3 play booster (#12400);
+* app: improved app stability in macOS for some configurations (#12261);
+* app: fixed app run scripts in client/server folders;
+* app: added 22 commander decks to sample folder (#12498)
 * cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
 
-
-
-
 ## Abilities fixes
-* Revolt - added card hints;
+* Becomes the target - improved combo support with multi-mode spells (example: Kira, Great Glass-Spinner, #12452, #11539, #12439, #12227);
+* Can't be activated effects - fixed that some restricted effects show abilities as playable (example: Sharkey, Tyrant of the Shire and Karakas, #10642);
+* Choose by multiple players - fixed that game ask players in random order instead APNAP in some use cases (#12532);
+* Commander colors - fixed wrong colors with 2+ color identity (#12429, #7983, #9852);
 * Copy effects - fixed that copy effect not being discarded early enough (example: Shifting Woodland in graveyard, #12433);
 * Die triggers - fixed that sacrificed creatures don't trigger their own die trigger (#12195, #12385, #9688, #8481, #10610);
-* Becomes the target - improved combo support with multi-mode spells (example: Kira, Great Glass-Spinner, #12452, #11539, #12439, #12227);
-* Look at effect - fixed that looking at a face-down creature with any effect open an empty window instead of actually revealing the card (#12479);
 * Evidence abilities - added improved card hint with available evidence to collect;
-* Choose by multiple players - fixed that game ask players in random order instead APNAP in some use cases (#12532);
-* You gained or lost life - added card hints;
-* Sacrifice - improved combo support with control changing effects (example: Evoke's sacrifice after control changed, #12582);
-* Can't be activated effects - fixed that some restricted effects show abilities as playable (example: Sharkey, Tyrant of the Shire and Karakas, #10642);
 * Extort - fixed a bug where removing the source of the Extort trigger fizzles the trigger (#12609);
+* Look at effect - fixed that looking at a face-down creature with any effect open an empty window instead of actually revealing the card (#12479);
+* Revolt - added card hints;
+* Sacrifice - improved combo support with control changing effects (example: Evoke's sacrifice after control changed, #12582);
+* You gained or lost life - added card hints;
 
 ## Cards fixes
-* Echoes of Eternity - fixed double triggers (#12419);
-* Jace, Telepath Unbound - improved combo support -3 ability with split and mdf cards (#9607, #9365);
-* Aether Revolt - added card hint;
-* Saheeli the Gifted - added card hint;
-* Unstable Amulet - improved combo support with split/mdf/adventure cards;
-* Faith's Fetters - fixed combo support with Leaden Myr (#12463);
-* Arcane Bombardment - added spell order choose (#12454);
-* The War in Heaven - fixed that it doesn't return anything with its III effect (#12412);
-* Havengul Laboratory // Havengul Mystery - fixed that it doesn't trigger on transform (#12477);
-* Mystic Reflection - fixed that it not working with planeswalkers;
-* Vaultborn Tyrant - fixed that it only triggering once with Flash (#12449);
-* It That Heralds the End - fixed that cost reduces ability benefits opponent (#12503);
-* Maarika, Brutal Gladiator - fixed that trigger doesn't cause opponent to sacrifice anything (#8775, #12507);
-* Induced Amnesia - fixed that it doesn't return exiled cards to owner's hand (#12486);
-* Sorcerous Squall - fixed miss "up to" part (#12519);
-* Indomitable Might - fixed that it triggering for all creatures (#12530);
-* Spelleater Wolverine - added card hint;
-* Howltooth Hollow - added card hint;
 * Aclazotz, Deepest Betrayal // Temple of the Dead - added card hint for second side;
-* Life of the Party - added card hint;
-* Sardian Avenger - added card hint;
-* Omo, Queen of Vesuva - fixed that it interacting incorrectly with creature lands (#12558);
-* Rakdos Joins Up - fixed that it wrongly counting tokens as legendary (#12574);
-* Hired Claw - added card hint;
-* Hero of Bretagard - fixed that it triggers when a creature is exiled by an opponent's Crib Swap (#12579);
-* Enduring Tenacity - fixed not working return ability (#12594);
-* Orcish Lumberjack - improved and simplified mana dialogs (#12575);
-* Marneus Calgar - fixed that it missing draws in some use cases with multiple players (#12588);
+* Aether Revolt - added card hint;
 * Apex Observatory - improved combo support with double-faced cards;
+* Arcane Bombardment - added spell order choose (#12454);
 * Devourer of Destiny - fixed that it exiling too early (#12636);
-
-
-
-
-
-
-
-
+* Echoes of Eternity - fixed double triggers (#12419);
+* Enduring Tenacity - fixed not working return ability (#12594);
+* Faith's Fetters - fixed combo support with Leaden Myr (#12463);
+* Havengul Laboratory // Havengul Mystery - fixed that it doesn't trigger on transform (#12477);
+* Hero of Bretagard - fixed that it triggers when a creature is exiled by an opponent's Crib Swap (#12579);
+* Hired Claw - added card hint;
+* Howltooth Hollow - added card hint;
+* Indomitable Might - fixed that it triggering for all creatures (#12530);
+* Induced Amnesia - fixed that it doesn't return exiled cards to owner's hand (#12486);
+* It That Heralds the End - fixed that cost reduces ability benefits opponent (#12503);
+* Jace, Telepath Unbound - improved combo support -3 ability with split and mdf cards (#9607, #9365);
+* Life of the Party - added card hint;
+* Maarika, Brutal Gladiator - fixed that trigger doesn't cause opponent to sacrifice anything (#8775, #12507);
+* Marneus Calgar - fixed that it missing draws in some use cases with multiple players (#12588);
+* Mystic Reflection - fixed that it not working with planeswalkers;
+* Omo, Queen of Vesuva - fixed that it interacting incorrectly with creature lands (#12558);
+* Orcish Lumberjack - improved and simplified mana dialogs (#12575);
+* Rakdos Joins Up - fixed that it wrongly counting tokens as legendary (#12574);
+* Saheeli the Gifted - added card hint;
+* Sardian Avenger - added card hint;
+* Sorcerous Squall - fixed miss "up to" part (#12519);
+* Spelleater Wolverine - added card hint;
+* The War in Heaven - fixed that it doesn't return anything with its III effect (#12412);
+* Unstable Amulet - improved combo support with split/mdf/adventure cards;
+* Vaultborn Tyrant - fixed that it only triggering once with Flash (#12449);
 
 ## New cards
 * Assassin's Creed - added 66 new cards;
