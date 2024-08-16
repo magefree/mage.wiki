@@ -7,7 +7,9 @@ Also, it introduces reworked game GUI and preferences with HiDPI monitors suppor
 Warning, new version require to re-download mana symbols from main menu.
 
 ## New images downloader
-* images: fixed wrong errors on searching broken images files (#12430);
+* reworked images download from scryfall source;
+* now it works x10 faster without threads or API limits (thanks to direct images downloader);
+* fixed wrong errors on searching broken images files (#12430);
 
 ## New preferences, sizeable options and HiDPI monitors support
 * reworked preferences dialog (removed some useless options, reorganized other, added new sizeable settings);
@@ -19,13 +21,16 @@ Warning, new version require to re-download mana symbols from main menu.
 * improved runtime settings update (if you change themes, colors, sizes and other GUI settings then will see result immediately);
 * ![357654918-5acde595-70d8-42af-8cc2-205017dc08f9](https://github.com/user-attachments/assets/b50354db-aa42-438c-8681-7542dd9a73f8)
 
-
 ## New sizeable hand/stack zones
 * users can size or hide hand/stack zones on battlefield now;
 * selected size will be saved and used for all new or active games;
 * fixed wrong position of card panel and chats on new game;
 * ![357404692-79e1b20c-2f0c-4254-9859-6403138cd006](https://github.com/user-attachments/assets/be4b3259-54ce-4008-a5cf-18240557caed)
 
+## New error dialog
+* reworked error dialog with additional information and options;
+* added option for text copy;
+* added option for fast bug create on project's github (new issue will be created with prefilled data);
 
 ## New choose alternative cost dialog
 * Improved support for multiple alternative costs, now user can choose from multiple options (example: Prying Prayers, #12420)
