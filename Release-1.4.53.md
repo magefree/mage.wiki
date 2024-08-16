@@ -60,6 +60,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * decks: added 22 commander decks to sample folder (#12498)
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
 * GUI, lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
+* game: fixed wrong logs formatting on multiple targets;
 
 
 ## Abilities fixes
@@ -68,6 +69,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * Die triggers - fixed that sacrificed creatures don't trigger their own die trigger (#12195, #12385, #9688, #8481, #10610);
 * Becomes the target - improved combo support with multi-mode spells (example: Kira, Great Glass-Spinner, #12452, #11539, #12439, #12227);
 * Look at effect - fixed that looking at a face-down creature with any effect open an empty window instead of actually revealing the card (#12479);
+* Evidence abilities - added improved card hint with available evidence to collect;
+* Choose by multiple players - fixed that game ask players in random order instead APNAP in some use cases (#12532);
 
 ## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
@@ -83,8 +86,12 @@ Warning, new version require to re-download mana symbols from main menu.
 * Vaultborn Tyrant - fixed that it only triggering once with Flash (#12449);
 * It That Heralds the End - fixed that cost reduces ability benefits opponent (#12503);
 * Maarika, Brutal Gladiator - fixed that trigger doesn't cause opponent to sacrifice anything (#8775, #12507);
-* Induced Amnesia doesn't return exiled cards to owner's hand (#12486);
-
+* Induced Amnesia - fixed that it doesn't return exiled cards to owner's hand (#12486);
+* Sorcerous Squall - fixed miss "up to" part (#12519);
+* Indomitable Might - fixed that it triggering for all creatures (#12530);
+* Spelleater Wolverine - added card hint;
+* Howltooth Hollow - added card hint;
+* Aclazotz, Deepest Betrayal // Temple of the Dead - added card hint for second side;
 
 
 
