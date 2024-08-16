@@ -244,3 +244,8 @@ New version introduced many improves in GUI like new Preferences dialog, HiDPI m
   * Pygmy Hippo
 * New Capenna Commander:
   * Henzie "Toolbox" Torre 
+
+
+Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/)
+or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
+If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
