@@ -1,4 +1,10 @@
 # Release 1.4.53V1 (2024-08-14)
+# Reworked and sizeable GUI, HiDPI monitors support, reworked images downloder, tons of fixes and 400+ new cards
+
+New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, xxx.
+Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
+
+Warning, new version require to re-download mana symbols from main menu.
 
 ## New cards
 * Assassin's Creed - added 66 new cards;
