@@ -72,6 +72,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * Look at effect - fixed that looking at a face-down creature with any effect open an empty window instead of actually revealing the card (#12479);
 * Evidence abilities - added improved card hint with available evidence to collect;
 * Choose by multiple players - fixed that game ask players in random order instead APNAP in some use cases (#12532);
+* You gained or lost life - added card hints;
+* Sacrifice - improved combo support with control changing effects (example: Evoke's sacrifice after control changed, #12582);
 
 ## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
@@ -96,7 +98,9 @@ Warning, new version require to re-download mana symbols from main menu.
 * Life of the Party - added card hint;
 * Sardian Avenger - added card hint;
 * Omo, Queen of Vesuva - fixed that it interacting incorrectly with creature lands (#12558);
-
+* Rakdos Joins Up - fixed that it wrongly counting tokens as legendary (#12574);
+* Hired Claw - added card hint;
+* Hero of Bretagard - fixed that it triggers when a creature is exiled by an opponent's Crib Swap (#12579);
 
 
 
