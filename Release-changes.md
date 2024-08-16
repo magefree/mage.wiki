@@ -1,7 +1,8 @@
 # 2024
 * [[Release 1.4.53|Release 1.4.53]] (July - August 2024)
 
-# 2024: beta releases (after August 2024 app uses normal releases again)
+# 2024: beta releases
+After August 2024 app uses normal releases again
 * [[1.4.52-V8-beta1|Changelog 1.4.52‐V8‐beta1]] (June 2024)
 * [[1.4.52-V7-beta9|Changelog 1.4.52‐V7‐beta9]] (April 2024)
 * [[1.4.52-V7-beta8|Changelog 1.4.52‐V7‐beta8]] (March 2024)
