@@ -86,8 +86,8 @@ Warning, new version require to re-download mana symbols from main menu.
 ## Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
 * other: fixed app run scripts in client/server folders;
-* cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
 * other: added 22 commander decks to sample folder (#12498)
+* cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
 
 
@@ -136,6 +136,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * Orcish Lumberjack - improved and simplified mana dialogs (#12575);
 * Marneus Calgar - fixed that it missing draws in some use cases with multiple players (#12588);
 * Apex Observatory - improved combo support with double-faced cards;
+* Devourer of Destiny - fixed that it exiling too early (#12636);
 
 
 
