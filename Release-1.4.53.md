@@ -1,4 +1,4 @@
-# Release 1.4.53V1 (2024-08-14)
+# Release 1.4.53V1 (2024-08-16)
 ## Reworked GUI, HiDPI support, new downloader, 400+ new cards and other
 
 New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, Promise a gift, etc.
