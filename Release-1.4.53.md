@@ -1,9 +1,9 @@
 # Release 1.4.53V1 (2024-08-14)
-## Reworked GUI, HiDPI support, better images downloder, 400+ new cards and other
+## Reworked GUI, HiDPI support, new downloader, 400+ new cards and other
 
 New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, Promise a gift, etc.
 
-New version introduced many improves in GUI like new Preferences dialog, HiDPI monitors support, better sizeable settings, resizeable hand/stack zones and tons of other features.
+New version introduced many improves in GUI like new Preferences dialog, HiDPI monitors support, better sizeable settings, resizeable hand/stack zones and tons of other features. New images downloader works x10 faster now.
 
 **Warning**, new version require to re-download mana symbols from main menu.
 
