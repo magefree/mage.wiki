@@ -25,6 +25,7 @@ Warning, new version require to re-download mana symbols from main menu.
 * improved fonts, menus and dialogs for better HiDPI support (not finished yet);
 * improved runtime settings update (if you change themes, colors, sizes and other GUI settings then will see result immediately);
 * fixed memory leaks and improved performance for long running app;
+* fixed that that auto-target settings doesn't save;
 * ![357654918-5acde595-70d8-42af-8cc2-205017dc08f9](https://github.com/user-attachments/assets/b50354db-aa42-438c-8681-7542dd9a73f8)
 
 ## New sizeable hand/stack zones
@@ -32,6 +33,13 @@ Warning, new version require to re-download mana symbols from main menu.
 * selected size will be saved and used for all new or active games;
 * fixed wrong position of card panel and chats on new game;
 * ![357404692-79e1b20c-2f0c-4254-9859-6403138cd006](https://github.com/user-attachments/assets/be4b3259-54ce-4008-a5cf-18240557caed)
+
+## New switch panels menu
+* reworked switch panels from main menu;
+* added grouping (all games, watching and other panels from one table/tourney will be stored in one group);
+* added sorting (latest tables will be added to the end);
+* fixed random positions on each opening;
+* ![shot_240811_191942](https://github.com/user-attachments/assets/98221f85-79f0-472e-9c8c-31742a46eb61)
 
 ## New error dialog
 * reworked error dialog with additional information and options;
@@ -45,18 +53,19 @@ Warning, new version require to re-download mana symbols from main menu.
 * ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
 
 ## GUI dialogs improves and fixes
+* app: returned build-in "what's new" page with release notes and other useful information;
 * game: added storm counter card hint (available in all games by hints button in player panel, #12360);
 * game: improved choose replacement effect dialog - added card hints;
 * game: improved choose creature type dialog - important creature types added to the start of the list and marked as my/opponent (#8478):
 * ![shot_240816_184226](https://github.com/user-attachments/assets/2724506b-b3bc-4802-aef0-c750b96d0b7a)
 * game: improved pick card/trigger dialog - cards list sorted by name now (#11874);
-* game: improved spell choose dialog with mana symbols and card hints support:
+* game: improved spell choose dialog with mana symbols and card hints support (#12155):
 * ![shot_240816_185510](https://github.com/user-attachments/assets/5524cfcd-86cc-4a64-b6b4-427be5728db2)
 * lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
 * game: fixed wrong logs formatting on multiple targets;
 * game: fixed that pick choice dialog can freeze on search text deleting (#8671);
 * game: fixed slow opening and searching on big lists like card names in pick choice dialogs (#8671);
-
+* game: added zone info for played spells (#12632);
 
 ## Game fixes
 * game: updated oracle texts, bans list and Canadian Highlander points (#12557);
@@ -92,6 +101,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * Choose by multiple players - fixed that game ask players in random order instead APNAP in some use cases (#12532);
 * You gained or lost life - added card hints;
 * Sacrifice - improved combo support with control changing effects (example: Evoke's sacrifice after control changed, #12582);
+* Can't be activated effects - fixed that some restricted effects show abilities as playable (example: Sharkey, Tyrant of the Shire and Karakas, #10642);
+* Extort - fixed a bug where removing the source of the Extort trigger fizzles the trigger (#12609);
 
 ## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
@@ -121,6 +132,8 @@ Warning, new version require to re-download mana symbols from main menu.
 * Hero of Bretagard - fixed that it triggers when a creature is exiled by an opponent's Crib Swap (#12579);
 * Enduring Tenacity - fixed not working return ability (#12594);
 * Orcish Lumberjack - improved and simplified mana dialogs (#12575);
+* Marneus Calgar - fixed that it missing draws in some use cases with multiple players (#12588);
+* Apex Observatory - improved combo support with double-faced cards;
 
 
 
