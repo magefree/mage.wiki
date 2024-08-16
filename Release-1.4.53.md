@@ -1,7 +1,8 @@
 # Release 1.4.53V1 (2024-08-14)
 ## Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
 
-New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, etc.
+New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, Freerunning, Offspring, Promise a gift, etc.
+
 
 Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
 
@@ -40,28 +41,36 @@ Warning, new version require to re-download mana symbols from main menu.
 * Added new choose dialog with card hint and other additional information
 * ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
 
+## Another GUI fixes
+* lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
+* game: fixed wrong logs formatting on multiple targets;
+* game: added card hints in choose replacement effect dialog;
+* game: improved choose creature type dialog - important creature types added to the start of the list and marked as my/opponent (#8478);
+* ![shot_240816_184226](https://github.com/user-attachments/assets/2724506b-b3bc-4802-aef0-c750b96d0b7a)
+
 ## Game fixes
 * game: updated oracle texts, bans list and Canadian Highlander points (#12557);
 * game: fixed wrong commander colors with 2+ color identity (#12429, #7983, #9852)
 * game: added MH3 play booster (#12400);
 
-## Server fixes
+## Improved server stability and fixes
 * server: fixed game freeze on rollback usage for some use cases;
 * server: fixed game freeze on concede usage for some use cases (#11285, #11460);
-* server: fixed wrong cheating detection in some tourney sideboardings (#11877);
-* server: fixed game errors in big/late games for some use cases (#11285);
-* server: added logs and stats with a max users online;
 * server: fixed server app freeze on another instance already running, e.g. on app update;
+* server: fixed game errors in big/late games for some use cases (#11285);
+* server: fixed broken database in some use cases (example: AI and choose name dialog, #11285);
+* server: added logs and stats with a max users online;
+* server: fixed wrong cheating detection in some tourney sideboardings (#11877);
 
-# Other fixes
+## Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
 * other: fixed app run scripts in client/server folders;
 * cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
 * cards: added missing reprints in Secret Lairs;
-* decks: added 22 commander decks to sample folder (#12498)
+* other: added 22 commander decks to sample folder (#12498)
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
-* GUI, lobby: fixed that server's lobby do not remember divider position after app restart (tables, matches and chat sizes);
-* game: fixed wrong logs formatting on multiple targets;
+
+
 
 
 ## Abilities fixes
