@@ -1,29 +1,29 @@
 # Release 1.4.53V1 (2024-08-14)
-# Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
+## Reworked GUI, HiDPI support, better images downloder, tons of fixes and 400+ new cards
 
 New release contains ~400 newly implemented cards from ACR, BLB, BLC, M3C, WHO and other sets. It also includes new mechanics like Pawprint, xxx.
 Also, it introduces reworked game GUI and preferences with HiDPI monitors support and better sizeable settings.
 
 Warning, new version require to re-download mana symbols from main menu.
 
-# New choose alternative cost dialog
+## New choose alternative cost dialog
 * Improved support for multiple alternative costs, now user can choose from multiple options (example: Prying Prayers, #12420)
 * Added new choose dialog with card hint and other additional information
 * ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
 
 
-# Other fixes
+## Other fixes
 * server: fixed game freeze on rollback usage for some use cases;
 * server: fixed game freeze on concede usage for some use cases (#11285, #11460);
 * other: improved app stability in macOS for some configurations (#12261);
 * game: updated oracle texts and bans list in different formats;
 
-# Abilities fixes
+## Abilities fixes
 * Revolt - added card hints;
 
 
 
-# Cards fixes
+## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
 
 
