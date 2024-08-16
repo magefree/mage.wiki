@@ -9,6 +9,7 @@ Warning, new version require to re-download mana symbols from main menu.
 ## New images downloader
 * reworked images download from scryfall source;
 * now it works x10 faster without threads or API limits (thanks to direct images downloader);
+* added normal size option for scryfall (10 Gb, good quality, it's a default option now);
 * fixed wrong errors on searching broken images files (#12430);
 
 ## New preferences, GUI size options and HiDPI monitors support
@@ -46,6 +47,9 @@ Warning, new version require to re-download mana symbols from main menu.
 * server: fixed game freeze on rollback usage for some use cases;
 * server: fixed game freeze on concede usage for some use cases (#11285, #11460);
 * server: fixed wrong cheater detection in some tourney sideboardings (#11877);
+* server: fixed game errors in big/late games for some use cases (#11285);
+
+https://github.com/magefree/mage/issues/11285);
 
 # Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
