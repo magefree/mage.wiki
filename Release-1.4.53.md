@@ -45,6 +45,7 @@ Warning, new version require to re-download mana symbols from main menu.
 ## Server fixes
 * server: fixed game freeze on rollback usage for some use cases;
 * server: fixed game freeze on concede usage for some use cases (#11285, #11460);
+* server: fixed wrong cheater detection in some tourney sideboardings (#11877);
 
 # Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
@@ -54,6 +55,8 @@ Warning, new version require to re-download mana symbols from main menu.
 ## Abilities fixes
 * Revolt - added card hints;
 * Copy effects - fixed that copy effect not being discarded early enough (example: Shifting Woodland in graveyard, #12433);
+* Die triggers - fixed that sacrificed creatures don't trigger their own die trigger (#12195, #12385, #9688, #8481, #10610);
+* Becomes the target - improved combo support with multi-mode spells (example: Kira, Great Glass-Spinner, #12452, #11539, #12439, #12227);
 
 ## Cards fixes
 * Echoes of Eternity - fixed double triggers (#12419);
