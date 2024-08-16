@@ -6,6 +6,38 @@ Also, it introduces reworked game GUI and preferences with HiDPI monitors suppor
 
 Warning, new version require to re-download mana symbols from main menu.
 
+# New choose alternative cost dialog
+* Improved support for multiple alternative costs, now user can choose from multiple options (example: Prying Prayers, #12420)
+* Added new choose dialog with card hint and other additional information
+* ![shot_240816_161619](https://github.com/user-attachments/assets/0bc26b65-7a89-4fcf-9059-b2cf567610ac)
+
+
+# Other fixes
+* server: fixed game freeze on rollback usage for some use cases;
+* server: fixed game freeze on concede usage for some use cases (#11285, #11460);
+* other: improved app stability in macOS for some configurations (#12261);
+* game: updated oracle texts and bans list in different formats;
+
+# Abilities fixes
+* Revolt - added card hints;
+
+
+
+# Cards fixes
+* Echoes of Eternity - fixed double triggers (#12419);
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## New cards
 * Assassin's Creed - added 66 new cards;
 * Bloomburrow - added 226 new cards;
