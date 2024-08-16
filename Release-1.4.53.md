@@ -49,10 +49,9 @@ Warning, new version require to re-download mana symbols from main menu.
 * server: fixed wrong cheater detection in some tourney sideboardings (#11877);
 * server: fixed game errors in big/late games for some use cases (#11285);
 
-https://github.com/magefree/mage/issues/11285);
-
 # Other fixes
 * other: improved app stability in macOS for some configurations (#12261);
+* cards: introduced not finished cards from [CNS] and [CN2] without draft-matters effects (such effects aren't supported, but cards are required for popular cubes/drafts, example: Agent of Acquisitions, #12473);
 * AI: fixed game error on AI targeting activated ability on stack (example: Hope Tender, #12437);
 
 
@@ -69,8 +68,10 @@ https://github.com/magefree/mage/issues/11285);
 * Saheeli the Gifted - added card hint;
 * Unstable Amulet - improved combo support with split/mdf/adventure cards;
 * Faith's Fetters - fixed combo support with Leaden Myr (#12463);
-* Ezuri, Renegade Leader - fixed
+* Ezuri, Renegade Leader - fixed;
 * Arcane Bombardment - added spell order choose (#12454);
+* The War in Heaven - fixed that it doesn't return anything with its III effect (#12412);
+* Havengul Laboratory // Havengul Mystery - fixed that it doesn't trigger on transform (#12477);
 
 
 
