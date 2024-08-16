@@ -68,6 +68,9 @@ https://github.com/magefree/mage/issues/11285);
 * Aether Revolt - added card hint;
 * Saheeli the Gifted - added card hint;
 * Unstable Amulet - improved combo support with split/mdf/adventure cards;
+* Faith's Fetters - fixed combo support with Leaden Myr (#12463);
+* Ezuri, Renegade Leader - fixed
+* Arcane Bombardment - added spell order choose (#12454);
 
 
 
