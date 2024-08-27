@@ -19,8 +19,9 @@
 # Java
 * For client/server developing: Oracle's JAVA 8 JDK;
 * For launcher app developing: Oracle's JAVA 7 JDK;
+* Alternative developing JDK: any OpenJDK distr with java 11+ like [temurin/adoptium](https://adoptium.net/)
 
-_Newer versions of the JDK will not work_.
+_Newer versions of the JDK can be used for developing or private servers, but it’s incompatible with public servers running java 8_.
 
 ([Download Java 8 JDK here](https://www.oracle.com/java/technologies/downloads/#java8-windows))
 
