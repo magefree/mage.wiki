@@ -7,7 +7,11 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 **Warning** for server admins - if you use custom `config.xml` then it must be manually updated with Remixed -> Reshuffled replacement. See full release notes for detailed migration instructions.
 
-## Non-blocking GUI
+## New non-blocking GUI
+- added non-blocking UI to almost all app and game dialogs;
+- it allows to switch between UI dialogs and use any UI elements at any moment;
+- it allows to use chat, card popup, battlefield, concede and other features while choosing (#12670);
+- it allows to download images while playing (experimental feature, #4160);
 
 ## New GUI theme
 * added new dark theme Carbon Fiber (#12733);
@@ -16,10 +20,17 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 
 ## Other fixes
+* app: fixed freezes on macOS systems in some use cases (related to #12431, #11292, #9300, #4920);
 * game: update bans list from August 26th 2024 (#12739);
 * game: renamed Chaos Remixed Draft to Chaos Reshuffled Draft (#12755);
-* images: added Mystery Booster 2;
+* download: fixed broken images download from scryfall (#12817); 
+* download: improved cancel stability and fixes that it can't stop preparing/downloading process in some use cases;
+* download: added Mystery Booster 2;
 * connection: added wrong connection message for wrong java versions;
+* connection: auto-connect visible in main menu on startup instead app freeze;
+* connection: added <ESC> button to close connection dialog;
+* GUI, game: fixed wrong number of targets in stack ability for some use cases (example: cumulative upkeep, #12824);
+
 
 ## Ability fixes
 * Attach to permanent - fixed that aura with non-legal target was able to move to battlefield and back to graveyard (303.4g, #12098);
@@ -50,6 +61,8 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Empty the Laboratory - fixed wrong processing of death triggers (#12770);
 * The Fourteenth Doctor - fixed game error on usage (#12689);
 * Dazzling Denial - fixed miss target to counter;
+* Phyrexian Negator - reworked implementation;
+* Maskwood Nexus - improved combo support with modal double-faced cards (#12554, #10607);
 
 ## Server config migration
 Due Remixed -> Reshuffled renaming new config must contain follow lines (search old config by `Remixed`):
