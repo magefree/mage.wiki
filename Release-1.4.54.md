@@ -150,3 +150,7 @@ Due Remixed -> Reshuffled renaming new config must contain follow lines (search 
 * Warhammer 40,000
   * Seeker of Slaanesh
   * The Ruinous Powers
+
+Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/)
+or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
+If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
