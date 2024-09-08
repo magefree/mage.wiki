@@ -5,11 +5,7 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 ???? It also includes new mechanics like xxx, xxx, etc.???
 
-**Warning** for server admins - if you use custom `config.xml` then it must be updated:
-* `Booster Draft Elimination (Remixed)` -> `Booster Draft Elimination (Reshuffled)`
-* `Booster Draft Swiss (Remixed)` -> `Booster Draft Swiss (Reshuffled)`
-* `mage.tournament.RemixedBoosterDraftEliminationTournamentType` -> `mage.tournament.ReshuffledBoosterDraftEliminationTournamentType`
-* `mage.tournament.RemixedBoosterDraftSwissTournament` -> `mage.tournament.ReshuffledBoosterDraftSwissTournamentType`
+**Warning** for server admins - if you use custom `config.xml` then it must be manually updated with Remixed -> Reshuffled replacement. See full release notes for detailed migration instructions.
 
 ## Non-blocking GUI
 
@@ -54,8 +50,15 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Empty the Laboratory - fixed wrong processing of death triggers (#12770);
 * The Fourteenth Doctor - fixed game error on usage (#12689);
 
-## New cards
+## Server config migration
+Due Remixed -> Reshuffled renaming new config must contain follow lines (search old config by `Remixed`):
+```
+<tournamentType name="Booster Draft Elimination (Reshuffled)" jar="mage-tournament-boosterdraft-1.4.54.jar" className="mage.tournament.ReshuffledBoosterDraftEliminationTournament" typeName="mage.tournament.ReshuffledBoosterDraftEliminationTournamentType"/>
+...
+<tournamentType name="Booster Draft Swiss (Reshuffled)" jar="mage-tournament-boosterdraft-1.4.54.jar" className="mage.tournament.ReshuffledBoosterDraftSwissTournament" typeName="mage.tournament.ReshuffledBoosterDraftSwissTournamentType"/>
+```
 
+## New cards
 * Duskmourn: House of Horror - added 97 new cards;
 * Alchemy: Kamigawa
   * Boseiju Pathlighter
