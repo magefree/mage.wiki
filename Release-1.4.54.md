@@ -49,6 +49,7 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Everquill Phoenix - fixed missing target in the token;
 * Empty the Laboratory - fixed wrong processing of death triggers (#12770);
 * The Fourteenth Doctor - fixed game error on usage (#12689);
+* Dazzling Denial - fixed miss target to counter;
 
 ## Server config migration
 Due Remixed -> Reshuffled renaming new config must contain follow lines (search old config by `Remixed`):
