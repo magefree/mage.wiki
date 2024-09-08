@@ -9,11 +9,23 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 
 ## Other fixes
+* images: added Mystery Booster 2;
 
 ## Ability fixes
 
 ## Card fixes
-
+* Dracoplasm - fixed wrong sacrifice;
+* Wicked Slumber - fixed game error on usage, improved choice dialog (#12665);
+* Scythe of the Wretched - fixed not working trigger (#12657);
+* Keen-Eyed Curator - fixed game error on usage in deck (also fixed Gustha's Scepter, Eater of Virtue, Death-Mask Duplicant);
+* Thornvault Forager - fixed wrong mana amount;
+* Stargaze - fixed wrong effect on small library;
+* Corrosive Ooze - fixed that it does not destroy Equipment (#11766);
+* Warren Warleader  - fixed miss boost effect;
+* Alchemist's Talent - fixed wrong usage of class 3 effects;
+* Coram, The Undertaker- fixed that it doesn't allow to play lands and instances (#12691);
+* Verdant Succession - improved combo support with multiple triggers (#12695);
+* Unbound Flourishing - improved combo support with copy and other effects, X doubling now a triggered ability (#12597);
 
 
 
