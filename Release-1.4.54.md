@@ -1,7 +1,7 @@
 # Release 1.4.54V1 (2024-09-08)
-## Improved GUI, ~170 new cards and other
+## Non-blocking GUI, ~170 new cards and other
 
-New release contains ~170 newly implemented cards from DSK, YNEO, ACR, BLB, BLC and other new and old sets. It also include stability fixes for macOS systems, new non-blocking GUI, scryfall images fix and other improves.
+New release contains ~170 newly implemented cards from DSK, YNEO, ACR, BLB, BLC and other new and old sets. It also include stability fixes for macOS systems, new non-blocking GUI, new dark theme, scryfall images fix and other improves.
 
 **Warning** for server admins - if you are using custom `config.xml` then it must be manually updated with Remixed -> Reshuffled replacement. See full release notes for detailed migration instruction.
 
