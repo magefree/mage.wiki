@@ -1,11 +1,9 @@
 # Release 1.4.54V1 (2024-09-08)
-## Improved GUI, ~160 new cards and other
+## Improved GUI, ~170 new cards and other
 
-New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC and other new and old sets. It also include stability fixes for macOS systems, new non-blocking GUI, scryfall images fix and other improves.
+New release contains ~170 newly implemented cards from DSK, YNEO, ACR, BLB, BLC and other new and old sets. It also include stability fixes for macOS systems, new non-blocking GUI, scryfall images fix and other improves.
 
-???? It also includes new mechanics like xxx, xxx, etc.???
-
-**Warning** for server admins - if you use custom `config.xml` then it must be manually updated with Remixed -> Reshuffled replacement. See full release notes for detailed migration instructions.
+**Warning** for server admins - if you are using custom `config.xml` then it must be manually updated with Remixed -> Reshuffled replacement. See full release notes for detailed migration instruction.
 
 ## New non-blocking GUI
 - added non-blocking UI to almost all app and game dialogs;
@@ -14,10 +12,8 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 - it allows to download images while playing (experimental feature, #4160);
 
 ## New GUI theme
-* added new dark theme Carbon Fiber (#12733);
+* added new dark theme named Carbon Fiber (see Preferences -> GUI theme, #12733);
 * ![shot_240908_194948](https://github.com/user-attachments/assets/451c0ff2-1453-494e-ba49-85ffb0f44128)
-
-
 
 ## Other fixes
 * app: fixed freezes on macOS systems in some use cases (related to #12431, #11292, #9300, #4920);
@@ -31,38 +27,37 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * connection: added <ESC> button to close connection dialog;
 * GUI, game: fixed wrong number of targets in stack ability for some use cases (example: cumulative upkeep, #12824);
 
-
 ## Ability fixes
 * Attach to permanent - fixed that aura with non-legal target was able to move to battlefield and back to graveyard (303.4g, #12098);
 * Attach to permanent - improved combo support with prevention and other effects (example: Unfinished Business and Shroud ability, #12098);
 * Create token effects - improved combo support with copy effects and multiple tokens (#12704);
 
 ## Card fixes
-* Dracoplasm - fixed wrong sacrifice;
-* Wicked Slumber - fixed game error on usage, improved choice dialog (#12665);
-* Scythe of the Wretched - fixed not working trigger (#12657);
-* Keen-Eyed Curator - fixed game error on usage in deck (also fixed Gustha's Scepter, Eater of Virtue, Death-Mask Duplicant);
-* Thornvault Forager - fixed wrong mana amount;
-* Stargaze - fixed wrong effect on small library;
-* Corrosive Ooze - fixed that it does not destroy Equipment (#11766);
-* Warren Warleader  - fixed miss boost effect;
 * Alchemist's Talent - fixed wrong usage of class 3 effects;
 * Coram, The Undertaker- fixed that it doesn't allow to play lands and instances (#12691);
-* Verdant Succession - improved combo support with multiple triggers (#12695);
-* Unbound Flourishing - improved combo support with copy and other effects, X doubling now a triggered ability (#12597);
+* Corrosive Ooze - fixed that it does not destroy Equipment (#11766);
+* Dazzling Denial - fixed miss target to counter;
+* Dewdrop Cure - fixed that it return to hand instead battlefield;
+* Dracoplasm - fixed wrong sacrifice;
+* Empty the Laboratory - fixed wrong processing of death triggers (#12770);
+* Everquill Phoenix - fixed missing target in the token;
+* Keen-Eyed Curator - fixed game error on usage in deck (also fixed Gustha's Scepter, Eater of Virtue, Death-Mask Duplicant);
+* Maskwood Nexus - improved combo support with modal double-faced cards (#12554, #10607);
+* Nearby Planet - fixed that it doesn't appear to be able to tap for mana (#12743);
+* Phyrexian Negator - reworked implementation;
+* Scythe of the Wretched - fixed not working trigger (#12657);
 * Sergeant at Arms - fixed that it triggers all the time instead on kicker only (#12705);
+* Sontaran General - fixed that it goaded first opponent instead all (#12666);
+* Stargaze - fixed wrong effect on small library;
+* Teferi's Ageless Insight - improved combo support with "for each card drawn this way" effects (#12616);
 * Tempt with Bunnies - fixed wrong tokens count, improved combo support in multiplayer (#12708, #12702);
 * Tempt with Vengeance - fixed wrong tokens count, improved combo support in multiplayer  (#12708);
-* Teferi's Ageless Insight - improved combo support with "for each card drawn this way" effects (#12616);
-* Dewdrop Cure - fixed that it return to hand instead battlefield;
-* Sontaran General - fixed that it goaded first opponent instead all (#12666);
-* Nearby Planet - fixed that it doesn't appear to be able to tap for mana (#12743);
-* Everquill Phoenix - fixed missing target in the token;
-* Empty the Laboratory - fixed wrong processing of death triggers (#12770);
 * The Fourteenth Doctor - fixed game error on usage (#12689);
-* Dazzling Denial - fixed miss target to counter;
-* Phyrexian Negator - reworked implementation;
-* Maskwood Nexus - improved combo support with modal double-faced cards (#12554, #10607);
+* Thornvault Forager - fixed wrong mana amount;
+* Unbound Flourishing - improved combo support with copy and other effects, X doubling now a triggered ability (#12597);
+* Verdant Succession - improved combo support with multiple triggers (#12695);
+* Warren Warleader  - fixed miss boost effect;
+* Wicked Slumber - fixed game error on usage, improved choice dialog (#12665);
 
 ## Server config migration
 Due Remixed -> Reshuffled renaming new config must contain follow lines (search old config by `Remixed`):
@@ -73,7 +68,9 @@ Due Remixed -> Reshuffled renaming new config must contain follow lines (search 
 ```
 
 ## New cards
-* Duskmourn: House of Horror - added 97 new cards;
+* Duskmourn: House of Horror - added 104 new cards;
+* Duskmourn: House of Horror Commander:
+  * They Came from the Pipes
 * Alchemy: Kamigawa
   * Boseiju Pathlighter
   * Dragonfly Pilot
@@ -82,9 +79,11 @@ Due Remixed -> Reshuffled renaming new config must contain follow lines (search 
   * Kami of Bamboo Groves
   * Swarm Saboteur
 * Assassin's Creed
+  * Adewale, Breaker of Chains
   * Assassin Initiate
   * Bleeding Effect
   * Caduceus, Staff of Hermes
+  * Edward Kenway
   * Eivor, Wolf-Kissed
   * Mjolnir, Storm Hammer
   * The Capitoline Triad
