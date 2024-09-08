@@ -26,10 +26,9 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Coram, The Undertaker- fixed that it doesn't allow to play lands and instances (#12691);
 * Verdant Succession - improved combo support with multiple triggers (#12695);
 * Unbound Flourishing - improved combo support with copy and other effects, X doubling now a triggered ability (#12597);
-
-
-
-
+* Sergeant at Arms - fixed that it triggers all the time instead on kicker only (#12705);
+* Tempt with Bunnies - fixed wrong tokens count, improved combo support in multiplayer (#12708, #12702);
+* Tempt with Vengeance - fixed wrong tokens count, improved combo support in multiplayer  (#12708);
 
 
 ## New cards
