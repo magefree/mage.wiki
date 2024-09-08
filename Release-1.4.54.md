@@ -5,6 +5,12 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 ???? It also includes new mechanics like xxx, xxx, etc.???
 
+**Warning** for server admins - if you use custom `config.xml` then it must be updated:
+* `Booster Draft Elimination (Remixed)` -> `Booster Draft Elimination (Reshuffled)`
+* `Booster Draft Swiss (Remixed)` -> `Booster Draft Swiss (Reshuffled)`
+* `mage.tournament.RemixedBoosterDraftEliminationTournamentType` -> `mage.tournament.ReshuffledBoosterDraftEliminationTournamentType`
+* `mage.tournament.RemixedBoosterDraftSwissTournament` -> `mage.tournament.ReshuffledBoosterDraftSwissTournamentType`
+
 ## Non-blocking GUI
 
 ## New GUI theme
@@ -14,7 +20,10 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 
 ## Other fixes
+* game: update bans list from August 26th 2024 (#12739);
+* game: renamed Chaos Remixed Draft to Chaos Reshuffled Draft (#12755);
 * images: added Mystery Booster 2;
+* connection: added wrong connection message for wrong java versions;
 
 ## Ability fixes
 * Attach to permanent - fixed that aura with non-legal target was able to move to battlefield and back to graveyard (303.4g, #12098);
@@ -38,7 +47,12 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Tempt with Bunnies - fixed wrong tokens count, improved combo support in multiplayer (#12708, #12702);
 * Tempt with Vengeance - fixed wrong tokens count, improved combo support in multiplayer  (#12708);
 * Teferi's Ageless Insight - improved combo support with "for each card drawn this way" effects (#12616);
-
+* Dewdrop Cure - fixed that it return to hand instead battlefield;
+* Sontaran General - fixed that it goaded first opponent instead all (#12666);
+* Nearby Planet - fixed that it doesn't appear to be able to tap for mana (#12743);
+* Everquill Phoenix - fixed missing target in the token;
+* Empty the Laboratory - fixed wrong processing of death triggers (#12770);
+* The Fourteenth Doctor - fixed game error on usage (#12689);
 
 ## New cards
 
