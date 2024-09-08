@@ -12,6 +12,8 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * images: added Mystery Booster 2;
 
 ## Ability fixes
+* Attach to permanent - fixed that aura with non-legal target was able to move to battlefield and back to graveyard (303.4g, #12098);
+* Attach to permanent - improved combo support with prevention and other effects (example: Unfinished Business and Shroud ability, #12098);
 
 ## Card fixes
 * Dracoplasm - fixed wrong sacrifice;
@@ -29,6 +31,7 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 * Sergeant at Arms - fixed that it triggers all the time instead on kicker only (#12705);
 * Tempt with Bunnies - fixed wrong tokens count, improved combo support in multiplayer (#12708, #12702);
 * Tempt with Vengeance - fixed wrong tokens count, improved combo support in multiplayer  (#12708);
+* Teferi's Ageless Insight - improved combo support with "for each card drawn this way" effects (#12616);
 
 
 ## New cards
