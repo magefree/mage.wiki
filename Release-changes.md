@@ -1,4 +1,5 @@
 # 2024
+* [[Release 1.4.54|Release 1.4.54]] (September 2024)
 * [[Release 1.4.53|Release 1.4.53]] (July - August 2024)
 
 # 2024: beta releases
