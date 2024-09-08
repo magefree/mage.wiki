@@ -7,6 +7,11 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 
 ## Non-blocking GUI
 
+## New GUI theme
+* added new dark theme Carbon Fiber (#12733);
+* ![shot_240908_194948](https://github.com/user-attachments/assets/451c0ff2-1453-494e-ba49-85ffb0f44128)
+
+
 
 ## Other fixes
 * images: added Mystery Booster 2;
@@ -14,6 +19,7 @@ New release contains ~160 newly implemented cards from DSK, YNEO, ACR, BLB, BLC 
 ## Ability fixes
 * Attach to permanent - fixed that aura with non-legal target was able to move to battlefield and back to graveyard (303.4g, #12098);
 * Attach to permanent - improved combo support with prevention and other effects (example: Unfinished Business and Shroud ability, #12098);
+* Create token effects - improved combo support with copy effects and multiple tokens (#12704);
 
 ## Card fixes
 * Dracoplasm - fixed wrong sacrifice;
