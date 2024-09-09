@@ -3,14 +3,14 @@
 ## Hotfix for cards and server stability
 New release contains hotfixes for some newly added cards. Also it includes 3 new cards from BLB and CLB.
 
-# Other fixes
+## Other fixes
 * server: improved `/fix` chat command to correctly support idle response timeout;
 
-# Ability fixes
+## Ability fixes
 * Manifest dread - fixed game freeze on card selection;
 * Target cards with total mana value - fixed target selection and wrong fizzling (example: Call of the Death-Dweller, #12806, #12808);
 
-# Card fixes
+## Card fixes
 * Adewale, Breaker of Chains - fixed that it was optional;
 * Baseball Bat - fixed that it trigger on any attack instead equipped only;
 * Caduceus, Staff of Hermes - fixed miss ability;
@@ -19,7 +19,7 @@ New release contains hotfixes for some newly added cards. Also it includes 3 new
 * Lunar Convocation - fixed game error on usage;
 * The Raven's Warning - fixed wrong trigger;
 
-# New cards
+## New cards
 * Bloomburrow:
   * Coiling Rebirth
   * Parting Gust
