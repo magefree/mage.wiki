@@ -1,16 +1,25 @@
 # Release 1.4.54V2 (2024-09-09)
-## Hotfixes for cards and stability
+
+## Hotfix for cards and server stability
+New release contains hotfixes for some newly added cards. Also it includes 3 new cards from BLB and CLB.
 
 # Other fixes
 * server: improved `/fix` chat command to correctly support idle response timeout;
 
 # Ability fixes
+* Manifest dread - fixed game freeze on card selection;
 * Target cards with total mana value - fixed target selection and wrong fizzling (example: Call of the Death-Dweller, #12806, #12808);
 
 # Card fixes
+* Adewale, Breaker of Chains - fixed that it was optional;
+* Baseball Bat - fixed that it trigger on any attack instead equipped only;
+* Caduceus, Staff of Hermes - fixed miss ability;
+* Eivor, Wolf-Kissed - fixed that it trigger on any damage instead player only;
+* Gev, Scaled Scorch - fixed wrong boost effect;
+* Lunar Convocation - fixed game error on usage;
+* The Raven's Warning - fixed wrong trigger;
 
 # New cards
-
 * Bloomburrow:
   * Coiling Rebirth
   * Parting Gust
@@ -21,7 +30,9 @@ Full change history available on GitHub as [commits history](https://github.com/
 or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
 If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
 
+
 # Release 1.4.54V1 (2024-09-08)
+
 ## Non-blocking GUI, ~170 new cards and other
 
 New release contains ~170 newly implemented cards from DSK, YNEO, ACR, BLB, BLC and other new and old sets. It also include stability fixes for macOS systems, new non-blocking GUI, new dark theme, scryfall images fix and other improves.
