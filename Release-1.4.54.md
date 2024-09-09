@@ -1,3 +1,26 @@
+# Release 1.4.54V2 (2024-09-09)
+## Hotfixes for cards and stability
+
+# Other fixes
+* server: improved `/fix` chat command to correctly support idle response timeout;
+
+# Ability fixes
+* Target cards with total mana value - fixed target selection and wrong fizzling (example: Call of the Death-Dweller, #12806, #12808);
+
+# Card fixes
+
+# New cards
+
+* Bloomburrow:
+  * Coiling Rebirth
+  * Parting Gust
+* Commander Legends: Battle for Baldur's Gate:
+  * Tlincalli Hunter
+
+Full change history available on GitHub as [commits history](https://github.com/magefree/mage/commits/)
+or as [wiki page](https://github.com/magefree/mage/wiki/Release-changes)
+If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
+
 # Release 1.4.54V1 (2024-09-08)
 ## Non-blocking GUI, ~170 new cards and other
 
