@@ -39,6 +39,18 @@ Look here for the latest [release changes](https://github.com/magefree/mage/wiki
 ## Server configuration
 The server application can be run on your local computer, local or public network, cloud hosting and another environments. Look here for more details about [server configuration](https://github.com/magefree/mage/wiki/Server-configuration). You can find different examples below.
 
+#### Recommended java versions
+
+It's recommended to use java 8 for server and client for maximum compatibility (works from the box), but it workable on any java versions too.
+
+Java compatibility table (see [here](https://github.com/magefree/mage/issues/12768) for params setup):
+* Server on java 8 - ✅ work by default
+  * Clients on java 8 - ✅ work by default
+  * Clients on java 21 - ⚠️ require `add-opens` and `uiScale`
+* Server on java 21 - ⚠️ require `add-opens`
+  * Clients on java 8 - ✅ work by default, but server must run with `add-opens`  
+  * Clients on java 21 - ⚠️ require `add-opens` and `uiScale`
+
 #### Running local server
 * If you want to play with AI opponent on your own computer then no needs in any settings -- just run it from the launcher and connect to `localhost` or `127.0.0.1`;
 * Look [here](https://github.com/magefree/mage/issues/5597#issuecomment-465647095) for instructions to setup local server and play it with friends (computers with router/NAT);
