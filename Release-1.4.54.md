@@ -16,7 +16,8 @@ connection: added error message for failed connection on wrongly configured serv
 * Cynical Loner - fixed that survivor ability isn't optional;
 * Roshan, Hidden Magister - fixed that it affect itself;
 * Untimely Malfunction - fixed that it works with spells, but not with abilities;
-
+* Party Thrasher - fixed that it allow to cast both cards instead one (#12836);
+* Cursed Recording - fixed that trigger is optional;
 
 
 
