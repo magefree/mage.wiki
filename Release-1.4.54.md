@@ -1,3 +1,46 @@
+# Release 1.4.54V3 (2024-09-25)
+
+## Duskmourn cards and fixes
+New release contains ~116 new cards, most from Duskmourn: House of Horror. Also it includes new cards from BLB, CLB, ACR, WHO, TMP and other sets. And of cause it has some fixes for abilities and cards.
+
+## Other fixes
+
+## Ability fixes
+
+## Card fixes
+
+
+# New cards
+* Duskmourn: House of Horror - added 97 new cards;
+* Duskmourn: House of Horror Commander:
+  * Convert to Slime
+  * Deluge of Doom
+  * Demolisher Spawn
+  * Gleeful Arsonist
+  * Metamorphosis Fanatic
+  * Persistent Constrictor
+* Alchemy: Innistrad:
+  * Forsaken Crossroads
+  * Hollowhenge Wrangler
+* Assassin's Creed:
+  * Adrestia
+  * Aveline de Grandpre
+  * Roshan, Hidden Magister
+  * Staff of Eden, Vault's Key
+* Bloomburrow:
+  * Portent of Calamity
+  * Season of Weaving
+  * Season of the Bold
+* Doctor Who:
+  * Nardole, Resourceful Cyborg
+* Tempest - added 1 new cards:
+  * Phyrexian Splicer
+* Unfinity - added 1 new cards:
+  * Strength-Testing Hammer
+* Mystery Booster 2:
+  * Wowzer, the Aspirational
+
+
 # Release 1.4.54V2 (2024-09-09)
 
 ## Hotfix for cards and server stability
