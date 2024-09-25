@@ -9,6 +9,8 @@ connection: added error message for failed connection on wrongly configured serv
 
 ## Ability fixes
 * Lose abilities - fixed that some effects was longer than end of turn (Barbed Foliage, Rebel Salvo, Fear of Falling, Smite the Deathless);
+* Pain lands - improved UX with less choose dialogs (example: Cavern of Souls, Eldrazi Temple, #12661, #12871);
+* Target spell abilities - fixed that it was playable in some non-playable use cases (example: Goblin Artisans);
 
 ## Card fixes
 * Bamboozle - fixed that it put cards in random order instead player defined;
@@ -18,8 +20,12 @@ connection: added error message for failed connection on wrongly configured serv
 * Untimely Malfunction - fixed that it works with spells, but not with abilities;
 * Party Thrasher - fixed that it allow to cast both cards instead one (#12836);
 * Cursed Recording - fixed that trigger is optional;
-
-
+* Impostor Mech - fixed that ability isn't optional (#12840);
+* Leonardo Da Vinci - fixed game error on usage (#12774);
+* Devouring Hellion - improved combo support with dies triggers (#12867);
+* Indomitable Creativity - fixed that it causes Marionette Master to trigger off the artefacts that have already been destroyed (#4207);
+* Apex Observatory - fixed that it works on first turn only (#12620);
+* Boxing Ring - fixed that it allow to select own permanents;
 
 # New cards
 * Duskmourn: House of Horror - added 97 new cards;
