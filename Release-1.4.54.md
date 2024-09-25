@@ -6,8 +6,16 @@ New release contains ~116 new cards, most from Duskmourn: House of Horror. Also 
 ## Other fixes
 
 ## Ability fixes
+* Lose abilities - fixed that some effects was longer than end of turn (Barbed Foliage, Rebel Salvo, Fear of Falling, Smite the Deathless);
 
 ## Card fixes
+* Bamboozle - fixed that it put cards in random order instead player defined;
+* Balustrade Wurm - fixed miss protection ability;
+* Cynical Loner - fixed that survivor ability isn't optional;
+* Roshan, Hidden Magister - fixed that it affect itself;
+* Untimely Malfunction - fixed that it works with spells, but not with abilities;
+
+
 
 
 # New cards
