@@ -1,9 +1,11 @@
 # Release 1.4.54V3 (2024-09-25)
 
 ## Duskmourn cards and fixes
-New release contains ~116 new cards, most from Duskmourn: House of Horror. Also it includes new cards from BLB, CLB, ACR, WHO, TMP and other sets. And of cause it has some fixes for abilities and cards.
+New release contains ~116 new cards, most from Duskmourn: House of Horror with new mechanics like Impending. Also it includes new cards from BLB, CLB, ACR, WHO, TMP and other sets. And of cause it has some fixes for abilities and cards.
 
 ## Other fixes
+app: improved compatibility to run client and server under any java versions like java 21 (#12768);
+connection: added error message for failed connection on wrongly configured server (#12768, #6197);
 
 ## Ability fixes
 * Lose abilities - fixed that some effects was longer than end of turn (Barbed Foliage, Rebel Salvo, Fear of Falling, Smite the Deathless);
