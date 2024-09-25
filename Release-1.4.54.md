@@ -1,7 +1,7 @@
 # Release 1.4.54V3 (2024-09-25)
 
 ## Duskmourn cards and fixes
-New release contains ~116 new cards, most from Duskmourn: House of Horror with new mechanics like Impending. Also it includes new cards from BLB, CLB, ACR, WHO, TMP and other sets. And of cause it has some fixes for abilities and cards.
+New release contains ~116 new cards, most from Duskmourn: House of Horror with new mechanics like Impending. Also it includes new cards from BLB, CLB, ACR, WHO, TMP and other sets. Improved support of Dungeon and Ring abilities. And of cause it has many fixes for abilities and cards.
 
 ## Dungeon and Ring improves
 * GUI: added dungeon name hint to room's game log and choices (#12274);
