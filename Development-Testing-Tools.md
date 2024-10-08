@@ -5,7 +5,8 @@ There are two methods to test app:
  * automatic tests from IDE (unit tests);
 
 Also you can use additional launcher/java commands:
-* client: `-Dxmage.badconnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs);
+* client: `-Dxmage.badConnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs);
+* client: `-Dxmage.noPings` - disable client side pings (xmage and jboss's), so no disconnects on IDE's debugger usage;
 * tests: `-Djava.awt.headless=true` - run tests in headless mode without GUI access (travis CI’s run tests in that mode);
 * images: `-Dxmage.scryfallEnableBulkData=false` - run app without scryfall’s bulk data usage (example: testing api links generation on images download);
 
