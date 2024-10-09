@@ -6,7 +6,6 @@ There are two methods to test app:
 
 Also you can use additional launcher/java commands:
 * client: `-Dxmage.badConnection` - simulate bad/slow network connection with a server (useful to test game's GUI bugs);
-* client: `-Dxmage.noPings` - disable client side pings (xmage and jboss's), so no disconnects on IDE's debugger usage;
 * tests: `-Djava.awt.headless=true` - run tests in headless mode without GUI access (travis CI’s run tests in that mode);
 * images: `-Dxmage.scryfallEnableBulkData=false` - run app without scryfall’s bulk data usage (example: testing api links generation on images download);
 
@@ -20,6 +19,7 @@ Test mode features:
     3. "Quick start MCTS": 2 player duel with the MCTS AI.
 * add cheat commands button under avatar to setup battlefield and run any cheat commands;
 * disable deck validation;
+* no connection validation by pings (no disconnects on IDE's debugger usage);
 * simplify registration and login (no password check, e.g. login under any user);
 * add debug main menu for GUI and rendering testing.
 
