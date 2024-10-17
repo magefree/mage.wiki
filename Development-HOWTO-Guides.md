@@ -32,7 +32,7 @@ Content:
     * Check out `card name`, `card number`, `card rarity` and `card class name`;
     * If your card has different images then add new line for each image but with different card numbers like "123a", "123b", "123c";
 8. All done, now time to test:
-    * Restart test server and client from your source in `test mode`. (See [Testing Strategy](https://github.com/magefree/mage/wiki/Developer-Notes#testing-strategies));
+    * Restart test server and client from your source in `test mode`. (See [Server test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools#testing-strategies));
     * If XMage can't find your card name (see errors log or check it in deck editor)
       * You can try to delete all `cards*.db` files in developer folder -- it forces XMage to recreate a new database.
       * Alternatively try checking the box "Force update of card database" in the client application on its startup screen;
