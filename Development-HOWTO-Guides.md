@@ -39,7 +39,7 @@ Content:
     * Make sure your card works fine and has the same text as it has on paper (hint: if card's have wrong or missing text then the ability settings was incorrect -- try to fix it first);
     * Warning: xmage doesn't update card text after changes, so you need to clean up `\Mage.Client\db\` folder to generate cards database or run single unit test `test_showCardInfo` to check rules text in real time by command:
       * `mvn install test -DfailIfNoTests=false -Dtest=VerifyCardDataTest#test_showCardInfo`
-    * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Developer-Testing-Tools));
+    * Run all xmage tests, they all must be green (see [xmage testing tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools));
     * Try to download card image (use xmage download images window for card's set);
 8. Commit changes (card & set file) and open a pull request on github
     * Using git is mentioned in [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow#project-preparation-and-pull-request-creation)
