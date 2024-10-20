@@ -348,6 +348,7 @@ Don't forget to create a file named `author.txt` in the "/mage/Utils/" directory
 
 ## H2 Database
 XMage uses an H2 database in the client, server, and test project; it includes card and extension/set data to provide a faster access to the needed card data.
+XMage generates and read all db files by code, but there are many third party tools to view or edit H2 files. As example: http://www.h2database.com/html/quickstart.html
 If don't you see a newly implemented card after building the needed projects, it's probably because the card is not added to the client H2 db. The deck editor works with the H2 client db to show the included cards.
 After adding new cards in the IDE, you have to check the `Force Database Update` check box in the client's connect dialog window to get the client db updated. Alternatively, you can delete all files in the db folder of the client before connecting – also leading to a db copy of the server db.
 As the XMage server program is started, all missing card entries for the card db are generated from the card classes. Nothing happens for already existing card records.
