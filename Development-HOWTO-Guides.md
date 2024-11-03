@@ -49,7 +49,7 @@ TODO
 
 # Add tokens support in new set
 ## How XMage token work
-All tokens are stored in a list at `card-pictures-tok.txt`. This is the "database" for tokens, and it is manually edited. Each token must be linked to real a token class, which is used in that set's card (So that the same token can have different images depending on the set):  
+All tokens are stored in a list at `tokens-database.txt`. This is the "database" for tokens, and it is manually edited. Each token must be linked to real a token class, which is used in that set's card (So that the same token can have different images depending on the set):  
 ![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
 
 ## How to add new tokens and downloads:
@@ -59,7 +59,7 @@ All tokens are stored in a list at `card-pictures-tok.txt`. This is the "databas
 ![shot_200430_140544](https://user-images.githubusercontent.com/8344157/80698546-b3fef680-8aeb-11ea-827c-6902b4d24d40.png)
   * Search that cards source code in xmage and look at token creating code. It can use different token classes.  
 ![shot_200430_140436](https://user-images.githubusercontent.com/8344157/80698457-8fa31a00-8aeb-11ea-947f-524306ca801a.png)
-  * Add each token usage in `card-pictures-tok.txt`. Tokens with same name but different images and classes must have different indexes (1,2,3) and classes:  
+  * Add each token usage in `tokens-database.txt`. Tokens with same name but different images and classes must have different indexes (1,2,3) and classes:  
 ![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
   * Open `ScryfallImageSupportTokens.java` and add direct link to download image for same token's index;
 ![shot_200430_140206](https://user-images.githubusercontent.com/8344157/80698208-30450a00-8aeb-11ea-8bc7-6e76f5888f0d.png)
