@@ -84,13 +84,15 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
   * Havoc Eater
   * Hot Pursuit
   * Ransom Note
+* Mystery Booster 2:
+  * Stone Drake
 * Wilds of Eldraine Commander:
   * Tegwyll's Scouring
-* Other sets:
+* Secret Lair Drop:
   * Black Panther, Wakandan King
   * Captain America, First Avenger
   * Iron Man, Titan of Innovation
-  * More of That Strange Oil
-  * Stone Drake
   * Storm, Force of Nature
   * Wolverine, Best There Is
+* Unknown Event:
+  * More of That Strange Oil
