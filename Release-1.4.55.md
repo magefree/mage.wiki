@@ -42,6 +42,8 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * Master of the Wild Hunt - reworked to use single damage dialog instead multiple calls, added card hints (#9827);
 * Keen-Eyed Curator - fixed not working boost effect (#13022);
 * Erestor of the Council - fixed that it wasn't drawing a card;
+* Verrak, Warped Sengir - improved combo support with phyrexian style effects like K'rrik, Son of Yawgmoth (#10119);
+
 
 
 
