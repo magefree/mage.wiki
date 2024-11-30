@@ -1,7 +1,7 @@
 # Release 1.4.55V1 (2024-11-30)
 
-## Foundations and 200+ new cards
-New release contains ~216 new cards, most from Foundations, but also includes new cards from DFT, DSK, DSC, MKC and other. New real life booster generations for old sets and improved target auto-choice by GUI. And of course it has many fixes for abilities and cards.
+## Foundations and 221 new cards
+New release contains 221 new cards, most from Foundations, but also includes new cards from DFT, DSK, DSC, MKC and other. New real life booster generations for old sets and improved target auto-choice by GUI. And of course it has many fixes for abilities and cards.
 
 ## Improved booster generation
 Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets instead generic rarity distribution:
@@ -70,10 +70,15 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
   * Jackdaw Savior
   * The Infamous Cruelclaw
 * Duskmourn: House of Horror:
+  * Fear of Abduction
+  * Ghost Vacuum
   * Grab the Prize
   * Irreverent Gremlin
   * Leyline of Transformation
+  * Meathook Massacre II
   * Niko, Light of Hope
+  * Omnivorous Flytrap
+  * The Rollercrusher Ride
   * Unstoppable Slasher
 * Duskmourn: House of Horror Commander:
   * Curator Beastie
