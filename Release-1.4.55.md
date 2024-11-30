@@ -4,12 +4,21 @@
 New release contains ~216 new cards, most from Foundations. Also, it includes new cards from DFT, DSK, DSC, MKC and other sets.
 And of course it has many fixes for abilities and cards.
 
+# Improved booster generation
+Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets for:
+* ONE, LCI
+
 # Other fixes
+* GUI, menu: improved text color in dark theme for better readability (#12873);
+* GUI, card: fixed black background instead card hint popup on some java versions (#12857);
+* game: added reprints to Wilds of Eldraine Commander;
 
 ## Ability fixes
 
 ## Card fixes
-
+* Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
+* Zimone, Mystery Unraveler - improved targeting;
+* The Mindskinner - fixed that it doesn't mill (#12928);
 
 
 
