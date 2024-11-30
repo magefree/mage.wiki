@@ -5,9 +5,9 @@ New release contains ~216 new cards, most from Foundations. Also, it includes ne
 And of course it has many fixes for abilities and cards.
 
 # Improved booster generation
-Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets for:
+Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets instead generic rarity distribution:
 * ONE, LCI, NPH, LRW, SHM, DMR, ONS, ODY, TOR, JUD;
-* APC[INV[MOM
+* APC, INV, MOM, TMP, USG, VIS, EXO, ULG;
 
 # Other fixes
 * GUI, menu: improved text color in dark theme for better readability (#12873);
@@ -28,6 +28,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 ## Ability fixes
 * If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
 * Hideaway - improved combo support with multiple/copied hideaway effects (#13009);
+* Whenever one or more - improved combo support with multiple events at the same time, now it will generate one or multiple triggers due card rules (#13057);
 
 ## Card fixes
 * Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
@@ -43,6 +44,11 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * Keen-Eyed Curator - fixed not working boost effect (#13022);
 * Erestor of the Council - fixed that it wasn't drawing a card;
 * Verrak, Warped Sengir - improved combo support with phyrexian style effects like K'rrik, Son of Yawgmoth (#10119);
+* Tatsunari, Toad Rider - fixed that ability doesn't allow reach creatures to block (#13059);
+* Popular Entertainer - fixed that it doesn't trigger on damage (#13060);
+* The Raven's Warning - fixed wrong targeting on trigger;
+* Diresight - fixed wrong draw amount;
+* Florian, Voldaren Scion - added card hint;
 
 
 
