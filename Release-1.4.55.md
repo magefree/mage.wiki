@@ -23,6 +23,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * GUI, table: improved save/load table config to support player types, AI skill level and deck files (#12981);
 * GUI, table: improved save/load table config for new tourney dialog (miss num seats, decks, skill, player types and other params #12981);
 * GUI, game: added card popup support in choose target amount dialogs (example: damage distribution, #9827);
+* GUI, game: improved auto-choose logic for single targets, added more compatible use cases, e.g. auto-choose target opponent in duel game (#13036, #12466, #12784);
 
 ## Ability fixes
 * If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
@@ -40,6 +41,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * Marchesa, Resolute Monarch - fixed that it trigger on wrong damage (#12994);
 * Master of the Wild Hunt - reworked to use single damage dialog instead multiple calls, added card hints (#9827);
 * Keen-Eyed Curator - fixed not working boost effect (#13022);
+* Erestor of the Council - fixed that it wasn't drawing a card;
 
 
 
