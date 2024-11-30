@@ -18,6 +18,9 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * GUI, game: added default card hint to see day/night and next turn transform conditions (use player panel to see that hints #8414);
 * GUI, preferences: removed outdated settings with images download threads (it's 5 by default now);
 * server: improved disconnection logs, fixed some race conditional bugs;
+* GUI: added new error dialog for more use cases;
+* GUI, table: improved save/load table config to support player types, AI skill level and deck files (#12981);
+* GUI, table: improved save/load table config for new tourney dialog (miss num seats, decks, skill, player types and other params #12981);
 
 ## Ability fixes
 * If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
@@ -29,7 +32,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * Enduring Courage - fixed miss boost effect (#12937);
 * Wick's Patrol - fixed wrong targeting on trigger;
 * Mage Hunter's Onslaught - fixed that it doesn't work in some use cases;
-* Harmonic Prodigy - ;
+* Landscaper Colos - fixed that it able to use own graveyard;
 
 
 
