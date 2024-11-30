@@ -6,8 +6,9 @@ And of course it has many fixes for abilities and cards.
 
 # Improved booster generation
 Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets instead generic rarity distribution:
-* ONE, LCI, NPH, LRW, SHM, DMR, ONS, ODY, TOR, JUD;
-* APC, INV, MOM, TMP, USG, VIS, EXO, ULG;
+* APC, DMR, EXO, INV, JUD, LCI
+* LRW, MOM, NPH, ODY, ONE, ONS
+* SHM, TMP, TOR, ULG, USG, VIS
 
 # Other fixes
 * GUI, menu: improved text color in dark theme for better readability (#12873);
@@ -26,29 +27,31 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * GUI, game: improved auto-choose logic for single targets, added more compatible use cases, e.g. auto-choose target opponent in duel game (#13036, #12466, #12784);
 
 ## Ability fixes
+* Whenever, Whenever one or more - improved combo support with multiple events at the same time, now it will generate one or multiple triggers due card rules (example: Exquisite Blood, #13057, #10805);
+* Leaves-the-battlefield triggers - improved combo support with sacrifice cost, mass removal and other actions with source remove (no trigger bugs, #13088);
 * If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
 * Hideaway - improved combo support with multiple/copied hideaway effects (#13009);
-* Whenever one or more - improved combo support with multiple events at the same time, now it will generate one or multiple triggers due card rules (#13057);
+* Recover abilities - fixed that it doesn't ask to pay a cost on multiple triggers;
 
 ## Card fixes
-* Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
-* Zimone, Mystery Unraveler - improved targeting;
-* The Mindskinner - fixed that it doesn't mill, fixed wrong damage prevent (#12928);
+* Diresight - fixed wrong draw amount;
 * Enduring Courage - fixed miss boost effect (#12937);
-* Wick's Patrol - fixed wrong targeting on trigger;
-* Mage Hunter's Onslaught - fixed that it doesn't work in some use cases;
-* Landscaper Colos - fixed that it able to use own graveyard;
 * Enduring xxx - fixed that it return card under wrong player (example: Enduring Courage);
+* Erestor of the Council - fixed that it wasn't drawing a card;
+* Florian, Voldaren Scion - added card hint;
+* Keen-Eyed Curator - fixed not working boost effect (#13022);
+* Landscaper Colos - fixed that it able to use own graveyard;
+* Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
+* Mage Hunter's Onslaught - fixed that it doesn't work in some use cases;
 * Marchesa, Resolute Monarch - fixed that it trigger on wrong damage (#12994);
 * Master of the Wild Hunt - reworked to use single damage dialog instead multiple calls, added card hints (#9827);
-* Keen-Eyed Curator - fixed not working boost effect (#13022);
-* Erestor of the Council - fixed that it wasn't drawing a card;
-* Verrak, Warped Sengir - improved combo support with phyrexian style effects like K'rrik, Son of Yawgmoth (#10119);
-* Tatsunari, Toad Rider - fixed that ability doesn't allow reach creatures to block (#13059);
 * Popular Entertainer - fixed that it doesn't trigger on damage (#13060);
+* Tatsunari, Toad Rider - fixed that ability doesn't allow reach creatures to block (#13059);
+* The Mindskinner - fixed that it doesn't mill, fixed wrong damage prevent (#12928);
 * The Raven's Warning - fixed wrong targeting on trigger;
-* Diresight - fixed wrong draw amount;
-* Florian, Voldaren Scion - added card hint;
+* Verrak, Warped Sengir - improved combo support with phyrexian style effects like K'rrik, Son of Yawgmoth (#10119);
+* Wick's Patrol - fixed wrong targeting on trigger;
+* Zimone, Mystery Unraveler - improved targeting;
 
 
 
