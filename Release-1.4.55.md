@@ -6,19 +6,30 @@ And of course it has many fixes for abilities and cards.
 
 # Improved booster generation
 Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets for:
-* ONE, LCI
+* ONE, LCI, NPH, LRW, SHM, DMR, ONS, ODY, TOR, JUD;
+* APC
 
 # Other fixes
 * GUI, menu: improved text color in dark theme for better readability (#12873);
 * GUI, card: fixed black background instead card hint popup on some java versions (#12857);
 * game: added reprints to Wilds of Eldraine Commander;
+* game: updated bans list like Tamiyo, Inquisitive Student from commander (#12948);
+* images: fixed very slow download finish in some use cases;
+* GUI, game: added default card hint to see day/night and next turn transform conditions (use player panel to see that hints #8414);
+* GUI, preferences: removed outdated settings with images download threads (it's 5 by default now);
+* server: improved disconnection logs, fixed some race conditional bugs;
 
 ## Ability fixes
+* If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
 
 ## Card fixes
 * Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
 * Zimone, Mystery Unraveler - improved targeting;
-* The Mindskinner - fixed that it doesn't mill (#12928);
+* The Mindskinner - fixed that it doesn't mill, fixed wrong damage prevent (#12928);
+* Enduring Courage - fixed miss boost effect (#12937);
+* Wick's Patrol - fixed wrong targeting on trigger;
+* Mage Hunter's Onslaught - fixed that it doesn't work in some use cases;
+* Harmonic Prodigy - ;
 
 
 
