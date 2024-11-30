@@ -20,7 +20,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * other: improved text color in dark theme for better readability (#12873);
 * preferences: removed outdated settings with images download threads (it's 5 by default now);
 
-# Other fixes
+## Other fixes
 * game: updated rules for first/second main phases (#12788);
 * game: updated bans list like Tamiyo, Inquisitive Student from commander (#12948);
 * game: added reprints to Wilds of Eldraine Commander;
