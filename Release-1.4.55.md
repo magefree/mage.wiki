@@ -7,13 +7,14 @@ And of course it has many fixes for abilities and cards.
 # Improved booster generation
 Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation/) in old and new sets for:
 * ONE, LCI, NPH, LRW, SHM, DMR, ONS, ODY, TOR, JUD;
-* APC
+* APC[INV[MOM
 
 # Other fixes
 * GUI, menu: improved text color in dark theme for better readability (#12873);
 * GUI, card: fixed black background instead card hint popup on some java versions (#12857);
 * game: added reprints to Wilds of Eldraine Commander;
 * game: updated bans list like Tamiyo, Inquisitive Student from commander (#12948);
+* game: updated rules for first/second main phases (#12788);
 * images: fixed very slow download finish in some use cases;
 * GUI, game: added default card hint to see day/night and next turn transform conditions (use player panel to see that hints #8414);
 * GUI, preferences: removed outdated settings with images download threads (it's 5 by default now);
@@ -24,6 +25,7 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 
 ## Ability fixes
 * If xxx triggers, that ability triggers an additional time - fixed that it doesn't work on blink/remove (example: Harmonic Prodigy, Annie Joins Up, Clara Oswald, Echoes of Eternity);
+* Hideaway - improved combo support with multiple/copied hideaway effects (#13009);
 
 ## Card fixes
 * Legion's Initiative - fixed that it is not working and left your creatures in exile for ever (#12900);
@@ -33,6 +35,10 @@ Added [real life booster collation and runs](https://www.lethe.xyz/mtg/collation
 * Wick's Patrol - fixed wrong targeting on trigger;
 * Mage Hunter's Onslaught - fixed that it doesn't work in some use cases;
 * Landscaper Colos - fixed that it able to use own graveyard;
+* Enduring xxx - fixed that it return card under wrong player (example: Enduring Courage);
+* Marchesa, Resolute Monarch - fixed that it trigger on wrong damage (#12994);
+
+
 
 
 
