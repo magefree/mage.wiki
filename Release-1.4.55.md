@@ -20,11 +20,11 @@ New hot fix contains fixed regression error with triggers. Also it includes ~8 n
 * Legends:
   * Firestorm Phoenix
 * Mystery Booster 2:
-  * Wrath of Leknif
-  * Mox Poison
   * Gobland
   * Indicate
+  * Mox Poison
   * Wisedrafter's Will
+  * Wrath of Leknif
 
 
 # Release 1.4.55V1 (2024-11-30)
