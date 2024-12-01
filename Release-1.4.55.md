@@ -1,3 +1,19 @@
+# Release 1.4.55V2 (2024-12-01)
+
+## Triggers hot fix
+New hot fix contains fixed regression error with triggers. Also it includes some new cards.
+
+## Other fixes
+* GUI, chat: fixed wrong text style on preference's enabled profanity filter (#13063);
+
+## Ability fixes
+* Triggered abilities - fixed that it can trigger from hand or library (related to #13089, regression from #13088);
+
+## Card fixes
+
+## New cards
+DSC] Implement Fear of Sleep Paralysis
+
 # Release 1.4.55V1 (2024-11-30)
 
 ## Foundations and 221 new cards
