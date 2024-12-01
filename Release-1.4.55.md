@@ -1,19 +1,19 @@
 # Release 1.4.55V2 (2024-12-01)
 
-## Triggers hot fix
-New hot fix contains fixed regression error with triggers. Also it includes some new cards.
+## Triggers hot fix and 8 new cards
+New hot fix contains fixed regression error with triggers. Also it includes ~8 new cards from DSK, DSC, LEG and MB2 sets.
 
 ## Other fixes
 * GUI, chat: fixed wrong text style on preference's enabled profanity filter (#13063);
 
 ## Ability fixes
-* Triggered abilities - fixed that it can trigger from hand or library (related to #13089, regression from #13088);
+* Triggered abilities - fixed that it can trigger from hand or library (#13089);
 
 ## Card fixes
 * Alesha, Who Laughs at Fate - fixed wrong boost (#13092);
 
 ## New cards
-*  Duskmourn: House of Horror:
+* Duskmourn: House of Horror:
   * The Tale of Tamiyo
 * Duskmourn: House of Horror Commander:
   * Fear of Sleep Paralysis
@@ -25,6 +25,7 @@ New hot fix contains fixed regression error with triggers. Also it includes some
   * Gobland
   * Indicate
   * Wisedrafter's Will
+
 
 # Release 1.4.55V1 (2024-11-30)
 
