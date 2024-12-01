@@ -10,9 +10,21 @@ New hot fix contains fixed regression error with triggers. Also it includes some
 * Triggered abilities - fixed that it can trigger from hand or library (related to #13089, regression from #13088);
 
 ## Card fixes
+* Alesha, Who Laughs at Fate - fixed wrong boost (#13092);
 
 ## New cards
-DSC] Implement Fear of Sleep Paralysis
+*  Duskmourn: House of Horror:
+  * The Tale of Tamiyo
+* Duskmourn: House of Horror Commander:
+  * Fear of Sleep Paralysis
+* Legends:
+  * Firestorm Phoenix
+* Mystery Booster 2:
+  * Wrath of Leknif
+  * Mox Poison
+  * Gobland
+  * Indicate
+  * Wisedrafter's Will
 
 # Release 1.4.55V1 (2024-11-30)
 
