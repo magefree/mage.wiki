@@ -1,13 +1,26 @@
 # Release 1.4.55V3 (2024-12-16)
 
-## Fixes and xxx new cards
-New hot fix contains xxx. Also it includes ~8 new cards from DSK, DSC, LEG and MB2 sets.
+## Hot fixes and 6 new cards
+New hot fix contains xxx. Also it includes ~6 new cards from different sets.
 
 ## Other fixes
+
+## Ability fixes
 
 ## Card fixes
 
 ## New cards
+* Alchemy Horizons: Baldur's Gate:
+  * Mirror of Life Trapping
+* Commander Legends: Battle for Baldur's Gate:
+  * Hezrou
+* Duskmourn: House of Horror Commander:
+  * The Master of Keys
+* Foundations:
+  * Banner of Kinship
+  * Quilled Greatwurm
+* Mystery Booster 2:
+  * Hish of the Snake Cult
 
 ***
 
