@@ -1,3 +1,15 @@
+# Release 1.4.55V3 (2024-12-16)
+
+## Fixes and xxx new cards
+New hot fix contains xxx. Also it includes ~8 new cards from DSK, DSC, LEG and MB2 sets.
+
+## Other fixes
+
+## Card fixes
+
+## New cards
+
+
 # Release 1.4.55V2 (2024-12-01)
 
 ## Triggers hot fix and 8 new cards
