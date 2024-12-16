@@ -1,7 +1,7 @@
 # Release 1.4.55V3 (2024-12-16)
 
 ## Hot fixes, December 16 bans update and 6 new cards
-New hot fix contains December 16 banned and restricted cards list. Also it includes ~6 new cards from different sets and some fixed cards.
+New hot fix contains December 16 banned and restricted cards list. Also it includes ~6 new cards from different sets and some ability and card fixes.
 
 ## Other fixes
 * game: updated bans list for [December 16 changes](https://magic.wizards.com/en/news/announcements/banned-and-restricted-december-16-2024);
