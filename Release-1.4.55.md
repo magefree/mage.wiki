@@ -4,14 +4,19 @@
 New hot fix contains xxx. Also it includes ~6 new cards from different sets.
 
 ## Other fixes
+* client: added java version and charset info to error report;
+* client: improved default run scripts for better compatibility with non-ascii paths, increased default memory limit to 2 GB (#13121);
 
 ## Ability fixes
+* Dies, destroy, leaves and sacrifice triggers - improved compatibility on itself (regression bugs from last release #13089);
 
 ## Card fixes
 * Gornog, the Red Reaper - fixed that it doesn't trigger on attack (#13100);
 * Elvish Branchbender - fixed that it works after blink (#13064);
 * Pol Jamaar, Illusionist - fixed not working draw effect (#13106);
 * Come Back Wrong - fixed game error on usage with tokens (#13056);
+* First Responder - fixed that it doesn't add counters;
+* Orim's Chant - fixed game error on kick usage (#13130);
 
 ## New cards
 * Alchemy Horizons: Baldur's Gate:
