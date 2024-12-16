@@ -9,6 +9,7 @@ New hot fix contains xxx. Also it includes ~8 new cards from DSK, DSC, LEG and M
 
 ## New cards
 
+***
 
 # Release 1.4.55V2 (2024-12-01)
 
@@ -39,6 +40,7 @@ New hot fix contains fixed regression error with triggers. Also it includes ~8 n
   * Wisedrafter's Will
   * Wrath of Leknif
 
+***
 
 # Release 1.4.55V1 (2024-11-30)
 
