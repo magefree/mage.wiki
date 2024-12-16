@@ -8,6 +8,10 @@ New hot fix contains xxx. Also it includes ~6 new cards from different sets.
 ## Ability fixes
 
 ## Card fixes
+* Gornog, the Red Reaper - fixed that it doesn't trigger on attack (#13100);
+* Elvish Branchbender - fixed that it works after blink (#13064);
+* Pol Jamaar, Illusionist - fixed not working draw effect (#13106);
+* Come Back Wrong - fixed game error on usage with tokens (#13056);
 
 ## New cards
 * Alchemy Horizons: Baldur's Gate:
