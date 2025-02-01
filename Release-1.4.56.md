@@ -7,6 +7,7 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * game: added support to control of another human or AI player (cards like Emrakul, the Promised End, #12878);
 * game: added support of 720.1. to reset control in the turn beginning instead cleanup step (#12115);
 * game: fixed game freezes and wrong skip settings usages in human games (#12878);
+* game: fixed game freezes while controlling player leaves/disconnect on active priority/choose of another player;
 * AI: fixed game freezes in computer games (if AI try to take control over human);
 * GUI: added playable and choose-able marks for controlling player's cards and permanents, including switched hands;
 * GUI: added controlling player name in all choice dialogs;
@@ -15,6 +16,7 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 ## AI improves
 * combat: fixed that computer safely blocks the weakest creature instead most powerful;
 * combat: fixed that computer blocks an attacker by biggest creature instead optimal;
+* game: fixed that computer can cheat with target selection and choose 1 creature instead multiple required (example: sacrifice, #13219);
 
 ## Boosters support
 * added [real life booster collation](https://www.lethe.xyz/mtg/collation/introduction.html) to Conflux (CON) (#13169);
@@ -23,14 +25,18 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 ## GUI improves
 * game: improved priority pass on non-empty mana pool (no more confirm dialogs on active "don't lose unspent mana" and other effects, close #11717)
 * game: fixed rare error while draging/moving card on first play (close #13201);
-
+* game: improved "do if cost pay" dialog for better auto-answer support - now user can hide an untap cost dialog for already untapped permanent (example: Mana Vault, use right click on buttons, #2656);
 
 ## Other
 * images: fixed symbols download from gatherer website (#13159, #13157, #9266);
+* images: added reprints and boosters for Innistrad Remastered (INR);
+* images: added tokens for some sets like BLC, DSC;
+* images: fixed missing images in SLD and some old sets;
 
 ## Abilities fixes
 * Must be blocked if able - fixed that game can't continue without all available blockers (example: attacking with Menace, #13182);
 * Defending player conditions - improved [802.2a rules support](https://mtg.wtf/help/rules#section-802-2a), fixed that some effects wrongly fizzled after attacking creature removed from battle (example: Norin the Wary + Blade of Selves, #13179);
+* You may play an additional land - added card hint to all lands about played count and max limit (#13216);
 
 ## Card fixes
 * Viral Spawning - fixed miss flashback (#13143);
@@ -38,6 +44,14 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * Zurgo and Ojutai - fixed that it triggering on all damage instead combat only (#13156);
 * Bello, Bard of the Brambles - improved combo support with Ashaya, Soul of the Wild (#13196, #13195);
 * Mangara's Tome - fixed that replacement effect doesn't stop after first use (#13188);
+* Urza's Avenger - fixed that it put counters on itself (#13215);
+* Vampire Gourmand - fixed wrong block restriction;
+* Leyline of Resonance - fixed that it triggering when targeting opponents' creatures (#13223);
+* Awakened Skyclave & Grond, The Gatebreaker - fixed that it doesn’t give a land type (#13229);
+* Slinza, the Spiked Stampede - fixed wrong cost reduction effect (#13235);
+* Kassandra, Eagle Bearer - optimized dialogs logic for better UX;
+* Tribute to the World Tree - fixed that it still draw a card if the creature has died before the ability resolves;
+* Pygmy Kavu - added card hint;
 
 ## New cards
 * Aetherdrift - added 116 new cards;
