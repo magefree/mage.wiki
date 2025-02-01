@@ -19,8 +19,10 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * game: fixed that computer can cheat with target selection and choose 1 creature instead multiple required (example: sacrifice, #13219);
 
 ## Boosters support
+* added play and collection boosters for all actual sets like FDN, DSK, ACR, WHO, CMM, PIP and other (full list in #13160);
 * added [real life booster collation](https://www.lethe.xyz/mtg/collation/introduction.html) to Conflux (CON) (#13169);
 * added real life booster collation to Alara Reborn (ARB) (#13169);
+
 
 ## GUI improves
 * game: improved priority pass on non-empty mana pool (no more confirm dialogs on active "don't lose unspent mana" and other effects, close #11717)
@@ -30,13 +32,14 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 ## Other
 * images: fixed symbols download from gatherer website (#13159, #13157, #9266);
 * images: added reprints and boosters for Innistrad Remastered (INR);
-* images: added reprints to Secret Lair Drop (SLD), Magic Online Promos (PRM);
+* images: added reprints to Secret Lair Drop (SLD), Magic Online Promos (PRM), Shadows of the Past (SIS) and many other sets (full list in #13160);
 * images: added tokens for some sets like BLC, DSC;
 * images: fixed missing images in SLD and some old sets (#13221);
 * deck: fixed outdated names for some promo and old sets;
 
 
 ## Abilities fixes
+* Create copy effects - fixed that it can't copy second side of the modal double-faced card (#13269, #13002);
 * Must be blocked if able - fixed that game can't continue without all available blockers (example: attacking with Menace, #13182);
 * Defending player conditions - improved [802.2a rules support](https://mtg.wtf/help/rules#section-802-2a), fixed that some effects wrongly fizzled after attacking creature removed from battle (example: Norin the Wary + Blade of Selves, #13179);
 * You may play an additional land - added card hint to all lands about played count and max limit (#13216);
@@ -58,6 +61,9 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * Silent Hallcreeper - fixed wrong effect duration;
 * Caretaker's Talent - fixed wrong cost of level 3 ability;
 * Mirko, Obsessive Theorist - fixed wrong power checking (#13249);
+* Gandalf of the Secret Fire - fixed that it wrongly works with blinked objects (#13226);
+* Feather, the Redeemed - fixed that it wrongly works with blinked objects (#13226);
+* Greymond, Avacyn's Stalwart - added card hint;
 
 ## New cards
 * Aetherdrift - added 116 new cards;
