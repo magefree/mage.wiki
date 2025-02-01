@@ -1,7 +1,7 @@
-# Release 1.4.55V3 (2024-12-16)
+# Release 1.4.56V1 (2025-02-01)
 
 ## Turn control, boosters, improved AI and 137 new cards
-New release contains 137 new cards, most from Aetherdrift (including Exhaust mechanic), but also includes new cards from ACR, BLC, DSK, DSC, PIP and other. Added turn control of another player, improved AI, better mana pool dialogs and boosters/draft support for all latests sets like FDN, DSK, and other.
+New release contains 137 new cards, most from Aetherdrift (including Exhaust mechanic), but also includes new cards from ACR, BLC, DSK, DSC, PIP and other. Added turn control of another player, improved AI, better mana pool and payment dialogs and boosters/draft support for all latests sets like FDN.
 
 # Turn control support
 * game: added support to control of another human or AI player (cards like Emrakul, the Promised End, #12878);
