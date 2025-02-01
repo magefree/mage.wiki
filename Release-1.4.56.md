@@ -1,7 +1,14 @@
 # Release 1.4.55V3 (2024-12-16)
 
-## Player control, boosters, improved AI and 137 new cards
-New release contains 137 new cards, most from Aetherdrift (including Exhaust mechanic), but also includes new cards from ACR, BLC, DSK, DSC, PIP and other. Boosters/draft support for all latests sets like FDN, DSK, ACR, PIP and other.
+## Turn control, boosters, improved AI and 137 new cards
+New release contains 137 new cards, most from Aetherdrift (including Exhaust mechanic), but also includes new cards from ACR, BLC, DSK, DSC, PIP and other. Added turn control of another player, improved AI, better mana pool dialogs and boosters/draft support for all latests sets like FDN, DSK, and other.
+
+# Turn control support
+* game: added support to control of another human or AI player (cards like Emrakul, the Promised End, #12878);
+* game: added support of 720.1. to reset control in the turn beginning instead cleanup step (#12115);
+* game: fixed game freezes and wrong skip settings usages (#12878);
+* GUI: added playable and choose-able marks for controlling player's cards and permanents, including switched hands;
+* GUI: added controlling player name in all choice dialogs;
 
 ## AI improves
 * combat: fixed that computer safely blocks the weakest creature instead most powerful;
@@ -11,9 +18,13 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * added [real life booster collation](https://www.lethe.xyz/mtg/collation/introduction.html) to Conflux (CON) (#13169);
 * added real life booster collation to Alara Reborn (ARB) (#13169);
 
+## GUI improves
+* game: improved priority pass on non-empty mana pool (no more confirm dialogs on active "don't lose unspent mana" and other effects, close #11717)
+* game: fixed rare error while draging/moving card on first play (close #13201);
+
+
 ## Other
 * images: fixed symbols download from gatherer website (#13159, #13157, #9266);
-* GUI, game: fixed rare error while draging/moving card on first play (close #13201);
 
 ## Abilities fixes
 * Must be blocked if able - fixed that game can't continue without all available blockers (example: attacking with Menace, #13182);
