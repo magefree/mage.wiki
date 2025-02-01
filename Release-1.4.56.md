@@ -7,8 +7,13 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * combat: fixed that computer safely blocks the weakest creature instead most powerful;
 * combat: fixed that computer blocks an attacker by biggest creature instead optimal;
 
+## Boosters support
+* added [real life booster collation](https://www.lethe.xyz/mtg/collation/introduction.html) to Conflux (CON) (#13169);
+* added real life booster collation to Alara Reborn (ARB) (#13169);
+
 ## Other
-* xxx
+* images: fixed symbols download from gatherer website (#13159, #13157, #9266);
+* GUI, game: fixed rare error while draging/moving card on first play (close #13201);
 
 ## Abilities fixes
 * Must be blocked if able - fixed that game can't continue without all available blockers (example: attacking with Menace, #13182);
@@ -18,6 +23,8 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * Viral Spawning - fixed miss flashback (#13143);
 * Sharae of Numbing Depths - fixed that it trigger on controller's permanents too (#13176);
 * Zurgo and Ojutai - fixed that it triggering on all damage instead combat only (#13156);
+* Bello, Bard of the Brambles - improved combo support with Ashaya, Soul of the Wild (#13196, #13195);
+* Mangara's Tome - fixed that replacement effect doesn't stop after first use (#13188);
 
 ## New cards
 * Aetherdrift - added 116 new cards;
