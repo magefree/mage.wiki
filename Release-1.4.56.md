@@ -26,7 +26,7 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 ## GUI improves
 * game: improved priority pass on non-empty mana pool (no more confirm dialogs on active "don't lose unspent mana" and other effects, #11717);
 * game: improved "do if cost pay" dialog for better auto-answer support - now user can hide an untap cost dialog for already untapped permanent (example: Mana Vault, use right click on buttons, #2656);
-* game: fixed rare error while draging/moving card on first play (close #13201);
+* game: fixed rare error while dragging/moving card on first play (close #13201);
 
 ## Other
 * images: fixed symbols download from gatherer website (#13159, #13157, #9266);
