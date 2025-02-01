@@ -6,9 +6,11 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 # Turn control support
 * game: added support to control of another human or AI player (cards like Emrakul, the Promised End, #12878);
 * game: added support of 720.1. to reset control in the turn beginning instead cleanup step (#12115);
-* game: fixed game freezes and wrong skip settings usages (#12878);
+* game: fixed game freezes and wrong skip settings usages in human games (#12878);
+* AI: fixed game freezes in computer games (if AI try to take control over human);
 * GUI: added playable and choose-able marks for controlling player's cards and permanents, including switched hands;
 * GUI: added controlling player name in all choice dialogs;
+* cheats: added default commands to take and remove control over another player ([server's test mode only](https://github.com/magefree/mage/wiki/Development-Testing-Tools));
 
 ## AI improves
 * combat: fixed that computer safely blocks the weakest creature instead most powerful;
