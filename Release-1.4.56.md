@@ -3,7 +3,7 @@
 ## Turn control, boosters, improved AI and 137 new cards
 New release contains 137 new cards, most from Aetherdrift (including Exhaust mechanic), but also includes new cards from ACR, BLC, DSK, DSC, PIP and other. Added turn control of another player, improved AI, better mana pool and payment dialogs and boosters/draft support for all latests sets like FDN.
 
-# Turn control support
+## Turn control support
 * game: added support to control of another human or AI player (cards like Emrakul, the Promised End, #12878);
 * game: added support of 720.1. to reset control in the turn beginning instead cleanup step (#12115);
 * game: fixed game freezes and wrong skip settings usages in human games (#12878);
@@ -42,7 +42,8 @@ New release contains 137 new cards, most from Aetherdrift (including Exhaust mec
 * Must be blocked if able - fixed that game can't continue without all available blockers (example: attacking with Menace, #13182);
 * You may play an additional land - added card hint to all lands about played count and max limit (#13216);
 
-## Card fixes* Awakened Skyclave & Grond, The Gatebreaker - fixed that it doesn’t give a land type (#13229);
+## Card fixes
+* Awakened Skyclave & Grond, The Gatebreaker - fixed that it doesn’t give a land type (#13229);
 * Bello, Bard of the Brambles - improved combo support with Ashaya, Soul of the Wild (#13196, #13195);
 * Caretaker's Talent - fixed wrong cost of level 3 ability;
 * Feather, the Redeemed - fixed that it wrongly works with blinked objects (#13226);
