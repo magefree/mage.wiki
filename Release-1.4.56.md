@@ -1,7 +1,7 @@
 # Release 1.4.56V2 (2025-02-08)
 
-## xxx
-New release contains 108 new cards, most from Aetherdrift (including Start your engines mechanics), but also includes new cards from other sets.
+## Improved AI, Aetherdrift set and other
+New release contains 108 new cards, most from Aetherdrift (including Start your engines mechanics), but also includes new cards from other sets like PIP or DSK. It also contains reworked AI's blocking with more smarter AI and improved stability and performance.
 
 ## AI and reworked blocking
 * now AI will use simplified 1 vs 1 combat damage simulations to choose better blocker (#13290);
@@ -11,12 +11,12 @@ New release contains 108 new cards, most from Aetherdrift (including Start your 
 * fixed computer cheating to ignore block requirements like Menace (now AI will choose all required blockers instead 1);
 
 ## AI and other improves
-* game: improved performance and fixed server crashes on use cases with too much target options like "deals 5 damage divided as you choose" (#11285):
-* game: improved performance in tournament games (now computer will play AI vs AI games at the same time);
-
-## xxx
+* improved performance and fixed server crashes on use cases with too much target options like "deals 5 damage divided as you choose" (#11285):
+* improved performance in tournament games (now computer will play AI vs AI games at the same time);
 
 ## Other
+* game: added defenders info in declared attackers log;
+* game: added source info in choose mode dialogs;
 * deck: added booster to DFT;
 * deck: added tokens from INR;
 * deck: added reprints from all Wizards Play Network, Judge Gift Cards, and Game Day Promos;
@@ -25,17 +25,18 @@ New release contains 108 new cards, most from Aetherdrift (including Start your 
 
 ## Ability fixes
 * Choose card name dialogs - added support to choose names from adventure spells (example: Anointed Peacekeeper, #13286);
-* Reveal abilities - added support of face down creatures (#13277);
+* Decayed ability - improved rules text with more details (#13296);
 * Dredge abilities - fixed game error in some use cases;
+* Greatest power among creatures - added card hints in all related cards;
 * Number of card types in graveyards - added card hint for cards like Tarmogoyf;
-
+* Reveal abilities - added support of face down creatures (#13277);
 
 ## Card fixes
-* Crypt of Agadeem - added card hint (#13283, #12603);
-* Shifting Woodland - fixed game error on usage with MDF cards (#13308);
-* Shadow Kin - fixed game error on usage with MDF cards (#13308);
-* Heaped Harvest - fixed that it trigger only once on enters and sacrifice (#13309);
 * Ballad of the Black Flag - fixed wrong text (#13300);
+* Crypt of Agadeem - added card hint (#13283, #12603);
+* Heaped Harvest - fixed that it trigger only once on enters and sacrifice (#13309);
+* Shadow Kin - fixed game error on usage with MDF cards (#13308);
+* Shifting Woodland - fixed game error on usage with MDF cards (#13308);
 
 ## New cards
 * Aetherdrift - added 99 new cards;
