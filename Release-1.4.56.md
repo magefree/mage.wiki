@@ -1,3 +1,35 @@
+# Release 1.4.56V2 (2025-02-08)
+
+## xxx
+New release contains 108 new cards, most from Aetherdrift (including Start your engines mechanics), but also includes new cards from other sets.
+
+## xxx
+## xxx
+## xxx
+## xxx
+
+## Ability fixes
+
+## Card fixes
+
+## New cards
+* Aetherdrift - added 99 new cards;
+* Aetherdrift Commander:
+  * Accursed Duneyard
+  * Adaptive Omnitool
+  * Aetherflux Conduit
+  * Peema Trailblazer
+  * Rhet-Tomb Mystic
+* Bloomburrow Commander:
+  * Thickest in the Thicket
+* Duskmourn: House of Horror:
+  * Hauntwoods Shrieker
+* Fallout:
+  * Struggle for Project Purity
+* Unfinity:
+  * Priority Boarding
+
+
 # Release 1.4.56V1 (2025-02-01)
 
 ## Turn control, boosters, improved AI and 137 new cards
