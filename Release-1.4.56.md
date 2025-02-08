@@ -1,6 +1,6 @@
 # Release 1.4.56V2 (2025-02-08)
 
-## Improved AI, Aetherdrift set and other
+## New blocking AI, Aetherdrift and 108 new cards
 New release contains 108 new cards, most from Aetherdrift (including Start your engines mechanics), but also includes new cards from other sets like PIP or DSK. It also contains reworked AI's blocking with more smarter AI and improved stability and performance.
 
 ## AI and reworked blocking
