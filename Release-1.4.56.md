@@ -18,17 +18,24 @@ New release contains 108 new cards, most from Aetherdrift (including Start your 
 
 ## Other
 * deck: added booster to DFT;
+* deck: added tokens from INR;
 * deck: added reprints from all Wizards Play Network, Judge Gift Cards, and Game Day Promos;
 * deck: updated reprints from Special Guests;
-* deck: added tokens from INR;
 * deck: fixed that UNF cards was illegal in command games (example: Name Sticker Goblin, #13295);
 
 ## Ability fixes
-* Choose card name - added support to choose names from adventure spells (example: Anointed Peacekeeper, #13286);
-* Dredge - fixed game error in some use cases;
+* Choose card name dialogs - added support to choose names from adventure spells (example: Anointed Peacekeeper, #13286);
+* Reveal abilities - added support of face down creatures (#13277);
+* Dredge abilities - fixed game error in some use cases;
+* Number of card types in graveyards - added card hint for cards like Tarmogoyf;
+
 
 ## Card fixes
 * Crypt of Agadeem - added card hint (#13283, #12603);
+* Shifting Woodland - fixed game error on usage with MDF cards (#13308);
+* Shadow Kin - fixed game error on usage with MDF cards (#13308);
+* Heaped Harvest - fixed that it trigger only once on enters and sacrifice (#13309);
+* Ballad of the Black Flag - fixed wrong text (#13300);
 
 ## New cards
 * Aetherdrift - added 99 new cards;
