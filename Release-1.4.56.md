@@ -5,7 +5,14 @@ New release contains hotfixes for DFT cards and 1 new card from DFC.
 
 ## Card fixes
 * Sinister Concierge - improved text, card logic and game logs (#13312);
-
+* Brightglass Gearhulk - fixed not optional search trigger;
+* Burnout Bashtronaut - fixed wrong boost;
+* Caradora, Heart of Alacria - fixed not optional trigger;
+* Carrion Cruiser - fixed wrong mill amount;
+* Chandra, Spark Hunter - fixed wrong cost of -7 ability;
+* Endrider Catalyzer - fixed wrong mana color;
+* Greenbelt Guardian - fixed wrong counters amount;
+* Guidelight Pathmaker - fixed not optional trigger;
 
 ## New cards
 * Aetherdrift Commander:
