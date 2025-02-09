@@ -1,6 +1,6 @@
 # Release 1.4.56V3 (2025-02-09)
 
-## Hotfixes for latest sets
+## Hotfixes for DFT cards
 New release contains hotfixes for DFT cards and 1 new card from DFC.
 
 ## Card fixes
