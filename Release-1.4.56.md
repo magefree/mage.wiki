@@ -1,3 +1,18 @@
+# Release 1.4.56V3 (2025-02-09)
+
+## Hotfixes for latest sets
+New release contains hotfixes for DFT cards and 1 new card from DFC.
+
+## Card fixes
+* Sinister Concierge - improved text, card logic and game logs (#13312);
+
+
+## New cards
+* Aetherdrift Commander:
+  * Aetheric Amplifier
+
+
+
 # Release 1.4.56V2 (2025-02-08)
 
 ## New blocking AI, Aetherdrift and 108 new cards
