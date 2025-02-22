@@ -3,6 +3,8 @@ As a general rule we try to implement as many cards on Xmage as we can; however,
 Unless otherwise indicated, asterisks indicate silver-bordered cards.
 ## Very unlikely
 Theoretically these could be implemented, but the technical hurdles are substantial.
+### "Mutate" cards
+* [~40 cards](https://scryfall.com/search?q=o%3Amutate) with Mutate ability due [game engine limitation](https://github.com/magefree/mage/issues/6390)
 ### "Artist/Art/Expansion symbol matters" cards
 All cards in this list are silver-bordered.
 * [Aesthetic Consultation](https://scryfall.com/card/unh/48/aesthetic-consultation)
