@@ -25,7 +25,14 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Noise Marine - added card hint;
 * Profound Journey - fixed that it can't target battle card type (#13377);
 * Fanatic of the Harrowing - fixed that it discard by wrong players;
-
+* Webstrike Elite - fixed not working triggered effect from cycling (#13401, #13397);
+* Gastal Thrillroller - fixed not working return from graveyard (#13400);
+* Not Dead After All - fixed that it moved cards by wrong player (#13365);
+* Volatile Stormdrake - fixed that it can skip sacrifice part in some use cases (#13307);
+* Fecund Greenshell - fixed that it trigger on opponent creatures too (#13414);
+* The Aetherspark - fixed that it able to be targeted when attached to a creature (#13430);
+* Macabre Reconstruction - fixed wrong cost reduction;
+* Sumala Sentry - fixed not working trigger (#13432);
 
 
 
