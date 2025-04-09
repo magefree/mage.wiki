@@ -6,10 +6,20 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 ## AI
 
 ## Other
+* GUI, game: added auto-resize to new popup windows like reveal/graveyard (#4351, #12281);
+* GUI, game: fixed game error in choose ability dialog on using CTRL and mouse wheel (#13148, #13186);
+* GUI, lobby: fixed error on mouse move over some table headers (#13331);
 
 ## Ability fixes
+* Delve abilities - removed unnecessary windows with exiled cards (except few cards that can use it);
 
 ## Card fixes
+* Unmoored Ego - fixed that exile cards choice is not optional (#13349);
+* Grist, the Hunger Tide - added card hints (#13354);
+* Songs of the Damned - added card hints (#13354);
+* Season of Loss - added card hints (#13354);
+
+
 
 
 
