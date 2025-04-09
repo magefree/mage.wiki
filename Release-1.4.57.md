@@ -12,6 +12,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 
 ## Ability fixes
 * Delve abilities - removed unnecessary windows with exiled cards (except few cards that can use it);
+* Ninjutsu abilities - fixed that multiple invocation causes multiple damage and triggers (#13425);
+* Do if cost paid - otherwise effects not applied if cost cannot be paid (#13433);
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
@@ -34,6 +36,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Macabre Reconstruction - fixed wrong cost reduction;
 * Sumala Sentry - fixed not working trigger (#13432);
 * Rain of Riches - fixed that it does not cascade (#9669, #13396);
+* Minion of the Wastes - fixed wrong boost effect (same for Wood Elemental and Nameless Race);
+* Mongrel Pack - fixed dies trigger;
 
 
 
