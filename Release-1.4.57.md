@@ -1,7 +1,7 @@
 # Release 1.4.57V1 (2025-04-09)
 
 ## AI and images download, Tarkir set and 300+ new cards
-New release contains 317 new cards, most from Tarkir and Aetherdrift (including xxx mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
+New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
 
 ## AI
 
@@ -38,6 +38,9 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Rain of Riches - fixed that it does not cascade (#9669, #13396);
 * Minion of the Wastes - fixed wrong boost effect (same for Wood Elemental and Nameless Race);
 * Mongrel Pack - fixed dies trigger;
+* Nether Traitor - fixed that it doesn't trigger correctly (#13451);
+* Delney, Streetwise Lookout - fixed wrong trigger (#13241);
+
 
 
 
