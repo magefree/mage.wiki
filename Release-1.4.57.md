@@ -23,6 +23,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Gnostro, Voice of the Crags - added card hint;
 * Volcanic Torrent - added card hint;
 * Noise Marine - added card hint;
+* Profound Journey - fixed that it can't target battle card type (#13377);
+* Fanatic of the Harrowing - fixed that it discard by wrong players;
 
 
 
