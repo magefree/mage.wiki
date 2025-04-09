@@ -6,8 +6,6 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 ## AI
 
 ## Other
-* images: fixed images download from scryfall source;
-* images: added many tokens from old and new sets;
 * GUI, game: added auto-resize to new popup windows like reveal/graveyard (#4351, #12281);
 * GUI, game: fixed game error in choose ability dialog on using CTRL and mouse wheel (#13148, #13186);
 * GUI, lobby: fixed error on mouse move over some table headers (#13331);
@@ -43,7 +41,6 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Mongrel Pack - fixed dies trigger;
 * Nether Traitor - fixed that it doesn't trigger correctly (#13451);
 * Delney, Streetwise Lookout - fixed wrong trigger (#13241);
-* The Aetherspark - fixed that it can't activate abilities when not controlling any creatures (#13462);
 
 
 
