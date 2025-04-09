@@ -1,7 +1,7 @@
 # Release 1.4.57V1 (2025-04-09)
 
-## xxx, set and xxx new cards
-New release contains xxx new cards, most from xxx (including xxx mechanics), but also includes new cards from other sets like xxx or xxx. It also contains xxx, xxx, xxx.
+## xxx, Tarkir and 300+ new cards
+New release contains 317 new cards, most from Tarkir and Aetherdrift (including xxx mechanics), but also includes new cards from other sets like FIN, ACR, WHO and many other. It also contains xxx, xxx, xxx fixes
 
 ## AI
 
@@ -10,6 +10,11 @@ New release contains xxx new cards, most from xxx (including xxx mechanics), but
 ## Ability fixes
 
 ## Card fixes
+
+
+
+
+
 
 ## New cards
 * Tarkir: Dragonstorm - added 226 new cards;
@@ -78,4 +83,3 @@ New release contains xxx new cards, most from xxx (including xxx mechanics), but
   * Goblin Ski Patrol
 * Ravnica: Clue Edition:
   * Suppressor Skyguard
-* Total cards: 317
