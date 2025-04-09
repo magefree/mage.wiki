@@ -33,6 +33,7 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * The Aetherspark - fixed that it able to be targeted when attached to a creature (#13430);
 * Macabre Reconstruction - fixed wrong cost reduction;
 * Sumala Sentry - fixed not working trigger (#13432);
+* Rain of Riches - fixed that it does not cascade (#9669, #13396);
 
 
 
