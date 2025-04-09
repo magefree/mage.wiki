@@ -14,6 +14,7 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Delve abilities - removed unnecessary windows with exiled cards (except few cards that can use it);
 * Ninjutsu abilities - fixed that multiple invocation causes multiple damage and triggers (#13425);
 * Do if cost paid - otherwise effects not applied if cost cannot be paid (#13433);
+* It's become a creature - improved combo support with other creature depended effects due mtg layers;
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
