@@ -15,10 +15,14 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
-* Grist, the Hunger Tide - added card hints (#13354);
-* Songs of the Damned - added card hints (#13354);
-* Season of Loss - added card hints (#13354);
-
+* Grist, the Hunger Tide - added card hint (#13354);
+* Songs of the Damned - added card hint (#13354);
+* Season of Loss - added card hint (#13354);
+* Mu Yanling, Wind Rider - fixed not working second ability (#13361);
+* Hakim Loreweaver - fixed not working destroy ability;
+* Gnostro, Voice of the Crags - added card hint;
+* Volcanic Torrent - added card hint;
+* Noise Marine - added card hint;
 
 
 
