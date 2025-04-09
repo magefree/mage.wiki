@@ -12,3 +12,70 @@ New release contains xxx new cards, most from xxx (including xxx mechanics), but
 ## Card fixes
 
 ## New cards
+* Tarkir: Dragonstorm - added 226 new cards;
+* Tarkir: Dragonstorm Commander:
+  * Betor, Ancestor's Voice
+  * Caldera Pyremaw
+  * Elsha, Threefold Master
+  * Tempest Technique
+  * Teval's Judgment
+  * Teval, the Balanced Scale
+  * Ureni of the Unwritten
+* Aetherdrift - added 38 new cards;
+* Aetherdrift Commander:
+  * Hashaton, Scarab's Fist
+  * Lost Monarch of Ifnir
+  * Nissa, Worldsoul Speaker
+  * Pia Nalaar, Chief Mechanic
+  * Priest of the Crossing
+  * Rampaging Aetherhood
+  * Renewed Solidarity
+  * Saheeli, Radiant Creator
+  * Stridehangar Automaton
+  * Territorial Aetherkite
+* Assassin's Creed:
+  * Alexios, Deimos of Kosmos
+  * Brotherhood Headquarters
+  * Haytham Kenway
+  * Layla Hassan
+  * Overpowering Attack
+  * The Aesir Escape Valhalla
+  * Viewpoint Synchronization
+  * What Must Be Done
+* Bloomburrow Commander:
+  * Evercoat Ursine
+* Doctor Who:
+  * Bill Potts
+  * Ensnared by the Mara
+  * Fugitive of the Judoon
+  * Peri Brown
+  * The First Doctor
+  * The Girl in the Fireplace
+  * The Night of the Doctor
+  * The Second Doctor
+  * The Sound of Drums
+  * This Is How It Ends
+  * Wilfred Mott
+* Duskmourn: House of Horror Commander:
+  * Suspended Sentence
+  * Ursine Monstrosity
+* Fallout:
+  * Strong, the Brutish Thespian
+* Final Fantasy:
+  * Jumbo Cactuar
+  * Sazh's Chocobo
+  * Sephiroth, Planet's Heir
+  * Sin, Spira's Punishment
+  * Stiltzkin, Moogle Merchant
+  * Summon: Shiva
+  * Tonberry
+* Final Fantasy Commander:
+  * Celes, Rune Knight
+  * Cloud, Ex-SOLDIER
+  * Terra, Herald of Hope
+  * Y'shtola, Night's Blessed
+* Masters Edition II:
+  * Goblin Ski Patrol
+* Ravnica: Clue Edition:
+  * Suppressor Skyguard
+* Total cards: 317
