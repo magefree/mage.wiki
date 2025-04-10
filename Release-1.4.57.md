@@ -1,4 +1,4 @@
-# Release 1.4.57V1 (2025-04-09)
+# Release 1.4.57V1 (2025-04-10)
 
 ## AI and images download, Tarkir set and 300+ new cards
 New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
