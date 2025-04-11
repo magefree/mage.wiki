@@ -1,9 +1,10 @@
 # Release 1.4.57V1 (2025-04-11)
 
 ## AI and images download, Tarkir set and 300+ new cards
-New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains new combat rules without damage assignment order, fixes like scryfall images download, AI freezes, Rain of Riches's cascade and many other improves.
+New release contains 317 new cards, most from Tarkir and Aetherdrift (including Omen, Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains new combat rules without damage assignment order, fixes like scryfall images download, AI freezes, Rain of Riches's cascade and many other improves.
 
 ## AI
+* fixed game freeze on cards with combat triggers (#13342);
 
 ## Other
 * game: added new combat rules from Foundations release - no more combat damage assignment order (#13279);
@@ -25,6 +26,11 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Suspend abilities - improved combo support with Gandalf of the Secret Fire (#13527);
 * Suspend abilities - improved combo support with MDFC and adventure/omen cards (#13527);
 * Ward abilities - fixed that it apply only once for multiple triggers instead multiple times (example: Roaming Throne, #13498);
+* X cost abilities - fixed that some cards with ignore min/max limits for X (allow to choose any X, example: Scorched Earth, Open The Way, #13516);
+* X cost abilities - fixed that some cards ask to announce already defined X values (example: Bargaining Table, #13516);
+* X cost abilities - fixed that some cards do not support combo with other cost modification effects (#13516);
+* X cost abilities - fixed missing game logs and card icons in some use cases (#13516);
+* Choose a player at random - fixed that it wrongly choose same player (example: Scrambleverse, #12679, #13526);
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
@@ -56,6 +62,9 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
 * Veiled Apparition - fixed miss flying ability;
 * Fungal Plots - fixed useless exile window;
+* Open The Way - fixed that it allow to choose any X without limits (#13516, #12810);
+* Unbound Flourishing - improved combo support for activated abilities with predefined X mana costs like Bargaining Table (#13516);
+* Inniaz, the Gale Force - fixed that it wrongly choose left/right player (#13526);
 
 
 
