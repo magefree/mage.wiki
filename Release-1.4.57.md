@@ -1,11 +1,12 @@
 # Release 1.4.57V1 (2025-04-11)
 
 ## AI and images download, Tarkir set and 300+ new cards
-New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
+New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains new combat rules without damage assignment order, fixes like scryfall images download, AI freezes, Rain of Riches's cascade and many other improves.
 
 ## AI
 
 ## Other
+* game: added new combat rules from Foundations release - no more combat damage assignment order (#13279);
 * images: fixed images download from scryfall source;
 * images: added many tokens from old and new sets;
 * deck: updated deck's edh power level and integrated game changers to it (game changer usage set deck's points to 20, #13483);
@@ -50,6 +51,7 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * The Aetherspark - fixed that it can't activate abilities when not controlling any creatures (#13462);
 * Angelic Aberration - fixed that it used current PT instead base (#13478);
 * Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
+* Veiled Apparition - fixed miss flying ability;
 
 
 
