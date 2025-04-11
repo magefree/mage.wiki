@@ -9,7 +9,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * game: added new combat rules from Foundations release - no more combat damage assignment order (#13279);
 * images: fixed images download from scryfall source;
 * images: added many tokens from old and new sets;
-* deck: updated deck's edh power level and integrated game changers to it (game changer usage set deck's points to 20, #13483);
+* deck: updated bans list;
+* deck: updated deck's edh power level and integrated game changers to it (game changer usage set deck's max points to 20, #13483);
 * GUI, game: added auto-resize to new popup windows like reveal/graveyard (#4351, #12281);
 * GUI, game: fixed game error in choose ability dialog on using CTRL and mouse wheel (#13148, #13186);
 * GUI, lobby: fixed error on mouse move over some table headers (#13331);
