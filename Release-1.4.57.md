@@ -1,7 +1,7 @@
-# Release 1.4.57V1 (2025-04-10)
+# Release 1.4.57V1 (2025-04-11)
 
 ## AI and images download, Tarkir set and 300+ new cards
-New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
+New release contains 317 new cards, most from Tarkir and Aetherdrift (including Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains fixes like scryfall images download, AI freeze, Rain of Riches's cascade and many other.
 
 ## AI
 
@@ -44,6 +44,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Nether Traitor - fixed that it doesn't trigger correctly (#13451);
 * Delney, Streetwise Lookout - fixed wrong trigger (#13241);
 * The Aetherspark - fixed that it can't activate abilities when not controlling any creatures (#13462);
+* Angelic Aberration - fixed that it used current PT instead base (#13478);
+* Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
 
 
 
