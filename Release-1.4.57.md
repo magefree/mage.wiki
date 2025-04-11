@@ -18,6 +18,9 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Ninjutsu abilities - fixed that multiple invocation causes multiple damage and triggers (#13425);
 * Do if cost paid - otherwise effects not applied if cost cannot be paid (#13433);
 * It's become a creature - improved combo support with other creature depended effects due mtg layers;
+* Suspend abilities - fixed that some cards can be unplayable in some use cases (example: Epochrasite, #13527);
+* Suspend abilities - improved combo support with Gandalf of the Secret Fire (#13527);
+* Suspend abilities - improved combo support with MDFC and adventure/omen cards (#13527);
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
