@@ -1,7 +1,7 @@
 # Release 1.4.57V1 (2025-04-11)
 
-## AI and images download, Tarkir set and 300+ new cards
-New release contains 317 new cards, most from Tarkir and Aetherdrift (including Omen, Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains new combat rules without damage assignment order, fixes like scryfall images download, AI freezes, Rain of Riches's cascade and many other improves.
+## AI and images download, Tarkir set and 350+ new cards
+New release contains 357 new cards, most from Tarkir and Aetherdrift (including Omen, Mobilize and Harmonize mechanics), but also includes new cards from other sets like FIN, ACR, WHO and other. It also contains new combat rules without damage assignment order, fixes like scryfall images download, AI freezes, Rain of Riches's cascade and many other improves.
 
 ## AI
 * fixed game freeze on cards with combat triggers (#13342);
@@ -67,15 +67,8 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Webstrike Elite - fixed not working triggered effect from cycling (#13401, #13397);
 
 ## New cards
-* Tarkir: Dragonstorm - added 226 new cards;
-* Tarkir: Dragonstorm Commander:
-  * Betor, Ancestor's Voice
-  * Caldera Pyremaw
-  * Elsha, Threefold Master
-  * Tempest Technique
-  * Teval's Judgment
-  * Teval, the Balanced Scale
-  * Ureni of the Unwritten
+* Tarkir: Dragonstorm - added 245 new cards;
+* Tarkir: Dragonstorm Commander - added 28 new cards:
 * Aetherdrift - added 38 new cards;
 * Aetherdrift Commander:
   * Hashaton, Scarab's Fist
@@ -133,3 +126,4 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
   * Goblin Ski Patrol
 * Ravnica: Clue Edition:
   * Suppressor Skyguard
+* Total cards: 357
