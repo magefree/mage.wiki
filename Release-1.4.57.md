@@ -18,59 +18,53 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * GUI, lobby: fixed error on mouse move over some table headers (#13331);
 
 ## Ability fixes
+* Choose a player at random - fixed that it wrongly choose same player (example: Scrambleverse, #12679, #13526);
 * Delve abilities - removed unnecessary windows with exiled cards (except few cards that can use it);
-* Ninjutsu abilities - fixed that multiple invocation causes multiple damage and triggers (#13425);
 * Do if cost paid - otherwise effects not applied if cost cannot be paid (#13433);
 * It's become a creature - improved combo support with other creature depended effects due mtg layers;
+* Ninjutsu abilities - fixed that multiple invocation causes multiple damage and triggers (#13425);
 * Suspend abilities - fixed that some cards can be unplayable in some use cases (example: Epochrasite, #13527);
 * Suspend abilities - improved combo support with Gandalf of the Secret Fire (#13527);
 * Suspend abilities - improved combo support with MDFC and adventure/omen cards (#13527);
 * Ward abilities - fixed that it apply only once for multiple triggers instead multiple times (example: Roaming Throne, #13498);
-* X cost abilities - fixed that some cards with ignore min/max limits for X (allow to choose any X, example: Scorched Earth, Open The Way, #13516);
+* X cost abilities - fixed missing game logs and card icons in some use cases (#13516);
 * X cost abilities - fixed that some cards ask to announce already defined X values (example: Bargaining Table, #13516);
 * X cost abilities - fixed that some cards do not support combo with other cost modification effects (#13516);
-* X cost abilities - fixed missing game logs and card icons in some use cases (#13516);
-* Choose a player at random - fixed that it wrongly choose same player (example: Scrambleverse, #12679, #13526);
+* X cost abilities - fixed that some cards with ignore min/max limits for X (allow to choose any X, example: Scorched Earth, Open The Way, #13516);
 
 ## Card fixes
-* Unmoored Ego - fixed that exile cards choice is not optional (#13349);
-* Grist, the Hunger Tide - added card hint (#13354);
-* Songs of the Damned - added card hint (#13354);
-* Season of Loss - added card hint (#13354);
-* Mu Yanling, Wind Rider - fixed not working second ability (#13361);
-* Hakim Loreweaver - fixed not working destroy ability;
-* Gnostro, Voice of the Crags - added card hint;
-* Volcanic Torrent - added card hint;
-* Noise Marine - added card hint;
-* Profound Journey - fixed that it can't target battle card type (#13377);
+* Angelic Aberration - fixed that it used current PT instead base (#13478);
+* Delney, Streetwise Lookout - fixed wrong trigger (#13241);
 * Fanatic of the Harrowing - fixed that it discard by wrong players;
-* Webstrike Elite - fixed not working triggered effect from cycling (#13401, #13397);
-* Gastal Thrillroller - fixed not working return from graveyard (#13400);
-* Not Dead After All - fixed that it moved cards by wrong player (#13365);
-* Volatile Stormdrake - fixed that it can skip sacrifice part in some use cases (#13307);
 * Fecund Greenshell - fixed that it trigger on opponent creatures too (#13414);
-* The Aetherspark - fixed that it able to be targeted when attached to a creature (#13430);
+* Fungal Plots - fixed useless exile window;
+* Gastal Thrillroller - fixed not working return from graveyard (#13400);
+* Gnostro, Voice of the Crags - added card hint;
+* Grist, the Hunger Tide - added card hint (#13354);
+* Hakim Loreweaver - fixed not working destroy ability;
+* Inniaz, the Gale Force - fixed that it wrongly choose left/right player (#13526);
 * Macabre Reconstruction - fixed wrong cost reduction;
-* Sumala Sentry - fixed not working trigger (#13432);
-* Rain of Riches - fixed that it does not cascade (#9669, #13396);
 * Minion of the Wastes - fixed wrong boost effect (same for Wood Elemental and Nameless Race);
 * Mongrel Pack - fixed dies trigger;
+* Mu Yanling, Wind Rider - fixed not working second ability (#13361);
 * Nether Traitor - fixed that it doesn't trigger correctly (#13451);
-* Delney, Streetwise Lookout - fixed wrong trigger (#13241);
-* The Aetherspark - fixed that it can't activate abilities when not controlling any creatures (#13462);
-* Angelic Aberration - fixed that it used current PT instead base (#13478);
-* Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
-* Veiled Apparition - fixed miss flying ability;
-* Fungal Plots - fixed useless exile window;
+* Noise Marine - added card hint;
+* Not Dead After All - fixed that it moved cards by wrong player (#13365);
 * Open The Way - fixed that it allow to choose any X without limits (#13516, #12810);
+* Profound Journey - fixed that it can't target battle card type (#13377);
+* Rain of Riches - fixed that it does not cascade (#9669, #13396);
+* Season of Loss - added card hint (#13354);
+* Songs of the Damned - added card hint (#13354);
+* Sumala Sentry - fixed not working trigger (#13432);
+* Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
+* The Aetherspark - fixed that it able to be targeted when attached to a creature (#13430);
+* The Aetherspark - fixed that it can't activate abilities when not controlling any creatures (#13462);
 * Unbound Flourishing - improved combo support for activated abilities with predefined X mana costs like Bargaining Table (#13516);
-* Inniaz, the Gale Force - fixed that it wrongly choose left/right player (#13526);
-
-
-
-
-
-
+* Unmoored Ego - fixed that exile cards choice is not optional (#13349);
+* Veiled Apparition - fixed miss flying ability;
+* Volatile Stormdrake - fixed that it can skip sacrifice part in some use cases (#13307);
+* Volcanic Torrent - added card hint;
+* Webstrike Elite - fixed not working triggered effect from cycling (#13401, #13397);
 
 ## New cards
 * Tarkir: Dragonstorm - added 226 new cards;
