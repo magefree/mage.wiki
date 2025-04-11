@@ -8,9 +8,10 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 ## Other
 * game: added new combat rules from Foundations release - no more combat damage assignment order (#13279);
 * images: fixed images download from scryfall source;
-* images: added many tokens from old and new sets;
+* images: added many tokens from old and new sets, fixed miss images (#13492);
 * deck: updated bans list;
 * deck: updated deck's edh power level and integrated game changers to it (game changer usage set deck's max points to 20, #13483);
+* GUI, game: added auto-skip of select blocker step if not blockers available (#13496);
 * GUI, game: added auto-resize to new popup windows like reveal/graveyard (#4351, #12281);
 * GUI, game: fixed game error in choose ability dialog on using CTRL and mouse wheel (#13148, #13186);
 * GUI, lobby: fixed error on mouse move over some table headers (#13331);
@@ -23,6 +24,7 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Suspend abilities - fixed that some cards can be unplayable in some use cases (example: Epochrasite, #13527);
 * Suspend abilities - improved combo support with Gandalf of the Secret Fire (#13527);
 * Suspend abilities - improved combo support with MDFC and adventure/omen cards (#13527);
+* Ward abilities - fixed that it apply only once for multiple triggers instead multiple times (example: Roaming Throne, #13498);
 
 ## Card fixes
 * Unmoored Ego - fixed that exile cards choice is not optional (#13349);
@@ -53,6 +55,7 @@ New release contains 317 new cards, most from Tarkir and Aetherdrift (including 
 * Angelic Aberration - fixed that it used current PT instead base (#13478);
 * Sword of Dungeons and Dragons - simplified code and replaced golden color token by all colored token (#13470);
 * Veiled Apparition - fixed miss flying ability;
+* Fungal Plots - fixed useless exile window;
 
 
 
