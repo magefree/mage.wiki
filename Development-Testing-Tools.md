@@ -19,7 +19,9 @@ Test mode features:
     3. "Quick start MCTS": 2 player duel with the MCTS AI.
 * add cheat commands button under avatar to setup battlefield and run any cheat commands;
 * disable deck validation;
+* disable draft's clicks protection timeout;
 * no connection validation by pings (no disconnects on IDE's debugger usage);
+* load any deck in sideboarding;
 * simplify registration and login (no password check, e.g. login under any user);
 * add debug main menu for GUI and rendering testing.
 
