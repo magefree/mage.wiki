@@ -30,7 +30,8 @@ New release contains 46 new cards from Tarkir, Final Fantasy, Spiderman and othe
 * Draw from bottom abilities - fixed that it wrongly reveal additional card (example: River Song and Lantern of Insight, #13547);
 * Harmonize abilities - improved combo support with X-spells (#13531);
 
-## Card fixes* Ainok Wayfarer - fixed that it mill 3 cards instead 1 (#13537);
+## Card fixes
+* Ainok Wayfarer - fixed that it mill 3 cards instead 1 (#13537);
 * Assimilation Aegis - fixed that token copies were not able to select a creature from exile to copy;
 * Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
 * Kotis, the Fangkeeper - fixed not working ability;
