@@ -24,11 +24,15 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
 * server: now it disable draft's clicks protection timeout in test mode (can test drafts much faster);
 
 ## Ability fixes
+* Draw from bottom abilities - fixed that it wrongly reveal additional card (example: River Song and Lantern of Insight, #13547);
+* Control your commander condition - fixed that it wrongly use opponent's commanders too (example: Loyal Subordinate, #13542);
 
 ## Card fixes
 * Veteran Survivor - fixed game error in some use cases;
 * Phyrexian Dreadnought - fixed that it can’t use itself for sacrifice cost (#13552);
 * Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
+* United Battlefront - fixed that it put 1 card instead 2 (#13546);
+* Marang River Regent - fixed that it being able to target itself;
 
 ## New cards
 * Assassin's Creed:
