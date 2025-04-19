@@ -1,15 +1,22 @@
 # Release 1.4.57V2 (2025-04-19)
 
-## AI fixes and last Tarkir cards
-New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents and other improves.
+## AI and draft fixes, all Tarkir cards are done now
+New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents, drafts and reconnects stability fixes, and other improves.
 
-## AI
+## AI fixes
 * improved stability (related to game freezes, #13290);
 * fixed game freeze with yes/no combat triggers (#13290);
 * fixed game freezes and errors with some cards;
 * fixed that AI can target dead players in some use cases (#13507);
 * fixed that AI wrongly choose targets in bad/good effects in some use cases;
 * fixed that AI can't find valid targets in some use cases;
+
+## Draft fixes
+* improved drafts stability on reconnect or with bad connections, e.g. with mobile network;
+* fixed that server can't start new tourney after some time;
+* fixed miss or empty draft panels (#11621, #11069);
+* fixed tourney freezes for richman drafts on disconnects (#12967, #11069);
+* fixed tourney freezes on rare use cases with bad connection;
 
 ## Other
 
