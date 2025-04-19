@@ -1,3 +1,73 @@
+# Release 1.4.57V2 (2025-04-19)
+
+## AI fixes and last Tarkir cards
+New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents and other improves.
+
+## AI
+
+## Other
+
+## Ability fixes
+
+## Card fixes
+
+## New cards
+* Assassin's Creed:
+  * Sokrates, Athenian Teacher
+* Bloomburrow:
+  * Clement, the Worrywort
+* Bloomburrow Commander:
+  * Insatiable Frugivore
+* Duskmourn: House of Horror:
+  * Osseous Sticktwister
+* Final Fantasy:
+  * Chaos, the Endless
+  * Cloud, Planet's Champion
+  * Cooking Campsite
+  * Garland, Knight of Cornelia
+  * Gladiolus Amicitia
+  * Sidequest: Catch a Fish
+  * Zell Dincht
+* Marvel's Spider-Man Eternal:
+  * Doc Ock, Evil Inventor
+  * Grasping Tentacles
+  * Green Goblin, Nemesis
+  * Pumpkin Bombs
+  * Sensational Spider-Man
+  * Venom, Deadly Devourer
+* Tarkir: Dragonstorm:
+  * All-Out Assault
+  * Dalkovan Encampment
+  * Desperate Measures
+  * Hundred-Battle Veteran
+  * Mistrise Village
+  * Rite of Renewal
+* Tarkir: Dragonstorm Commander:
+  * Afterlife from the Loam
+  * Ainok Strike Leader
+  * Bone Devourer
+  * Broodcaller Scourge
+  * Diviner of Mist
+  * Kotis, Sibsig Champion
+  * Neriv, Crackling Vanguard
+  * Parapet Thrasher
+  * Protector of the Wastes
+  * Rampart Architect
+  * Shiko and Narset, Unified
+  * Steward of the Harvest
+  * Thundermane Dragon
+  * Transcendent Dragon
+  * Transforming Flourish
+  * Voracious Bibliophile
+  * Will of the Abzan
+  * Will of the Jeskai
+  * Will of the Mardu
+  * Will of the Sultai
+  * Will of the Temur
+  * Zurgo Stormrender
+* Total cards: 45
+
+
 # Release 1.4.57V1 (2025-04-11)
 
 ## AI and images download, Tarkir set and 350+ new cards
