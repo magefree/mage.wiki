@@ -20,6 +20,8 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
 
 ## Other
 * images: fixed not working download due wrongly selected proxy settings (#13549);
+* images: add new reprints to SLD and SLP;
+* deck: renamed some Universes Within cards (example: Edgin Larcenous Lutenist -> Bohn, Beguiling Balladeer);
 * server: fixed miss cheat button on reconnection in [server's test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools);
 * server: now it disable draft's clicks protection timeout in test mode (can test drafts much faster);
 
@@ -33,6 +35,7 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
 * Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
 * United Battlefront - fixed that it put 1 card instead 2 (#13546);
 * Marang River Regent - fixed that it being able to target itself;
+* Assimilation Aegis - fixed that token copies were not able to select a creature from exile to copy;
 
 ## New cards
 * Assassin's Creed:
