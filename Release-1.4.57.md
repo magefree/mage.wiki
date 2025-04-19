@@ -1,7 +1,7 @@
 # Release 1.4.57V2 (2025-04-19)
 
 ## AI and draft fixes, all Tarkir cards are done now
-New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents, drafts and reconnects stability fixes, and other improves.
+New release contains 46 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents, drafts and reconnects stability fixes, and other improves.
 
 ## AI fixes
 * improved stability (related to game freezes, #13290);
@@ -20,22 +20,27 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
 
 ## Other
 * images: fixed not working download due wrongly selected proxy settings (#13549);
-* images: add new reprints to SLD and SLP;
+* images: add new reprints to TDM, SLD, SLP and other sets;
 * deck: renamed some Universes Within cards (example: Edgin Larcenous Lutenist -> Bohn, Beguiling Balladeer);
 * server: fixed miss cheat button on reconnection in [server's test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools);
 * server: now it disable draft's clicks protection timeout in test mode (can test drafts much faster);
 
 ## Ability fixes
-* Draw from bottom abilities - fixed that it wrongly reveal additional card (example: River Song and Lantern of Insight, #13547);
 * Control your commander condition - fixed that it wrongly use opponent's commanders too (example: Loyal Subordinate, #13542);
+* Draw from bottom abilities - fixed that it wrongly reveal additional card (example: River Song and Lantern of Insight, #13547);
+* Harmonize abilities - improved combo support with X-spells (#13531);
 
-## Card fixes
-* Veteran Survivor - fixed game error in some use cases;
-* Phyrexian Dreadnought - fixed that it can’t use itself for sacrifice cost (#13552);
-* Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
-* United Battlefront - fixed that it put 1 card instead 2 (#13546);
-* Marang River Regent - fixed that it being able to target itself;
+## Card fixes* Ainok Wayfarer - fixed that it mill 3 cards instead 1 (#13537);
 * Assimilation Aegis - fixed that token copies were not able to select a creature from exile to copy;
+* Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
+* Kotis, the Fangkeeper - fixed not working ability;
+* Marang River Regent - fixed that it being able to target itself;
+* Parapet Thrasher - fixed first mode;
+* Phyrexian Dreadnought - fixed that it can’t use itself for sacrifice cost (#13552);
+* Riptide Gearhulk - fixed that it doesn't bouncing all targets;
+* Surrak, Elusive Hunter - fixed wrong ability;
+* United Battlefront - fixed that it put 1 card instead 2 (#13546);
+* Veteran Survivor - fixed game error in some use cases;
 
 ## New cards
 * Assassin's Creed:
@@ -66,6 +71,7 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
   * Dalkovan Encampment
   * Desperate Measures
   * Hundred-Battle Veteran
+  * Surrak, Elusive Hunter
   * Mistrise Village
   * Rite of Renewal
 * Tarkir: Dragonstorm Commander:
@@ -91,7 +97,7 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
   * Will of the Sultai
   * Will of the Temur
   * Zurgo Stormrender
-* Total cards: 45
+* Total cards: 46
 
 
 # Release 1.4.57V1 (2025-04-11)
