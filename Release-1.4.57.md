@@ -19,12 +19,16 @@ New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and othe
 * fixed tourney freezes on rare use cases with bad connection;
 
 ## Other
+* images: fixed not working download due wrongly selected proxy settings (#13549);
+* server: fixed miss cheat button on reconnection in [server's test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools);
+* server: now it disable draft's clicks protection timeout in test mode (can test drafts much faster);
 
 ## Ability fixes
 
 ## Card fixes
 * Veteran Survivor - fixed game error in some use cases;
 * Phyrexian Dreadnought - fixed that it can’t use itself for sacrifice cost (#13552);
+* Elspeth, Storm Slayer - fixed wrong end turn condition (#13550);
 
 ## New cards
 * Assassin's Creed:
