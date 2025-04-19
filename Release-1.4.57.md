@@ -20,7 +20,7 @@ New release contains 46 new cards from Tarkir, Final Fantasy, Spiderman and othe
 
 ## Other
 * images: fixed not working download due wrongly selected proxy settings (#13549);
-* images: add new reprints to TDM, SLD, SLP and other sets;
+* images: added new reprints to TDM, SLD, SLP and other sets;
 * deck: renamed some Universes Within cards (example: Edgin Larcenous Lutenist -> Bohn, Beguiling Balladeer);
 * server: fixed miss cheat button on reconnection in [server's test mode](https://github.com/magefree/mage/wiki/Development-Testing-Tools);
 * server: now it disable draft's clicks protection timeout in test mode (can test drafts much faster);
