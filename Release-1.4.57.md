@@ -4,12 +4,20 @@
 New release contains 45 new cards from Tarkir, Final Fantasy, Spiderman and other sets. It also contains many stability fixes for AI opponents and other improves.
 
 ## AI
+* improved stability (related to game freezes, #13290);
+* fixed game freeze with yes/no combat triggers (#13290);
+* fixed game freezes and errors with some cards;
+* fixed that AI can target dead players in some use cases (#13507);
+* fixed that AI wrongly choose targets in bad/good effects in some use cases;
+* fixed that AI can't find valid targets in some use cases;
 
 ## Other
 
 ## Ability fixes
 
 ## Card fixes
+* Veteran Survivor - fixed game error in some use cases;
+* Phyrexian Dreadnought - fixed that it can’t use itself for sacrifice cost (#13552);
 
 ## New cards
 * Assassin's Creed:
