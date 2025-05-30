@@ -1,5 +1,7 @@
 # Introduction
-Before proceeding, please read [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview) and [Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment).
+Before proceeding, please read [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview), [Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment) and [Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools).
+
+Repo has many features requests and active bugs, some of it are easy to research and fix. So you can look for [good-first-issue tags](https://github.com/magefree/mage/issues?q=is%3Aissue%20state%3Aopen%20label%3Agood-first-issue).
 
 Below you can found howto guides or developer's checklist. XMage have some usefull perl scripts in game's folder to generate code, build or process other dev tasks. But all actions can be done manually without perl installation.
 
