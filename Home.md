@@ -69,7 +69,7 @@ Java compatibility table (see [here](https://github.com/magefree/mage/issues/127
 If you are interested in developing XMage, here are some useful resources:
 * [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
 * [Setting up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
-* [Good starting tasks for new developers under good-first-issue tags](https://github.com/magefree/mage/issues?q=is%3Aissue%20state%3Aopen%20label%3Agood-first-issue)
+* [Good starting tasks for new developers under good first issue tags](https://github.com/magefree/mage/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22)
 * [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow)
 * [Development HOWTO Guides](https://github.com/magefree/mage/wiki/Development-HOWTO-Guides)
 * [Developer Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
