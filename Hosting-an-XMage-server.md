@@ -39,3 +39,7 @@ To be able to reliably host a public server behind a [NAT](https://en.wikipedia.
 - Configure a machine on your network to periodically update the DNS entry. Routers running OpenWRT and AVM FritzBox devices can do this. Check your router for DynDNS support. Otherwise use the device you host your XMage server on to run the DynDNS updater script.
 - Adjust the _hostname_ of your server system to be equal to your [FQDN (Fully qualified domain name)](https://en.wikipedia.org/wiki/Fully_qualified_domain_name). If your publicly visible domain you want to use is `xmage.dns.example.com`, then set your hostname to this value. As explained above, the server uses this hostname and sends it to the client for the purpose of connecting to the secondary bind port. If you miss this and keep a name that is _not_ globally resolvable, for example `xmage.local`, then any attempted client connection from outside _will fail_. (This kind of issue is hard to diagnose from within your local network. To diagnose issues, use a mobile network connection or a public WiFi on a separate computer.)
   - If your hostname is correctly set to your outside-visible domain name, client connections will succeed.
+
+# Ensuring compatible Java versions from Client to Server
+See https://github.com/magefree/mage/issues/12768#issuecomment-2348667587  
+E.g. if your servers clients are using Java Version 8, downgrade your servers Java to version 8
