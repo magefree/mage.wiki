@@ -23,3 +23,11 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Kolodin, Triumph Caster - fixed missing targets;
 * Sigurd, Jarl of Ravensthorpe - fixed that last ability didn't trigger on entering sagas;
 * Stadium Headliner - fixed wrong damage;
+* Jaya, Fiery Negotiator - fixed emblem's trigger and wrong zone;
+* Rhet-Tomb Mystic - fixed wrong color cost (#13582);
+* Tombstone Stairwell - fixed that it doesn't destroy tokens on leaves the battlefield;
+* Bull-Rush Bruiser - fixed wrong effect duration;
+* Frodo, Determined Hero - fixed wrong lookup filter;
+* Contractual Safeguard - fixed wrong lookup filter;
+* Repentance - fixed wrong damage source;
+* Incarnation Technique - fixed that it doesn't processing trigger properly between the mill and return (#13601);
