@@ -1,7 +1,7 @@
 # Release 1.4.58V1 (2025-10-05)
 
 ## New retro frame render
-Added new retro frame render for all classic cards and reprints. If you like that style then you can force it for all modern cards too by Preferences - GUI Images menu.
+Added new retro frame render for all classic cards and reprints (#13563). If you like that style then you can force it for all modern cards too by Preferences - GUI Images menu.
 
 <img width="856" height="388" alt="shot_251005_214820" src="https://github.com/user-attachments/assets/a10880d2-27d6-490d-8c83-ebe02696e56d" />
 
@@ -9,9 +9,15 @@ Added new retro frame render for all classic cards and reprints. If you like tha
 * deck: updated bans list for multiple game modes;
 
 ## Ability fixes
-* 
+* Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
 * Spectral Denial - fixed wrong target;
 * Will of the Mardu - fixed not working first ability (#13558);
+* Ketramose, the New Dawn - fixed that it doesn't seeing itself on exile;
+* Oni-Cult Anvil - fixed that it doesn't trigger on itself;
+* Struggle for Project Purity - fixed miss rules text (#13568);
+* Kolodin, Triumph Caster - fixed missing targets;
+* Sigurd, Jarl of Ravensthorpe - fixed that last ability didn't trigger on entering sagas;
+* Stadium Headliner - fixed wrong damage;
