@@ -37,3 +37,4 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Contractual Safeguard - fixed wrong lookup filter;
 * Repentance - fixed wrong damage source;
 * Incarnation Technique - fixed that it doesn't processing trigger properly between the mill and return (#13601);
+* Overwhelming Surge - fixed wrong lookup filter (#13614);
