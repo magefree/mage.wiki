@@ -5,9 +5,15 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 <img width="856" height="388" alt="shot_251005_214820" src="https://github.com/user-attachments/assets/a10880d2-27d6-490d-8c83-ebe02696e56d" />
 
+## AI improves
+* improved performance and server stability in games with "choose name" effects (#11285);
+* improved target selection with better logic (#13606, #11285);
+* fixed game freezes in some use cases with invalid target combinations (#13606, #11285);
+
 ## Other
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
+* server: fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
