@@ -7,9 +7,11 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 ## Other
 * deck: updated bans list for multiple game modes;
+* GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
+* Can block any number of creatures - fixed that it can be broken with some of "can block an additional creature" effects;
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
