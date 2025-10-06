@@ -103,6 +103,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Foretell ability - improved implementation and fixed some bugs (#13879);
 * Remove time counter - fixed that it can't be selected for permanents with protection (example: Rift Elemental, #13857);
 * Kate Stewart, All Will Be One - fixed wrong combo with suspended permanents (#13870);
+* Land type changing effects - improved combo support and layer dependency processing;
+* Can't sacrifice effects - fixed that some cards with sacrifice can ignore it (#13916);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -171,3 +173,9 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Angel of Jubilation and Yasharn, Implacable Earth - fixed that it incorrectly allowing/preventing sacrifice costs (#13753, #9650, #13422);
 * Mistrise Village - fixed wrong effect duration and discard logic;
 * Topography Tracker - fixed that it applying to opponents' creatures;
+* Rex - fixed that it doesn't restrict stolen abilities to only once per turn;
+* Alpine Moon - fixed that it incorrectly removing abilities in layer 4;
+* An-Havva Constable - fixed wrong count calc;
+* Stalwart Successor - fixed that it doesn't check entering permanents;
+* Dragon's Fire - fixed wrong targeting (#13756);
+* Portal Manipulator - fixed that it should work during any declare attackers step, not just the controller's;
