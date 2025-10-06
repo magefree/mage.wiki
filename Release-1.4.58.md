@@ -27,6 +27,20 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * deck: now a duplicated cards adds to the same place as original cards (#3314);
 * deck: improved grid padding for better cards selection by mouse;
 
+## Draft improves
+* added drafts with multiplayer game support (see examples in #13701);
+  * new tourney's single game mode allow to play tourneys/drafts with all players in one game without multiple rounds;
+  * it's allow to setup classic drafts with 1 vs 1 games and multiple rounds
+  * added AI opponents support including draft bots from a public servers;
+* example with single game mode:
+- setup draft with x4 humans -> draft + one game with x4 humans;
+- setup draft with x2 humans and x2 draft bots -> draft + one game with x2 humans;
+- setup draft with x1 human, x1 mad bot and x2 draft bots -> draft + one game with human vs AI;
+* example with multiple games mode:
+- setup draft with x4 humans -> draft + multiple 1vs1 games until tourney finish;
+
+![shot_250531_101002](https://github.com/user-attachments/assets/9bdee4e2-6d97-4a18-929f-7c5c78e550dc)
+
 ## AI improves
 * improved performance and server stability in games with "choose name" effects (#11285);
 * improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
@@ -39,6 +53,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 
 ## Other
+* server: fixed that it doesn't allow to use 3 characters names despite config settings;
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
 * GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
@@ -52,6 +67,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Can block any number of creatures - fixed that it can be broken with some of "can block an additional creature" effects;
 * Changeling - improved combo support with some cards (see example: Valley Flamecaller and Alania, Divergent Storm, #13640);
 * Split cards - improved combo support with cards like Feather, the Redeemed (#12353, #13665);
+* Search and put to battlefield - improved combo support with MDF cards (#13466, #13683);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
