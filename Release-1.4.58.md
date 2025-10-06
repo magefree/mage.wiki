@@ -70,12 +70,13 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * disabled triggers integrity checks for better performance;
 
 ## Other
-* images: added dozen promo sets and miss promo cards (#13834);
+* images: added many promo sets and miss promo cards (#13834, #13903);
 * images: added and fixed many miss or outdated images in multiple sets (#13760); 
 * images: added missing tokens for SLD, UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
 * images: fixed sets/rarity icons download from gatherer source (#13797);
 * images: updated gatherer source for latest images download, improved some tokens download (#13826);
 * images: fixed miss emblems download of Star Wars' Yoda and Aurra Sing;
+* images: improved cards rendering with full art like poster cards (#13911);
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
 * server: fixed that's server can't start on some wrong config settings;
 * deck: added Freeform Unlimited deck type to play games with any cards amount (#13815);
@@ -91,6 +92,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
+* Bestow - reworked implementation, many combo and bugs fixes (#13973);
 * Can block any number of creatures - fixed that it can be broken with some of "can block an additional creature" effects;
 * Changeling - improved combo support with some cards (see example: Valley Flamecaller and Alania, Divergent Storm, #13640);
 * Split cards - improved combo support with cards like Feather, the Redeemed (#12353, #13665);
@@ -179,3 +181,10 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Stalwart Successor - fixed that it doesn't check entering permanents;
 * Dragon's Fire - fixed wrong targeting (#13756);
 * Portal Manipulator - fixed that it should work during any declare attackers step, not just the controller's;
+* Sensational Spider-Man - fixed that it not targeting at all;
+* Zodiark, Umbral God - fixed that it only count creatures;
+* Ravenous Slime - fixed that it not exiling when it dies simultaneously;
+* Parapet Thrasher - fixed wrong triggered ability;
+* Golbez - fixed that it returns card to hand, not battlefield;
+* Shared Fate - fixed that it ignore range of influence (#13839);
+* Maarika - fixed that it showing all enemy untapped, noncreature permanents as being required to block her, improved card hints;
