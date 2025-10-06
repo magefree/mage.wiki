@@ -43,8 +43,9 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ![shot_250531_101002](https://github.com/user-attachments/assets/9bdee4e2-6d97-4a18-929f-7c5c78e550dc)
 
 ## Cube improves
-* server: migrated to single cube files (**require server's config change**);
-* server: better support of Cube From Deck (fixed client/server errors, additional info about loaded cards, etc);
+* deck: migrated to single cube files (**warning for server's owners**, it's require config change, see default one as example);
+* deck: better support of Cube From Deck (fixed client/server errors, additional info about loaded cards, etc);
+* deck: updated to latest cube versions (mtgo, vintage);
 
 ## AI improves
 * improved performance and server stability in games with "choose name" effects (#11285);
