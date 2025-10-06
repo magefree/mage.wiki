@@ -55,6 +55,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * improved get amount selection (now AI will not choose big and useless values);
 * improved spell selection on free cast (now AI will try to cast spells with valid targets only);
 * improved performance and server stability in games with "choose name" effects (#11285);
+* improved support of multiple targets abilities;
 * fixed game freeze in some use cases with invalid target combinations (#13606, #11285);
 * fixed game errors with source related filters (#13713);
 * fixed game freeze in hand's cards selection (#13290);
@@ -70,15 +71,18 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * images: added missing tokens for SLD, UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
 * images: fixed sets/rarity icons download from gatherer source (#13797);
 * images: updated gatherer source for latest images download, improved some tokens download (#13826);
+* images: fixed miss emblems download of Star Wars' Yoda and Aurra Sing;
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
 * server: fixed that's server can't start on some wrong config settings;
 * deck: added Freeform Unlimited deck type to play games with any cards amount (#13815);
 * deck: updated bans list for multiple game modes;
+* deck: updated Canadian Highlander point list;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
 * GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
 * GUI, game: fixed small font in some popup messages on big screens (related to #969);
 * GUI, game: added min targets info for target selection dialog;
 * GUI, game: added source info in "choose number/amount" dialogs, added auto-choose for single possible value (#13638);
+* GUI, lobby: fixed some errors on table/game close from server side (#13844);
 
 
 ## Ability fixes
@@ -92,6 +96,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Ward ability - improved combo support with re-casting aura (#13523, #13740);
 * Targeting and non-targeting cards - fixed that effects wrongly use target and non target choices (wrong protection, targetted triggers, etc - #13680);
 * Named card name - fixed wrong card name in some rules, e.g. with gain ability;
+* Foretell ability - improved implementation and fixed some bugs (#13879);
+* Remove time counter - fixed that it can't be selected for permanents with protection (example: Rift Elemental, #13857);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -147,4 +153,12 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Ryan Sinclair - fixed that it not allowing spells with equal mana value to be cast;
 * Gilgamesh, Master-at-Arms - fixed that it allowing any permanent to be attached (#13823);
 * Aettier and Priwen - fixed not working (#13822);
+* Mirror Golem - fixed game error with token copy (#13850);
+* Pulsar Squadron Ace - fixed that it not revealing the card it finds;
+* The Wind Crystal - fixed that it not granting lifelink;
+* PuPu UFO - fixed that it setting its toughness to 0;
+* Diplomatic Relations - fixed missing target;
+* Illvoi Light Jammer - fixed wrong mana cost;
+* Ragost, Deft Gastronaut - improved by card hint;
+* Tromell, Seymour's Butler - fixed wrong etb effect (#13894);
 
