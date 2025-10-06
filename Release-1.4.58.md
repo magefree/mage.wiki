@@ -169,4 +169,5 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Nahiri, Forged in Fury - fixed the trigger firing for all attacking creatures, not just equipped ones (#13893);
 * Shuriken - fixed that it giving control to wrong player;
 * Angel of Jubilation and Yasharn, Implacable Earth - fixed that it incorrectly allowing/preventing sacrifice costs (#13753, #9650, #13422);
-
+* Mistrise Village - fixed wrong effect duration and discard logic;
+* Topography Tracker - fixed that it applying to opponents' creatures;
