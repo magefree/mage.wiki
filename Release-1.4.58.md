@@ -7,13 +7,19 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 ## AI improves
 * improved performance and server stability in games with "choose name" effects (#11285);
-* improved target selection with better logic (#13606, #11285);
+* improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
 * fixed game freezes in some use cases with invalid target combinations (#13606, #11285);
+
+## Performance and stability
+* fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
+* fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
 
 ## Other
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
-* server: fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
+* GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
+* GUI, game: fixed small font in some popup messages on big screens (related to #969);
+* GUI, game: added min targets info for target selection dialog;
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
@@ -38,3 +44,6 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Repentance - fixed wrong damage source;
 * Incarnation Technique - fixed that it doesn't processing trigger properly between the mill and return (#13601);
 * Overwhelming Surge - fixed wrong lookup filter (#13614);
+* Vampiric Embrace - fixed wrong +1/+1 creature (#13615);
+* Push // Pull - fixed wrong multiple triggers (#13450);
+
