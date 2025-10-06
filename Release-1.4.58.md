@@ -17,7 +17,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ## Deck editor and bracket/EDH levels
 * bracket: added bracket level calculations in deck's validation panel;
 * bracket: added detail cards info for each bracket level;
-* bracket: added all levels support, including all x2 infinite combos due https://commanderspellbook.com ;
+* bracket: added all levels support, including x2 infinite combos due https://commanderspellbook.com ;
 * edh: added power level info in deck validation panel (#5361, #11732, #13341);
 * edh: added detail calculation info (hint with cards and their power levels);
 * edh: fixed that deck's edh power level ignore individual card's levels and used only commanders;
@@ -47,6 +47,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
 * Can block any number of creatures - fixed that it can be broken with some of "can block an additional creature" effects;
 * Changeling - improved combo support with some cards (see example: Valley Flamecaller and Alania, Divergent Storm, #13640);
+* Split cards - improved combo support with cards like Feather, the Redeemed (#12353, #13665);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -76,5 +77,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Migloz, Maze Crusher - fixed wrong duration;
 * Clement The Worrywort - fixed wrong target stacking;
 * Bello, Bard of the Brambles - fixed wrong layers combination;
+* Gorex, the Tombshell - fixed that it doesn't return cards on death (#13657);
+* Gossip's Talent - fixed game error on usage (#13652);
 
 
