@@ -39,6 +39,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
   * setup draft with x1 human, x1 mad bot and x2 draft bots -> draft + one game with human vs AI;
 * example with multiple games mode:
   * setup draft with x4 humans -> draft + multiple 1vs1 games until tourney finish;
+* other: fixed miss tourney Booster Draft Swiss (Rich Man);
 
 ![shot_250531_101002](https://github.com/user-attachments/assets/9bdee4e2-6d97-4a18-929f-7c5c78e550dc)
 
@@ -72,6 +73,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Changeling - improved combo support with some cards (see example: Valley Flamecaller and Alania, Divergent Storm, #13640);
 * Split cards - improved combo support with cards like Feather, the Redeemed (#12353, #13665);
 * Search and put to battlefield - improved combo support with MDF cards (#13466, #13683);
+* Player under control - fixed that it doesn't hide opponent's hand after control lost (#13353);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -103,5 +105,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Bello, Bard of the Brambles - fixed wrong layers combination;
 * Gorex, the Tombshell - fixed that it doesn't return cards on death (#13657);
 * Gossip's Talent - fixed game error on usage (#13652);
+* Font of Agonies - improved combo with fetch lands support (#13717);
+* Phelia, Exuberant Shepherd - fixed that it return all cards (#13722);
 
 
