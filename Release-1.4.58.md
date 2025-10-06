@@ -191,6 +191,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * and much more undocumented fixes with cards and abilities;
 
 ## New cards
+* Total new cards: 1156;
 * Avatar: The Last Airbender - added 81 new cards;
 * Avatar: The Last Airbender Eternal - added 51 new cards;
 * Edge of Eternities - added 252 new cards;
@@ -332,4 +333,3 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Warhammer 40,000 Commander:
   * Lucius the Eternal
   * The Red Terror
-* Total cards: 1156
