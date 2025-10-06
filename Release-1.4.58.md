@@ -129,4 +129,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Resurrection Orb - fixed that trigger working on creature that changed zones (#12974);
 * Mathas, Fiend Seeker - fixed that ability coming back when another counter is added;
 * Shinryu, Transcendent Rival - added card hint about which player was chosen;
+* Krile Baldesion - fixed not working trigger;
+* Ballad of the Black Flag - fixed wrong turn condition of last ability (#13785);
+* Dwarven Catapult - fixed game error on usage;
 
