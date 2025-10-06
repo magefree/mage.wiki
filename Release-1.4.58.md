@@ -14,6 +14,13 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
 
+## Deck editor and detail EDH
+* edh: added power level info in deck validation panel (#5361, #11732, #13341);
+* edh: added detail calculation info (hint with cards and their power levels);
+* edh: fixed that deck's edh power level ignore individual card's levels and used only commanders;
+* edh: removed hidden and outdated deck restrictions by commander colors;
+* edh: now players can really limit their table by edh power level;
+
 ## Deck editor, search, and deck generation improves
 * search: added non-strict search (enter multiple words in any order or case, #6548);
 * search: added strict search (enter exact phrase inside quotes, #6548);
@@ -31,9 +38,6 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * GUI, game: fixed small font in some popup messages on big screens (related to #969);
 * GUI, game: added min targets info for target selection dialog;
 * GUI, game: added source info in "choose number/amount" dialogs, added auto-choose for single possible value (#13638);
-
-
-…cards (close #3314);
 
 
 ## Ability fixes
