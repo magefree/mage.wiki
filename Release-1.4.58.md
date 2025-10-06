@@ -5,15 +5,6 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 <img width="856" height="388" alt="shot_251005_214820" src="https://github.com/user-attachments/assets/a10880d2-27d6-490d-8c83-ebe02696e56d" />
 
-## AI improves
-* improved performance and server stability in games with "choose name" effects (#11285);
-* improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
-* fixed game freezes in some use cases with invalid target combinations (#13606, #11285);
-
-## Performance and stability
-* fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
-* fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
-
 ## Deck editor and bracket/EDH levels
 * bracket: added bracket level calculations in deck's validation panel;
 * bracket: added detail cards info for each bracket level;
@@ -24,6 +15,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * edh: removed hidden and outdated deck restrictions by commander colors;
 * edh: now players can really limit their table by edh power level;
 
+![Image](https://github.com/user-attachments/assets/e0157837-e84e-4e8f-9314-6a2e4dcb4227)
+
 ## Deck editor, search, and deck generation improves
 * search: added non-strict search (enter multiple words in any order or case, #6548);
 * search: added strict search (enter exact phrase inside quotes, #6548);
@@ -33,6 +26,17 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * deck: improved invalid deck information (added more details in wrong commander color);
 * deck: now a duplicated cards adds to the same place as original cards (#3314);
 * deck: improved grid padding for better cards selection by mouse;
+
+## AI improves
+* improved performance and server stability in games with "choose name" effects (#11285);
+* improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
+* fixed game freezes in some use cases with invalid target combinations (#13606, #11285);
+
+## Performance and stability
+* fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
+* fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
+
+
 
 ## Other
 * deck: updated bans list for multiple game modes;
