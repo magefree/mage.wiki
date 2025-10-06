@@ -189,3 +189,147 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Zenos yae Galvus - fixed that it was not letting you choose a creature when it entered;
 * Zodiark, Umbral God - fixed that it only count creatures;
 * and much more undocumented fixes with cards and abilities;
+
+## New cards
+* Avatar: The Last Airbender - added 81 new cards;
+* Avatar: The Last Airbender Eternal - added 51 new cards;
+* Edge of Eternities - added 252 new cards;
+* Edge of Eternities Commander - added 24 new cards;
+* Final Fantasy - added 317 new cards;
+* Final Fantasy Commander - added 108 new cards;
+* Marvel's Spider-Man - added 186 new cards;  
+* Marvel's Spider-Man Eternal - added 20 new cards;
+* Assassin's Creed:
+  * Altair Ibn-La'Ahad
+  * Fall of the First Civilization
+  * Havi, the All-Father
+  * Jacob Frye
+  * Monastery Raid
+  * Ratonhnhaketon
+  * Shay Cormac
+* Bloomburrow Commander:
+  * Echoing Assault
+  * Sword of the Squeak
+* Commander Legends: Battle for Baldur's Gate:
+  * Commander Liara Portyr
+* Doctor Who:
+  * Ashad, the Lone Cyberman
+  * Barbara Wright
+  * Blink
+  * Danny Pink
+  * Day of the Moon
+  * Everybody Lives!
+  * Genesis of the Daleks
+  * Hunted by The Family
+  * Idris, Soul of the TARDIS
+  * Midnight Crusader Shuttle
+  * Nyssa of Traken
+  * Ryan Sinclair
+  * Strax, Sontaran Nurse
+  * Sycorax Commander
+  * The Caves of Androzani
+  * The Curse of Fenric
+  * The Day of the Doctor
+  * The Eleventh Doctor
+  * The Face of Boe
+  * The Fourth Doctor
+  * The Master, Formed Anew
+  * The Master, Gallifrey's End
+  * The Master, Mesmerist
+  * The Parting of the Ways
+  * The Seventh Doctor
+  * The Toymaker's Trap
+  * The War Games
+  * The Wedding of River Song
+  * Trial of a Time Lord
+  * Vislor Turlough
+* Duskmourn: House of Horror:
+  * Ghostly Dancers
+  * Keys to the House
+  * Marina Vendrell
+  * Monstrous Emergence
+  * Reluctant Role Model
+  * Trial of Agony
+  * Undead Sprinter
+  * Valgavoth, Terror Eater
+* Duskmourn: House of Horror Commander:
+  * Ancient Cellarspawn
+  * Barbflare Gremlin
+  * Demonic Covenant
+  * Into the Pit
+  * Sadistic Shell Game
+  * Soaring Lightbringer
+  * Star Athlete
+* Fallout:
+  * Inventory Management
+  * Mysterious Stranger
+  * Nuka-Nuke Launcher
+  * Preston Garvey, Minuteman
+  * Three Dog, Galaxy News DJ
+  * Vault 11: Voter's Dilemma
+  * Vault 13: Dweller's Journey
+* Foundations Jumpstart:
+  * Aphelia, Viper Whisperer
+  * Psemilla, Meletian Poet
+* Lorwyn Eclipsed:
+  * Ashling's Command
+  * Bitterbloom Bearer
+  * Deceit
+  * Eirdu, Carrier of Dawn
+  * Emptiness
+  * Figure of Fable
+  * Formidable Speaker
+  * Isilu, Carrier of Twilight
+  * Morningtide's Light
+  * Mutable Explorer
+  * Sygg, Wanderbrine Shield
+  * Sygg, Wanderwine Wisdom
+* Mirage:
+  * Discordant Spirit
+  * Shadowbane
+  * Sirocco
+* Modern Horizons 3 Commander:
+  * Exterminator Magmarch
+  * Overclocked Electromancer
+  * Rampant Frogantua
+  * Tempt with Mayhem
+* Murders at Karlov Manor Commander:
+  * Foreboding Steamboat
+  * Mob Verdict
+  * Serene Sleuth
+  * Unexplained Absence
+* Outlaws of Thunder Junction Commander:
+  * Forger's Foundry
+* Ravnica: Clue Edition:
+  * Boros Strike-Captain
+  * Covetous Elegy
+  * Dimir Strandcatcher
+  * Frenzied Gorespawn
+  * Furious Spinesplitter
+  * Herald of Ilharg
+  * Memory Vampire
+  * Ordruun Mentor
+  * Portal Manipulator
+  * Resonance Technician
+* Secret Lair Drop:
+  * Abby, Merciless Soldier
+  * Aloy, Savior of Meridian
+  * Amy Rose
+  * Atreus, Impulsive Son
+  * Dr. Eggman
+  * Ellie, Brick Master
+  * Ellie, Vengeful Hunter
+  * Jaws, Relentless Predator
+  * Joel, Resolute Survivor
+  * Knuckles the Echidna
+  * Kratos, God of War
+  * Shadow the Hedgehog
+  * Sonic the Hedgehog
+  * Super State
+* Transformers:
+  * Cyclonus, Cybertronian Fighter
+  * Cyclonus, the Saboteur
+* Warhammer 40,000 Commander:
+  * Lucius the Eternal
+  * The Red Terror
+* Total cards: 1156
