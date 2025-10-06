@@ -14,6 +14,16 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
 
+## Deck editor, search, and deck generation improves
+* search: added non-strict search (enter multiple words in any order or case, #6548);
+* search: added strict search (enter exact phrase inside quotes, #6548);
+* generate: added commander decks support (#5680);
+* generate: added more options for deck size;
+* generate: fixed and improved cards searching due selected colors (now it search by color identity instead mana cost);
+* deck: improved invalid deck information (added more details in wrong commander color);
+* deck: now a duplicated cards adds to the same place as original cards (#3314);
+* deck: improved grid padding for better cards selection by mouse;
+
 ## Other
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
@@ -21,6 +31,10 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * GUI, game: fixed small font in some popup messages on big screens (related to #969);
 * GUI, game: added min targets info for target selection dialog;
 * GUI, game: added source info in "choose number/amount" dialogs, added auto-choose for single possible value (#13638);
+
+
+…cards (close #3314);
+
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
