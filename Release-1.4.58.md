@@ -26,6 +26,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * deck: improved invalid deck information (added more details in wrong commander color);
 * deck: now a duplicated cards adds to the same place as original cards (#3314);
 * deck: improved grid padding for better cards selection by mouse;
+* deck: improved deck import from clipboard (added support of moxfield and archidekt decks format, #13838);
+* deck: fixed that clipboard import can choose wrong promo card (close #7666);
 
 ## Draft improves
 * added drafts with multiplayer game support (see examples in #13701);
@@ -56,6 +58,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * improved spell selection on free cast (now AI will try to cast spells with valid targets only);
 * improved performance and server stability in games with "choose name" effects (#11285);
 * improved support of multiple targets abilities;
+* improved performance on too many possible targets (fix game freezes and server crashes - #9539, #9438, #9518, #11285, #5023);
 * fixed game freeze in some use cases with invalid target combinations (#13606, #11285);
 * fixed game errors with source related filters (#13713);
 * fixed game freeze in hand's cards selection (#13290);
@@ -67,6 +70,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * disabled triggers integrity checks for better performance;
 
 ## Other
+* images: added dozen promo sets and miss promo cards (#13834);
 * images: added and fixed many miss or outdated images in multiple sets (#13760); 
 * images: added missing tokens for SLD, UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
 * images: fixed sets/rarity icons download from gatherer source (#13797);
@@ -98,6 +102,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Named card name - fixed wrong card name in some rules, e.g. with gain ability;
 * Foretell ability - improved implementation and fixed some bugs (#13879);
 * Remove time counter - fixed that it can't be selected for permanents with protection (example: Rift Elemental, #13857);
+* Kate Stewart, All Will Be One - fixed wrong combo with suspended permanents (#13870);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -161,4 +166,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Illvoi Light Jammer - fixed wrong mana cost;
 * Ragost, Deft Gastronaut - improved by card hint;
 * Tromell, Seymour's Butler - fixed wrong etb effect (#13894);
+* Nahiri, Forged in Fury - fixed the trigger firing for all attacking creatures, not just equipped ones (#13893);
+* Shuriken - fixed that it giving control to wrong player;
+* Angel of Jubilation and Yasharn, Implacable Earth - fixed that it incorrectly allowing/preventing sacrifice costs (#13753, #9650, #13422);
 
