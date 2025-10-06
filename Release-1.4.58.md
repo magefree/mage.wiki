@@ -33,11 +33,11 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
   * it's allow to setup classic drafts with 1 vs 1 games and multiple rounds
   * added AI opponents support including draft bots from a public servers;
 * example with single game mode:
-- setup draft with x4 humans -> draft + one game with x4 humans;
-- setup draft with x2 humans and x2 draft bots -> draft + one game with x2 humans;
-- setup draft with x1 human, x1 mad bot and x2 draft bots -> draft + one game with human vs AI;
+  * setup draft with x4 humans -> draft + one game with x4 humans;
+  * setup draft with x2 humans and x2 draft bots -> draft + one game with x2 humans;
+  * setup draft with x1 human, x1 mad bot and x2 draft bots -> draft + one game with human vs AI;
 * example with multiple games mode:
-- setup draft with x4 humans -> draft + multiple 1vs1 games until tourney finish;
+  * setup draft with x4 humans -> draft + multiple 1vs1 games until tourney finish;
 
 ![shot_250531_101002](https://github.com/user-attachments/assets/9bdee4e2-6d97-4a18-929f-7c5c78e550dc)
 
