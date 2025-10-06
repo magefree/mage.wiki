@@ -20,10 +20,12 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
 * GUI, game: fixed small font in some popup messages on big screens (related to #969);
 * GUI, game: added min targets info for target selection dialog;
+* GUI, game: added source info in "choose number/amount" dialogs, added auto-choose for single possible value (#13638);
 
 ## Ability fixes
 * Bestow - improved support of aura copy and attach as bestow, e.g. Arna Kennerüd use case (#13559);
 * Can block any number of creatures - fixed that it can be broken with some of "can block an additional creature" effects;
+* Changeling - improved combo support with some cards (see example: Valley Flamecaller and Alania, Divergent Storm, #13640);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -46,4 +48,12 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Overwhelming Surge - fixed wrong lookup filter (#13614);
 * Vampiric Embrace - fixed wrong +1/+1 creature (#13615);
 * Push // Pull - fixed wrong multiple triggers (#13450);
+* Pit of Offerings - fixed wrong targeting;
+* Gavi, Nest Warden - fixed game error on usage;
+* Zedruu the Greathearted - added card hint;
+* Quilled Charger - fixed wrong saddle duration;
+* Migloz, Maze Crusher - fixed wrong duration;
+* Clement The Worrywort - fixed wrong target stacking;
+* Bello, Bard of the Brambles - fixed wrong layers combination;
+
 
