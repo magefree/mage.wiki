@@ -1,4 +1,4 @@
-# Release 1.4.58V1 (2025-10-05)
+# Release 1.4.58V1 (2025-10-06)
 
 ## New retro frame render
 Added new retro frame render for all classic cards and reprints (#13563). If you like that style then you can force it for all modern cards too by Preferences - GUI Images menu.
