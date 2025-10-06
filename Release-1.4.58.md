@@ -70,6 +70,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * disabled triggers integrity checks for better performance;
 
 ## Other
+* download: new xmage install will save images as raw files instead zip archives by default for better compatibility (#13978);
 * images: added many promo sets and miss promo cards (#13834, #13903);
 * images: added and fixed many miss or outdated images in multiple sets (#13760); 
 * images: added missing tokens for SLD, UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
