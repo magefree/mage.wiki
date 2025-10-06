@@ -64,6 +64,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
 
 ## Other
+* images: added and fixed many miss or outdated images in multiple sets (#13760); 
+* images: added missing tokens for UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
 * server: fixed that's server can't start on some wrong config settings;
 * deck: updated bans list for multiple game modes;
@@ -84,6 +86,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Craft ability - improved combo support with transform cards (#13729);
 * Ward ability - improved combo support with re-casting aura (#13523, #13740);
 * Targeting and non-targeting cards - fixed that effects wrongly use target and non target choices (wrong protection, targetted triggers, etc - #13680);
+* Named card name - fixed wrong card name in some rules, e.g. with gain ability;
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -125,4 +128,5 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Mirror of Life Trapping - fixed combo support with face down creatures (#13749);
 * Resurrection Orb - fixed that trigger working on creature that changed zones (#12974);
 * Mathas, Fiend Seeker - fixed that ability coming back when another counter is added;
+* Shinryu, Transcendent Rival - added card hint about which player was chosen;
 
