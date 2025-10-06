@@ -14,7 +14,10 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
 
-## Deck editor and detail EDH
+## Deck editor and bracket/EDH levels
+* bracket: added bracket level calculations in deck's validation panel;
+* bracket: added detail cards info for each bracket level;
+* bracket: added all levels support, including all x2 infinite combos due https://commanderspellbook.com ;
 * edh: added power level info in deck validation panel (#5361, #11732, #13341);
 * edh: added detail calculation info (hint with cards and their power levels);
 * edh: fixed that deck's edh power level ignore individual card's levels and used only commanders;
