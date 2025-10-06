@@ -51,7 +51,10 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ## AI improves
 * improved performance and server stability in games with "choose name" effects (#11285);
 * improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
-* fixed game freezes in some use cases with invalid target combinations (#13606, #11285);
+* fixed game freeze in some use cases with invalid target combinations (#13606, #11285);
+* fixed game errors with source related filters (#13713);
+* fixed game freeze in hand's cards selection (#13290);
+* fixed game freeze in target amount selection with X=0 (#13290);
 
 ## Performance and stability
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
@@ -59,6 +62,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 ## Other
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
+* server: fixed that's server can't start on some wrong config settings;
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
 * GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
@@ -74,6 +78,8 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Split cards - improved combo support with cards like Feather, the Redeemed (#12353, #13665);
 * Search and put to battlefield - improved combo support with MDF cards (#13466, #13683);
 * Player under control - fixed that it doesn't hide opponent's hand after control lost (#13353);
+* Craft ability - improved combo support with transform cards (#13729);
+* Ward ability - improved combo support with re-casting aura (#13523, #13740);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -107,5 +113,12 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Gossip's Talent - fixed game error on usage (#13652);
 * Font of Agonies - improved combo with fetch lands support (#13717);
 * Phelia, Exuberant Shepherd - fixed that it return all cards (#13722);
+* Clement, the Worrywort - fixed wrong implementation;
+* Zenos yae Galvus - fixed that it was not letting you choose a creature when it entered;
+* Rise of the Dread Marn - fixed that it counting noncreature permanents (#13738);
+* Fall of the First Civilization - fixed that it not allowing nonlands to be chosen and that it doesn't drawing enough cards;
+* Transpose - fixed wrong zone;
+* Mirror of Life Trapping - fixed combo support with face down creatures (#13749);
+* Resurrection Orb - fixed that trigger working on creature that changed zones (#12974);
 
 
