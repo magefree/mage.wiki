@@ -51,6 +51,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ## AI improves
 * fully reworked targeting and selection logic (#13638, #13606, #11285, #11134, #11666, #13617, #13613);
 * now AI will look at effect's outcome and target's battlefield score to make a most valuable choice;
+* added detail logs on too long thinks (show battlefield/stack stats, abilities activation chain on AI freezes, #10154, #13766);
 * improved get amount selection (now AI will not choose big and useless values);
 * improved spell selection on free cast (now AI will try to cast spells with valid targets only);
 * improved performance and server stability in games with "choose name" effects (#11285);
@@ -62,12 +63,16 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ## Performance and stability
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
+* disabled triggers integrity checks for better performance;
 
 ## Other
 * images: added and fixed many miss or outdated images in multiple sets (#13760); 
-* images: added missing tokens for UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
+* images: added missing tokens for SLD, UNF, TDC, DSK, UND, UGL, WHO and many other sets (#13775, #13779);
+* images: fixed sets/rarity icons download from gatherer source (#13797);
+* images: updated gatherer source for latest images download, improved some tokens download (#13826);
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
 * server: fixed that's server can't start on some wrong config settings;
+* deck: added Freeform Unlimited deck type to play games with any cards amount (#13815);
 * deck: updated bans list for multiple game modes;
 * GUI, game: fixed that attacking creature draws a wrong colored arrow after blocked creature removed (must be gray, #11894);
 * GUI, game: fixed that player doesn't mark avatar as selected/green in "up to" targeting;
@@ -132,4 +137,11 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Krile Baldesion - fixed not working trigger;
 * Ballad of the Black Flag - fixed wrong turn condition of last ability (#13785);
 * Dwarven Catapult - fixed game error on usage;
+* Strago and Relm - fixed wrong casting player (#13803);
+* Conformer Shuriken - fixed wrong power compare on trigger (#13804);
+* Professor Hojo - fixed that it can’t be used on low mana (#13811);
+* Louisoix's Sacrifice - fixed wrong additional cost (#13812);
+* Professor Hojo - fixed miss ability type check (#13814);
+* Nibelheim Aflame - fixed that it wrongly damage a targeted creature (#13813);
+* Aetherflux Conduit - fixed that it using mana value rather than mana spent;
 
