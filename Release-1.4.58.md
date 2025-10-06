@@ -49,8 +49,11 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * deck: updated to latest cube versions (mtgo vintage, paper);
 
 ## AI improves
+* fully reworked targeting and selection logic (#13638, #13606, #11285, #11134, #11666, #13617, #13613);
+* now AI will look at effect's outcome and target's battlefield score to make a most valuable choice;
+* improved get amount selection (now AI will not choose big and useless values);
+* improved spell selection on free cast (now AI will try to cast spells with valid targets only);
 * improved performance and server stability in games with "choose name" effects (#11285);
-* improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
 * fixed game freeze in some use cases with invalid target combinations (#13606, #11285);
 * fixed game errors with source related filters (#13713);
 * fixed game freeze in hand's cards selection (#13290);
@@ -80,6 +83,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Player under control - fixed that it doesn't hide opponent's hand after control lost (#13353);
 * Craft ability - improved combo support with transform cards (#13729);
 * Ward ability - improved combo support with re-casting aura (#13523, #13740);
+* Targeting and non-targeting cards - fixed that effects wrongly use target and non target choices (wrong protection, targetted triggers, etc - #13680);
 
 ## Card fixes
 * Psychic Frog - fixed wrong exiling cards;
@@ -120,5 +124,5 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Transpose - fixed wrong zone;
 * Mirror of Life Trapping - fixed combo support with face down creatures (#13749);
 * Resurrection Orb - fixed that trigger working on creature that changed zones (#12974);
-
+* Mathas, Fiend Seeker - fixed that ability coming back when another counter is added;
 
