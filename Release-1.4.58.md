@@ -32,6 +32,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
   * new tourney's single game mode allow to play tourneys/drafts with all players in one game without multiple rounds;
   * it's allow to setup classic drafts with 1 vs 1 games and multiple rounds
   * added AI opponents support including draft bots from a public servers;
+  * improved single/multiplayer drafts - allow unlimited number of draft bots;
 * example with single game mode:
   * setup draft with x4 humans -> draft + one game with x4 humans;
   * setup draft with x2 humans and x2 draft bots -> draft + one game with x2 humans;
@@ -41,6 +42,10 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 
 ![shot_250531_101002](https://github.com/user-attachments/assets/9bdee4e2-6d97-4a18-929f-7c5c78e550dc)
 
+## Cube improves
+* server: migrated to single cube files (**require server's config change**);
+* server: better support of Cube From Deck (fixed client/server errors, additional info about loaded cards, etc);
+
 ## AI improves
 * improved performance and server stability in games with "choose name" effects (#11285);
 * improved target selection with better logic (#13606, #11285, #11134, #11666, #13617, #13613);
@@ -49,8 +54,6 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 ## Performance and stability
 * fixed game freeze on leaving player before finish target selection (example: Nethergoyf, #13567, #11285);
 * fixed game freeze on auto-choice usages with disconnected or under control players (#11285);
-
-
 
 ## Other
 * server: fixed that it doesn't allow to use 3 characters names despite config settings;
