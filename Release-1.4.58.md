@@ -144,4 +144,7 @@ Added new retro frame render for all classic cards and reprints (#13563). If you
 * Professor Hojo - fixed miss ability type check (#13814);
 * Nibelheim Aflame - fixed that it wrongly damage a targeted creature (#13813);
 * Aetherflux Conduit - fixed that it using mana value rather than mana spent;
+* Ryan Sinclair - fixed that it not allowing spells with equal mana value to be cast;
+* Gilgamesh, Master-at-Arms - fixed that it allowing any permanent to be attached (#13823);
+* Aettier and Priwen - fixed not working (#13822);
 
