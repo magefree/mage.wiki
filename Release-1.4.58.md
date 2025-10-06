@@ -2,7 +2,7 @@
 
 ## Reworked AI, bracket/edh levels, and ~1200 new cards
 
-New release contains ~1200 new cards from old and new sets. It also include new retro frame card styles rendering, deck's backet/edh calculation, supported moxfield and archidekt text import. AI targeting logic was fully reworked and improved for better performance and stability. Added many promo sets, tokens and miss images. Also it contains 3000+ changes and fixes for cards and abilities.
+New release contains ~1200 new cards from old and new sets. It also include new retro frame card style rendering, deck's backet/edh calculation, supported moxfield and archidekt text import. AI targeting logic was fully reworked and improved for better performance and stability. Added many promo sets, tokens and images. Also it contains 3000+ changes and fixes for cards and abilities.
 
 ## New retro frame render
 Added new retro frame render for all classic cards and reprints (#13563). If you like that style then you can force it for all modern cards too by Preferences - GUI Images menu.
