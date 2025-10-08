@@ -105,6 +105,60 @@ Instructions for:
  - for server: `-Xss16m -Xms512m -Xmx512m -XX:PermSize=64m -XX:MaxPermSize=256m -Xverify:none`
  - for client: `-Xverify:none -client -Xss2m -Xms512m -Xmx512m -XX:+PerfBypassFileSystemCheck`
 
+
+### 🧩 Creating the “Clean dbs and run server in test mode” Application
+
+This configuration will automatically **clean the XMage database** and **start the server in test mode**. Follow these steps carefully:
+
+1. On the top right of IntelliJ, click the **three dots** next to the green bug icon.  
+2. In the dropdown menu, go to the **Configuration** section and click **Edit**.  
+3. The “Run/Debug Configurations” window will open.  
+4. On the top left of the window, click the **“+”** icon.  
+5. From the list, select **Application**.  
+6. Name your configuration:  Clean dbs, run server in test mode
+7. In the **Main class** field, enter:  mage.server.Main
+8. In the **Use classpath of module** dropdown, select:  mage-server
+9. Scroll down to the **Program arguments** box and add:  -testMode=true
+This starts the XMage server in test mode.
+10. In the same window, look for the **Before launch** section at the bottom.  
+ - Click the **“+”** button → choose **External Tool** → select your `clean-dbs` tool.  
+   - (If you haven’t set up the external tool yet, see the “Creating the clean-dbs tool” instructions below.)
+11. Once the pre-launch task is added, make sure it looks like this: 1. External tool `clean-dbs`
+12. On the bottom right, click **Apply**, then click **OK**.
+
+Now you have a configuration that cleans the database and starts the XMage server automatically in test mode.
+
+### 🛠 Creating the “clean-dbs” External Tool (if you haven’t yet)
+
+1. Open **File → Settings → Tools → External Tools**.  
+2. Click the **“+”** icon to create a new tool.  
+3. Fill out the fields as follows:
+- **Name:** `clean-dbs`
+- **Program:**  
+  - If you’re on Windows and have Git Bash installed:  C:\Program Files\Git\bin\bash.exe
+    *(If you’re not sure where it’s installed, run `where bash` in Command Prompt.)*  
+  - If you’re on macOS or Linux, just type:  bash
+- **Arguments:**  "clean_dbs.sh"
+- **Working directory:**  "$ProjectFileDir$"
+4. Click **OK** to save the tool.
+
+### ⚙️ Cleaning the database, running the server, and running the client
+
+Once you have created the **“Run Server”** and **“Run Client”** applications, this compound config will allow you to run a single configuration that will **clean the database**, **run the server**, and **run the client**. This makes it easier to implement and test changes in your own version of XMage.
+
+1. On the top right of your IntelliJ IDE, click the **three dots** next to the green bug icon.  
+2. A menu should drop down and show you 4 options, then in darker text it will say “Configuration.” Below that section, click **Edit**.  
+3. The configuration menu will pop up. Click the **“+”** icon.  
+4. Pick **Compound** from the popup menu.  
+5. Name the compound config:  "Clean dbs, run server, run client"
+6. Inside your newly made compound config, there is a **“+”** underneath the “Name” portion of the config. Click the “+”.  
+7. Add your **“Clean dbs, run server in test mode”** application.  
+8. Add your **“Run Client”** application below the first application you selected.  
+9. On the bottom right of the config menu, click **Apply**.  
+10. Click **OK** at the bottom of the config menu.  
+
+Now that you have this compound config set up, once you’ve made a change you can run it to apply your new changes, rebuild if needed, and launch both the server and client automatically. Compound configs allow you to run multiple applications or Maven goals in a single command, reducing the cognitive load on the developer.
+
 #### JUnit tests
 1. To create a run configuration that runs **all tests**, choose Maven as the configuration type, the application root as the working directory and use `test` as the command line.
 2. Configurations for specific tests can also be created the same way by adding `-Dtest=<ClassName>` to the command line. You can use wildcard and regular expressions to match class names or modules. More info on the [Maven Surefire Plugin page](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html).
