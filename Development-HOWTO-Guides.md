@@ -8,7 +8,6 @@ Below you can found howto guides or developer's checklist. XMage have some usefu
 Content:
 * [Adding a new card](#add-new-card)
 * [Adding a new token](#add-new-tokens)
-* [Adding token support in new set](#add-tokens-support-in-new-set)
 * [Adding a new set](#add-new-set)
 
 # Add new card
