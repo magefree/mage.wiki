@@ -7,7 +7,7 @@ Below you can found howto guides or developer's checklist. XMage have some usefu
 
 Content:
 * [Adding a new card](#add-new-card)
-* [Adding a new token (TODO)](#add-new-token)
+* [Adding a new token](#add-new-tokens)
 * [Adding token support in new set](#add-tokens-support-in-new-set)
 * [Adding a new set](#add-new-set)
 
@@ -46,7 +46,7 @@ Content:
 8. Commit changes (card & set file) and open a pull request on github
     * Using git is mentioned in [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow#project-preparation-and-pull-request-creation)
 
-# Add tokens support in new set
+# Add New Tokens
 
 ## How XMage tokens work
 
