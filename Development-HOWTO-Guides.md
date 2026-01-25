@@ -46,15 +46,51 @@ Content:
 8. Commit changes (card & set file) and open a pull request on github
     * Using git is mentioned in [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow#project-preparation-and-pull-request-creation)
 
-# Add new token
-TODO
-
 # Add tokens support in new set
-## How XMage token work
-All tokens are stored in a list at `tokens-database.txt`. This is the "database" for tokens, and it is manually edited. Each token must be linked to real a token class, which is used in that set's card (So that the same token can have different images depending on the set):  
-![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
+
+## How XMage tokens work
+
+All tokens are stored in a list at [`tokens-database.txt`](https://github.com/magefree/mage/blob/master/Mage/src/main/resources/tokens-database.txt). This is the "database" for tokens, and it is manually edited. 
+
+The specification for adding an entry is [documented in the database itself](https://github.com/magefree/mage/blob/15cd693acb8901306a09effbd9a0334ef123f36c/Mage/src/main/resources/tokens-database.txt#L19-L26)
+
+For each set, entries are inserted to associate the correct token classes to it. This enables the same token to have set-specific images.
+
+Adding a new set takes the convention of:
+
+```
+# SETCODE
+|Type:Set|Token Name|Image Number|Token Class Name|
+|Type:Set|Token Name|Image Number|Token Class Name|
+|Type:Set|Token Name|Image Number|Token Class Name|
+```
+
+As an example:
+
+```
+# EOE
+|TOK:EOE|Drone||DroneToken2|
+|TOK:EOE|Human Soldier||HumanSoldierToken|
+|TOK:EOE|Lander|1|LanderToken|
+|TOK:EOE|Lander|2|LanderToken|
+|TOK:EOE|Lander|3|LanderToken|
+|TOK:EOE|Lander|4|LanderToken|
+|TOK:EOE|Lander|5|LanderToken|
+|TOK:EOE|Munitions||MunitionsToken|
+|TOK:EOE|Robot||RobotToken|
+|TOK:EOE|Sliver||SliverToken|
+```
+
+For tokens that have been used across multiple sets, you can just re-reference the existing Token Class Name.
+
+Some sets feature the same token multiple times with different art work. To distinguish these, declare an image number, starting with 1 for the first, and incrementing for each iteration. This is specifically for tokens that are mechanically identical with the same name, in the same set.
+
+While not enforced, it is encouraged to list tokens alphabetically by name, per set, to make human-parsing easier.
+
+To configure XMage to be able to fetch the correct artwork, a corresponding entry then needs to be added to [`ScryfallImageSupportTokens.java`](https://github.com/magefree/mage/blob/master/Mage.Client/src/main/java/org/mage/plugins/card/dl/sources/ScryfallImageSupportTokens.java) by following the established convention there. 
 
 ## How to add new tokens and downloads:
+
   * Open the set's [Scryfall token list](https://scryfall.com/sets?type=token);  
 ![shot_200607_061727](https://user-images.githubusercontent.com/8344157/83958766-9d845180-a886-11ea-9639-26b828f90ea0.png)
   * Take first token name and search on scryfall with `oracle:token set:m19 oracle:<token_name>` -- you can find all cards that uses that token;  
