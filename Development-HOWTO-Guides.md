@@ -98,7 +98,8 @@ To configure XMage to be able to fetch the correct artwork, a corresponding entr
   * Search that cards source code in xmage and look at token creating code. It can use different token classes.  
 ![shot_200430_140436](https://user-images.githubusercontent.com/8344157/80698457-8fa31a00-8aeb-11ea-947f-524306ca801a.png)
   * Add each token usage in `tokens-database.txt`. Tokens with same name but different images and classes must have different indexes (1,2,3) and classes:  
-![shot_200430_135014](https://user-images.githubusercontent.com/8344157/80697107-8d3fc080-8ae9-11ea-8222-e1ead292c06d.png)
+<img width="270" height="239" alt="Screenshot 2026-01-25 at 4 10 26 PM" src="https://github.com/user-attachments/assets/2f789683-559f-4eaa-a48c-fd530efc30e6" />
+
   * Open `ScryfallImageSupportTokens.java` and add direct link to download image for same token's index;
 ![shot_200430_140206](https://user-images.githubusercontent.com/8344157/80698208-30450a00-8aeb-11ea-8bc7-6e76f5888f0d.png)
  * Same for emblems, but it must use specific name notations in tokens and scryfall files.
