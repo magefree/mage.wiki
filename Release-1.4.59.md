@@ -7,8 +7,10 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
 * deck editor: updated bans list;
+* deck editor: fixed missing images, reorganized promo sets and reprints;
 * AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
+* GUI, app: improved background with wallpaper drawing (#14049);
 * cheats: improved init.txt commands with me/opponent/ai;
 
 ## Ability fixes
