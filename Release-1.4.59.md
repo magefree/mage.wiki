@@ -7,7 +7,7 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
 * deck editor: updated bans list;
-* deck editor: fixed missing images, full arts, reorganized promo sets and reprints;
+* deck editor: fixed missing images, full arts, reorganized promo sets and reprints, boosters generation;
 * AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
 * GUI, app: improved background with wallpaper drawing (#14049);
@@ -21,6 +21,8 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Double faced cards - improved support and many bugs/combos fixed (#14061);
 * Commander - added MDFc cards support as commander and commander damage calculation (#7530, #7637, #7699, #7773);
 * Amass - improved and simplified UX for one target battlefields;
+* Can't have counters - improved support with cost payment (example: Tatterkite, #14194);
+* Can't be sacrificed - improved support with cost payment (example: Hithlain Rope, #14194);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
