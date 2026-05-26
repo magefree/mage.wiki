@@ -8,6 +8,7 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
 * deck editor: updated bans list;
 * deck editor: fixed missing images, full arts, reorganized promo sets and reprints, boosters generation;
+* deck editor: improved commander colors checking with detail info on wrong color (#14450);
 * AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
 * GUI, app: improved background with wallpaper drawing (#14049);
@@ -34,6 +35,7 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Don't cause abilities to trigger - fixed that it doesn't prevent "one or more" events;
 * Cascade - fixed that it use card mana value instead spell mana value (example: Fireball with Quandrix, the Proof, #14693, #14687);
 * Exile and return this abilities - improved support with aura cards (example: Estrid's Invocation, #14626, #14755);
+* Cast from hand conditional - fixed that it trigger for other players (example: Omniscience with Sen Triplets, #14813);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
