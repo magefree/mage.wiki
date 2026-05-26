@@ -33,6 +33,7 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Manifest - fixed game error on manifesting a non-permanents with counters (#13683, #14619);
 * Don't cause abilities to trigger - fixed that it doesn't prevent "one or more" events;
 * Cascade - fixed that it use card mana value instead spell mana value (example: Fireball with Quandrix, the Proof, #14693, #14687);
+* Exile and return this abilities - improved support with aura cards (example: Estrid's Invocation, #14626, #14755);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
