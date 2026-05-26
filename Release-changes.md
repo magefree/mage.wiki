@@ -1,3 +1,6 @@
+# 2026
+* [[Release 1.4.59|Release 1.4.59]] (December 2025 - May 2026)
+
 # 2025
 * [[Release 1.4.58|Release 1.4.58]] (May - October 2025)
 * [[Release 1.4.57|Release 1.4.57]] (March - April 2025)
