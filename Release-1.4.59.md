@@ -2,7 +2,7 @@
 
 ## xxx, and ~1200 new cards
 
-New release contains ~xxx new cards from old and new sets, rooms mechanic from Duskmourn, transforming double faced cards, waterbend and much more. It also contains xxxx+ changes and fixes for cards and abilities.
+New release contains ~xxx new cards from old and new sets, rooms mechanic from Duskmourn, ticket mechanic from Unfinity, transforming double faced cards, waterbend and much more. It also contains xxxx+ changes and fixes for cards and abilities.
 
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
@@ -23,6 +23,10 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Amass - improved and simplified UX for one target battlefields;
 * Can't have counters - improved support with cost payment (example: Tatterkite, #14194);
 * Can't be sacrificed - improved support with cost payment (example: Hithlain Rope, #14194);
+* Copy cards - improved combo support with copies and move to exile zone (example: Mizzix's Mastery, #14005);
+* Copy cards - fixed that bestow on the stack not resolving into a token;
+* Delirium, non combat damage triggers - fixed that it doesn't trigger (example: Fear of Burning Alive, Chandra's Incinerator, #14429);
+* Blights - fixed that it wrongly trigger for another player (example: Morcant, High Perfect, #14421, #14437);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
