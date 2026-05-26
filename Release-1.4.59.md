@@ -6,7 +6,7 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 
 ## Other
 * Deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
-
+* AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
 
 ## Ability fixes
 * Saga cards - improved ETB triggers support that doesn't work (example: Battle at the Helvault Saga, #13710, #11728);
