@@ -17,6 +17,7 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 * Saga cards - improved ETB triggers support that doesn't work (example: Battle at the Helvault Saga, #13710, #11728);
 * Can't block alone - improved support like Orcish Conscripts;
 * Damage triggers - fixed duplicated triggers like Armadillo Cloak on Granger Guildmage (#14078);
+* Double faced cards - improved support and many bugs/combos fixed (#14061);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
