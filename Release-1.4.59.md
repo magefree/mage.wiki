@@ -7,7 +7,7 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
 * deck editor: updated bans list;
-* deck editor: fixed missing images, reorganized promo sets and reprints;
+* deck editor: fixed missing images, full arts, reorganized promo sets and reprints;
 * AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
 * GUI, app: improved background with wallpaper drawing (#14049);
@@ -15,6 +15,7 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 
 ## Ability fixes
 * Saga cards - improved ETB triggers support that doesn't work (example: Battle at the Helvault Saga, #13710, #11728);
+* Can't block alone - improved support like Orcish Conscripts;
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
