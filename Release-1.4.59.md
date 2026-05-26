@@ -5,11 +5,11 @@
 New release contains ~xxx new cards from old and new sets. Rooms mechanics from Duskmourn. Also it contains xxxx+ changes and fixes for cards and abilities.
 
 ## Other
-* xxx
+* Deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
 
 
 ## Ability fixes
-* xxx
+* Saga cards - improved ETB triggers support that doesn't work (example: Battle at the Helvault Saga, #13710, #11728);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
