@@ -30,6 +30,8 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Earthbend - fixed that it raise triggers for first target only (example: Dai Li Agents, #14426, #14436);
 * Soulbond - improved combo support, including paired creatures (#14542);
 * Mana abilities - improved ability activator support from 113.8 rules (example: Mana Cache, #14382, #14381);
+* Manifest - fixed game error on manifesting a non-permanents with counters (#13683, #14619);
+* Don't cause abilities to trigger - fixed that it doesn't prevent "one or more" events;
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
