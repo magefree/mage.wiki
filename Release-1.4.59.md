@@ -1,6 +1,6 @@
 # Release 1.4.59V1 (2026-05-27)
 
-## xxx, and ~xxx new cards
+## xxx, and ~1200 new cards
 
 New release contains ~xxx new cards from old and new sets. xxx. Also it contains xxxx+ changes and fixes for cards and abilities.
 
@@ -15,4 +15,109 @@ New release contains ~xxx new cards from old and new sets. xxx. Also it contains
 * 1000+ improves and much more undocumented fixes with cards and abilities;
 
 ## New cards
-* Total new cards: 1156;
+* Total new cards: 1218;
+* Assassin's Creed:
+  * Shaun & Rebecca, Agents
+* Avatar: The Last Airbender - added 194 new cards;
+* Avatar: The Last Airbender Eternal - added 87 new cards;
+* Duskmourn: House of Horror:
+  * Bottomless Pool // Locker Room
+  * Central Elevator // Promising Stairs
+  * Charred Foyer // Warped Space
+  * Creeping Peeper
+  * Dazzling Theater // Prop Room
+  * Defiled Crypt // Cadaver Lab
+  * Derelict Attic // Widow's Walk
+  * Dollmaker's Shop // Porcelain Gallery
+  * Funeral Room // Awakening Hall
+  * Ghostly Keybearer
+  * Glassworks // Shattered Yard
+  * Grand Entryway // Elegant Rotunda
+  * Greenhouse // Rickety Gazebo
+  * Inquisitive Glimmer
+  * Meat Locker // Drowned Diner
+  * Mirror Room // Fractured Realm
+  * Moldering Gym // Weight Room
+  * Overgrown Zealot
+  * Painter's Studio // Defaced Gallery
+  * Rampaging Soulrager
+  * Restricted Office // Lecture Hall
+  * Roaring Furnace // Steaming Sauna
+  * Say Its Name
+  * Smoky Lounge // Misty Salon
+  * Surgical Suite // Hospital Room
+  * Ticket Booth // Tunnel of Hate
+  * Underwater Tunnel // Slimy Aquarium
+  * Unholy Annex // Ritual Chamber
+  * Walk-In Closet // Forgotten Cellar
+* Duskmourn: House of Horror Commander:
+  * Cramped Vents // Access Maze
+  * Experimental Lab // Staff Room
+  * Polluted Cistern // Dim Oubliette
+  * Secret Arcade // Dusty Parlor
+  * Spiked Corridor // Torture Pit
+* Fallout:
+  * Aradesh, the Founder
+  * Harold and Bob, First Numens
+* Final Fantasy Commander:
+  * Chaos Shrine's Black Crystal
+  * Chocobo Camp
+  * Edea, Possessed Sorceress
+  * Fishing Gear
+  * Garland, Royal Kidnapper
+  * Judgment of Alexander
+  * Mega Flare
+  * Noctis, Heir Apparent
+  * Rinoa, Angel Wing
+  * Seifer, Balamb Rival
+  * Squall, Gunblade Duelist
+  * Vivi's Persistence
+* Ice Age:
+  * Arcum's Weathervane
+  * Bone Shaman
+* Lorwyn Eclipsed - added 241 new cards;
+* Lorwyn Eclipsed Commander - added 21 new cards;
+* Marvel Super Heroes - added 19 new cards;
+* Marvel Super Heroes Commander - added 8 new cards;
+* Masters Edition II:
+  * Lava Burst
+  * Orcish Conscripts
+  * Orcish Farmer
+  * Sacred Boon
+  * Scars of the Veteran
+* Modern Horizons 3 Commander:
+  * Hourglass of the Lost
+  * Sunken Palace
+* Murders at Karlov Manor Commander:
+  * Nelly Borca, Impulsive Accuser
+  * Take the Bait
+  * True Identity
+  * Veiled Ascension
+* Reality Fracture:
+  * Bloodline Recollector
+  * Chandra, Chill of Compliance
+  * Stingcaster Mage
+* Secret Lair Drop:
+  * Jin Sakai, Ghost of Tsushima
+  * Kratos, Stoic Father
+  * Lucy MacLean, Positively Armed
+  * Maximus, Knight Apparent
+  * Nathan Drake, Treasure Hunter
+  * The Ghoul, Gunslinger
+* Secrets of Strixhaven - added 254 new cards;
+* Secrets of Strixhaven Commander - added 63 new cards;
+* Teenage Mutant Ninja Turtles - added 184 new cards;
+* Teenage Mutant Ninja Turtles Eternal - added 66 new cards;
+* The Lost Caverns of Ixalan Commander:
+  * Paleontologist's Pick-Axe
+* Unfinity:
+  * Blorbian Buddy
+  * Ticket Turbotubes
+* Other sets:
+  * Abomination Irradiated Brute
+  * Gleemox
+  * Loki God of Lies
+  * M OD OK Evil Intellect
+  * Thanos Deaths Consort
+  * The Ice Dancer
+  * Ultron Machine Overlord
