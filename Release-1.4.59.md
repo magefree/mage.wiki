@@ -2,7 +2,7 @@
 
 ## xxx, and ~1200 new cards
 
-New release contains ~xxx new cards from old and new sets. xxx. Also it contains xxxx+ changes and fixes for cards and abilities.
+New release contains ~xxx new cards from old and new sets. Rooms mechanics from Duskmourn. Also it contains xxxx+ changes and fixes for cards and abilities.
 
 ## Other
 * xxx
