@@ -2,7 +2,7 @@
 
 ## xxx, and ~1200 new cards
 
-New release contains ~xxx new cards from old and new sets, rooms mechanic from Duskmourn, ticket mechanic from Unfinity, transforming double faced cards, waterbend and much more. It also contains xxxx+ changes and fixes for cards and abilities.
+New release contains ~xxx new cards from old and new sets, rooms mechanic from Duskmourn, ticket mechanic from Unfinity, prepare, transforming double faced cards, waterbend and much more. It also contains 200+ changes and fixes for old cards and abilities.
 
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
@@ -10,9 +10,11 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * deck editor: fixed missing images, full arts, reorganized promo sets and reprints, boosters generation;
 * deck editor: improved commander colors checking with detail info on wrong color (#14450);
 * AI: improved performance and server stability for big games with many permanents and targets (#9539, #14031, #14044);
+* AI: fixed that it doesn't generate add target events in some use cases (#14918);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
 * GUI, app: improved background with wallpaper drawing (#14049);
 * GUI, app: fixed error with miss tray icon in some linux systems like gnome (#14130);
+* GUI, app: fixed wrong game error messages about unit tests;
 * cheats: improved init.txt commands with me/opponent/ai;
 
 ## Ability fixes
@@ -36,6 +38,8 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Cascade - fixed that it use card mana value instead spell mana value (example: Fireball with Quandrix, the Proof, #14693, #14687);
 * Exile and return this abilities - improved support with aura cards (example: Estrid's Invocation, #14626, #14755);
 * Cast from hand conditional - fixed that it trigger for other players (example: Omniscience with Sen Triplets, #14813);
+* Blink/flicker - fixed that some ETB triggers doesn't work for suppressed permanents (example: Cloudblazer with Frogify, #9839, #14898);
+* For each card type targets - fixed that human and AI were able to choose any cards amount (example: Atraxa, Grand Unifier, #13964);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
