@@ -28,6 +28,8 @@ New release contains ~xxx new cards from old and new sets, rooms mechanic from D
 * Delirium, non combat damage triggers - fixed that it doesn't trigger (example: Fear of Burning Alive, Chandra's Incinerator, #14429);
 * Blights - fixed that it wrongly trigger for another player (example: Morcant, High Perfect, #14421, #14437);
 * Earthbend - fixed that it raise triggers for first target only (example: Dai Li Agents, #14426, #14436);
+* Soulbond - improved combo support, including paired creatures (#14542);
+* Mana abilities - improved ability activator support from 113.8 rules (example: Mana Cache, #14382, #14381);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
