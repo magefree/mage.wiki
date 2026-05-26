@@ -15,7 +15,7 @@ New release contains ~1200 new cards from old and new sets, rooms mechanic from 
 * GUI, app: fixed wrong game error messages about unit tests;
 * GUI, app: fixed error with miss tray icon in some linux systems like gnome (#14130);
 * GUI, game: improved stack's hint with targets list (added player name and sorted by it);
-* cheats: improved init.txt commands with me/opponent/ai;
+* cheats: improved init.txt commands with me/opponent/ai params;
 
 ## Ability fixes
 * Amass - improved and simplified UX for one target battlefields;
