@@ -2,7 +2,7 @@
 
 ## xxx, and ~1200 new cards
 
-New release contains ~xxx new cards from old and new sets. Rooms mechanics from Duskmourn. Also it contains xxxx+ changes and fixes for cards and abilities.
+New release contains ~xxx new cards from old and new sets, rooms mechanic from Duskmourn, transforming double faced cards and much more. It also contains xxxx+ changes and fixes for cards and abilities.
 
 ## Other
 * deck editor: improved brackets calculations for x2 combos, removed tutors and improved game changers (#14003);
@@ -18,6 +18,7 @@ New release contains ~xxx new cards from old and new sets. Rooms mechanics from 
 * Can't block alone - improved support like Orcish Conscripts;
 * Damage triggers - fixed duplicated triggers like Armadillo Cloak on Granger Guildmage (#14078);
 * Double faced cards - improved support and many bugs/combos fixed (#14061);
+* Commander - added MDFc cards support as commander and commander damage calculation (#7530, #7637, #7699, #7773);
 
 ## Card fixes
 * 1000+ improves and much more undocumented fixes with cards and abilities;
