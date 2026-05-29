@@ -2,7 +2,7 @@
 
 ## Many new sets, tdfc, rooms, and ~1200 new cards
 
-New release contains ~1200 new cards from old and new sets, rooms mechanic from Duskmourn, ticket mechanic from Unfinity, transforming double faced cards, waterbend and much more. It also contains 300+ changes and fixes for old cards and abilities.
+New release contains ~1200 new cards from old and new sets, rooms mechanic from Duskmourn, ticket mechanic from Unfinity, Prepared spells, transforming double faced cards, waterbend and much more. It also contains 300+ changes and fixes for old cards and abilities.
 
 ## Other
 * deck editor: fixed missing images, full arts, reorganized promo sets and reprints, boosters generation;
