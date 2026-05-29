@@ -42,7 +42,7 @@ New release contains ~1200 new cards from old and new sets, rooms mechanic from 
 * Soulbond - improved combo support, including paired creatures (#14542);
 
 ## Card fixes
-* 300+ improves and fixes for old and new cards;
+* 300+ improvements and fixes for old and new cards;
 
 ## New cards
 * Total new cards: 1218;
@@ -124,7 +124,6 @@ New release contains ~1200 new cards from old and new sets, rooms mechanic from 
   * True Identity
   * Veiled Ascension
 * Reality Fracture:
-  * Bloodline Recollector
   * Chandra, Chill of Compliance
   * Stingcaster Mage
 * Secret Lair Drop:
