@@ -144,10 +144,10 @@ New release contains ~1200 new cards from old and new sets, rooms mechanic from 
   * Blorbian Buddy
   * Ticket Turbotubes
 * Other sets:
-  * Abomination Irradiated Brute
+  * Abomination, Irradiated Brute
   * Gleemox
-  * Loki God of Lies
-  * M OD OK Evil Intellect
-  * Thanos Deaths Consort
+  * Loki, God of Lies
+  * M.O.D.O.K., Evil Intellect
+  * Thanos, Death's Consort
   * The Ice Dancer
-  * Ultron Machine Overlord
+  * Ultron, Machine Overlord
