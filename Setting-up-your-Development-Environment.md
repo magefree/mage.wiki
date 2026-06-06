@@ -239,15 +239,16 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
    * Maven for Java;
    * Java Test Runner;
 5. Restart IDE and re-open project  
-    * It might ask to import maven configuration and start to scan project files. Wait until finished;
+    * It might ask to import maven configuration and start to scan project files. Wait until finished (can be very slow due all maven's libs download);
 ![shot_191111_152733](https://user-images.githubusercontent.com/8344157/68584014-efebc400-0497-11ea-823d-1285c6b46c07.png)
-6. Open terminal window and run `mvn install -DskipTests` -- maven must build all project files;  
+6. Disable auto build by open settings `<ctrl + ,>` and change `java.autobuild` to false;
+7. Open terminal window and run `mvn install -DskipTests` -- maven must build all project files;  
     * If you experience errors, a possible solution is to run the command in a terminal outside VS Code
-7. If you see error messages then open `Problems` tab and filter it by `Error`;  
+8. If you see error messages then open `Problems` tab and filter it by `Error`;  
     * Some errors are false positives and will not cause errors when building the project
-8. Open `Run -> Add Configuration` -- select `java` and VSC generates config for you;  
+9. Open `Run -> Add Configuration` -- select `java` and VSC generates config for you;  
     * This file might already exist, and will just open it
-9. Open that config, delete all lines and add that:
+10. Open that config, delete all lines and add that:
 ``` json
 {
     "version": "0.2.0",
@@ -279,7 +280,7 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
 ```
   
   * Now you can run client and server apps  
-10. If you want to run tests from IDE (Java Test Runner Extension), change the test config to run it from `${workspaceFolder}/Mage.Tests` folder:  
+11. If you want to run tests from IDE (Java Test Runner Extension), change the test config to run it from `${workspaceFolder}/Mage.Tests` folder:  
     * Go to `File -> Preferences -> Setttings`;  
     * Search `java.test`, select `Java Test Runner` and press `edit in settings.json`;  
     * Add that config ([help with all commands](https://github.com/Microsoft/vscode-java-test/wiki/Run-with-Configuration)):  
