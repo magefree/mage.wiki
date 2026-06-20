@@ -5,7 +5,8 @@
 New release contains ~xxx new cards from old and new sets, mutate mechanic from Ikoria and other. It also some fixes for old cards and abilities.
 
 ## Other
-* xxx
+* deck editor: improved check and error messages on importing of bad deck file or cards;
+* deck editor: fixed layout errors on loading some decks (#11157);
 
 ## Ability fixes
 * Alternate casting - fixed that it was able to activate some alternate cost (example: Cyclonic Rift with Bolas's Citadel, #14934);
