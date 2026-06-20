@@ -8,14 +8,15 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * xxx
 
 ## Ability fixes
+* Alternate casting - fixed that it was able to activate some alternate cost (example: Cyclonic Rift with Bolas's Citadel, #14934);
+
+
+## Card fixes
 * Spider-Man Noir - fixed game error on usage (#14935);
 * Taster of Wares - fixed not working card targeting (#14932);
 * Maralen, Fae Ascendant - added outdated window cleanup, added card hints;
 * Seifer Almasy - fixed game error on usage (#14943);
 * Seifer, Balamb Rival - fixed game error on usage (#14942);
-
-## Card fixes
-* xxx
 
 ## New cards
 * Total new cards: xxx;
