@@ -9,6 +9,7 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 
 ## Ability fixes
 * Alternate casting - fixed that it was able to activate some alternate cost (example: Cyclonic Rift with Bolas's Citadel, #14934);
+* Type adding effects - fixed that it doesn't apply to some MDFC and other multi faces creatures (example: Biotransference, Conspiracy, Leyline of Transformation, and Maskwood Nexus, #14817, #14925);
 
 
 ## Card fixes
@@ -17,6 +18,7 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * Maralen, Fae Ascendant - added outdated window cleanup, added card hints;
 * Seifer Almasy - fixed game error on usage (#14943);
 * Seifer, Balamb Rival - fixed game error on usage (#14942);
+* Fix Flow State - fixed wrong effect's conditional (#14959);
 
 ## New cards
 * Total new cards: xxx;
