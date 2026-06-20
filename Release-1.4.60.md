@@ -1,8 +1,8 @@
 # Release 1.4.60V1 (2026-06-20)
 
-## Marvel's sets, mutate and ~500 new cards
+## Marvel's sets, mutate and ~430 new cards
 
-New release contains ~xxx new cards from old and new sets, mutate mechanic from Ikoria and other. It also has some cards and effects, fixes for card selection, and deck editor.
+New release contains ~430 new cards from old and new sets, 30+ cards with mutate mechanic from Ikoria and other. It also has some fixes for cards, abilities, gui's card selection and deck editor.
 
 ## Other
 * game: fixed game freeze on auto-choose and 1 available card to select (example: Inquisition of Kozilek, #14018, #14420, #14630);
@@ -35,5 +35,35 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * Urza, Powerstone Prodigy - fixed wrong multi-triggers on discard effects;
 
 ## New cards
-* Total new cards: xxx;
-* xxx
+* Total new cards: 424;
+* Alchemy: Secrets of Strixhaven:
+  * Corpseweaver Prodigy
+  * Glorifying Verse
+  * Grave Studies
+  * Interdisciplinary Studies
+* Commander Legends: Battle for Baldur's Gate:
+  * Grell Philosopher
+* Fallout:
+  * Cass, Hand of Vengeance
+  * Strong Back
+* Ice Age:
+  * Mercenaries
+* Ikoria: Lair of Behemoths - added 31 new cards with mutate:
+* Marvel Super Heroes - added 158 new cards;
+* Marvel Super Heroes Commander - added 214 new cards;
+* Mirage - added 1 new cards:
+  * Cycle of Life
+* Teenage Mutant Ninja Turtles:
+  * Brilliance Unleashed
+  * Novel Nunchaku
+  * Turtles Forever
+* Tempest:
+  * No Quarter
+* The Hobbit:
+  * An Unexpected Party
+  * Bilbo, Luckwearer
+  * Bilbo, Thief in the Night
+  * My Precious
+  * Smaug the Magnificent
+  * The Arkenstone
+  * Tom, Bert, and William
