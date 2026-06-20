@@ -238,6 +238,7 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
    * Java Extension Pack;
    * Maven for Java;
    * Java Test Runner;
+   * IntelliJ Code Formatter (OleksandrHavrysh.intellij-formatter);
 5. Restart IDE and re-open project  
     * It might ask to import maven configuration and start to scan project files. Wait until finished (can be very slow due all maven's libs download);
 ![shot_191111_152733](https://user-images.githubusercontent.com/8344157/68584014-efebc400-0497-11ea-823d-1285c6b46c07.png)
@@ -328,6 +329,8 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
 }
 ```
 * Now you can run it by "Main menu -> Terminal -> Run task" and check output logs for current opened file
+
+12. Right on any java source code, choose Format "Document With -> Configure Default Formatter -> choose IntelliJ Code Formatter" (don't forget to install extension for it, see first steps);
 
 ## Eclipse
 ### Steps to retrieve, build and run XMage
