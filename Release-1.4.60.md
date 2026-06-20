@@ -10,6 +10,8 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 ## Ability fixes
 * Alternate casting - fixed that it was able to activate some alternate cost (example: Cyclonic Rift with Bolas's Citadel, #14934);
 * Type adding effects - fixed that it doesn't apply to some MDFC and other multi faces creatures (example: Biotransference, Conspiracy, Leyline of Transformation, and Maskwood Nexus, #14817, #14925);
+* Squad costs - fixed that it require payments in some use cases (example: Space Marine Devastator with Etali, Primal Storm, #14940, #14966);
+* X-cost spell with alternative cost - fixed that some effects can't see X value (example: Geometer's Arthropod, #14989);
 
 
 ## Card fixes
@@ -19,6 +21,8 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * Seifer Almasy - fixed game error on usage (#14943);
 * Seifer, Balamb Rival - fixed game error on usage (#14942);
 * Fix Flow State - fixed wrong effect's conditional (#14959);
+* Hall of the Bandit Lord - fixed game error on usage (#12162);
+* Old-Growth Educator - fixed that infusion ability only adds one +1/+1 counter (#14984);
 
 ## New cards
 * Total new cards: xxx;
