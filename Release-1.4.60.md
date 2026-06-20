@@ -5,6 +5,7 @@
 New release contains ~xxx new cards from old and new sets, mutate mechanic from Ikoria and other. It also some fixes for old cards and abilities.
 
 ## Other
+* game: fixed game freeze on auto-choose and 1 available card to select (example: Inquisition of Kozilek, #14018, #14420, #14630);
 * deck editor: improved check and error messages on importing of bad deck file or cards;
 * deck editor: fixed layout errors on loading some decks (#11157);
 
@@ -13,6 +14,7 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * Type adding effects - fixed that it doesn't apply to some MDFC and other multi faces creatures (example: Biotransference, Conspiracy, Leyline of Transformation, and Maskwood Nexus, #14817, #14925);
 * Squad costs - fixed that it require payments in some use cases (example: Space Marine Devastator with Etali, Primal Storm, #14940, #14966);
 * X-cost spell with alternative cost - fixed that some effects can't see X value (example: Geometer's Arthropod, #14989);
+* Fateseal ability - fixed that it can't to put any cards to the bottom (example: Mesmeric Sliver, #14167);
 
 
 ## Card fixes
