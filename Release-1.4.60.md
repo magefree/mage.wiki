@@ -24,6 +24,8 @@ New release contains ~xxx new cards from old and new sets, mutate mechanic from 
 * Fix Flow State - fixed wrong effect's conditional (#14959);
 * Hall of the Bandit Lord - fixed game error on usage (#12162);
 * Old-Growth Educator - fixed that infusion ability only adds one +1/+1 counter (#14984);
+* Raph & Mikey, Troublemakers - fixed game error on usage (#15191);
+* The Ooze - fixed not working trigger (#15166);
 
 ## New cards
 * Total new cards: xxx;
