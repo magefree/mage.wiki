@@ -2,16 +2,23 @@
 
 ## Hot-fixes and 39 new cards from Marver's sets
 
-New release contains hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
+New release contains improved game error dialog and hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
 
 ## Other
-* xxx
+* GUI, game: improved error dialog for github reports (added time, game/stack state and latest game logs);
+* GUI, deck editor: fixed that CLU and TMC were legal in modern format (#15409);
+* GUI, cards viewer: improved performance on big set opening like SLD;
+* images: added MSC tokens to download;
+* images: added new SLD reprints;
 
 ## Ability fixes
-* xxx
+* Create a token that's a copy - fixed game error on some use cases with with double faced cards (example: Grist, the Plague Swarm, #13343);
+* Zone change triggers - fixed game error on some mutated permanents and cards (#15438);
 
 ## Card fixes
-* xxx
+* Mysterios Mirage - fixed game error on usage;
+* Ragged Recluse - fixed game error on usage;
+* That's Rough Buddy - fixed game error on usage
 
 ## New cards
 * Total new cards: 39;
