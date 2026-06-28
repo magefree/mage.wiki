@@ -1,3 +1,63 @@
+# Release 1.4.60V2 (2026-06-28)
+
+## Hot-fixes and 39 new cards from Marver's sets
+
+New release contains hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
+
+## Other
+* xxx
+
+## Ability fixes
+* xxx
+
+## Card fixes
+* xxx
+
+## New cards
+* Total new cards: 39;
+* Marvel Super Heroes:
+  * Absorbing Man
+  * Alien Invasion
+  * Call Damage Control
+  * Captain America, Living Legend
+  * Crowd of True Believers
+  * Echo, Perceptive Prodigy
+  * Fin Fang Foom
+  * HULK SMASH!
+  * Hawkeye's Bow
+  * I Am Iron Man
+  * Jennifer Walters
+  * Jessica Jones, Private Eye
+  * Rapid Rescue
+  * Reptil, Dinomorpher
+  * Repulsor Blast
+  * Restorative Technique
+  * Rewrite History
+  * Speed, Young Avenger
+  * Stature, Size Shifter
+  * Stolen Stark Tech
+  * Super-Soldier Serum
+  * Swordsman, Sharp Scoundrel
+  * Team Tactics
+  * Thanos, the Mad Titan
+  * The Kingpin of Crime
+  * The Ruinous Wrecking Crew
+  * The Serpent Society
+  * Thor, God of Thunder
+  * Tony Stark
+  * Trickster's Stratagem
+  * U.S.Agent, John Walker
+  * Vision Quest
+  * Wakandan Royal Guard
+  * Whiplash, Vengeful Engineer
+  * Winter Soldier, Icy Assassin
+* Marvel Super Heroes Commander - added 4 new cards:
+  * Accelerated Evolution
+  * Ancestral Communion
+  * Astonishing Spider-Man
+  * The Fantasticar
+
+
 # Release 1.4.60V1 (2026-06-20)
 
 ## Marvel's sets, mutate and ~430 new cards
