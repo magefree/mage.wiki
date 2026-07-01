@@ -1,6 +1,6 @@
 # Release 1.4.60V2 (2026-06-28)
 
-## Hot-fixes and 39 new cards from Marver's sets
+## Hot-fixes and 39 new cards from Marvel's sets
 
 New release contains improved game error dialog and hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
 
