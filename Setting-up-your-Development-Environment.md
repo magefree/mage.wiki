@@ -69,6 +69,8 @@ IntelliJ
 We recommend using IntelliJ for coding (latest version) and NetBeans 8.2 for GUI developing. You can still use another IDE tools or editors too, but be careful with code formation and generation. Most xmage's developers uses IntelliJ IDEA. If you use Windows then you must enable git to auto convert line endings to unix style by command:
 * `git config --global core.autocrlf true` ([more info](https://stackoverflow.com/a/35503242/1276632));
 
+It also support dev containers for local and cloud environments and pre-configured dev tools. See VS Code section.
+
 Instructions for:
  * [IntelliJ IDEA](#IntelliJ-IDEA) (preferred IDE for code editing);
  * [Netbeans](#netbeans) (preferred IDE for GUI design);
@@ -227,6 +229,13 @@ If you catch a runtime errors like "Uncompilable source code - Erroneous tree ty
 * ![shot_231111_044317](https://github.com/magefree/mage/assets/8344157/2d31741c-0be7-489d-a16d-996ad4ed488e)
 
 ## Visual Studio Code (VSC)
+### One click setup by dev containers
+1. Install Docker, VS Code and extension Dev Containers (ms-vscode-remote.remote-containers);
+2. Open project's root folder and confirm VS Code to open it by container
+3. Run `mvn install -DskipTests` on first open to generate all files
+4. Run tests, debug, or run client and server as usual, see below for `launch.json` config
+5. GUI client available by web-browser at http://localhost:6080
+
 ### Steps to retrieve, build and run XMage
 1. Install VSC  
     * (If your VSC version doesnt work with the project and freezes, install [VSC Insiders](https://code.visualstudio.com/insiders/));
