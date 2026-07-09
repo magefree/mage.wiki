@@ -12,7 +12,7 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * images: added new SLD reprints;
 
 ## Ability fixes
-* Create a token that's a copy - fixed game error on some use cases with with double faced cards (example: Grist, the Plague Swarm, #13343);
+* Create a token that's a copy - fixed game error on some use cases with double faced cards (example: Grist, the Plague Swarm, #13343);
 * Zone change triggers - fixed game error on some mutated permanents and cards (#15438);
 
 ## Card fixes
