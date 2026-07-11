@@ -5,11 +5,18 @@
 New release contains improved game error dialog and hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
 
 ## Other
-* xxx
+* GUI, deck editor: updated bans and restrictions on June 29 2026;
+* GUI, deck editor: improved app stability on file selection in some Windows (#15495);
+* server, API: fixed and simplified user settings change like avatar;
+* test mode: improved quick test games, now it allow spectators (use wait for me and connect by another name);
+* images: added reprints from M3C;
 
 ## Ability fixes
 * Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
 * Companion ability - fixed that it was marked as playable in some use cases;
+* Copy abilities: fixed that flickering copied tokens can affect original permanents (example: rooms or saga, #14409, #14548);
+* Non-modal double faced cards: fixed wrong mana value for back sides, for copied permanents (#15471);
+* Modal double faced cards: fixed wrong mana value for copied permanents (#15415, #15471);
 
 ## Card fixes
 * Black Panther, Vanguard - fixed that it affect opponent's permanents;
@@ -20,6 +27,8 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * With Great Power... - fixed not workable effect on die;
 * The Wondrous Wasp - fixed wrong lose abilities effect duration;
 * Deathbringer Regent - fixed that it count only controlled creatures;
+* Vibranium token - fixed miss vibranium subtype;
+* Stalwart Successor - fixed game error on non-creature tokens;
 
 # Release 1.4.60V2 (2026-06-28)
 
