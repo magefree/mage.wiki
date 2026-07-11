@@ -8,12 +8,14 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * xxx
 
 ## Ability fixes
-* xxx
+* Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
 
 ## Card fixes
 * Black Panther, Vanguard - fixed that it affect opponent's permanents;
 * Binding Geist // Spectral Binding - fixed not working aura face (#15472);
-* Sword of the Meek - fixed that their combo was preventable by effects like Elesh Norn, Mother of Machines (#15220, #15231);
+* Sword of the Meek - fixed that their combo was preventable by Elesh Norn, Mother of Machines and other (#15220, #15231);
+* Ant-Man, Elusive Avenger - fixed game error on usage (#15457);
+* Thalakos Deceiver - fixed wrong effect's duration, must be until end game (#15324);
 
 ## New cards
 * Total new cards: 0;
