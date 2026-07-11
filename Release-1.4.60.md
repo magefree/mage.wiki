@@ -11,7 +11,9 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * xxx
 
 ## Card fixes
-* xxx
+* Black Panther, Vanguard - fixed that it affect opponent's permanents;
+* Binding Geist // Spectral Binding - fixed not working aura face (#15472);
+* Sword of the Meek - fixed that their combo was preventable by effects like Elesh Norn, Mother of Machines (#15220, #15231);
 
 ## New cards
 * Total new cards: 0;
