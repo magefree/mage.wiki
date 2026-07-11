@@ -1,8 +1,8 @@
 # Release 1.4.60V3 (2026-07-11)
 
-## Hot-fixes and 39 new cards from Marvel's sets
+## Hot-fixes to many cards, abilities and choose dialogs
 
-New release contains improved game error dialog and hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
+New release contains dozens of card and ability fixes, including copies, casts and dfc. It also improved GUI selection and auto-selection in some use cases, better game logs.
 
 ## Other
 * GUI, game: added detail logs about SBA actions (player lost reason, aura/battle/world move to graveyard reason, etc);
@@ -27,20 +27,21 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * Non-modal double faced cards: fixed wrong mana value for back sides, for copied permanents (#15471);
 
 ## Card fixes
-* Black Panther, Vanguard - fixed that it affect opponent's permanents;
-* Binding Geist // Spectral Binding - fixed not working aura face (#15472);
-* Sword of the Meek - fixed that their combo was preventable by Elesh Norn, Mother of Machines and other (#15220, #15231);
 * Ant-Man, Elusive Avenger - fixed game error on usage (#15457);
-* Thalakos Deceiver - fixed wrong effect's duration, must be until end game (#15324);
-* With Great Power... - fixed not workable effect on die;
-* The Wondrous Wasp - fixed wrong lose abilities effect duration;
-* Deathbringer Regent - fixed that it count only controlled creatures;
-* Vibranium token - fixed miss vibranium subtype;
-* Stalwart Successor - fixed game error on non-creature tokens;
-* Blaster Hulk - fixed game error on usage;
 * Aurelia, the Warleader - fixed wrong card name (#15581);
+* Binding Geist // Spectral Binding - fixed not working aura face (#15472);
+* Black Panther, Vanguard - fixed that it affect opponent's permanents;
+* Blaster Hulk - fixed game error on usage;
+* Deathbringer Regent - fixed that it count only controlled creatures;
+* Stalwart Successor - fixed game error on non-creature tokens;
+* Sword of the Meek - fixed that their combo was preventable by Elesh Norn, Mother of Machines and other (#15220, #15231);
 * Syr Vondam, Sunstar Exemplar - fixed that it can't trigger on self exile or blink (#15583);
+* Thalakos Deceiver - fixed wrong effect's duration, must be until end game (#15324);
 * Thanos, the Mad Titan - fixed miss choosing by players;
+* The Wondrous Wasp - fixed wrong lose abilities effect duration;
+* Vibranium token - fixed miss vibranium subtype;
+* With Great Power... - fixed not workable effect on die;
+
 
 # Release 1.4.60V2 (2026-06-28)
 
