@@ -2,7 +2,7 @@
 
 ## Hot-fixes to many cards, abilities and choose dialogs
 
-New release contains dozens of card and ability fixes, including copies, casts and dfc. It also improved GUI selection and auto-selection in some use cases, better game logs.
+New release contains dozens of card and ability fixes, including copies, casts and dfc. It also improved GUI selection and auto-selection in some use cases, better game logs and many more.
 
 ## Other
 * GUI, game: added detail logs about SBA actions (player lost reason, aura/battle/world move to graveyard reason, etc);
