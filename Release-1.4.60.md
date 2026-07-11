@@ -33,6 +33,7 @@ New release contains dozens of card and ability fixes, including copies, casts a
 * Black Panther, Vanguard - fixed that it affect opponent's permanents;
 * Blaster Hulk - fixed game error on usage;
 * Deathbringer Regent - fixed that it count only controlled creatures;
+* Shadowfax, Lord of Horse - fixed miss Haste ability (#15567);
 * Stalwart Successor - fixed game error on non-creature tokens;
 * Sword of the Meek - fixed that their combo was preventable by Elesh Norn, Mother of Machines and other (#15220, #15231);
 * Syr Vondam, Sunstar Exemplar - fixed that it can't trigger on self exile or blink (#15583);
