@@ -7,20 +7,24 @@ New release contains improved game error dialog and hot-fixes for some newly add
 ## Other
 * GUI, game: added detail logs about SBA actions (player lost reason, aura/battle/world move to graveyard reason, etc);
 * GUI, game: fixed not working partly selected cards list in some dialogs (example: Eerie Ultimatum, #14413);
+* GUI, game: fixed that auto-choose doesn't work in some dialogs with one possible selection (1 of 1, 2 of 2, example: Orvar, the All-Form, #14804);
 * GUI, deck editor: updated bans and restrictions on June 29 2026;
 * GUI, deck editor: improved app stability on file selection in some Windows (#15495);
 * GUI, cards viewer: fixed error on empty sets list (#15575);
-* server, API: fixed and simplified user settings change like avatar;
-* test mode: improved quick test games, now it allow spectators (use wait for me and connect by another name);
 * images: added reprints from M3C;
 * images: improved scryfall download support by latest api (#15552);
+* server, API: fixed and simplified user settings change like avatar;
+* test mode: improved quick test games, now it allow spectators (use wait for me and connect by another name);
 
 ## Ability fixes
-* Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
 * Companion ability - fixed that it was marked as playable in some use cases;
+* Cast from copied cards - fixed that it can't be selected (example: Mizzix's Mastery, Baron Helmut Zemo, #15240, #14005, #14366);
+* Cloak-disguised abilities - fixed miss ward text (#15190, #15470);
+* Cloak-disguised abilities - fixed card type leak to opponent by face up cost (#13431);
 * Copy abilities: fixed that flickering copied tokens can affect original permanents (example: rooms or saga, #14409, #14548);
-* Non-modal double faced cards: fixed wrong mana value for back sides, for copied permanents (#15471);
+* Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
 * Modal double faced cards: fixed wrong mana value for copied permanents (#15415, #15471);
+* Non-modal double faced cards: fixed wrong mana value for back sides, for copied permanents (#15471);
 
 ## Card fixes
 * Black Panther, Vanguard - fixed that it affect opponent's permanents;
@@ -36,6 +40,7 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * Blaster Hulk - fixed game error on usage;
 * Aurelia, the Warleader - fixed wrong card name (#15581);
 * Syr Vondam, Sunstar Exemplar - fixed that it can't trigger on self exile or blink (#15583);
+* Thanos, the Mad Titan - fixed miss choosing by players;
 
 # Release 1.4.60V2 (2026-06-28)
 
