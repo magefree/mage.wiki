@@ -5,11 +5,15 @@
 New release contains improved game error dialog and hot-fixes for some newly added cards. Also it includes 39 new cards from MSH and MSC.
 
 ## Other
+* GUI, game: added detail logs about SBA actions (player lost reason, aura/battle/world move to graveyard reason, etc);
+* GUI, game: fixed not working partly selected cards list in some dialogs (example: Eerie Ultimatum, #14413);
 * GUI, deck editor: updated bans and restrictions on June 29 2026;
 * GUI, deck editor: improved app stability on file selection in some Windows (#15495);
+* GUI, cards viewer: fixed error on empty sets list (#15575);
 * server, API: fixed and simplified user settings change like avatar;
 * test mode: improved quick test games, now it allow spectators (use wait for me and connect by another name);
 * images: added reprints from M3C;
+* images: improved scryfall download support by latest api (#15552);
 
 ## Ability fixes
 * Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
@@ -29,6 +33,9 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * Deathbringer Regent - fixed that it count only controlled creatures;
 * Vibranium token - fixed miss vibranium subtype;
 * Stalwart Successor - fixed game error on non-creature tokens;
+* Blaster Hulk - fixed game error on usage;
+* Aurelia, the Warleader - fixed wrong card name (#15581);
+* Syr Vondam, Sunstar Exemplar - fixed that it can't trigger on self exile or blink (#15583);
 
 # Release 1.4.60V2 (2026-06-28)
 
