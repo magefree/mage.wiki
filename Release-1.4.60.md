@@ -9,6 +9,7 @@ New release contains improved game error dialog and hot-fixes for some newly add
 
 ## Ability fixes
 * Modal double faced commanders - fixed that it was able to shuffle it without replacement effect (example: Glimpse of Tomorrow, #14991, #14992);
+* Companion ability - fixed that it was marked as playable in some use cases;
 
 ## Card fixes
 * Black Panther, Vanguard - fixed that it affect opponent's permanents;
@@ -16,11 +17,9 @@ New release contains improved game error dialog and hot-fixes for some newly add
 * Sword of the Meek - fixed that their combo was preventable by Elesh Norn, Mother of Machines and other (#15220, #15231);
 * Ant-Man, Elusive Avenger - fixed game error on usage (#15457);
 * Thalakos Deceiver - fixed wrong effect's duration, must be until end game (#15324);
-
-## New cards
-* Total new cards: 0;
-* Marvel Super Heroes:
-  xxx
+* With Great Power... - fixed not workable effect on die;
+* The Wondrous Wasp - fixed wrong lose abilities effect duration;
+* Deathbringer Regent - fixed that it count only controlled creatures;
 
 # Release 1.4.60V2 (2026-06-28)
 
