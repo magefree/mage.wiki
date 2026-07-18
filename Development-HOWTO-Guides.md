@@ -117,7 +117,6 @@ To configure XMage to be able to fetch the correct artwork, a corresponding entr
     2. For each image source that you can download go to class file (example: `ScryfallImageSource.java`);
         1. Add set's code to supported (example for scryfall: `supportedSets.add("OGW");`);
         2. Add replace code when source uses non standard codes (example for scryfall: `put("DD3GVL", "gvl");`);
-    3. If set's can be downloaded then remove that code from global ignore list (`ignore.urls` in `C:\mage\Mage.Client\src\main\resources\image.url.properties` file);
 7. Setup **token images download** options:
     1. Some sources can support tokens download: if so then repeat cards images setup but search source code for tokens data (start with `getTokenImages()` method from java class, example: `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\TokensMtgImageSource.java`);
     2. Add tokens data to `..\Mage.Client\src\main\resources\card-pictures-tok.txt`;
