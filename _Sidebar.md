@@ -1,6 +1,6 @@
 [Home](https://github.com/magefree/mage/wiki)
 
-[Release notes (current)](https://github.com/magefree/mage/wiki/Release-changes)
+[🆕 Release notes (current)](https://github.com/magefree/mage/wiki/Release-changes)
 
 [Supported deck formats](https://github.com/magefree/mage/wiki/Supported-deck-formats)
 
@@ -8,13 +8,13 @@
 
 [Project Overview](https://github.com/magefree/mage/wiki/Project-Overview)
 
-[Setting Up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
+[🚀 Setting Up your Development Environment](https://github.com/magefree/mage/wiki/Setting-up-your-Development-Environment)
 
 [Development Workflow](https://github.com/magefree/mage/wiki/Development-Workflow)
 
-[Development HOWTO Guides](https://github.com/magefree/mage/wiki/Development-HOWTO-Guides)
+[🚀 Development HOWTO Guides](https://github.com/magefree/mage/wiki/Development-HOWTO-Guides)
 
-[Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
+[🚀 Development Testing Tools](https://github.com/magefree/mage/wiki/Development-Testing-Tools)
 
 [Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
 
