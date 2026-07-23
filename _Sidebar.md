@@ -18,8 +18,6 @@
 
 [Creating a new release](https://github.com/magefree/mage/wiki/Creating-a-new-release-for-xmage)
 
-[Mage Updater](https://github.com/magefree/mage/wiki/Mage-Updater)
-
 [Hosting an xMage server](https://github.com/magefree/mage/wiki/Hosting-an-XMage-server)
 
 [Server configuration](https://github.com/magefree/mage/wiki/Server-configuration)
