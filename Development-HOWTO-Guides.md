@@ -105,20 +105,21 @@ To configure XMage to be able to fetch the correct artwork, a corresponding entr
 
 # Add new set
 1. Create the new set's java file in the `..\Mage.Sets\src\mage\sets\` folder, by copy-pasting a template from any other set (e.g. `ExplorersOfIxalan.java`);
-2. Setup official set code and release date (use [scryfall for set's info](https://scryfall.com/sets));
-3. Add new cards to set ([see above](#add-new-card));
-4. Add new tokens to set ([see above](#add-new-token));
-6. Setup **set symbols download** options:
+1. Setup official set code and release date (use [scryfall for set's info](https://scryfall.com/sets));
+1. Add the set name and code in the specified format to `Utils/mtg-sets-data.txt` maintaining alphabetical ordering;
+1. Add new cards to set ([see above](#add-new-card));
+1. Add new tokens to set ([see above](#add-new-token));
+1. Setup **set symbols download** options:
     1. Go to `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\GathererSets.java`;
     2. Add set's code to one of the supported list (most likely: `symbolsBasic`);
     3. Add replace code when source uses non standard codes (example: `codeReplacements.put("CMA", "CM1");`);
-6. Setup **card images download** options:
+1. Setup **card images download** options:
     1. Find current supporting images sources `DownloadSources` in `..\Mage.Client\src\main\java\org\mage\plugins\card\images\DownloadPicturesService.java` file;
-    2. For each image source that you can download go to class file (example: `ScryfallImageSource.java`);
+    1. For each image source that you can download go to class file (example: `ScryfallImageSource.java`);
         1. Add set's code to supported (example for scryfall: `supportedSets.add("OGW");`);
-        2. Add replace code when source uses non standard codes (example for scryfall: `put("DD3GVL", "gvl");`);
-7. Setup **token images download** options:
+        1. Add replace code when source uses non standard codes (example for scryfall: `put("DD3GVL", "gvl");`);
+1. Setup **token images download** options:
     1. Some sources can support tokens download: if so then repeat cards images setup but search source code for tokens data (start with `getTokenImages()` method from java class, example: `..\Mage.Client\src\main\java\org\mage\plugins\card\dl\sources\TokensMtgImageSource.java`);
-    2. Add tokens data to `..\Mage.Client\src\main\resources\card-pictures-tok.txt`;
-    3. Find each new token class and add set's code to supported list `tokenImageSets.addAll` (example: `..\Mage\src\main\java\mage\game\permanent\token\SaprolingToken.java` -- it's will help xmage to select token image on battlefield by set's priority (see `image.url.properties` file);
+    1. Add tokens data to `..\Mage.Client\src\main\resources\card-pictures-tok.txt`;
+    1. Find each new token class and add set's code to supported list `tokenImageSets.addAll` (example: `..\Mage\src\main\java\mage\game\permanent\token\SaprolingToken.java` -- it's will help xmage to select token image on battlefield by set's priority (see `image.url.properties` file);
 
