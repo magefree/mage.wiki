@@ -1,12 +1,23 @@
-# Release 1.4.61V1 (2026-08-07)
+# Release 1.4.61V1 (2026-08-12)
 
 ## Many cards and xxx new cards from xxx sets
 
 New release contains improved xxx and hot-fixes for some newly added cards. Also it includes xxx new cards from xxx and xxx.
 
+## Improved AI
+- added support of multi-modal abilities (computer can simulate and
+activate ability with multiple modes);
+- added support of multi modal abilities with paw prints budget (cards from Bloomburrow);
+- added support of multi modal abilities with "may choose same mode
+more than once" ;
+- fixed that computer was able to activate bad options on modal
+abilities (due wrong usage of game sims);
+
 ## Other:
 * images: fixed images download from scryfall source (#15744);
 * images: added new reprints and promo sets;
+* game: updated banned and restricted for Standard, Legacy, and Vintage per August 10, 2026 announcement;
+* game: added max modes selection limit to 5 due performance optimization (can be increased in next releases);
 * app: improved compatibility with bad or outdated launchers (can't connect to local server, can't download some images, etc);
 * app: improved performance, improved startup time for client and server apps;
 * deck editor: fixed broken/empty deck on too fast sideboarding e.g. instant loose (#11877);
