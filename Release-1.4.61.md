@@ -13,7 +13,7 @@ more than once";
 - fixed that computer was able to activate bad options on modal
 abilities (due wrong usage of game sims);
 
-## Other:
+## Other
 * images: fixed images download from scryfall source (#15744);
 * images: added new reprints and promo sets;
 * game: updated banned and restricted for Standard, Legacy, and Vintage per August 10, 2026 announcement;
