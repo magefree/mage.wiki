@@ -7,8 +7,8 @@ New release contains improved xxx and hot-fixes for some newly added cards. Also
 ## Improved AI
 - added support of multi-modal abilities (computer can simulate and
 activate ability with multiple modes);
-- added support of multi modal abilities with paw prints budget (cards from Bloomburrow);
-- added support of multi modal abilities with "may choose same mode
+- added support of multi-modal abilities with paw prints budget (cards from Bloomburrow);
+- added support of multi-modal abilities with "may choose same mode
 more than once" ;
 - fixed that computer was able to activate bad options on modal
 abilities (due wrong usage of game sims);
@@ -47,6 +47,7 @@ abilities (due wrong usage of game sims);
 * Talion, the Kindly Lord - fixed not working trigger for the chosen mana value (#14073, #14158);
 * Haktos the Unscarred - fixed that it gives protection from chosen mana value too;
 * Baron Helmut Zemo - fixed that it was able to cast cards from previous boast (#15240);
+* Cold-Blooded Crew - fixed wrong trigger;
 
 ## New cards
 * Total new cards: xxx;
