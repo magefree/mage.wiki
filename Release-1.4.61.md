@@ -9,7 +9,7 @@ New release contains improved xxx and hot-fixes for some newly added cards. Also
 activate ability with multiple modes);
 - added support of multi-modal abilities with paw prints budget (cards from Bloomburrow);
 - added support of multi-modal abilities with "may choose same mode
-more than once" ;
+more than once";
 - fixed that computer was able to activate bad options on modal
 abilities (due wrong usage of game sims);
 
@@ -52,6 +52,7 @@ abilities (due wrong usage of game sims);
 * Kinscaer Sentry - fixed that it should only let you put Creature cards onto the battlefield (#15917);
 * Human Torch - fixed game error on usage;
 * Invisible Woman - added card hint;
+* Fall of Gil-galad - fixed wrongly required target in "fights up to one" effect;
 
 ## New cards
 * Total new cards: xxx;
