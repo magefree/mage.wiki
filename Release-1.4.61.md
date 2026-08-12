@@ -48,6 +48,10 @@ abilities (due wrong usage of game sims);
 * Haktos the Unscarred - fixed that it gives protection from chosen mana value too;
 * Baron Helmut Zemo - fixed that it was able to cast cards from previous boast (#15240);
 * Cold-Blooded Crew - fixed wrong trigger;
+* Garland, Royal Kidnapper - fixed that it doesn't give can't sacrifice ability (#15911, #15915);
+* Kinscaer Sentry - fixed that it should only let you put Creature cards onto the battlefield (#15917);
+* Human Torch - fixed game error on usage;
+* Invisible Woman - added card hint;
 
 ## New cards
 * Total new cards: xxx;
