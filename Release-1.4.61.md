@@ -37,6 +37,7 @@ abilities (due wrong usage of game sims);
 * Infinity Stones - added card hints for harnessed status of the stones (#15738);
 * Don't cause abilities to trigger - fixed miss restriction for "one or more" triggers (example: Torpor Orb with Moonshadow, #15681);
 * Copy abilities - fixed that "if it was cast" triggers doesn't work for copied cards (example: Baron Helmut Zemo with Shard of the Nightbringer, #15240);
+* Choose left or right - added card hints with left-right players info (#15848);
 
 ## Cards fixes
 * Evendo Brushrazer - fixed game error on usage (#15621);
@@ -53,6 +54,7 @@ abilities (due wrong usage of game sims);
 * Human Torch - fixed game error on usage;
 * Invisible Woman - added card hint;
 * Fall of Gil-galad - fixed wrongly required target in "fights up to one" effect;
+* Gisa's Favorite Shovel - fixed game error on some use cases (on leave player or game draw);
 
 ## New cards
 * Total new cards: xxx;
