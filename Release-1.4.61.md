@@ -1,6 +1,6 @@
 # Release 1.4.61V1 (2026-08-12)
 
-## Improved AI, images, and ~400 new cards from Marvel, Star Trek and Hobbit;
+## Improved AI, images, and ~400 new cards from Marvel, Star Trek and Hobbit
 
 New release contains improved AI with modal spells support, scryfall images download fix, and many hot-fixes for some newly added cards. Also it includes 377 new cards from MSH, MSC, TRK, TRC, HOB, HOC and others.
 
