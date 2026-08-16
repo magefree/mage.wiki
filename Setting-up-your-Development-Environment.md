@@ -11,6 +11,7 @@
   * [Maven](#maven)
   * [Git](#git)
   * [Perl](#perl-1)
+  * [Python](#python)
   * [H2 database](#h2-database)
   * [JBoss](#jboss)
 * [Where to go from here](#where-to-go-from-here)
@@ -412,6 +413,12 @@ Don't forget to create a file named `author.txt` in the "/mage/Utils/" directory
 **Generate Skeleton for New Card.** The script you should definitely be using whenever creating new cards is `gen-card.pl`. This generates the basic Java file for a card. It's a lot easier to create new cards with this script. Open a CMD/DOS window and run ` perl gen-card.pl`. You'll be prompted to enter a card name. If you do, the script creates the basic Java file for this card (it also creates all the needed files, if the card exists in different sets). After that you only have to implement the abilities of the card.
 
 **Build Bundle.** To build the project into a bundle including client and server with start-scripts, you can execute the according Perl script: `./Utils/build-and-package-console.pl`. This will yield a file called `mage-bundle.zip` with folders for client and server as well as the according scripts to start them. This will not include the launcher.
+
+## Python
+
+A number of `Utils` scripts are now implemented in Python. The expectation is that you can use a Python3 and the stdlib (no external pip packages) to execute these across any reasonable platform (Windows, MacOS, Linux).
+
+Refer to your platform's guidance on installing `python3` and you should be able to simply use that. 
 
 ## H2 Database
 XMage uses an H2 database in the client, server, and test project; it includes card and extension/set data to provide a faster access to the needed card data.
