@@ -198,12 +198,6 @@ It's depends on your developer tools. If you need fast results then use jacoco's
     * html-report can be used by devs for offline view: `./Mage.Reports/target/site/jacoco-aggregate/index.html`
 ![shot_231030_084744](https://github.com/magefree/mage/assets/8344157/140023cf-f89a-4144-b1af-a52342a541d3)
 
-2. Static code analyse by [sonar cloud](https://sonarcloud.io):
-  * online version available at https://sonarcloud.io/project/overview?id=magefree_mage
-  * core dev can run and upload it to the cloud by `mvn -e sonar:sonar -Dsonar.projectKey=magefree_mage -Dsonar.organization=magefree -Dsonar.host.url=https://sonarcloud.io -Dsonar.token=xxx`
-  * warning, it's require 10+ Gb memory and 15+ hours to process whole analyse:
-![shot_231030_084639](https://github.com/magefree/mage/assets/8344157/5d561e11-e423-4aea-a568-12650c1b4464)
-
 ## IntelliJ IDEA support
 
 1. Code coverage by IDE tools - just run test or app with "Run ... with Coverage" command:
