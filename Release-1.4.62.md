@@ -2,15 +2,16 @@
 
 ## Welcome to Async World with reworked and fast network, 421 new cards, prepared and rulebreakes
 
-New release contains biggest network rework for faster and stable games and drafts, 421 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
-
-## Async world and network reworked
 One of the most important updates in recent years. With the reworked network and client-server logic, XMage now works in a truly async mode. No more dependence on slow or fast connections, no more laggy opponents ruining the game.
 
+New release contains network rework for faster and stable games and drafts, 421 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
+
+## Async world and network reworked
+
 What it does for players:
-* over 40 problems were found with disconnects, errors, race conditions, concurrent data modifications, missed or outdated data, freezes and other errors that players randomly catch  every day;
+* over 40 problems were found and fixed with disconnects, errors, race conditions, concurrent data modifications, missed or outdated data, freezes and other errors that players randomly catch  every day;
 * many memory and connection leaks were fixed too, so public servers are much more stable now;
-* more stable drafts, tourneys and matches;
+* **more stable drafts, tourneys and matches**;
 * **faster games and faster responses to player actions**;
 * fast server connect/reconnect and fast chat messages;
 * safe watching of other players' games;
