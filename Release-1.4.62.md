@@ -1,12 +1,8 @@
 # Release 1.4.62V1 (2026-10-03)
 
-# Welcome to Async World with reworked and fast network, 421 new cards, prepared and rulebreakes
+## Welcome to Async World with reworked and fast network, 421 new cards, prepared and rulebreakes
 
 New release contains biggest network rework for faster and stable games and drafts, 421 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
-
-🛠️ If you find any bugs or has ideas on new features or changes then report it on [github](https://github.com/magefree/mage/issues).
-
-😍 If you like the project then you can [support it by patreon](https://xmage.today/#donate).
 
 ## Async world and network reworked
 One of the most important updates in recent years. With the reworked network and client-server logic, XMage now works in a truly async mode. No more dependence on slow or fast connections, no more laggy opponents ruining the game.
