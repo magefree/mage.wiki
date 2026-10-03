@@ -1,10 +1,10 @@
 # Release 1.4.62V1 (2026-10-03)
 
-## Welcome to Async World with reworked and fast network, 421 new cards, prepared and rulebreakes
+## Welcome to Async World with reworked and fast network, 422 new cards, prepared and rulebreakes
 
 One of the most important updates in recent years 💪 With the reworked network and client-server logic, XMage now works in a truly async mode. No more dependence on slow or fast connections, no more laggy opponents ruining the game. Players from every corner of the earth are welcome 🤜🤛
 
-New release contains network rework for faster and stable games and drafts, 421 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
+New release contains network rework for faster and stable games and drafts, 422 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
 
 <img width="640" height="320" alt="Image" src="https://github.com/user-attachments/assets/14add491-f33f-459f-a417-a67fe7516e77" />
 
@@ -126,7 +126,7 @@ Implemented special rulebreakers that allow to pass some deck validation rules:
 
 
 ## New cards
-* Total new cards: 421;
+* Total new cards: 422;
 * Reality Fracture - added 234 new cards;
 * Secrets of Strixhaven - added 36 new cards (prepared);
 * Secrets of Strixhaven Commander - added 10 new cards (prepared);
@@ -287,5 +287,6 @@ Implemented special rulebreakers that allow to pass some deck validation rules:
   * The Master of Lake-town
   * The Notary Hobbits
   * Thranduil's Decree
+  * Wizard's Staff
 * Visions:
   * Time and Tide
