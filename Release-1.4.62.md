@@ -122,7 +122,7 @@ Implemented special rulebreakers that allow to pass some deck validation rules:
 * Murders at Karlov Manor Commander:
   * Otherworldly Escort
 * Mystery Booster Commander Edition:
- * Ashaya's Enduring Bond
+  * Ashaya's Enduring Bond
   * Case of the Lost Witness
   * Chief Magistrate of Mercadia
   * Ekthi, Contaminator Priest
