@@ -6,7 +6,7 @@ One of the most important updates in recent years 💪 With the reworked network
 
 New release contains network rework for faster and stable games and drafts, 421 new cards from FRA and other new and old sets including 46 cards with prepared mechanics and 3 cards with rulebreakers. It also contains over 100 fixes in existing cards and abilities.
 
-<img width="1280" height="640" alt="Release banner 1280×640@1x" src="https://github.com/user-attachments/assets/15790a7d-1e8a-469a-abd2-31e59b3d10aa" />
+<img width="640" height="320" alt="Image" src="https://github.com/user-attachments/assets/14add491-f33f-459f-a417-a67fe7516e77" />
 
 ## Async world and network reworked
 
