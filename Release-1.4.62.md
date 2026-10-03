@@ -1,6 +1,6 @@
 # Release 1.4.62V1 (2026-10-03)
 
-## Welcome to Async World with reworked and fast network, 422 new cards, prepared and rulebreakes
+## Welcome to Async World with reworked and fast network, 422 new cards, prepared and rulebreakers
 
 One of the most important updates in recent years 💪 With the reworked network and client-server logic, XMage now works in a truly async mode. No more dependence on slow or fast connections, no more laggy opponents ruining the game. Players from every corner of the earth are welcome 🤜🤛
 
