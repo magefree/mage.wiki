@@ -22,167 +22,87 @@ What it does for players:
 
 
 ## New cards
-* Total new cards: 422;
-* Reality Fracture - added 234 new cards;
-* Secrets of Strixhaven - added 36 new cards (prepared);
-* Secrets of Strixhaven Commander - added 10 new cards (prepared);
-* Reality Fracture Commander:
-  * Avacyn, Angel of Horror
-  * Ginger, Queen of Sweets
-  * Memnarch, the Warden
-  * Nissa, Leyline Tamer
-  * Niv-Mizzet, Ghost Counsel
-  * Ob Nixilis, the Ascended
-  * Omnath, Locus of the Void
-  * Turbulent Crater
-  * Turbulent Shore
-  * Turbulent Wetlands
-* Alchemy: Murders at Karlov Manor:
-  * Emmara, Voice of the Conclave
-  * Emporium Thopterist
-* Alchemy: Wilds of Eldraine:
-  * First Little Pig
-  * Victory of the Pyrohammer
-* Doctor Who:
-  * Osgood, Operation Double
-  * The Eighth Doctor
-  * The Five Doctors
-* Jumpstart: Historic Horizons:
-  * Pool of Vigorous Growth
-* Lorwyn Eclipsed Commander:
-  * Ashling, the Limitless
-* March of the Machine Commander:
-  * Ichor Elixir
-* Marvel Super Heroes:
-  * Black Widow, Super Spy
-  * Daredevil, Man Without Fear
-  * Heroic Feast
-  * Iron Man Armor
-  * Kang the Conqueror
-  * Knight of Wundagore
-  * Leader, Super-Genius
-  * Loki, God of Mischief
-  * Mister Hyde, Monster Within
-  * Murdock's Crusade
-  * Night Nurse, Healer of Heroes
-  * Powerful Broker
-  * Secret Invasion
-  * Spider-Man, To the Rescue
-  * Storm, Windrider
-  * Super-Adaptoid
-  * Too Evil to Stay Dead
-  * Worlds Within Worlds
+* Total new cards: 75;
+* Darkhold Destiny Commander:
+  * Gargantos, the Endbringer
 * Marvel Super Heroes Commander:
-  * Alex Wilder, Runaway
-  * Asgardian Inspiration
-  * Avengers Quinjet
-  * Batroc the Leaper
-  * Beast Mode
-  * Black Bolt, Inhuman King
-  * Bob, Reluctant HYDRA Agent
-  * Captain America, Skybound
-  * Captain Marvel, Shooting Star
-  * Council of Reeds
-  * Damocles Base, Sword of Kang
-  * Doctor Jane Foster
-  * Fixer, Techno Terror
-  * Heroes for Hire
-  * Immortus, Master of Eternity
-  * N'Yami-Class Mother Ship
-  * Nico Minoru, Runaway
-  * Shuri, the Black Panther
-  * The Frightful Four
-  * Timeline Inquiry
-  * Vision, Spectral Synthezoid
-  * Vulture, Feathered Fiend
-  * Wakanda Forever!
-  * Wanda's Vision
-  * Wasp, Shrinking Savior
-  * West Coast Expansion
-* Murders at Karlov Manor Commander:
-  * Otherworldly Escort
+  * Avenge
+  * Heroic Return
+  * Origin of Iron Man
+  * Panther Habit
+  * Silver Surfer, Galactus's Herald
+  * Storm, Queen of Wakanda
+  * Thor, Asgard's Avenger
+  * W'Kabi, Shield of the Nation
+* Marvel: Darkhold Destiny - added 4 new cards:
+  * Magik, Illyana Rasputin
+  * Penance Stare
+  * Rise from the Nether
+  * The Darkhold
 * Mystery Booster Commander Edition:
-  * Ashaya's Enduring Bond
-  * Case of the Lost Witness
-  * Chief Magistrate of Mercadia
-  * Ekthi, Contaminator Priest
-  * Elda, Conjurer of Spectacle
-  * Euru, Acorn Scrounger
-  * Feroz, Ulgrotha's Warden
-  * Flitwing, Lyev Detective
-  * Grandmother Goby
-  * Greensleeves
-  * Grizzlegom, Hurloon Hero
-  * Homer, the Hermit
-  * Jandor, Fortuned Traveler
-  * Lyna, Veil of Vengeance
-  * Maular, the Next Evolution
-  * Meatsqueak, Hoard Lord
-  * Nephilim Epochal
-  * Nivea, Beloved Battlemage
-  * Olag and Miau, New Friends
-  * Overcooked
-  * Selenia, the Cursed Heart
-  * Seluma, Light of Aysen
-  * The Everforger
-  * Tolabow, Loch Rascal
-  * Uugguu, the Omniplasm
-  * Valko Indorian
-  * Whtz, the Bibliophile
-  * Worzel, the Protector
-  * Zagorka, Mother of Sanctum
-* Ravnica: Clue Edition:
-  * Amzu, Swarm's Hunger
-* Secret Lair Drop:
-  * The Fifteenth Doctor
-* Star Trek:
-  * Cantankerous Captain
-  * Command Decision
-  * Common Goal
-  * DOT-7 Repair Squad
-  * Dathon and Picard at El-Adrel
-  * Eject the Warp Core
-  * Federation Field Medic
-  * Federation Probe
-  * General Chang, Cold Warrior
-  * Hive Mind Coprocessor
-  * I'm a Doctor, Not a ...
-  * La'An Noonien-Singh, Security
-  * Perils of the Past
-  * Shields Up!
-  * Support Mission
+  * Grakk the Pacifist
+* Reality Fracture:
+  * Command the Stage
+  * Grim Repriser
+  * Hapatra, the Desert Fang
+  * Hapatra, the Desert Frost
+  * Kiora of Salt and Sand
+  * Tetsuko Umezawa, Pursuer
+  * Vindictive Triumph
+  * Way of the Mind Sculptor
+  * Whiplash Wordsmith
+* Reality Fracture Commander - added 1 new cards:
+  * Tamiyo, Upriser Crowned
+* Star Trek - added 39 new cards:
+  * 70,000 Light-Years from Home
+  * Andoria
+  * Bajor
+  * Captain Michael Burnham
+  * Cardassia Prime
+  * Cleveland Booker, Empath
+  * Command Subadjunct
+  * Constable Odo
+  * D'Vana Tendi, Optimistic Ensign
+  * Dal R'El, Augment Orphan
+  * Earth, Sector 001
+  * Federation Outpost
+  * Ferenginar
+  * Hit It!
+  * Hoshi Sato, Exolinguist
+  * Kobayashi Maru Scenario
+  * Locutus, the One Who Speaks
+  * Lore, Positronic Provocateur
+  * Mr. Spock, Science Officer
+  * Orion
+  * Phlox, Unorthodox Doctor
+  * Qo'noS
+  * Quark's Bar
+  * Risa
+  * Romulus
+  * Seven of Nine, Unassimilated
+  * Spock, Always Your Friend
+  * Tea, Earl Grey, Hot
+  * The Duras Sisters
+  * The Unicomplex
+  * Tricorder
+  * Troubling Tribbles
+  * U.S.S. Discovery, at Black Alert
+  * U.S.S. Enterprise-A, Free Spirit
+  * Unexplored Territory
+  * Vash, Freelance Archaeologist
+  * Vexing Drone
+  * Vulcan
+  * Warp Core
 * Star Trek Commander:
-  * Captain Kirk, Boldly Going
-  * Christine Chapel, Combat Medic
-* Teenage Mutant Ninja Turtles Eternal:
-  * Dimension X Pizzasaur
-  * Foot Chopper
-  * Mikey & Mona, Mutant Sitters
-* The Hobbit:
-  * Balin, Loremaster
-  * Beorn the Fierce
-  * Bolg of the North
-  * Desert Were-Worm
-  * Elven Passage
-  * Gandalf, Goblins' Bane
-  * Getaway Barrel
-  * Glamdring, Foe-hammer
-  * Goblin Plate Mail
-  * Inside Information
-  * Key to the Side-Door
-  * Kili the Resourceful
-  * Lake-town Mariners
-  * Lake-town Toymaker
-  * Last Light of Durin's Day
-  * Master's Councillors
-  * Mirkwood Nurturer
-  * Moment of Glory
-  * Orcrist, Goblin-cleaver
-  * Part in Friendship
-  * The Eagles Are Coming!
-  * The Master of Lake-town
-  * The Notary Hobbits
-  * Thranduil's Decree
-  * Wizard's Staff
-* Visions:
-  * Time and Tide
+  * Borg Queen, One Who Is Many
+  * Command Chair
+  * Guinan, Ancient Advisor
+  * Jean-Luc Picard, Luminary
+  * Join the Collective
+  * Koloth, Tribble Hunter
+  * Locutus of Borg
+  * Spot, Felis catus
+  * Starfleet Communicator
+  * Starship Enterprise
+  * The Sword of Kahless
+  * Worf, Defiant Commander]
