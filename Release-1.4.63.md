@@ -25,8 +25,8 @@ New release contains images download rework, new card animation engine with much
 * improved download stability and fixed dozen bugs (#16622);
 * improved work with zip-files, including fixed freezes and unsaved data bugs (#16622);
 * faster tokens download;
-* better scryfall support;
-* better progress and errors processing;
+* better scryfall support including protection from IP bans and rate limits;
+* better progress and errors processing, no more download stops on bad cards/sets;
 
 ## Other
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
