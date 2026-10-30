@@ -23,8 +23,10 @@ What it does for players:
   - fixed that "artifact creature" doesn't replace old creature types (example: The Mechanist, Aerial Artisan);
 * Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
 * Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
-* Don't cause abilities to trigger effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335);
-* One or more triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster);
+* Batch events improves (one or more):
+  - improved many cards and combo support, no more double or miss triggers (#16506);
+  - "Don't cause abilities to trigger" effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335, #16506);
+  - "One or more" triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster, #16506);
 
 ## Cards fixes
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
