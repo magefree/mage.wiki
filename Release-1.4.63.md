@@ -6,14 +6,15 @@ New release contains images download rework, new card animation engine with much
 
 
 ## Draft improves
-* other: new card ratings, integrated with real humans data from https://www.17lands.com
+* other: new card ratings, integrated with real humans data from https://www.17lands.com (#16659)
 * draft: added picks suggests due 17Lands (deck editor shows top 3 cards for the pick due your current deck/colors and ratings);
 * draft: added card auto-picks on miss submit or timeout;
 * draft: added deck auto-construct on miss submit or timeout;
 * GUI: new card ratings used all around now (card viewer, deck editor, AI bots, auto-picks, pick suggests, etc);
 * GUI: improved lands suggest dialogs with hybrid colors support, better lands/colors distribution and other;
-* AI: reworked draft bots with better picks and deck color changes in the middle of the draft (AI show same results as real human does due 17Lands);
-* AI: improved deck building, better creatures and mana curve, better lands selection, no useless cards anymore;
+* AI: draft bots improved, now it select cards like a real people does and can change deck colors in the middle of the draft;
+* AI: fixed dozen bugs with deck construction (wrong picks, wrong colors, wrong lands, wrong mana curve and creatures amount);
+* other: fixed wrong cards order in some boosters;
 
 ## Animations improved
 * improved battlefield cards drawing and animation, better stability and performance, no more memory leaks (#16624);
@@ -32,6 +33,7 @@ New release contains images download rework, new card animation engine with much
 * app: improved app stability in images download and preferences change;
 * game: fixed miss commander damage info on some double-faced permanents (#16647);
 * boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440);
+* boosters: fixed draft freeze on BRO boosters usage;
 
 ## Abilities fixes
 * Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
