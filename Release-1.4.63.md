@@ -31,7 +31,7 @@ What it does for players:
   - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335)
 * Mana abilities - improved 605.1a support, abilities with card zone moves aren't mana ability anymore (example: Selvala, Explorer Returned, #15876, #16054);
 * Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
-* Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561);
+* Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561, #16576);
 * Melded permanents - improved combo support, now it can't be turned face down (rule 712.16, #16562);
 * This spell can't be copied - fixed that it never applying (example: Choreographed Sparks, #16479, #16521);
 
