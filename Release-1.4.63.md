@@ -1,10 +1,9 @@
 # Release 1.4.63V1 (2026-10-25)
 
-## Improved images download, card animations, xxx new cards
+## Improved drafts, images download, animations, 248 new cards
 
 New release contains images download rework, new card animation engine with much more stable work, xxx new cards from FRA and other new and old sets. It also contains over 100 fixes in existing cards and abilities.
 
-TODO: image stats
 
 ## xxx
 
