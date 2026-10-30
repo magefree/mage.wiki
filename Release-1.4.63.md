@@ -8,6 +8,9 @@ New release contains images download rework, new card animation engine with much
 ## Draft improves
 * deck: new card ratings, integrate with https://www.17lands.com data source
 * deck: new card ratings used all around now (card viewer, deck editor, AI bots, auto-picks, pick suggests, etc);
+* deck: improved lands suggest dialogs with hybrid colors support, better non-basic lands calc and other;
+* AI: reworked draft bots with better picks (AI show same results as real human does due 17Lands);
+* AI: improved deck building, better permanents and mana curve, better lands selection;
 * boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440)
 
 ## Animations improved
