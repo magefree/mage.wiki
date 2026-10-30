@@ -5,19 +5,37 @@
 New release contains images download rework, new card animation engine with much more stable work, xxx new cards from FRA and other new and old sets. It also contains over 100 fixes in existing cards and abilities.
 
 
-## xxx
+## Draft improves
+* boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440)
 
 What it does for players:
 * xxx
 
 ## Other
-* GUI, game: xxx
+* app: added default graphic settings for better stability on nvidia cards (#4626, #16458);
 
 ## Abilities fixes
-* xxx
+* Target becomes creature abilities - improved layers and combo support, fixed dozens cards (#16464);
 
 ## Cards fixes
-* xxx
+* Fractalize - fixed that target creature loses non-creature subtypes;
+* Hunted by The Family - fixed that target creature keeps other card types like artifact;
+* Jolrael, Voice of Zhalfir - fixed that land creature isn't green and blue;
+* Kitesail Larcenist - fixed that target permanent loses color and keeps Equipment subtype;
+* Lifecraft Awakening - fixed that it turns a non-Vehicle creature into 0/0 Construct;
+* Living Brain, Mechanical Marvel - fixed that target artifact loses all subtypes (#16453);
+* Lizard, Connors's Curse - fixed that target creature keeps other card types like artifact;
+* Mercurial Transformation - fixed that target permanent keeps other card types like artifact or planeswalker;
+* Metamorphic Blast - fixed that target creature loses non-creature subtypes;
+* Omnibian - fixed that target creature keeps old creature types;
+* Phantasmal Form - fixed that target creatures lose other colors;
+* Scale Up - fixed that target creature loses non-creature subtypes;
+* Secret Identity - fixed that target creature keeps old creature types (#16455);
+* Serpentine Ambush - fixed that target creature loses non-creature subtypes;
+* Startling Development - fixed that target creature loses non-creature subtypes;
+* The Curse of Fenric - fixed that target creature keeps other card types like artifact, fixed that it loses color;
+* The Mechanist, Aerial Artisan - fixed that target token keeps old creature types;
+* Vraska, Betrayal's Sting - fixed that target creature loses color and keeps Equipment subtype;
 
 
 ## New cards
