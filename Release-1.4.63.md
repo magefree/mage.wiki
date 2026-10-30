@@ -15,6 +15,7 @@ What it does for players:
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
 
 ## Abilities fixes
+* Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
 * Target becomes creature abilities:
   - improved layers and combo support, fixed dozens cards (#16464);
   - fixed that target permanent keeps old creature types instead replace (example: Secret Identity, #16455);
@@ -30,6 +31,9 @@ What it does for players:
   - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335)
 * Mana abilities - improved 605.1a support, abilities with card zone moves aren't mana ability anymore (example: Selvala, Explorer Returned, #15876, #16054);
 * Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
+* Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561);
+* Melded permanents - improved combo support, now it can't be turned face down (rule 712.16, #16562);
+* This spell can't be copied - fixed that it never applying (example: Choreographed Sparks, #16479, #16521);
 
 ## Cards fixes
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
@@ -56,6 +60,8 @@ What it does for players:
 * Hurkyl, Master Wizard - fixed that it allows for targeting of incorrect cards (#10116);
 * Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
 * Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
+* Beast, Erudite Aerialist - fixed flying for copies of Beast (#16478, #16522);
+
 
 
 ## New cards
