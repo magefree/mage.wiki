@@ -20,9 +20,22 @@ What it does for players:
 * Target becomes creature abilities - fixed that it loses non-creature subtypes like Equipment or Clue (example: Scale Up, Living Brain);
 * Target becomes creature abilities - fixed that it loses color on lost abilities (example: The Curse of Fenric);
 * Target becomes creature abilities - fixed that "artifact creature" doesn't replace old creature types (example: The Mechanist, Aerial Artisan);
+* Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
+* Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
+* Don't cause abilities to trigger effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335);
+* One or more triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster);
 
 ## Cards fixes
-* 
+* Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
+* Mindlink Mech - fixed game error on usage, fixed that it trigger all the time per turn only (#10479);
+* Elesh Norn, Mother of Machines - fixed game error on one or more triggers like dies (#15231, #10335, #11895);
+* Seer of Stolen Sight - fixed that it doesn't trigger on dying or sacrificed tokens (example: creature tokens, Treasure, Clue);
+* Nefarious Imp - fixed that it can trigger multiple times when permanents leave the battlefield to different zones at the same time (example: unearthed creature or commander);
+* Amzu, Swarm's Hunger - fixed that it can use mana value of opponent's cards when graveyards are exiled at the same time (example: Relic of Progenitus);
+* Polluted Cistern - fixed that it can count card types of opponent's cards when each player mills at the same time (example: Unseal the Necropolis);
+* Ingenious Artillerist - fixed wrong damage when artifacts enter under multiple players' control at the same time (example: Kibo, Uktabi Prince);
+* Woodland Champion, Cloakwood Swarmkeeper, Ingenious Artillerist - fixed that Torpor Orb, Elesh Norn and other effects can't stop it from triggering (#10335);
+* Pox, Balance, Magus of the Balance, Restore Balance - fixed that "one or more" triggers can trigger only once for multiple steps (e.g. Titania, Voice of Gaea, The Gitrog Monster);
 
 
 ## New cards
