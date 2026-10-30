@@ -22,25 +22,37 @@ What it does for players:
 
 
 ## New cards
-* Total new cards: 75;
+* Total new cards: 248;
+* Star Trek - added 130 new cards;
+* Star Trek Commander - added 82 new cards;
+* Assassin's Creed:
+  * Apple of Eden, Isu Relic
+  * Auditore Ambush
 * Darkhold Destiny Commander:
   * Gargantos, the Endbringer
 * Marvel Super Heroes Commander:
   * Avenge
+  * Fight for the Throne
+  * Heart-Shaped Herb
   * Heroic Return
+  * King Solomon's Frogs
+  * M'Baku, Jabari Chieftain
+  * Okoye, Mighty and Adored
   * Origin of Iron Man
   * Panther Habit
   * Silver Surfer, Galactus's Herald
   * Storm, Queen of Wakanda
+  * The Spear of Bashenga
   * Thor, Asgard's Avenger
   * W'Kabi, Shield of the Nation
-* Marvel: Darkhold Destiny - added 4 new cards:
+* Marvel: Darkhold Destiny:
   * Magik, Illyana Rasputin
   * Penance Stare
   * Rise from the Nether
   * The Darkhold
 * Mystery Booster Commander Edition:
   * Grakk the Pacifist
+  * Sifa Grent
 * Reality Fracture:
   * Command the Stage
   * Grim Repriser
@@ -51,58 +63,9 @@ What it does for players:
   * Vindictive Triumph
   * Way of the Mind Sculptor
   * Whiplash Wordsmith
-* Reality Fracture Commander - added 1 new cards:
+* Reality Fracture Commander:
   * Tamiyo, Upriser Crowned
-* Star Trek - added 39 new cards:
-  * 70,000 Light-Years from Home
-  * Andoria
-  * Bajor
-  * Captain Michael Burnham
-  * Cardassia Prime
-  * Cleveland Booker, Empath
-  * Command Subadjunct
-  * Constable Odo
-  * D'Vana Tendi, Optimistic Ensign
-  * Dal R'El, Augment Orphan
-  * Earth, Sector 001
-  * Federation Outpost
-  * Ferenginar
-  * Hit It!
-  * Hoshi Sato, Exolinguist
-  * Kobayashi Maru Scenario
-  * Locutus, the One Who Speaks
-  * Lore, Positronic Provocateur
-  * Mr. Spock, Science Officer
-  * Orion
-  * Phlox, Unorthodox Doctor
-  * Qo'noS
-  * Quark's Bar
-  * Risa
-  * Romulus
-  * Seven of Nine, Unassimilated
-  * Spock, Always Your Friend
-  * Tea, Earl Grey, Hot
-  * The Duras Sisters
-  * The Unicomplex
-  * Tricorder
-  * Troubling Tribbles
-  * U.S.S. Discovery, at Black Alert
-  * U.S.S. Enterprise-A, Free Spirit
-  * Unexplored Territory
-  * Vash, Freelance Archaeologist
-  * Vexing Drone
-  * Vulcan
-  * Warp Core
-* Star Trek Commander:
-  * Borg Queen, One Who Is Many
-  * Command Chair
-  * Guinan, Ancient Advisor
-  * Jean-Luc Picard, Luminary
-  * Join the Collective
-  * Koloth, Tribble Hunter
-  * Locutus of Borg
-  * Spot, Felis catus
-  * Starfleet Communicator
-  * Starship Enterprise
-  * The Sword of Kahless
-  * Worf, Defiant Commander]
+  * The Ur-Sphinx
+  * Venser, Fervent Forger
+* Teenage Mutant Ninja Turtles Eternal:
+  * Casey & Raph, Hotheads
