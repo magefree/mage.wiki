@@ -27,6 +27,7 @@ What it does for players:
   - improved many cards and combo support, no more double or miss triggers (#16506);
   - "Don't cause abilities to trigger" effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335, #16506);
   - "One or more" triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster, #16506);
+* Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335)
 
 ## Cards fixes
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
