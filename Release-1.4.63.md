@@ -6,6 +6,8 @@ New release contains images download rework, new card animation engine with much
 
 
 ## Draft improves
+* deck: new card ratings, integrate with https://www.17lands.com data source
+* deck: new card ratings used all around now (card viewer, deck editor, AI bots, auto-picks, pick suggests, etc);
 * boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440)
 
 ## Animations improved
@@ -20,12 +22,10 @@ New release contains images download rework, new card animation engine with much
 * better scryfall support;
 * better progress and errors processing;
 
-What it does for players:
-* xxx
-
 ## Other
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
 * app: improved app stability in images download and preferences change;
+* game: fixed miss commander damage info on some double-faced permanents (#16647);
 
 ## Abilities fixes
 * Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
@@ -47,6 +47,7 @@ What it does for players:
 * Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561, #16576);
 * Melded permanents - improved combo support, now it can't be turned face down (rule 712.16, #16562);
 * This spell can't be copied - fixed that it never applying (example: Choreographed Sparks, #16479, #16521);
+* Redirect effects - improved combo support and legality check (example: Kor Dirge and Kor Chant, #16426);
 
 ## Cards fixes
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
@@ -75,6 +76,11 @@ What it does for players:
 * Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
 * Beast, Erudite Aerialist - fixed flying for copies of Beast (#16478, #16522);
 * Ramses, Assassin Lord and Blood Tyrant - fixed not triggering when a player loses (#16598);
+* Irma, Part-Time Mutant - fixed that it not copying the copiable values of a copy (#16619);
+* Fire Lord Ozai - fixed playing more than one exiled card (#16618);
+* Cloud, Midgar Mercenary - fixed dies triggers of attached Equipment (#16621);
+* Xanathar, Guild Kingpin - fixed spending mana as any color after the first card (#16617);
+* Tannuk, Steadfast Second - fixed that warped double-faced cards weren't exiled (#15584, #16620);
 
 
 
