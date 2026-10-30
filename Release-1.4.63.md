@@ -15,11 +15,12 @@ What it does for players:
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
 
 ## Abilities fixes
-* Target becomes creature abilities - improved layers and combo support, fixed dozens cards (#16464);
-* Target becomes creature abilities - fixed that target permanent keeps old creature types instead replace (example: Secret Identity, #16455);
-* Target becomes creature abilities - fixed that it loses non-creature subtypes like Equipment or Clue (example: Scale Up, Living Brain);
-* Target becomes creature abilities - fixed that it loses color on lost abilities (example: The Curse of Fenric);
-* Target becomes creature abilities - fixed that "artifact creature" doesn't replace old creature types (example: The Mechanist, Aerial Artisan);
+* Target becomes creature abilities:
+  - improved layers and combo support, fixed dozens cards (#16464);
+  - fixed that target permanent keeps old creature types instead replace (example: Secret Identity, #16455);
+  - fixed that it loses non-creature subtypes like Equipment or Clue (example: Scale Up, Living Brain);
+  - fixed that it loses color on lost abilities (example: The Curse of Fenric);
+  - fixed that "artifact creature" doesn't replace old creature types (example: The Mechanist, Aerial Artisan);
 * Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
 * Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
 * Don't cause abilities to trigger effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335);
