@@ -28,6 +28,8 @@ What it does for players:
   - "Don't cause abilities to trigger" effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335, #16506);
   - "One or more" triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster, #16506);
   - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335)
+* Mana abilities - improved 605.1a support, abilities with card zone moves aren't mana ability anymore (example: Selvala, Explorer Returned, #15876, #16054);
+* Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
 
 ## Cards fixes
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
@@ -40,6 +42,20 @@ What it does for players:
 * Ingenious Artillerist - fixed wrong damage when artifacts enter under multiple players' control at the same time (example: Kibo, Uktabi Prince);
 * Woodland Champion, Cloakwood Swarmkeeper, Ingenious Artillerist - fixed that Torpor Orb, Elesh Norn and other effects can't stop it from triggering (#10335);
 * Pox, Balance, Magus of the Balance, Restore Balance - fixed that "one or more" triggers can trigger only once for multiple steps (e.g. Titania, Voice of Gaea, The Gitrog Monster);
+* Swat Away - fixed that cost reduction never applying (#16495);
+* Deep Gnome Terramancer - fixed that it triggers multiple times instead of once when several lands enter at the same time (e.g. by Field of Ruin or Circuitous Route, #10088);
+* Age of Ultron - fixed that it was only destroying targets for the first opponent;
+* Sarkhan, Dragon Ascendant - fixed type/color handling, e.g. keep Human Druid (#16452);
+* Emergent Haunting - fixed type/color handling, e.g. keep Enchantment (#16452);
+* Sugar Coat - fixed type/color handling, e.g. apply color change (#16452);
+* Lifecraft Engine - improved layer/combo support with become creatures (#16484);
+* TODO fix #16481 (Deepway Navigator)
+* TODO fix #16482 (Veteran Survivor)
+* TODO fix #16454 (Firdoch Core)
+* TODO fix Spider-Slayer graveyard activation (#16496)
+* Hurkyl, Master Wizard - fixed that it allows for targeting of incorrect cards (#10116);
+* Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
+* Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
 
 
 ## New cards
