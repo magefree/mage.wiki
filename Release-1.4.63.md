@@ -8,11 +8,24 @@ New release contains images download rework, new card animation engine with much
 ## Draft improves
 * boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440)
 
+## Animations improved
+* improved battlefield cards drawing and animation, better stability and performance, no more memory leaks (#16624);
+* fixed dozen bugs with freezes, random errors and wrong clicks (#16624);
+* now it's smooth and support massive actions and updates like AI vs AI games (#16624);
+
+## Images download improves
+* improved download stability and fixed dozen bugs (#16622);
+* improved work with zip-files, including fixed freezes and unsaved data bugs (#16622);
+* faster tokens download;
+* better scryfall support;
+* better progress and errors processing;
+
 What it does for players:
 * xxx
 
 ## Other
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
+* app: improved app stability in images download and preferences change;
 
 ## Abilities fixes
 * Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
@@ -61,6 +74,7 @@ What it does for players:
 * Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
 * Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
 * Beast, Erudite Aerialist - fixed flying for copies of Beast (#16478, #16522);
+* Ramses, Assassin Lord and Blood Tyrant - fixed not triggering when a player loses (#16598);
 
 
 
