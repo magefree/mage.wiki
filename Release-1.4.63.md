@@ -6,14 +6,14 @@ New release contains images download rework, new card animation engine with much
 
 
 ## Draft improves
-* other: new card ratings, integrated with https://www.17lands.com data source;
-* draft: added picks suggests due 17Lands (top 3 cards for picks);
-* draft: added auto-picks of best cards and deck auto-construct on miss submit or timeout;
-* deck, GUI: new card ratings used all around now (card viewer, deck editor, AI bots, auto-picks, pick suggests, etc);
-* deck, GUI: improved lands suggest dialogs with hybrid colors support, better lands/colors distribution and other;
+* other: new card ratings, integrated with real humans data from https://www.17lands.com
+* draft: added picks suggests due 17Lands (deck editor shows top 3 cards for the pick due your current deck/colors and ratings);
+* draft: added card auto-picks on miss submit or timeout;
+* draft: added deck auto-construct on miss submit or timeout;
+* GUI: new card ratings used all around now (card viewer, deck editor, AI bots, auto-picks, pick suggests, etc);
+* GUI: improved lands suggest dialogs with hybrid colors support, better lands/colors distribution and other;
 * AI: reworked draft bots with better picks and deck color changes in the middle of the draft (AI show same results as real human does due 17Lands);
 * AI: improved deck building, better creatures and mana curve, better lands selection, no useless cards anymore;
-* boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440);
 
 ## Animations improved
 * improved battlefield cards drawing and animation, better stability and performance, no more memory leaks (#16624);
@@ -31,6 +31,7 @@ New release contains images download rework, new card animation engine with much
 * app: added default graphic settings for better stability on NVidia cards (#4626, #16458);
 * app: improved app stability in images download and preferences change;
 * game: fixed miss commander damage info on some double-faced permanents (#16647);
+* boosters: fixed miss rarity slots in 30A, SWS, MH3 (#16370, #16440);
 
 ## Abilities fixes
 * Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
