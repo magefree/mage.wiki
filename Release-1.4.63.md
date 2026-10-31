@@ -1,6 +1,6 @@
 # Release 1.4.63V1 (2026-10-31)
 
-## Improved drafts and AI, images download, animations and 268 new cards
+## Improved drafts and AI, images download, animations and 268 new cards like Star Trek
 
 New release introduces improved drafts with pick suggestions and better AI, better images download and card animations. It also contains 268 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
 
