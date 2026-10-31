@@ -64,6 +64,7 @@ Thank you for supporting the project and the server! Your support makes updates 
 * Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
 * Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561, #16576);
 * Redirect effects - improved combo support and legality check (example: Kor Dirge and Kor Chant, #16426);
+* Tapped and attacking - fixed that entering tokens was able to choose battle permanents (example: Adeline, Resplendent Cathar and Caller of the Pack, #11230);
 * This spell can't be copied - fixed that it was never applied (example: Choreographed Sparks, #16479, #16521);
 
 ## Cards fixes
@@ -83,6 +84,7 @@ Thank you for supporting the project and the server! Your support makes updates 
 * Irma, Part-Time Mutant - fixed that it wasn't copying the copiable values of a copy (#16619);
 * Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
 * Lifecraft Engine - improved layer/combo support with become creatures (#16484);
+* Myriad ability - fixed that auto-answer doesn't work (#12845);
 * Maskwood Nexus - fixed that it doesn't grant all creature types to crewed vehicles that become Creatures;
 * Mindlink Mech - fixed game error on usage, fixed that it triggers every time instead of the first time each turn (#10479);
 * Nefarious Imp - fixed that it can trigger multiple times when permanents leave the battlefield to different zones at the same time (example: unearthed creature or commander);
