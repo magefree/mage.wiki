@@ -75,10 +75,10 @@ New release contains images download rework, new card animation engine with much
 * Emergent Haunting - fixed type/color handling, e.g. keep Enchantment (#16452);
 * Sugar Coat - fixed type/color handling, e.g. apply color change (#16452);
 * Lifecraft Engine - improved layer/combo support with become creatures (#16484);
-* TODO fix #16481 (Deepway Navigator)
-* TODO fix #16482 (Veteran Survivor)
-* TODO fix #16454 (Firdoch Core)
-* TODO fix Spider-Slayer graveyard activation (#16496)
+* Deepway Navigator - fixed that Merfolk don't get +1/+0 after you attacked with three or more Merfolk (#16481);
+* Firdoch Core - fixed that it loses all creature types (changeling) while it's an artifact creature (#16454);
+* Spider-Slayer, Hatred Honed - fixed that its ability can't be activated from the graveyard (#16496);
+* Veteran Survivor - fixed that it doesn't get +3/+3 and hexproof with three or more cards exiled with it (#16482);
 * Hurkyl, Master Wizard - fixed that it allows for targeting of incorrect cards (#10116);
 * Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
 * Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
