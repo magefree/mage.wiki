@@ -36,19 +36,23 @@ New release introduced improved draft with pick suggests and better AI. Better i
 
 ## Abilities fixes
 * Payment cancel - fixed that some spells can lost activation status on impossible payment or cancel (example: Convoke, Delve, Improvise, #16509);
+* Sneak abilities improves:
+  - fixed that it doesn't entering tapped and attacking (#14975, #14895);
+  - fixed that it doesn't work from instant/sorcery;
 * Target becomes creature abilities:
   - improved layers and combo support, fixed dozens cards (#16464);
   - fixed that target permanent keeps old creature types instead replace (example: Secret Identity, #16455);
   - fixed that it loses non-creature subtypes like Equipment or Clue (example: Scale Up, Living Brain);
   - fixed that it loses color on lost abilities (example: The Curse of Fenric);
   - fixed that "artifact creature" doesn't replace old creature types (example: The Mechanist, Aerial Artisan);
-* Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
-* Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
 * Batch events improves (one or more):
   - improved many cards and combo support, no more double or miss triggers (#16506);
   - "Don't cause abilities to trigger" effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335, #16506);
   - "One or more" triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster, #16506);
-  - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335)
+  - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335);
+* Attacking that player - fixed that it wrongly ask defender to attack (example: Capricopian);
+* Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
+* Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
 * Mana abilities - improved 605.1a support, abilities with card zone moves aren't mana ability anymore (example: Selvala, Explorer Returned, #15876, #16054);
 * Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
 * Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561, #16576);
@@ -88,6 +92,7 @@ New release introduced improved draft with pick suggests and better AI. Better i
 * Cloud, Midgar Mercenary - fixed dies triggers of attached Equipment (#16621);
 * Xanathar, Guild Kingpin - fixed spending mana as any color after the first card (#16617);
 * Tannuk, Steadfast Second - fixed that warped double-faced cards weren't exiled (#15584, #16620);
+* Ninja Teen - fixed that it doesn't work with MDF cards;
 
 
 
