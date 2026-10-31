@@ -1,8 +1,8 @@
 # Release 1.4.63V1 (2026-10-31)
 
-## Improved drafts and AI, images download, animations and 248 new cards
+## Improved drafts and AI, images download, animations and 268 new cards
 
-New release introduced improved draft with pick suggests and better AI. Better images download and card animations. It also contains 248 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
+New release introduced improved draft with pick suggests and better AI. Better images download and card animations. It also contains 268 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
 
 ## Draft improves
 * other: new card ratings, integrated with real humans data from https://www.17lands.com (#16659)
@@ -97,8 +97,8 @@ New release introduced improved draft with pick suggests and better AI. Better i
 
 
 ## New cards
-* Total new cards: 248;
-* Star Trek - added 130 new cards;
+* Total new cards: 268;
+* Star Trek - added 150 new cards;
 * Star Trek Commander - added 82 new cards;
 * Assassin's Creed:
   * Apple of Eden, Isu Relic
