@@ -4,7 +4,9 @@
 
 New release introduces improved drafts with pick suggestions and better AI, better images download and card animations. It also contains 268 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
 
-Thank you for supporting the project and the server! Your support makes updates like this possible. Here are some awesome stats from the previous update with the network rework:
+Thank you for supporting the project and the server! Your support makes updates like this possible.
+
+💪 Here are some awesome stats from the previous update with the network rework:
 
 <img width="640" height="500" alt="XMage async update results" src="https://github.com/user-attachments/assets/90d9864a-8ada-469a-9f3c-3cada6c025cd" />
 
