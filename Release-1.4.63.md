@@ -4,6 +4,10 @@
 
 New release introduces improved drafts with pick suggestions and better AI, better images download and card animations. It also contains 268 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
 
+Some awesome stats from previous update with network rework:
+
+<img width="640" height="500" alt="Image" src="https://github.com/user-attachments/assets/90d9864a-8ada-469a-9f3c-3cada6c025cd" />
+
 ## Draft improvements
 * other: new card ratings, integrated with real human data from https://www.17lands.com (#16659)
 * draft: added pick suggestions based on 17Lands (deck editor shows top 3 cards for the pick based on your current deck/colors and ratings);
