@@ -1,9 +1,8 @@
-# Release 1.4.63V1 (2026-10-25)
+# Release 1.4.63V1 (2026-10-31)
 
-## Improved drafts, images download, animations, 248 new cards
+## Improved drafts and AI, images download, animations and 248 new cards
 
-New release contains images download rework, new card animation engine with much more stable work, xxx new cards from FRA and other new and old sets. It also contains over 100 fixes in existing cards and abilities.
-
+New release introduced improved draft with pick suggests and better AI. Better images download and card animations. It also contains 248 new cards from Star Trek and other sets and includes over 200 fixes in existing cards and abilities.
 
 ## Draft improves
 * other: new card ratings, integrated with real humans data from https://www.17lands.com (#16659)
@@ -16,7 +15,7 @@ New release contains images download rework, new card animation engine with much
 * AI: fixed dozen bugs with deck construction (wrong picks, wrong colors, wrong lands, wrong mana curve and creatures amount);
 * other: fixed wrong cards order in some boosters;
 
-## Animations improved
+## Animations improves
 * improved battlefield cards drawing and animation, better stability and performance, no more memory leaks (#16624);
 * fixed dozen bugs with freezes, random errors and wrong clicks (#16624);
 * now it's smooth and support massive actions and updates like AI vs AI games (#16624);
