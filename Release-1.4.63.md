@@ -17,8 +17,8 @@ New release introduced improved draft with pick suggests and better AI. Better i
 
 ## Animations improves
 * improved battlefield cards drawing and animation, better stability and performance, no more memory leaks (#16624);
-* fixed dozen bugs with freezes, random errors and wrong clicks (#16624);
 * now it's smooth and support massive actions and updates like AI vs AI games (#16624);
+* fixed dozen bugs with freezes, random errors and wrong clicks (#16624);
 
 ## Images download improves
 * improved download stability and fixed dozen bugs (#16622);
@@ -50,49 +50,49 @@ New release introduced improved draft with pick suggests and better AI. Better i
   - "Don't cause abilities to trigger" effects - fixed that it can't stop some "one or more" triggers (example: Torpor Orb, #10335, #16506);
   - "One or more" triggers - fixed that it can trigger only once instead multiple times in multi-step effects (example: Pox, Balance, Magus of the Balance, Restore Balance in combo with Titania, Voice of Gaea, The Gitrog Monster, #16506);
   - Triggers an additional time - added combo support with "one or more" and "put onto the battlefield" triggers (50+ cards like Panhamonicon with Ingenious Artillerist, #13455, #10335);
+* Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
 * Attacking that player - fixed that it wrongly ask defender to attack (example: Capricopian);
 * Gift abilities - fixed game error on usage with Convoke and other non-mana costs;
-* Additional costs - fixed that some abilities with additional costs can lost activate status on payment cancel or no-possible targets (example: Convoke, Blitz, etc);
 * Mana abilities - improved 605.1a support, abilities with card zone moves aren't mana ability anymore (example: Selvala, Explorer Returned, #15876, #16054);
+* Melded permanents - improved combo support, now it can't be turned face down (rule 712.16, #16562);
 * Party count and roles - fixed game error on cards with same multi-roles, fixed cards count without roles (#8138);
 * Phased-out permanents - improved layers and combo support (example: Explore and Connive triggers without counters, #16561, #16576);
-* Melded permanents - improved combo support, now it can't be turned face down (rule 712.16, #16562);
-* This spell can't be copied - fixed that it never applying (example: Choreographed Sparks, #16479, #16521);
 * Redirect effects - improved combo support and legality check (example: Kor Dirge and Kor Chant, #16426);
+* This spell can't be copied - fixed that it never applying (example: Choreographed Sparks, #16479, #16521);
 
 ## Cards fixes
-* Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
-* Mindlink Mech - fixed game error on usage, fixed that it trigger all the time per turn only (#10479);
-* Elesh Norn, Mother of Machines - fixed game error on one or more triggers like dies (#15231, #10335, #11895);
-* Seer of Stolen Sight - fixed that it doesn't trigger on dying or sacrificed tokens (example: creature tokens, Treasure, Clue);
-* Nefarious Imp - fixed that it can trigger multiple times when permanents leave the battlefield to different zones at the same time (example: unearthed creature or commander);
-* Amzu, Swarm's Hunger - fixed that it can use mana value of opponent's cards when graveyards are exiled at the same time (example: Relic of Progenitus);
-* Polluted Cistern - fixed that it can count card types of opponent's cards when each player mills at the same time (example: Unseal the Necropolis);
-* Ingenious Artillerist - fixed wrong damage when artifacts enter under multiple players' control at the same time (example: Kibo, Uktabi Prince);
-* Woodland Champion, Cloakwood Swarmkeeper, Ingenious Artillerist - fixed that Torpor Orb, Elesh Norn and other effects can't stop it from triggering (#10335);
-* Pox, Balance, Magus of the Balance, Restore Balance - fixed that "one or more" triggers can trigger only once for multiple steps (e.g. Titania, Voice of Gaea, The Gitrog Monster);
-* Swat Away - fixed that cost reduction never applying (#16495);
-* Deep Gnome Terramancer - fixed that it triggers multiple times instead of once when several lands enter at the same time (e.g. by Field of Ruin or Circuitous Route, #10088);
 * Age of Ultron - fixed that it was only destroying targets for the first opponent;
-* Sarkhan, Dragon Ascendant - fixed type/color handling, e.g. keep Human Druid (#16452);
-* Emergent Haunting - fixed type/color handling, e.g. keep Enchantment (#16452);
-* Sugar Coat - fixed type/color handling, e.g. apply color change (#16452);
-* Lifecraft Engine - improved layer/combo support with become creatures (#16484);
-* Deepway Navigator - fixed that Merfolk don't get +1/+0 after you attacked with three or more Merfolk (#16481);
-* Firdoch Core - fixed that it loses all creature types (changeling) while it's an artifact creature (#16454);
-* Spider-Slayer, Hatred Honed - fixed that its ability can't be activated from the graveyard (#16496);
-* Veteran Survivor - fixed that it doesn't get +3/+3 and hexproof with three or more cards exiled with it (#16482);
-* Hurkyl, Master Wizard - fixed that it allows for targeting of incorrect cards (#10116);
-* Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
-* Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
+* Amzu, Swarm's Hunger - fixed that it can use mana value of opponent's cards when graveyards are exiled at the same time (example: Relic of Progenitus);
 * Beast, Erudite Aerialist - fixed flying for copies of Beast (#16478, #16522);
-* Ramses, Assassin Lord and Blood Tyrant - fixed not triggering when a player loses (#16598);
-* Irma, Part-Time Mutant - fixed that it not copying the copiable values of a copy (#16619);
-* Fire Lord Ozai - fixed playing more than one exiled card (#16618);
 * Cloud, Midgar Mercenary - fixed dies triggers of attached Equipment (#16621);
-* Xanathar, Guild Kingpin - fixed spending mana as any color after the first card (#16617);
-* Tannuk, Steadfast Second - fixed that warped double-faced cards weren't exiled (#15584, #16620);
+* Deep Gnome Terramancer - fixed that it triggers multiple times instead of once when several lands enter at the same time (e.g. by Field of Ruin or Circuitous Route, #10088);
+* Deepway Navigator - fixed that Merfolk don't get +1/+0 after you attacked with three or more Merfolk (#16481);
+* Elesh Norn, Mother of Machines - fixed game error on one or more triggers like dies (#15231, #10335, #11895);
+* Emergent Haunting - fixed type/color handling, e.g. keep Enchantment (#16452);
+* Firdoch Core - fixed that it loses all creature types (changeling) while it's an artifact creature (#16454);
+* Fire Lord Ozai - fixed playing more than one exiled card (#16618);
+* Grizzlegom, Hurloon Hero Rulebreaker - fixed removing the maximum deck size (#16519);
+* Hurkyl, Master Wizard - fixed that it allows for targeting of incorrect cards (#10116);
+* Ingenious Artillerist - fixed wrong damage when artifacts enter under multiple players' control at the same time (example: Kibo, Uktabi Prince);
+* Irma, Part-Time Mutant - fixed that it not copying the copiable values of a copy (#16619);
+* Juxtapose, Tariff - fixed game error when choosing among tied permanents (#16436, #16437);
+* Lifecraft Engine - improved layer/combo support with become creatures (#16484);
+* Maskwood Nexus - fixed that it miss grants all creature types to crewed vehicles that become Creatures;
+* Mindlink Mech - fixed game error on usage, fixed that it trigger all the time per turn only (#10479);
+* Nefarious Imp - fixed that it can trigger multiple times when permanents leave the battlefield to different zones at the same time (example: unearthed creature or commander);
 * Ninja Teen - fixed that it doesn't work with MDF cards;
+* Polluted Cistern - fixed that it can count card types of opponent's cards when each player mills at the same time (example: Unseal the Necropolis);
+* Pox, Balance, Magus of the Balance, Restore Balance - fixed that "one or more" triggers can trigger only once for multiple steps (e.g. Titania, Voice of Gaea, The Gitrog Monster);
+* Ramses, Assassin Lord and Blood Tyrant - fixed not triggering when a player loses (#16598);
+* Sarkhan, Dragon Ascendant - fixed type/color handling, e.g. keep Human Druid (#16452);
+* Seer of Stolen Sight - fixed that it doesn't trigger on dying or sacrificed tokens (example: creature tokens, Treasure, Clue);
+* Spider-Slayer, Hatred Honed - fixed that its ability can't be activated from the graveyard (#16496);
+* Sugar Coat - fixed type/color handling, e.g. apply color change (#16452);
+* Swat Away - fixed that cost reduction never applying (#16495);
+* Tannuk, Steadfast Second - fixed that warped double-faced cards weren't exiled (#15584, #16620);
+* Veteran Survivor - fixed that it doesn't get +3/+3 and hexproof with three or more cards exiled with it (#16482);
+* Woodland Champion, Cloakwood Swarmkeeper, Ingenious Artillerist - fixed that Torpor Orb, Elesh Norn and other effects can't stop it from triggering (#10335);
+* Xanathar, Guild Kingpin - fixed spending mana as any color after the first card (#16617);
 
 
 
