@@ -2,7 +2,7 @@
 
 ## New cards from top commander decks, tons of fixes and xxx new cards
 
-New release contains long waiting cards from top commander decks like Jace, Multiverse Architect. It also made a tons of improvements and bug fixes in abilities and cards.
+New release contains long waiting cards from top 100 commander decks like Jace, Multiverse Architect and other 60+ cards. It also made a tons of improvements and bug fixes in abilities and cards.
 
 ## Other
 
