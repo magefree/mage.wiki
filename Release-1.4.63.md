@@ -1,3 +1,94 @@
+# Release 1.4.63V2 (2026-11-15)
+
+## New cards from top commander decks, tons of fixes and xxx new cards
+
+New release contains long waiting cards from top commander decks like Jace, Multiverse Architect. It also made a tons of improvements and bug fixes in abilities and cards.
+
+## Other
+
+## Ability fixes
+
+## Card fixes
+
+## New cards
+* Total new cards: 61;
+* Alchemy: Edge of Eternities:
+  * Val, Marooned Surveyor
+* Commander Legends: Battle for Baldur's Gate:
+  * Windshaper Planetar
+* Marvel Super Heroes:
+  * Political Triumph
+  * Robot Domination
+  * Taskmaster, Mercenary Mimic
+* Marvel Super Heroes Commander:
+  * Archnemesis
+  * Daredevil, Fearless Fighter
+  * Doom's Time Platform
+  * Extract Power
+  * Flying Drone
+  * Galactus, Devourer of Worlds
+  * Glorious Purpose
+  * H.E.R.B.I.E., Lovable Robot
+  * Intrepid Ace
+  * Iron Monger, Sadistic Tycoon
+  * Kang Dynasty
+  * Lady Loki, Agent of Chaos
+  * Loki, the Deceiver
+  * Mister Immortal
+  * Rhino, Terrible Trampler
+  * Sauron, Dino Devotee
+  * Scarlet Witch, Chaotic Avenger
+  * Ultron, Unlimited
+* Marvel: Darkhold Destiny:
+  * Hela's Arcanum
+  * Hela, Mistress of Darkness
+  * Temple of Khonshu
+* Murders at Karlov Manor Commander:
+  * Eye of Duskmantle
+  * Feather, Radiant Arbiter
+  * Immortal Obligation
+* Nauctis: The Sunken Realm:
+  * Abyssal Lotus
+  * Calmwater Mentor
+  * Ring of Unity
+  * Salinae, the Ocean Mother
+  * Shimmering Citadel
+  * Tecton, Malignant Ruin
+* Reality Fracture:
+  * Jace's Machinations
+* Reality Fracture Commander:
+  * Dack Fayden, Helping Hand
+  * Jace, Multiverse Architect
+  * Jhoira, Weatherlight Corsair
+  * Teferi's Reproach
+* Star Trek:
+  * D-7 Battle Cruiser
+  * Deep Space 9
+  * Georgiou, Terran Emperor
+  * L'Rell, Fierce Visionary
+  * Lieutenant Commander Data
+  * Live Long and Prosper
+  * Romulan Bird-of-Prey
+  * Salt Vampire
+  * Sarek, Federation Ambassador
+  * Storied Veteran
+  * The Destruction of Praxis
+  * U.S.S. Voyager, Lone Wanderer
+* Star Trek Commander:
+  * Borg Incursion
+  * Commander Spock
+  * Giant Space Amoeba
+  * U.S.S. Defiant, Mirror Migrant
+  * Voq, Torchbearer
+* The Hobbit:
+  * Elrond, Moon-Reader
+* Transformers:
+  * Blaster, Combat DJ
+  * Prowl, Stoic Strategist
+  * Soundwave, Sonic Spy
+
+
+
 # Release 1.4.63V1 (2026-10-31)
 
 ## Improved drafts and AI, images download, animations and 268 new cards like Star Trek
