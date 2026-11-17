@@ -6,7 +6,6 @@ New release adds all long waiting cards from top 100 commander decks like Jace, 
 
 <img width="536" height="181" alt="new-cards" src="https://github.com/user-attachments/assets/aa879be9-7848-47ca-af12-a087c5ed5012" />
 
-
 ## Other
 * deck: added some new promo sets and SLD cards;
 * game: fixed that cards and effects still counted or affected opponents who left the game (example: Blazing Sunsteel, Araumi of the Dead Tide, Encore, #13289, #16724, #16743);
