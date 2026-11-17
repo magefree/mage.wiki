@@ -7,11 +7,26 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 ## Other
 
 ## Ability fixes
+* Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
+* Whenever activates an ability triggers - fixed that triggers doesn't see activates of mana abilities (example: Avalanche of Sector 7, #14026);
+
+
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
 * Gerrymandering - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
-
+* Nimble Obstructionist - fixed that it can counter spells (#12706);
+* Gogo, Master of Mimicry - fixed that copy ability can target spells (#12706);
+* Peter Parker's Camera - fixed that copy ability can target spells (#12706);
+* Boom Scholar - fixed cost reduction (#16736);
+* Loot, the Pathfinder - fixed that its exhaust mana ability used the stack and can be copied by cards like Pit Automaton (#16477, #16736, #16793);
+* Battlemage's Bracers - fixed that an ability of the equipped creature was copied when that creature was sacrificed as a cost;
+* Illusionist's Bracers - fixed that an ability of the equipped creature was copied when that creature was sacrificed as a cost;
+* Magus Lucea Kane - fixed that a mana ability with {X} in its activation cost didn't use up its delayed trigger;
+* Unbound Flourishing - fixed that it didn't trigger on mana abilities with {X} in their activation cost (there is nothing to copy);
+* Tezzeret, Betrayer of Flesh - fixed that mana abilities and sacrificed artifacts don't use up the cost reduction;
+* Artifact Possession - fixed that it doesn't trigger from abilities without {T};
+* Planeswalker's Mischief - fixed that it not returning uncasted to hand (#16753);
 
 
 ## New cards
