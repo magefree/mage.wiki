@@ -1,8 +1,8 @@
 # Release 1.4.63V2 (2026-11-17)
 
-## New cards from top commander decks, tons of fixes and xxx new cards
+## New cards from top 100 commander decks, tons of fixes and 67 new cards
 
-New release contains long waiting cards from top 100 commander decks like Jace, Multiverse Architect and other 60+ cards. It also made a tons of improvements and bug fixes in abilities and cards.
+New release adds all long waiting cards from top 100 commander decks like Jace, Multiverse Architect and other ~70 new cards. It's also contains the biggest pack of fixes for abilities and cards (affected over 500+ cards and abilities).
 
 ## Other
 * deck: added some new promo sets and SLD cards;
