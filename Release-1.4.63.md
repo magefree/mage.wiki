@@ -6,7 +6,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 
 ## Other
 * deck: added some new promo sets and SLD cards;
-* game: fixed that some effects can see and count leaved players;
+* game: fixed that cards and effects still counted or affected opponents who left the game (example: Blazing Sunsteel, Araumi of the Dead Tide, Encore, #13289, #16724, #16743);
 * game: fixed that some cards can choose players who left the game (example: Black Vise, Fact or Fiction, Hithlain Rope, #16752);
 
 ## Ability fixes
@@ -19,6 +19,8 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
 * Copy effects - improved compatibility with double faced cards (fixed game errors like Fractured Sanity, #16429);
 * Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
+* Copy effects - improved combo support with copy of copies (example: Permeating Mass, #14116, #10801, #16746);
+* Convoke multitapping and other alternative mana payment rework and improvements (#16508);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -53,6 +55,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Breathkeeper Seraph - fixed that it returns creatures on any player's next upkeep instead of yours and can return a creature that left the graveyard;
 * Reborn Hero - fixed that it returns under its owner's control instead of yours and can return a card that left the graveyard;
 * Demonic Gifts - fixed that it can return a creature that died again as a new object (#16465);
+* Bounty of the Deep - fixed that it seeks two cards as two separate actions (Val, Marooned Surveyor triggered twice);
 
 ## New cards
 * Total new cards: 67;
