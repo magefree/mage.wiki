@@ -23,7 +23,10 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
 * Copy effects - improved combo support with copy of copies (example: Permeating Mass, #14116, #10801, #16746);
 * Convoke multitapping and other alternative mana payment rework and improvements (#16508);
-* Copy a spell or ability for each it could target - fixed that it can be copied with non-legal targets (example: Soul's Fire on Ink-Treader Nephilim, 707.10d support)
+* Copy a spell or ability for each it could target - fixed that it can be copied with non-legal targets (example: Soul's Fire on Ink-Treader Nephilim, 707.10d support);
+* Scry - fixed that it can wrongly raise triggers on scry 0 (example: Graven Lore);
+* Prepare cards - fixed that an old prepared spell copy stays in exile and can be cast after the creature returns to the battlefield (example: blink);
+* Prepare and Vengeance cards - fixed that a prepare / vengeance spell can be cast by cast without paying its mana cost effects (example: cascade abilities);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -63,6 +66,17 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Henzie "Toolbox" Torre - fixed that blitz doesn't work with double-faced cards (#16733);
 * Henzie "Toolbox" Torre - fixed that it doesn't give blitz to creature spells with {X} (example: Walking Ballista with X=2);
 * Exterminator Magmarch - fixed that it can copy the spell to a permanent the spell can't target (example: a creature with hexproof);
+* The Spot, Living Portal - fixed wrong filter;
+* Dimir Strandcatcher - fixed that it counts all opponents instead of attacked ones;
+* Jukai Liberator - fixed that it can seek nonpermanent cards like instants;
+* Lorehold Archivist - fixed wrong rules text;
+* Scheming Silvertongue - fixed wrong rules text;
+* Emeritus of Woe - fixed wrong rules text;
+* Joined Researchers - fixed that it doesn't become prepared at opponent's end step;
+* Arni Metalbrow - added choose card hint with attacker info (#16732);
+* Ghastlord of Fugue - fixed wrong player in the game log message about the exiled card;
+* Angelic Enforcer - fixed that a negative life total is not doubled;
+* Revival // Revenge - fixed that a negative life total is not doubled;
 
 ## New cards
 * Total new cards: 67;
