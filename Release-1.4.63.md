@@ -31,6 +31,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Auras put onto the battlefield by effects - fixed that double faced aura weren't attached or allowed to choose (example: Storm Herald, Aura swap, #13819, #14977);
 * Auras put onto the battlefield by effects - improved combo support with flickers and wrong attachment dialog (example: Retether then Replenish);
 * Morph - fixed game error on face down cast of Aura cards (example: Gift of Doom, #15580);
+* Entering attacking - fixed that some effects wrongly prevent it (example: Mirri, Weatherlight Captain and Judoon Enforcers, #14115, #10234);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -103,7 +104,11 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Bruna, Light of Alabaster - fixed game error with double faced Auras;
 * Cass, Hand of Vengeance - fixed that it doesn't return double faced Auras;
 * Takklemaggot - fixed that it can't return as a non-Aura enchantment;
-
+* Myth Unbound - fixed that it didn't draw when the commander was put into the command zone from graveyard, exile or the stack (#16708);
+* The Sensational She-Hulk - fixed that the trigger damaged the damaged creature instead of the chosen target (#16691);
+* Bolg's Company - fixed that its mana ability used the stack (#16687);
+* The Argent Etchings - fixed making Incubators trigger Phyrexian enter abilities (#16667);
+* Battle Angels of Tyr - fixed that it not creating a Treasure (#9829, #16666);
 
 ## New cards
 * Total new cards: 67;
