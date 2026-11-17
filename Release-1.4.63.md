@@ -1,4 +1,4 @@
-# Release 1.4.63V2 (2026-11-15)
+# Release 1.4.63V2 (2026-11-17)
 
 ## New cards from top commander decks, tons of fixes and xxx new cards
 
@@ -9,9 +9,13 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 ## Ability fixes
 
 ## Card fixes
+* Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
+* Gerrymandering - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
+
+
 
 ## New cards
-* Total new cards: 61;
+* Total new cards: 67;
 * Alchemy: Edge of Eternities:
   * Val, Marooned Surveyor
 * Commander Legends: Battle for Baldur's Gate:
@@ -33,11 +37,13 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
   * Iron Monger, Sadistic Tycoon
   * Kang Dynasty
   * Lady Loki, Agent of Chaos
+  * Living Laser
   * Loki, the Deceiver
   * Mister Immortal
   * Rhino, Terrible Trampler
   * Sauron, Dino Devotee
   * Scarlet Witch, Chaotic Avenger
+  * Typhoid Mary, Fractured
   * Ultron, Unlimited
 * Marvel: Darkhold Destiny:
   * Hela's Arcanum
@@ -56,6 +62,8 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
   * Tecton, Malignant Ruin
 * Reality Fracture:
   * Jace's Machinations
+  * Sanctum Lurker
+  * Uldaros Theorix
 * Reality Fracture Commander:
   * Dack Fayden, Helping Hand
   * Jace, Multiverse Architect
@@ -81,7 +89,9 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
   * U.S.S. Defiant, Mirror Migrant
   * Voq, Torchbearer
 * The Hobbit:
+  * Azog, Moria's Ruin
   * Elrond, Moon-Reader
+  * Woodland Weavemaster
 * Transformers:
   * Blaster, Combat DJ
   * Prowl, Stoic Strategist
