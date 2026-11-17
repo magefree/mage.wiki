@@ -18,6 +18,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
 * Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
 * Copy effects - improved compatibility with double faced cards (fixed game errors like Fractured Sanity, #16429);
+* Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -44,6 +45,14 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Norman Osborn - fixed that Goblin Formula's mayhem missed cards discarded before it applied (#16762);
 * Angrath, Minotaur Pirate - fixed that -11 ability doesn't destroy creatures and deals no damage;
 * Promise of Loyalty, White Sun's Twilight, Tsabo's Decree, Fog Patch, Extinction, Sunspine Lynx, Riptide Chronologist - fixed that it doesn't work in games with limited range of influence;
+* Bull-Rush Bruiser - fixed that it ignores Warriors in some use cases;
+* Haphazard Bombardment - fixed that it never destroys permanents with aim counters;
+* Kezzerdrix - fixed that it deals damage to you even if your opponents control creatures;
+* Lashwhip Predator - fixed that its cost reduction never works;
+* Urborg Stalker - fixed that it never deals damage to opponents on their upkeep;
+* Breathkeeper Seraph - fixed that it returns creatures on any player's next upkeep instead of yours and can return a creature that left the graveyard;
+* Reborn Hero - fixed that it returns under its owner's control instead of yours and can return a card that left the graveyard;
+* Demonic Gifts - fixed that it can return a creature that died again as a new object (#16465);
 
 ## New cards
 * Total new cards: 67;
