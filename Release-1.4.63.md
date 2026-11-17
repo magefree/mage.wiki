@@ -8,6 +8,8 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * deck: added some new promo sets and SLD cards;
 * game: fixed that cards and effects still counted or affected opponents who left the game (example: Blazing Sunsteel, Araumi of the Dead Tide, Encore, #13289, #16724, #16743);
 * game: fixed that some cards can choose players who left the game (example: Black Vise, Fact or Fiction, Hithlain Rope, #16752);
+* GUI, game: fixed client error on emblem or dungeon usage in dialogs with m15 card render mode (example: trigger order with Liliana's emblem, #15972);
+* GUI, game - fixed random errors on card popup usage (#11612);
 
 ## Ability fixes
 * Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
@@ -21,6 +23,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
 * Copy effects - improved combo support with copy of copies (example: Permeating Mass, #14116, #10801, #16746);
 * Convoke multitapping and other alternative mana payment rework and improvements (#16508);
+* Copy a spell or ability for each it could target - fixed that it can be copied with non-legal targets (example: Soul's Fire on Ink-Treader Nephilim, 707.10d support)
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -56,6 +59,10 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Reborn Hero - fixed that it returns under its owner's control instead of yours and can return a card that left the graveyard;
 * Demonic Gifts - fixed that it can return a creature that died again as a new object (#16465);
 * Bounty of the Deep - fixed that it seeks two cards as two separate actions (Val, Marooned Surveyor triggered twice);
+* Aminatou's Augury - fixed that it can't cast transforming cards or modal back faces, shares used card types when cast again in the same turn and uses up card types on cancelled casts (#15838, #14878, #16723);
+* Henzie "Toolbox" Torre - fixed that blitz doesn't work with double-faced cards (#16733);
+* Henzie "Toolbox" Torre - fixed that it doesn't give blitz to creature spells with {X} (example: Walking Ballista with X=2);
+* Exterminator Magmarch - fixed that it can copy the spell to a permanent the spell can't target (example: a creature with hexproof);
 
 ## New cards
 * Total new cards: 67;
