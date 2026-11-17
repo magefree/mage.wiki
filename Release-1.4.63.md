@@ -17,7 +17,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Enters with counters effects - fixed that double-faced cards enter without counters (Graceful Restoration, Planar Incision, Feign Death, Ghost Vacuum and other);
 * Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
 * Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
-
+* Copy effects - improved compatibility with double faced cards (fixed game errors like Fractured Sanity, #16429);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -39,7 +39,11 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Storrev, Devkarin Lich, Kagha, Shadow Archdruid, Maralen, Fae Ascendant, Voltaic Visionary - fixed that it doesn't work with double-faced cards;
 * Activated Sleeper - fixed that it doesn't get Phyrexian type as a copy;
 * Ludevic, Necrogenius - fixed that Olag doesn't become a copy of exiled card and doesn't get +1/+1 counters;
-
+* Muldrotha, the Gravetide - fixed that it asks for the card type while processing events (#16779);
+* Aminatou's Augury - fixed that it asks for the card type while processing the cast event (#16750);
+* Norman Osborn - fixed that Goblin Formula's mayhem missed cards discarded before it applied (#16762);
+* Angrath, Minotaur Pirate - fixed that -11 ability doesn't destroy creatures and deals no damage;
+* Promise of Loyalty, White Sun's Twilight, Tsabo's Decree, Fog Patch, Extinction, Sunspine Lynx, Riptide Chronologist - fixed that it doesn't work in games with limited range of influence;
 
 ## New cards
 * Total new cards: 67;
