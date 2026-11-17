@@ -28,6 +28,9 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Prepare cards - fixed that an old prepared spell copy stays in exile and can be cast after the creature returns to the battlefield (example: blink);
 * Prepare and Vengeance cards - fixed that a prepare / vengeance spell can be cast by cast without paying its mana cost effects (example: cascade abilities);
 * Until the end of your next turn - fixed that it can't be used during the end step of your next turn (example: Commune with Lava);
+* Auras put onto the battlefield by effects - fixed that double faced aura weren't attached or allowed to choose (example: Storm Herald, Aura swap, #13819, #14977);
+* Auras put onto the battlefield by effects - improved combo support with flickers and wrong attachment dialog (example: Retether then Replenish);
+* Morph - fixed game error on face down cast of Aura cards (example: Gift of Doom, #15580);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -86,6 +89,21 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Oracle en-Vec - fixed that a chosen creature was destroyed after it left and returned to the battlefield;
 * Steward of the Harvest - fixed wrong abilities of your creatures after a land card left exile or after a turns rollback;
 * Whtz - fixed that is not playable unless you have three open mana instead deck size 200 checking (#16726);
+* Radiant Grace - fixed that it doesn’t return to the battlefield transformed attached to an opponent (#9687);
+* Arachnus Spinner - fixed that it asks for a creature to attach Arachnus Web to instead of using the target creature;
+* Flickerform - fixed that it doesn’t return double faced creatures and Auras;
+* Tawnos’s Coffin - fixed that it doesn’t return double faced creatures and Auras, fixed that it returns a creature untapped;
+* Sage of Ancient Lore - fixed that back face dying as a 0/0 on transform (#16587);
+* Rocket-Powered Goblin Glider - fixed that it not attaching when cast from graveyard (#14017, #16674);
+* Pain for All - fixed that no damage was dealt if the enchanted creature died from the damage (#16695);
+* Driftgloom Coyote - fixed that it never got the counter (#16693);
+* Destined Confrontation - fixed that nothing was sacrificed under limited range of influence (#16689);
+* Icehide Golem - fixed that its reminder text counted as an ability (#16707);
+* Twinblade Geist - fixed game error on cast with disturb (#16071, #16073);
+* Bruna, Light of Alabaster - fixed game error with double faced Auras;
+* Cass, Hand of Vengeance - fixed that it doesn't return double faced Auras;
+* Takklemaggot - fixed that it can't return as a non-Aura enchantment;
+
 
 ## New cards
 * Total new cards: 67;
