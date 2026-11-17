@@ -9,29 +9,29 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * game: fixed that cards and effects still counted or affected opponents who left the game (example: Blazing Sunsteel, Araumi of the Dead Tide, Encore, #13289, #16724, #16743);
 * game: fixed that some cards can choose players who left the game (example: Black Vise, Fact or Fiction, Hithlain Rope, #16752);
 * GUI, game: fixed client error on emblem or dungeon usage in dialogs with m15 card render mode (example: trigger order with Liliana's emblem, #15972);
-* GUI, game - fixed random errors on card popup usage (#11612);
+* GUI, game: fixed random errors on card popup usage (#11612);
 
 ## Ability fixes
-* Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
-* Whenever activates an ability triggers - fixed that triggers doesn't see activates of mana abilities (example: Avalanche of Sector 7, #14026);
-* Becomes a copy - fixed that the returned permanent became a copy after a blink in response to its copy ability (example: Absorbing Man, Protean Thaumaturge, Crystalline Resonance, Artisan of Forms);
-* Balance - fixed that players who left the game count as having nothing (#16731);
-* Enters with counters effects - fixed that double-faced cards enter without counters (Graceful Restoration, Planar Incision, Feign Death, Ghost Vacuum and other);
-* Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
-* Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
-* Copy effects - improved compatibility with double faced cards (fixed game errors like Fractured Sanity, #16429);
-* Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
-* Copy effects - improved combo support with copy of copies (example: Permeating Mass, #14116, #10801, #16746);
-* Convoke multitapping and other alternative mana payment rework and improvements (#16508);
-* Copy a spell or ability for each it could target - fixed that it can be copied with non-legal targets (example: Soul's Fire on Ink-Treader Nephilim, 707.10d support);
-* Scry - fixed that it can wrongly raise triggers on scry 0 (example: Graven Lore);
-* Prepare cards - fixed that an old prepared spell copy stays in exile and can be cast after the creature returns to the battlefield (example: blink);
-* Prepare and Vengeance cards - fixed that a prepare / vengeance spell can be cast by cast without paying its mana cost effects (example: cascade abilities);
-* Until the end of your next turn - fixed that it can't be used during the end step of your next turn (example: Commune with Lava);
 * Auras put onto the battlefield by effects - fixed that double faced aura weren't attached or allowed to choose (example: Storm Herald, Aura swap, #13819, #14977);
 * Auras put onto the battlefield by effects - improved combo support with flickers and wrong attachment dialog (example: Retether then Replenish);
-* Morph - fixed game error on face down cast of Aura cards (example: Gift of Doom, #15580);
+* Balance - fixed that players who left the game count as having nothing (#16731);
+* Becomes a copy - fixed that the returned permanent became a copy after a blink in response to its copy ability (example: Absorbing Man, Protean Thaumaturge, Crystalline Resonance, Artisan of Forms);
+* Convoke multitapping and other alternative mana payment rework and improvements (#16508);
+* Copy a spell or ability for each it could target - fixed that it can be copied with non-legal targets (example: Soul's Fire on Ink-Treader Nephilim, 707.10d support);
+* Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
+* Copy effects - improved combo support with copy of copies (example: Permeating Mass, #14116, #10801, #16746);
+* Copy effects - improved compatibility with double faced cards (fixed game errors like Fractured Sanity, #16429);
 * Entering attacking - fixed that some effects wrongly prevent it (example: Mirri, Weatherlight Captain and Judoon Enforcers, #14115, #10234);
+* Enters with counters effects - fixed that double-faced cards enter without counters (Graceful Restoration, Planar Incision, Feign Death, Ghost Vacuum and other);
+* Morph - fixed game error on face down cast of Aura cards (example: Gift of Doom, #15580);
+* Prepare and Vengeance cards - fixed that a prepare / vengeance spell can be cast by cast without paying its mana cost effects (example: cascade abilities);
+* Prepare cards - fixed that an old prepared spell copy stays in exile and can be cast after the creature returns to the battlefield (example: blink);
+* Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
+* Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
+* Scry - fixed that it can wrongly raise triggers on scry 0 (example: Graven Lore);
+* Spell costs less to cast - fixed that some spells wrongly show playable status (Focus the Mind, Gigastorm Titan and other);
+* Until the end of your next turn - fixed that it can't be used during the end step of your next turn (example: Commune with Lava);
+* Whenever activates an ability triggers - fixed that triggers doesn't see activates of mana abilities (example: Avalanche of Sector 7, #14026);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
