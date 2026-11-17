@@ -7,6 +7,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 ## Other
 * deck: added some new promo sets and SLD cards;
 * game: fixed that some effects can see and count leaved players;
+* game: fixed that some cards can choose players who left the game (example: Black Vise, Fact or Fiction, Hithlain Rope, #16752);
 
 ## Ability fixes
 * Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
@@ -15,7 +16,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Balance - fixed that players who left the game count as having nothing (#16731);
 * Enters with counters effects - fixed that double-faced cards enter without counters (Graceful Restoration, Planar Incision, Feign Death, Ghost Vacuum and other);
 * Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
-
+* Put into graveyard this turn - fixed that it doesn't work with double-faced cards (example: Faith's Reward, Activated Sleeper, Banon and other 20+ cards);
 
 
 ## Card fixes
@@ -35,6 +36,9 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Planeswalker's Mischief - fixed that it not returning uncasted to hand (#16753);
 * Wyll's Reversal - fixed that it forgetting to pass target filter, fixed roll (#16757, #14072);
 * Darkblade Agent - added card hint;
+* Storrev, Devkarin Lich, Kagha, Shadow Archdruid, Maralen, Fae Ascendant, Voltaic Visionary - fixed that it doesn't work with double-faced cards;
+* Activated Sleeper - fixed that it doesn't get Phyrexian type as a copy;
+* Ludevic, Necrogenius - fixed that Olag doesn't become a copy of exiled card and doesn't get +1/+1 counters;
 
 
 ## New cards
