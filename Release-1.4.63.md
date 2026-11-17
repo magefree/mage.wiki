@@ -27,6 +27,7 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Scry - fixed that it can wrongly raise triggers on scry 0 (example: Graven Lore);
 * Prepare cards - fixed that an old prepared spell copy stays in exile and can be cast after the creature returns to the battlefield (example: blink);
 * Prepare and Vengeance cards - fixed that a prepare / vengeance spell can be cast by cast without paying its mana cost effects (example: cascade abilities);
+* Until the end of your next turn - fixed that it can't be used during the end step of your next turn (example: Commune with Lava);
 
 ## Card fixes
 * Thieves' Auction - fixed that it doesn't work with double faced and mutated cards (#16795, #16721);
@@ -77,6 +78,14 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Ghastlord of Fugue - fixed wrong player in the game log message about the exiled card;
 * Angelic Enforcer - fixed that a negative life total is not doubled;
 * Revival // Revenge - fixed that a negative life total is not doubled;
+* Sphinx's Decree, Azor, the Lawbringer - fixed that opponents can't cast instant and sorcery spells in later turns too, not only during their next turn;
+* Azor, the Lawbringer - fixed that it restricts the current turn instead of the opponent's next turn when it enters during an opponent's turn (#4570);
+* Primitive Etchings - fixed that the first card you draw is not revealed and doesn't trigger on other players' turns;
+* Rowen - fixed that the first card you draw is not revealed and doesn't trigger on other players' turns;
+* Oracle en-Vec - fixed that in multiplayer the chosen creatures were destroyed at the end of the next player's turn instead of the target opponent's turn (#13980);
+* Oracle en-Vec - fixed that a chosen creature was destroyed after it left and returned to the battlefield;
+* Steward of the Harvest - fixed wrong abilities of your creatures after a land card left exile or after a turns rollback;
+* Whtz - fixed that is not playable unless you have three open mana instead deck size 200 checking (#16726);
 
 ## New cards
 * Total new cards: 67;
