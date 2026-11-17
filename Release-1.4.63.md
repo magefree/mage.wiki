@@ -5,10 +5,16 @@
 New release contains long waiting cards from top 100 commander decks like Jace, Multiverse Architect and other 60+ cards. It also made a tons of improvements and bug fixes in abilities and cards.
 
 ## Other
+* deck: added some new promo sets and SLD cards;
+* game: fixed that some effects can see and count leaved players;
 
 ## Ability fixes
 * Copy abilities - fixed that some cards can wrongly target spells on stack (example: Lithoform Engine, Adric, Mathematical Genius, Vantress Visions and others, #12005, #12706);
 * Whenever activates an ability triggers - fixed that triggers doesn't see activates of mana abilities (example: Avalanche of Sector 7, #14026);
+* Becomes a copy - fixed that the returned permanent became a copy after a blink in response to its copy ability (example: Absorbing Man, Protean Thaumaturge, Crystalline Resonance, Artisan of Forms);
+* Balance - fixed that players who left the game count as having nothing (#16731);
+* Enters with counters effects - fixed that double-faced cards enter without counters (Graceful Restoration, Planar Incision, Feign Death, Ghost Vacuum and other);
+* Put to battlefield effects - better compatibility with double faced cards (example: Aetherplasm, Push // Pull, and other);
 
 
 
@@ -27,6 +33,8 @@ New release contains long waiting cards from top 100 commander decks like Jace, 
 * Tezzeret, Betrayer of Flesh - fixed that mana abilities and sacrificed artifacts don't use up the cost reduction;
 * Artifact Possession - fixed that it doesn't trigger from abilities without {T};
 * Planeswalker's Mischief - fixed that it not returning uncasted to hand (#16753);
+* Wyll's Reversal - fixed that it forgetting to pass target filter, fixed roll (#16757, #14072);
+* Darkblade Agent - added card hint;
 
 
 ## New cards
