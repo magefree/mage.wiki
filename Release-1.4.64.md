@@ -1,16 +1,174 @@
 # Release 1.4.64V1 (2026-12-26)
 
-## New images, GUI, tons of fixes and 50+ new cards
+## Friends lists, reworked images, Future Sight render, and 64 new cards
 
-New release adds xxx and other ~xxx new cards. It's also contains the big pack of fixes for abilities and cards (affected over 1000+ cards and abilities).
+New release introduces Friends and Ignore lists with visual highlighting across the client, improved lobby and other users lists all around the app, a major rework of card images storage and downloads (with a collection verification & migration wizard, deck image checks, live card download and refresh), the Future Sight card render style, and three new mechanics — Assimilate, Dilemma, and Paradigm. It also completes major engine reworks for double-faced cards, meld, mutate, enters-the-battlefield counters, AI rollbacks, and server stability, alongside 64 new and enabled cards and 600+ directly fixed cards (5,000+ cards affected by engine and ability fixes).
 
-TODO: image
+## Friends and Ignore lists
+* My Friends & Ignore editor: added a new "My Friends" dialog to manage per-server Friends and Ignore lists with live online count, search, quick inline Add, and strictly local/private Friends storage (#2004);
+* Lobby search, filters, and highlighting: added player search, All / Friends lobby tabs, a Friends filter for lobby tables, visual Friends/Ignore highlighting across lobbies, waiting tables, and tournaments, and Friends (★) / Ignore (✖) indicators in user chats;
+* Right-click player menus: added context menus across lobby, tables, waiting tables, and tournaments to quickly manage Friends and Ignore lists (with dark-theme support, #12251);
+* Performance and GUI: improved performance, fixed waiting table and tournament dialog scaling/layouts, fixed weird columns and orders (#5526, #6949, #12086);
+
+## Reworked card images and introduced Images Wizard
+* Reworked images storage, made it more safely, stable, optimized and fully compatible with old collections;
+* Now all images stored in user's folder by default and safe on system/java updates;
+* Significant improved performance on images downloading, loading, saving and checking;
+* Introduced Images Wizard to verify and manipulate with images collection:
+ - 15+ tools, verifies and auto-fixes for most of bad use cases to make sure your images collection is clean, safe, and fully workable in the games;
+ - helper tools to copy/move/convert your images collection;
+ - helper tools to merge multiple collections in one;
+* Introduced live cards and decks check: you can check you decks for missing images and fast download it from Deck Editor, main menu allow to download all in-game or drafting images too (#12268);
+* Fixed tons of bugs with data lost, broken downloads, unlocalized images, miss error messages, etc;
+* Fixed bugs with GUI update, so all downloaded images will be immediately visible in current games and deck editors (same true for images collection change -- no needs in app restart to apply new settings);
+
+## Future Sight card render
+Added a new Future Sight card render style for original Future Sight cards and reprints (#16428), with curved mana slots and full support for split cards, Sagas, Classes, and full-art lands. You can also force it for all cards in Preferences -> GUI Images.
+
+## New mechanics: Assimilate, Dilemma, and Paradigm
+* Assimilate - implemented the Assimilate mechanic with 8 Star Trek and Star Trek Commander cards (Borg Queen, Perfection Manifest, The Borg Queen, The Best of Both Worlds, Borg Cube, and more, #16056);
+* Dilemma - implemented the Dilemma mechanic with 9 Star Trek cards and AI support for opponent-chosen modes (Captain Benjamin Sisko, Seven of Nine, Gabriel Lorca, Mirror Menace, The Caretaker, and more, #16891);
+* Paradigm - implemented the Paradigm mechanic with GUI card hints and enabled 5 Secrets of Strixhaven cards: Decorum Dissertation, Echocasting Symposium, Germination Practicum, Improvisation Capstone, and Restoration Seminar (#16970, #14329);
+
+## Double-faced cards, Meld, and Mutate rework
+Completed the rework of double-faced cards, meld, and mutate support across the engine and 100+ cards (#16957, #16943, #14979, #14061, #14099):
+* Double-faced cards - fixed entering transformed for MDFCs, blink return sides, back-face characteristics and conditional mana when cast transformed/converted/at night, Daybound ETB, Disturb graveyard replacement, cast-status tracking, and ETB effects/counters/attachments (#11759, #14312, #15216, #16702);
+* Meld and Mutate - fixed blinking, returning, exiling, and dies triggers moving both halves of melded permanents and all cards of mutated piles across 40+ cards (example: Cloudshift, Flickerwisp, Undying Evil, Luminous Broodmoth, Kaya's Ghostform, Kresh the Bloodbraided, Gift of Immortality, #12084, #14979, #12545);
+* Face down - fixed turning meld, mutate, double-faced, and already face-down permanents face down (example: Ixidron, Illithid Harvester, Vesuvan Shapeshifter, Wall of Deceit, #11191, #15474);
+* Commanders - added full support for mutated, melded, and phased-out commanders, including combat damage tracking (example: Deflecting Swat, Brisela, Voice of Nightmares, Tevesh Szat, Doom of Fools, #15145, #5103);
+* GUI and deck editor - fixed missing back-face preview for double-faced cards, added melded back-face preview, and fixed deck editor search ignoring back faces (#15649);
+
+## Enters-the-battlefield counters rework
+Reworked entering counters into a single enters-the-battlefield event across 120+ cards (#16949):
+* fixed duplicated triggers, wrong counter counts, and broken combos with ETB counters and counter replacement effects (example: All Will Be One, Animation Module, Doubling Season, Hardened Scales, Indominus Rex, Alpha, Vorinclex, Monstrous Raider, #13918, #13930);
+* fixed counters persisting on cards prevented from entering the battlefield, and fixed effect-only modifiers like Doubling Season wrongly modifying counter costs, Blight, and Saga turn-based lore counters (#11154);
+
+## Engine stability, rollbacks, and AI improvements
+* bookmarks and rollbacks: reworked bookmarks and rollbacks (#16913) - improved AI cost payment handling and cancellation (#16799), fixed server memory leaks and broken player undo/replays (#6941, #16818), and fixed combat undo bugs (Crawlspace, Mirri, Weatherlight Duelist, Palace Guard);
+* stability and game state isolation: fixed server crashes on mana cards (#11490), cross-game corruption on clash/adventure/vengeance/shuffle spells, and wrong UUID identity comparisons across 20+ cards and engine classes (#4407);
+* AI: fixed illegal targets/modes when casting opponent's spells (#14120, #16923), improved toughness-based combat damage evaluation (Doran, the Siege Tower, #7749), and fixed errors on non-tapped mana abilities (#16833) and multiplayer forced blocks (#15982, #16740);
+* game: added infinite loop detection and automatic draw on mandatory infinite mana triggers (CR 733.4, example: Caged Sun as a land, #11357);
+* game: improved deterministic engine in library shuffles and random discards (#16823, #16810);
 
 ## Other
+* deck: added 5 new promo sets (PWCS, PJSC, PR23, P30T, RFIN) and 400+ missing reprints across SLD and 15 other sets (#16881);
+* deck: updated Commander banlist (unbanned Griselbrand and Sylvan Primordial), Commander Bracket guidelines (added Fast-Mana Game Changers group and updated Bracket 3-4 limits), and B&R lists for Pioneer, Modern, Legacy, Vintage, Premodern, Oathbreaker, Centurion, and Duel Commander (#16895, #16965, #13884);
+* deck: fixed .dck deck import for cards with "-" in their collector number (#16927);
+* draft: fixed Zendikar Rising booster generation with MDFC slots;
+* GUI, game: added card hints showing life lost by all players this turn across 15+ cards and emblems (Archfiend of Despair, Bloodchief Ascension, Wound Reflection, Y'shtola, Night's Blessed, etc.) and fixed missing exile logs for spells and transformed permanents;
+* game: implemented players last known information (CR 800.4i) for 25+ cards checking permanents, hands, graveyards, or Curses of players who left the game (example: Cavern-Hoard Dragon, Battle Angels of Tyr, Curse of Surveillance, #16937, #14028), and fixed players who left still being counted in token creation, voting, and myriad (#16751, #16729, #16730, #16728);
+* game: London mulligan now puts owed cards on the bottom when you keep instead of during each mulligan (#16744);
+* server: fixed truncated saved game files when saveGameActivated is enabled (#16817);
 
 ## Ability fixes
+* Adventure, Omen, and cast-from-exile/graveyard effects - fixed casting sorcery halves and multi-part spells during resolution across 15+ cards (example: Scholar of the Lost Trove, God-Eternal Kefnet, Dungeon of the Mad Mage, Bilbo, Thief in the Night, Ogre Battlecaster, Vault 112: Sadistic Simulation, Wizard's Spellbook, #16884, #12229, #12230, #16917);
+* Aftermath - fixed offering the aftermath half when casting a split card from a non-graveyard zone (example: Cut // Ribbons);
+* Airbend - fixed airbending spells on the stack and compatibility with DFC, multi-part, meld, mutated, and exile-cast cards (example: Aang, Swift Savior, Squee, the Immortal, #16760);
+* Alternative costs and playable calculations - fixed playable checks with cost modifications and alternative mana, enforced single alternative cost (CR 118.9a), fixed canceled/free cast logs (#11369), and fixed zero-mana "tapped for mana" triggers (example: Gaea's Cradle with Fertile Ground, #15362);
+* Attaching and Auras - fixed rollback/zone-change corruption on attaching effects (Animate Dead, Dance of the Dead, #7228) and fixed non-Aura permanents staying attached on SBA (#16957);
+* Block restrictions - fixed game crash when removing invalid blockers (#16738, #16471);
+* Casting or activating opponent's cards - fixed playable status, protection checks, wrong player checks, and alternate mana payments (Delve, Convoke, Improvise, Offering, Assist, Emerge, Collect evidence) across 15+ cards and effects (example: Valgavoth, Terror Eater, Gonti, Lord of Luxury, Xantcha, Sleeper Agent, Fires of Invention, Gurmag Angler, #16737, #16113, #13211, #16923);
+* Choose a card name - fixed missing alternative names from the other side of multi-part cards (example: Meddling Mage, Unmoored Ego);
+* Copied spells - fixed copied Adventure, Cipher, self-exiling, Plot, and Vengeance spells triggering card-exile abilities, encoding, or staying on the stack (example: Bonecrusher Giant, Hands of Binding, Restock, Aven Interrupter, Hela, Mistress of Darkness);
+* Cost modifications and {X} costs - fixed self cost increases applying after reductions, generic cost reduction on color-restricted {X} costs (Drain Life, Soul Burn, Crypt Rats, #16922, #16916), minimum-X reduced-only casts (Mind Grind), and Waterbend {X} with alternative costs;
+* Delve - fixed copied cards with delve losing their dedicated exile zone (example: Soulflayer, Murktide Regent);
+* Each player discards / sacrifices - fixed 25+ cards discarding or sacrificing sequentially instead of simultaneously and ignoring prevented discards (example: Pox, Syphon Mind, Flux, Fraying Omnipotence, #12367);
+* Entering tapped - fixed entering tapped wrongly triggering "becomes tapped" abilities across 12+ cards (example: Attentive Sunscribe, Deeproot Pilgrimage, #16847);
+* Fight and excess damage - fixed fighting and excess-damage cards dealing only lethal instead of full damage, ignoring prevention/doubling, and ignoring deathtouch from departed/phased-out sources (example: Plow Through, Contest of Claws, Nahiri's Warcrafting, The Last Agni Kai, Rhino's Rampage, #16849, #13981);
+* Foretell - fixed cost reductions not applying to {X} spells (Dream Devourer, Ethereal Valkyrie) and fixed players being able to look at an opponent's foretold cards (#16991);
+* Madness and Mayhem - fixed DFC/Adventure triggers and skipped mandatory additional costs in Madness, and fixed casting declined-madness cards with Mayhem (#14107);
+* Mana abilities and mana pool - fixed mana abilities activating again to pay for themselves (CR 605.3c, Three Tree Mascot, #16833) and fixed floating mana losing source types when its permanent changes (Myr Superion);
+* Mana value - fixed 17 cards checking the card's mana value instead of the permanent's last known information (example: Aether Mutation, Divine Offering, Jolted Awake, #16807);
+* Miracle - reworked to support granted miracle abilities and fixed game freezes, alternative-cost combos, skipped untap resets, and draw-from-bottom interactions (#11734);
+* Non-targeting choices - fixed effects wrongly rejecting hexproof or protected choices (example: Comet, Stellar Pup, Hans Eriksson, Proliferate, #13212);
+* Overload - fixed overloaded spells with multiple effects only applying the first effect (example: Rise and Shine, #16448, #16120);
+* Return to battlefield triggers - fixed returning sacrificed cards moved to a hidden zone like a library (CR 400.7e, example: It That Betrays with Rest in Peace);
+* Roles - fixed player choice when two or more controlled Roles attach at the same time (#15412, #15360);
+* Rooms - fixed Room effects staying active while face down (#16874) and fixed cast Rooms missing ETB triggers (#16957);
+* Sacrifice this triggers - fixed wrong triggers on face-down permanents, lost abilities, or control changes (#16814, #12847);
+* Saga - fixed Doubling Season doubling turn-based lore counters (#11154) and fixed lore counters, sacrifice, read ahead, and final-chapter triggers not checking actual chapter abilities (Historian's Boon, Tom Bombadil);
+* Target restrictions - fixed target legality and secondary-target restriction checks across 12+ cards (example: Goblin Welder, Gaea's Blessing, Quandrix Command, Daring Thief, Searing Blaze, Puca's Mischief, Lodestone Bauble, #16923, #13363, #13580);
+* Valiant - fixed failing to trigger if an opponent or previous controller targeted the creature earlier that turn (#16798, #16797);
 
 ## Card fixes
+* Grouped fixes across multiple cards:
+  - fixed 10+ cards with double-faced/mutate return, transform, and cast-status bugs (example: Optimus Prime, Hero, Accursed Witch, Containment Priest, Golden Guardian, Loyal Cathar, Myth Unbound, Opal Palace, Essence Flux, #16957, #14979);
+  - fixed 4 cards showing draw/reveal replacement dialogs before replacement order selection (Abundance, Archmage Ascension, God-Eternal Kefnet, Inquisitor Eisenhorn);
+  - fixed 4 cards whose delayed triggers fizzled when the targeted creature died or left the battlefield (Waltz of Rage, Mage Hunters' Onslaught, Rakalite, Rocket Launcher, #16885, #16886);
+  - fixed 3 cards not copying multiple counter types added at the same time (Aragorn, Company Leader, Bold Plagiarist, Captain Marvel, Apex Avenger, #16949);
+  - fixed 3 type-changing Auras keeping old types or creature subtypes (Fowl Play, Reprobation, Swift Reconfiguration, #16869);
+  - fixed 3 cards with copied-spell exile/counter bugs (Guile, Shell of the Last Kappa, Synthesis Pod);
+  - fixed 2 cards allowing X=0 on activated abilities (Gogo, Master of Mimicry, Ludevic, Necrogenius) and 2 intervening-if triggers firing without meeting their condition (Gruul Scrapper, Persistent Marshstalker, #16850, #16861);
+* Biorganic Carapace - fixed that it triggered on any combat damage instead of combat damage to a player (#16843);
+* Boros Strike-Captain - fixed that exiled cards could not be played (#16778);
+* Callous Oppressor - fixed that untapping and retapping it could regain control of the previously stolen creature;
+* Chandra, Acolyte of Flame - fixed creating two separate end-step sacrifice triggers instead of one (#16844);
+* Cosmos Charger - fixed that opponents could foretell cards during your turn (#16923);
+* Doubling Season - fixed that lands entering with counters were not doubled (example: Urza's Saga, Dark Depths);
+* Fanatic of the Harrowing - fixed that discarded cards were revealed before other players chose (#16887);
+* Feeding Grounds - fixed missing +1/+1 counters on chaos (#8375);
+* Glittering Lion, Glittering Lynx - fixed damage prevention breaking when another copy was in play;
+* Hellfire - fixed dealing no damage if no creature died (#16851);
+* Jade Monolith, Mutated Cultist - fixed unused effects not expiring at end of turn;
+* K'rrik, Son of Yawgmoth - fixed allowing 2 life payments for color-restricted {X} costs (#16922, #16916);
+* Krovikan Vampire - fixed tracking damaged creatures across copies, zone changes, control changes, and melded or mutated permanents (#16985);
+* Lathril, Blade of the Elves - fixed counting herself among the ten tapped Elves (#16821);
+* Mind Swords - fixed caster's chosen cards not being exiled (#13846);
+* Molten Man, Inferno Incarnate - fixed leaves-the-battlefield trigger not sacrificing a land (#16857);
+* Necromaster Dragon - fixed opponents milling even when {2} was declined (#16859);
+* No Witnesses - fixed players not investigating when nobody controlled any creatures (#16860);
+* Protective Sphere - fixed not working or randomly failing;
+* Qasali Ambusher - fixed casting with flash for mana and failing to cast free later in combat (#6842);
+* Rowan, Scion of War - fixed cost reduction increasing from life lost after her ability resolved (#16916);
+* Shields Up! - fixed stationed Spacecraft not getting the +1/+1 counter (#16865);
+* Soul Burn - fixed wrong damage and life gain under cost modifiers (#16922, #16916);
+* Strongarm Tactics, The Death of Gwen Stacy - fixed empty-hand handling;
+* Volatile Arsonist - fixed attack trigger missing player and planeswalker targets (#16870);
+* Wheel of Misfortune - fixed AI choosing numbers that dealt lethal damage to itself (#7745, #13761, #16355);
 
 ## New cards
-* Total new cards: xxx;
+* Total new cards: 64 (59 newly implemented + 5 enabled Paradigm cards);
+* Star Trek - added 19 new cards;
+* Star Trek Commander - added 14 new cards;
+* Doctor Who:
+  * Rassilon, the War President
+  * River Song's Diary
+* Duskmourn: House of Horror Commander:
+  * Aminatou, Veil Piercer
+* Ice Age:
+  * Spoils of War
+* Marvel Super Heroes Commander:
+  * Hercules, Olympian Hero
+  * Hulk's Thunderclap
+  * Molecule Man
+  * Photon, Mighty Marvel
+  * Puppet Master, String Puller
+  * Reed Richards, Smartest Man
+* Modern Horizons 3 Commander:
+  * Desert Warfare
+* Mystery Booster Commander Edition:
+  * Rikala, Homarid King
+* Nauctis: The Sunken Realm Commander:
+  * Turbulent Fields
+* Secret Lair Countdown:
+  * Beta Ray Bill
+  * Doctor Strange, Master of Magic
+* Secret Lair Drop:
+  * Baron Vladimir Harkonnen
+  * Chani, Blade of Sietch Tabr
+  * Mohiam, Imperial Truthsayer
+  * Muad'Dib, Prophet Foretold
+  * Padishah Emperor Shaddam IV
+  * Paul Atreides, Ducal Heir
+  * Princess Irulan Corrino
+  * Reverend Mother Jessica
+  * Shai-Hulud
+* Secrets of Strixhaven:
+  * Decorum Dissertation
+  * Echocasting Symposium
+  * Germination Practicum
+  * Improvisation Capstone
+  * Lorehold, the Historian
+  * Restoration Seminar
+* The Hobbit:
+  * Bifur, Melodic Rider
