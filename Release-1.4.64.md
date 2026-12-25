@@ -57,8 +57,6 @@ Reworked entering counters into a single enters-the-battlefield event across 120
 * draft: fixed Zendikar Rising booster generation with MDFC slots;
 * GUI, game: added card hints showing life lost by all players this turn across 15+ cards and emblems (Archfiend of Despair, Bloodchief Ascension, Wound Reflection, Y'shtola, Night's Blessed, etc.) and fixed missing exile logs for spells and transformed permanents;
 * game: implemented players last known information (CR 800.4i) for 25+ cards checking permanents, hands, graveyards, or Curses of players who left the game (example: Cavern-Hoard Dragon, Battle Angels of Tyr, Curse of Surveillance, #16937, #14028), and fixed players who left still being counted in token creation, voting, and myriad (#16751, #16729, #16730, #16728);
-* game: London mulligan now puts owed cards on the bottom when you keep instead of during each mulligan (#16744);
-* server: fixed truncated saved game files when saveGameActivated is enabled (#16817);
 
 ## Ability fixes
 * Adventure, Omen, and cast-from-exile/graveyard effects - fixed casting sorcery halves and multi-part spells during resolution across 15+ cards (example: Scholar of the Lost Trove, God-Eternal Kefnet, Dungeon of the Mad Mage, Bilbo, Thief in the Night, Ogre Battlecaster, Vault 112: Sadistic Simulation, Wizard's Spellbook, #16884, #12229, #12230, #16917);
