@@ -4,12 +4,24 @@
 
 New release introduces Friends and Ignore lists with visual highlighting across the client, improved lobby and other users lists all around the app, a major rework of card images storage and downloads (with a collection verification & migration wizard, deck image checks, live card download and refresh), the Future Sight card render style, and three new mechanics — Assimilate, Dilemma, and Paradigm. It also completes major engine reworks for double-faced cards, meld, mutate, enters-the-battlefield counters, AI rollbacks, and server stability, alongside 64 new and enabled cards and 600+ directly fixed cards (5,000+ cards affected by engine and ability fixes).
 
-## Friends and Ignore lists
-* My Friends & Ignore editor: added a new "My Friends" dialog to manage per-server Friends and Ignore lists with live online count, search, quick inline Add, and strictly local/private Friends storage (#2004);
-* Lobby search, filters, and highlighting: added player search, All / Friends lobby tabs, a Friends filter for lobby tables, visual Friends/Ignore highlighting across lobbies, waiting tables, and tournaments, and Friends (★) / Ignore (✖) indicators in user chats;
-* Right-click player menus: added context menus across lobby, tables, waiting tables, and tournaments to quickly manage Friends and Ignore lists (with dark-theme support, #12251);
-* Performance and GUI: improved performance, fixed waiting table and tournament dialog scaling/layouts, fixed weird columns and orders (#5526, #6949, #12086);
+## Friends and Ignore management:
+- added My Friends dialog to view, search, and modify friends and ignored list (open by main menu, same as ignored list before, per server and client side -- old chat commands removed now);
+  <img width="665" height="587" alt="Снимок экрана — 2026-12-26 в 02 34 26" src="https://github.com/user-attachments/assets/72cb2afe-5e2f-4fbb-a59a-1c9f5e5865a0" />
+- added right click menu in all users lists to fast modify friend/ignored status;
+- added chat indicators in all chats to mark your friends and ignored by reg/green icons;
+  <img width="486" height="148" alt="Снимок экрана — 2026-12-26 в 02 29 40" src="https://github.com/user-attachments/assets/6e7921f2-0e64-4d2c-9233-132225f738fe" />
+- added tables/users highlighting due status by red/green colors, e.g. in lobby
+  <img width="530" height="162" alt="Снимок экрана — 2026-12-26 в 02 36 15" src="https://github.com/user-attachments/assets/9e6b53dd-b35c-4643-a8dc-03a1ecd9307a" />
+- improved lobby by all/friends tabs, quick user search and friends online status;
+  <img width="390" height="173" alt="Снимок экрана — 2026-12-26 в 02 39 56" src="https://github.com/user-attachments/assets/89b5aac5-1e6f-4955-8e32-15c7d0d30ba9" />
+- added friends only table filter to show tables with your friends only;
+- increased max limits to 999 records per list;
 
+Other GUI improves:
+- fixed bad columns sizes and orders in tables all around including lobby, waiting table, tourney, etc;
+- fixed many bugs with wrong table rendering, and missing data/buttons/icons;
+- reworked waiting table dialog for better chatting and users info search, added hi-dpi support;
+  <img width="692" height="418" alt="Снимок экрана — 2026-12-26 в 02 50 01" src="https://github.com/user-attachments/assets/5214d29a-aab3-4012-8f91-f7dab4c98a76" />
 
 ## Images collection wizard, diagnostics and deck files checker:
 * reworked images storage, made it safer, stable, optimized and fully compatible with old collections;
@@ -36,7 +48,6 @@ New release introduces Friends and Ignore lists with visual highlighting across 
 * significantly improved performance on images downloading, loading, saving, and checking;
 * fixed tons of bugs with broken files, data loss, download freezes, scryfall, etc;
 * fixed bugs with GUI update, so all downloaded images will be immediately visible in current games and deck editors (same true for images collection change -- no needs in app restart to apply new settings);
-
 
 ## Future Sight card render
 Added a new Future Sight card render style for original Future Sight cards and reprints (#16428), with curved mana slots and full support for split cards, Sagas, Classes, and full-art lands. You can also force it for all cards in Preferences -> GUI Images.
