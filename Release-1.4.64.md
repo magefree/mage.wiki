@@ -2,52 +2,52 @@
 
 ## Friends lists, reworked images, Future Sight render, and 64 new cards
 
-New release introduces Friends and Ignore lists with visual highlighting across the client, improved lobby and other users lists all around the app, a major rework of card images storage and downloads (with a collection verification & migration wizard, deck image checks, live card download and refresh), the Future Sight card render style, and three new mechanics — Assimilate, Dilemma, and Paradigm. It also completes major engine reworks for double-faced cards, meld, mutate, enters-the-battlefield counters, AI rollbacks, and server stability, alongside 64 new and enabled cards and 600+ directly fixed cards (5,000+ cards affected by engine and ability fixes).
+New release introduces Friends and Ignore lists with visual highlighting across the client, improved lobby and other user lists all around the app, a major rework of card images storage and downloads (with a collection verification & migration wizard, deck image checks, live card download and refresh), the Future Sight card render style, and three new mechanics — Assimilate, Dilemma, and Paradigm. It also completes major engine reworks for double-faced cards, meld, mutate, enters-the-battlefield counters, AI rollbacks, and server stability, alongside 64 new and enabled cards and 600+ directly fixed cards (5,000+ cards affected by engine and ability fixes).
 
-## Friends and Ignore management:
-- added My Friends dialog to view, search, and modify friends and ignored list (open by main menu, same as ignored list before, per server and client side -- old chat commands removed now);
-  <img width="665" height="587" alt="Снимок экрана — 2026-12-26 в 02 34 26" src="https://github.com/user-attachments/assets/72cb2afe-5e2f-4fbb-a59a-1c9f5e5865a0" />
-- added right click menu in all users lists to fast modify friend/ignored status;
-- added chat indicators in all chats to mark your friends and ignored by reg/green icons;
-  <img width="486" height="148" alt="Снимок экрана — 2026-12-26 в 02 29 40" src="https://github.com/user-attachments/assets/6e7921f2-0e64-4d2c-9233-132225f738fe" />
-- added tables/users highlighting due status by red/green colors, e.g. in lobby
-  <img width="530" height="162" alt="Снимок экрана — 2026-12-26 в 02 36 15" src="https://github.com/user-attachments/assets/9e6b53dd-b35c-4643-a8dc-03a1ecd9307a" />
-- improved lobby by all/friends tabs, quick user search and friends online status;
-  <img width="390" height="173" alt="Снимок экрана — 2026-12-26 в 02 39 56" src="https://github.com/user-attachments/assets/89b5aac5-1e6f-4955-8e32-15c7d0d30ba9" />
-- added friends only table filter to show tables with your friends only;
-- increased max limits to 999 records per list;
+## Friends and Ignore management
+* added My Friends dialog to view, search, and modify friends and ignore lists (opened from the main menu, same as ignore list before, per server and client-side — old chat commands are now removed);
+* <img width="665" height="587" alt="Снимок экрана — 2026-12-26 в 02 34 26" src="https://github.com/user-attachments/assets/72cb2afe-5e2f-4fbb-a59a-1c9f5e5865a0" />
+* added right-click menu in all user lists to quickly modify friend/ignored status;
+* added chat indicators in all chats to mark your friends and ignored users with red/green icons;
+* <img width="486" height="148" alt="Снимок экрана — 2026-12-26 в 02 29 40" src="https://github.com/user-attachments/assets/6e7921f2-0e64-4d2c-9233-132225f738fe" />
+* added tables/users highlighting by status with red/green colors, e.g. in lobby;
+* <img width="530" height="162" alt="Снимок экрана — 2026-12-26 в 02 36 15" src="https://github.com/user-attachments/assets/9e6b53dd-b35c-4643-a8dc-03a1ecd9307a" />
+* improved lobby with all/friends tabs, quick user search, and friends online status;
+* <img width="390" height="173" alt="Снимок экрана — 2026-12-26 в 02 39 56" src="https://github.com/user-attachments/assets/89b5aac5-1e6f-4955-8e32-15c7d0d30ba9" />
+* added friends-only table filter to show tables with your friends only;
+* increased max limits to 999 records per list;
 
-Other GUI improves:
-- fixed bad columns sizes and orders in tables all around including lobby, waiting table, tourney, etc;
-- fixed many bugs with wrong table rendering, and missing data/buttons/icons;
-- reworked waiting table dialog for better chatting and users info search, added hi-dpi support;
-  <img width="692" height="418" alt="Снимок экрана — 2026-12-26 в 02 50 01" src="https://github.com/user-attachments/assets/5214d29a-aab3-4012-8f91-f7dab4c98a76" />
+Other GUI improvements:
+* fixed bad column sizes and order in tables all around including lobby, waiting table, tourney, etc.;
+* fixed many bugs with wrong table rendering and missing data/buttons/icons;
+* reworked waiting table dialog for better chatting and user info search, added Hi-DPI support;
+* <img width="692" height="418" alt="Снимок экрана — 2026-12-26 в 02 50 01" src="https://github.com/user-attachments/assets/5214d29a-aab3-4012-8f91-f7dab4c98a76" />
 
-## Images collection wizard, diagnostics and deck files checker:
-* reworked images storage, made it safer, stable, optimized and fully compatible with old collections;
-* added Images Collection Storage and Diagnostics wizard - offline tools to verify, fix, move/copy, merge multiple collections in one, and files/storage conversion;
-  <img width="896" height="606" alt="Снимок экрана — 2026-12-26 в 11 04 12" src="https://github.com/user-attachments/assets/8d87bd40-1d31-4a0c-8688-d004499e2043" />
-* added dozen diagnostics tools to check user's images collections:
+## Images collection wizard, diagnostics, and deck files checker
+* reworked images storage, made it safer, more stable, optimized, and fully compatible with old collections;
+* added Images Collection Storage and Diagnostics wizard - offline tools to verify, fix, move/copy, merge multiple collections into one, and convert files/storage;
+* <img width="896" height="606" alt="Снимок экрана — 2026-12-26 в 11 04 12" src="https://github.com/user-attachments/assets/8d87bd40-1d31-4a0c-8688-d004499e2043" />
+* added a dozen diagnostic tools to check user image collections:
   * disk free space check;
-  * collections compare before switch or merge;
-  * broken files and zips, wrong files format, including deep scan to make sure images really works;
-  * path safety checker including bad user names, temp or download folders, restricted write access, etc;
-  * duplicated card images, mixed formats and storages, outdated files, etc;
+  * collection comparison before switch or merge;
+  * broken files and zips, wrong file formats, including deep scan to make sure images really work;
+  * path safety checker including bad user names, temp or download folders, restricted write access, etc.;
+  * duplicate card images, mixed formats and storages, outdated files, etc.;
   * missing mana symbols;
-  * most of the problems has auto-fix routines and recommendations;
-* added deck files checker to search all user's decks for unknown cards or missing images, including fast download (can be called from deck editor or download images dialog);
-  <img width="897" height="585" alt="Снимок экрана — 2026-12-26 в 11 09 14" src="https://github.com/user-attachments/assets/cfc8a563-9b14-4228-b759-a9d28fbbe682" />
-* now all images stored in user's folder by default and safe on system/java updates, including automatic backup/recovery of images settings;
+  * most of the problems have auto-fix routines and recommendations;
+* added deck files checker to search all user decks for unknown cards or missing images, including fast download (can be called from deck editor or download images dialog);
+* <img width="897" height="585" alt="Снимок экрана — 2026-12-26 в 11 09 14" src="https://github.com/user-attachments/assets/cfc8a563-9b14-4228-b759-a9d28fbbe682" />
+* now all images are stored in the user's folder by default and safe on system/Java updates, including automatic backup/recovery of images settings;
 
 ## Download images and used cards tracker
-* added live used-cards missing tracker, so you can fast download missing images from main menu, images wizard or download dialog at any time in the game, draft or deck editing;
-  <img width="298" height="160" alt="Снимок экрана — 2026-12-26 в 11 11 30" src="https://github.com/user-attachments/assets/b8f5855b-aaaf-4257-a935-4c9135eea9ff" />
-  <img width="278" height="275" alt="Снимок экрана — 2026-12-26 в 11 12 12" src="https://github.com/user-attachments/assets/6b22afdf-83fe-4a8c-9277-4d850215aa37" />
+* added live used-cards missing tracker, so you can quickly download missing images from the main menu, images wizard, or download dialog at any time in the game, draft, or deck editing;
+* <img width="298" height="160" alt="Снимок экрана — 2026-12-26 в 11 11 30" src="https://github.com/user-attachments/assets/b8f5855b-aaaf-4257-a935-4c9135eea9ff" />
+* <img width="278" height="275" alt="Снимок экрана — 2026-12-26 в 11 12 12" src="https://github.com/user-attachments/assets/6b22afdf-83fe-4a8c-9277-4d850215aa37" />
 * improved download images dialog with some dynamic hints and quick scans;
-  <img width="703" height="390" alt="Снимок экрана — 2026-12-26 в 11 10 46" src="https://github.com/user-attachments/assets/b5b793e7-94b4-40bf-9add-f4e009b47f4d" />
-* significantly improved performance on images downloading, loading, saving, and checking;
-* fixed tons of bugs with broken files, data loss, download freezes, scryfall, etc;
-* fixed bugs with GUI update, so all downloaded images will be immediately visible in current games and deck editors (same true for images collection change -- no needs in app restart to apply new settings);
+* <img width="703" height="390" alt="Снимок экрана — 2026-12-26 в 11 10 46" src="https://github.com/user-attachments/assets/b5b793e7-94b4-40bf-9add-f4e009b47f4d" />
+* significantly improved performance for image downloading, loading, saving, and checking;
+* fixed tons of bugs with broken files, data loss, download freezes, Scryfall, etc.;
+* fixed bugs with GUI updates, so all downloaded images will be immediately visible in current games and deck editors (the same is true for images collection change — no need to restart the app to apply new settings);
 
 ## Future Sight card render
 Added a new Future Sight card render style for original Future Sight cards and reprints (#16428), with curved mana slots and full support for split cards, Sagas, Classes, and full-art lands. You can also force it for all cards in Preferences -> GUI Images.
