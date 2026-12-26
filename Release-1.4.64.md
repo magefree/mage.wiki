@@ -10,17 +10,33 @@ New release introduces Friends and Ignore lists with visual highlighting across 
 * Right-click player menus: added context menus across lobby, tables, waiting tables, and tournaments to quickly manage Friends and Ignore lists (with dark-theme support, #12251);
 * Performance and GUI: improved performance, fixed waiting table and tournament dialog scaling/layouts, fixed weird columns and orders (#5526, #6949, #12086);
 
-## Reworked card images and introduced Images Wizard
-* Reworked images storage, made it more safely, stable, optimized and fully compatible with old collections;
-* Now all images stored in user's folder by default and safe on system/java updates;
-* Significant improved performance on images downloading, loading, saving and checking;
-* Introduced Images Wizard to verify and manipulate with images collection:
- - 15+ tools, verifies and auto-fixes for most of bad use cases to make sure your images collection is clean, safe, and fully workable in the games;
- - helper tools to copy/move/convert your images collection;
- - helper tools to merge multiple collections in one;
-* Introduced live cards and decks check: you can check you decks for missing images and fast download it from Deck Editor, main menu allow to download all in-game or drafting images too (#12268);
-* Fixed tons of bugs with data lost, broken downloads, unlocalized images, miss error messages, etc;
-* Fixed bugs with GUI update, so all downloaded images will be immediately visible in current games and deck editors (same true for images collection change -- no needs in app restart to apply new settings);
+
+## Images collection wizard, diagnostics and deck files checker:
+* reworked images storage, made it safer, stable, optimized and fully compatible with old collections;
+* added Images Collection Storage and Diagnostics wizard - offline tools to verify, fix, move/copy, merge multiple collections in one, and files/storage conversion;
+  <img width="896" height="606" alt="Снимок экрана — 2026-12-26 в 11 04 12" src="https://github.com/user-attachments/assets/8d87bd40-1d31-4a0c-8688-d004499e2043" />
+* added dozen diagnostics tools to check user's images collections:
+  * disk free space check;
+  * collections compare before switch or merge;
+  * broken files and zips, wrong files format, including deep scan to make sure images really works;
+  * path safety checker including bad user names, temp or download folders, restricted write access, etc;
+  * duplicated card images, mixed formats and storages, outdated files, etc;
+  * missing mana symbols;
+  * most of the problems has auto-fix routines and recommendations;
+* added deck files checker to search all user's decks for unknown cards or missing images, including fast download (can be called from deck editor or download images dialog);
+  <img width="897" height="585" alt="Снимок экрана — 2026-12-26 в 11 09 14" src="https://github.com/user-attachments/assets/cfc8a563-9b14-4228-b759-a9d28fbbe682" />
+* now all images stored in user's folder by default and safe on system/java updates, including automatic backup/recovery of images settings;
+
+## Download images and used cards tracker
+* added live used-cards missing tracker, so you can fast download missing images from main menu, images wizard or download dialog at any time in the game, draft or deck editing;
+  <img width="298" height="160" alt="Снимок экрана — 2026-12-26 в 11 11 30" src="https://github.com/user-attachments/assets/b8f5855b-aaaf-4257-a935-4c9135eea9ff" />
+  <img width="278" height="275" alt="Снимок экрана — 2026-12-26 в 11 12 12" src="https://github.com/user-attachments/assets/6b22afdf-83fe-4a8c-9277-4d850215aa37" />
+* improved download images dialog with some dynamic hints and quick scans;
+  <img width="703" height="390" alt="Снимок экрана — 2026-12-26 в 11 10 46" src="https://github.com/user-attachments/assets/b5b793e7-94b4-40bf-9add-f4e009b47f4d" />
+* significantly improved performance on images downloading, loading, saving, and checking;
+* fixed tons of bugs with broken files, data loss, download freezes, scryfall, etc;
+* fixed bugs with GUI update, so all downloaded images will be immediately visible in current games and deck editors (same true for images collection change -- no needs in app restart to apply new settings);
+
 
 ## Future Sight card render
 Added a new Future Sight card render style for original Future Sight cards and reprints (#16428), with curved mana slots and full support for split cards, Sagas, Classes, and full-art lands. You can also force it for all cards in Preferences -> GUI Images.
